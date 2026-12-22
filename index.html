@@ -1,0 +1,1297 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>人工智能大事记 · AI Milestones</title>
+<style>
+:root {
+  --paper: #fbfaf6;
+  --ink: #192f2d;
+  --body: #283b38;
+  --teal: #115f56;
+  --accent: #944723;
+  --muted: #576862;
+  --soft: #e5efea;
+  --rule: #ccd6cd;
+  --serif: Georgia, "Times New Roman", "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
+  --gutter: clamp(24px, 4vw, 62px);
+  --bar: 64px;
+  --rail: 224px;
+  --year: 126px;
+  --indent: 30px;
+}
+* { box-sizing: border-box }
+html { background: var(--paper) }
+#reading, #entries, .entry, .tail, .sources a { scroll-margin-top: calc(var(--bar) + 18px) }
+body { margin: 0; color: var(--body); font: 16px/1.68 var(--sans); overflow-wrap: anywhere }
+:lang(zh) { line-break: strict }
+button, select, a { color: inherit; font: inherit; -webkit-tap-highlight-color: transparent }
+button, select { background: none; border: 0; padding: 0; cursor: pointer }
+a { text-underline-offset: .22em; text-decoration-thickness: 1px }
+a:hover, button:hover { color: var(--teal) }
+:focus-visible { outline: 3px solid #b7623c; outline-offset: 4px }
+[tabindex="-1"]:focus { outline: none }
+::selection { background: #c9e1d7; color: #102923 }
+h1, h2, h3, p, ul { margin: 0 }
+h1, h2, h3 { color: var(--ink); font-family: var(--serif); text-wrap: balance }
+ul { list-style: none; padding: 0 }
+svg { flex: none; display: block }
+.shell { margin-inline: auto; max-width: 1152px; width: calc(100% - 2 * var(--gutter)) }
+.sr, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.skip:focus { position: fixed; z-index: 10; background: white; padding: 10px; left: 8px; top: 8px }
+.mast { background: var(--paper); border-bottom: 1px solid var(--rule); position: sticky; top: 0; z-index: 3 }
+.bar, .brand, .utility, .tool, .period, .summary, .foot, .return { display: flex; align-items: center }
+.bar { height: var(--bar); justify-content: space-between; gap: 14px }
+.brand { color: var(--ink); gap: 11px; font-family: var(--serif); font-weight: 700; font-size: 19px; text-decoration: none; white-space: nowrap }
+.brand:lang(zh) { font-size: 17px; letter-spacing: .06em }
+.brand svg { color: var(--teal) }
+.period { gap: 8px; font: 15px Georgia, serif; font-variant-numeric: lining-nums tabular-nums; color: var(--muted); letter-spacing: .025em; padding-left: 8px }
+.period::before { width: 1px; height: 16px; content: ""; background: var(--rule); margin-right: 9px }
+.utility { gap: clamp(15px, 2vw, 28px) }
+.tool, .return { gap: 8px; min-height: 44px; color: var(--teal); font-size: 14px; font-weight: 600; white-space: nowrap }
+.tool:hover, .return:hover { text-decoration: underline; text-underline-offset: .28em }
+#lang { min-width: 78px }
+#progress { position: absolute; inset: auto 0 -1px; height: 2px; background: var(--teal); transform-origin: left; transform: scaleX(0) }
+.intro { position: relative; padding-block: clamp(40px, 4.1vw, 60px) clamp(32px, 3.45vw, 52px); border-bottom: 1px solid #92aaa1 }
+.summary { gap: 12px; flex-wrap: wrap; font-size: 13px; letter-spacing: .04em; line-height: 1.5; font-weight: 600; color: var(--teal) }
+.summary span + span::before { content: '·'; margin-right: 12px; color: var(--accent) }
+h1 { margin: 15px 0 17px; font-size: clamp(48px, 5vw, 72px); line-height: 1.12; font-weight: 500; letter-spacing: -.045em }
+h1:lang(zh) { font-size: clamp(42px, 4.3vw, 62px); font-weight: 700; line-height: 1.26; letter-spacing: .025em }
+#intro { font: 21px/1.51 var(--serif); max-width: min(68%, 730px); text-wrap: pretty }
+#intro:lang(zh) { font: 17px/1.9 var(--sans) }
+#art { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 29.7%; pointer-events: none }
+.layout { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: clamp(38px, 4.55vw, 72px); align-items: start; padding-top: 38px }
+.panel { position: sticky; top: calc(var(--bar) + 26px); max-height: calc(100dvh - var(--bar) - 48px); overflow-y: auto; scrollbar-width: thin; padding: 5px; margin: -5px }
+.switch { display: flex; padding: 3px; border: 1px solid #bdccc3; border-radius: 6px; margin-bottom: 30px }
+.switch button { flex: 1; border-radius: 3px; min-height: 36px; font-size: 14px; font-weight: 600; line-height: 1.25; padding: 5px }
+.switch button[aria-pressed="true"] { color: #fff; background: var(--teal) }
+.small { font: 600 12px/1.55 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted) }
+.small:lang(zh) { font-size: 13px; letter-spacing: .095em }
+#themes { margin-top: 10px }
+#themes button { display: flex; align-items: baseline; gap: 10px; justify-content: space-between; text-align: left; width: 100%; padding: 10px 10px 10px 13px; line-height: 1.55; border-left: 2px solid transparent; font-size: 14px }
+#themes button:hover { background: #eff3ef }
+#themes button[aria-pressed="true"] { color: var(--teal); background: var(--soft); border-color: var(--teal); font-weight: 700 }
+.count { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums }
+#themes button[aria-pressed="true"] .count { color: var(--teal) }
+#mobile { display: none }
+details { margin-top: 24px; padding-top: 15px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px }
+summary { cursor: pointer; font-weight: 600; color: var(--teal); min-height: 36px; padding: 5px 0 }
+summary:hover { text-decoration: underline; text-underline-offset: .25em }
+details p { margin-top: 8px; line-height: 1.75 }
+.group { border-bottom: 1px solid var(--rule); margin: 0 0 24px; padding: 0 0 22px }
+.group h2 { font-size: 33px; font-weight: 600; line-height: 1.28; letter-spacing: -.02em }
+.group h2:lang(zh) { font-size: 29px; letter-spacing: .02em }
+.group p { margin-top: 9px; color: var(--teal); font-size: 17px }
+.entry { display: grid; grid-template-columns: var(--year) minmax(0, 1fr); position: relative; break-inside: avoid; padding-bottom: 42px }
+.entry + .entry { padding-top: 36px; border-top: 1px solid var(--rule) }
+.entry::before { content: ""; position: absolute; left: var(--year); top: -1px; bottom: 0; border-left: 1px solid #a6beb2 }
+.entry.first::before { top: 16px }
+.entry.last::before { bottom: 40px }
+.year { align-self: start; position: relative; font: 37px/1.12 var(--serif); font-variant-numeric: lining-nums tabular-nums; letter-spacing: -.04em; color: var(--teal); padding-right: 14px }
+.year.long { font-size: 23px; line-height: 1.45; letter-spacing: -.03em }
+.year::after { content: ""; position: absolute; background: var(--teal); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--teal); width: 8px; height: 8px; border-radius: 50%; top: 12px; right: -4.5px }
+.text { padding-left: var(--indent); min-width: 0; line-height: 1.72; font-size: 17px; text-wrap: pretty }
+.text:lang(zh) { font-size: 16.5px; line-height: 1.94 }
+.kicker { color: var(--teal); padding-top: 5px; margin-bottom: 9px }
+.headline { font-size: clamp(28px, 2.3vw, 34px); letter-spacing: -.024em; line-height: 1.24; font-weight: 600; margin-bottom: 14px }
+.headline:lang(zh) { font-size: clamp(25px, 2.1vw, 31px); line-height: 1.5; letter-spacing: .01em }
+.text p + p { margin-top: 15px }
+.text strong { font-size: .91em; letter-spacing: .01em; color: var(--teal); margin-right: .7em }
+.text .future { border-left: 2px solid #bd7e56; padding-left: 17px; margin-block: 19px; color: #4b3d33 }
+.future strong { color: var(--accent) }
+.sources { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px 17px; font: 14px/1.65 var(--sans); color: var(--muted) }
+.sources .small { font-size: 12px }
+.sources a { color: var(--teal); text-decoration-color: #88aaa0; text-underline-offset: .24em }
+.sources a::after { content: "↗"; font: 13px var(--sans); display: inline-block; margin-left: 4px }
+.sources a:hover { text-decoration-color: currentColor }
+.tail { margin-top: 10px; border-top: 1px solid #92aaa1; padding: 32px 0 46px; break-inside: avoid }
+.tail h2 { color: var(--teal) }
+.tail p { margin-block: 11px 17px; font: 20px/1.55 var(--serif) }
+.tail p:lang(zh) { font-size: 17px; line-height: 1.9 }
+.foot { justify-content: space-between; gap: 20px; border-top: 1px solid var(--rule); padding-block: 13px 20px; font-size: 14px; color: var(--muted) }
+.return { text-decoration: none }
+dialog { padding: 0; color: var(--ink); background: var(--paper); width: min(680px, calc(100% - 28px)); max-height: 83dvh; border: 1px solid var(--rule); border-radius: 6px; overscroll-behavior: contain }
+dialog::backdrop { background: rgba(19,42,38,.42) }
+body:has(dialog[open]) { overflow: hidden }
+dialog .bar { padding: 0 23px; position: sticky; top: 0; background: var(--paper); border-bottom: 1px solid #a7b9b0 }
+dialog h2 { font-size: 22px }
+#close { padding: 8px }
+#toc { padding: 3px 20px 12px }
+#toc a { display: grid; grid-template-columns: 118px 1fr; gap: 12px; align-items: baseline; padding: 12px 5px; text-decoration: none; font-size: 16px; line-height: 1.56 }
+#toc li + li { border-top: 1px solid var(--rule) }
+#toc a:hover { background: var(--soft) }
+#toc span { color: var(--teal); font-variant-numeric: tabular-nums; font-size: 14px; font-weight: 600 }
+@media (max-width: 1100px) {
+  :root { --rail: 196px; --year: 108px; --indent: 24px }
+  .year { font-size: 32px }
+  .year.long { font-size: 20px }
+  .layout { gap: 34px }
+  #print span { display: none }
+}
+@media (max-width: 935px) {
+  :root { --bar: 58px; --year: 125px; --indent: 28px }
+  .layout { display: block; padding-top: 22px }
+  .panel { position: static; max-height: none; overflow: visible; margin: 0 0 27px; padding: 0 0 16px; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 1fr) 226px; gap: 8px 16px; align-items: start }
+  #mobile { display: block; width: 100%; height: 44px; border: 1px solid #bdccc3; border-radius: 6px; padding-inline: 12px; font-weight: 600; font-size: 15px; background: var(--paper); color: var(--teal); text-overflow: ellipsis }
+  .switch { margin: 0; grid-column: 2; grid-row: 1 }
+  #themes, #filterTitle { display: none }
+  details { border-top: 0; padding: 0; margin: 0; grid-row: 2; grid-column: 1 / -1 }
+  #intro { max-width: 74%; font-size: 19px }
+  #art { width: 24% }
+}
+@media (max-width: 690px) {
+  :root { --bar: 55px; --gutter: 22px }
+  #art, #print { display: none }
+  .brand, .brand:lang(zh) { font-size: 16px; gap: 8px }
+  .brand svg { width: 27px }
+  .period { display: none }
+  .tool { min-width: 39px; justify-content: center; gap: 6px; font-size: 13px }
+  .utility { gap: 12px }
+  #lang { min-width: 0 }
+  .intro { padding-block: 29px 26px }
+  #intro { max-width: none; font-size: 19px }
+  #intro:lang(zh) { font-size: 16px; line-height: 1.85 }
+  .summary { gap: 6px; font-size: 12px; letter-spacing: 0 }
+  .summary span + span::before { margin-right: 6px }
+  h1, h1:lang(zh) { margin-block: 10px 12px; font-size: clamp(35px, 8.7vw, 46px) }
+  h1:lang(en) { font-size: clamp(39px, 10vw, 50px) }
+  .panel { grid-template-columns: 1fr auto; gap: 8px 10px; padding-bottom: 11px; margin-bottom: 24px }
+  .switch button { min-width: 63px; font-size: 13px }
+  .switch button:lang(en) { min-width: 78px; white-space: nowrap }
+  #mobile { font-size: 14px; min-width: 0; padding-inline: 6px }
+  .layout { padding-top: 17px }
+  .entry { display: block; padding-left: 22px; padding-bottom: 29px }
+  .entry + .entry { padding-top: 25px }
+  .entry::before { left: 1px }
+  .entry.last::before { bottom: 28px }
+  .year, .year.long { font-size: 28px; line-height: 1.14; margin-bottom: 8px }
+  .year::after { left: -24.5px; width: 7px; height: 7px }
+  .text, .text:lang(zh) { padding-left: 0; font-size: 16px }
+  .kicker { font-size: 11px; padding-top: 0; margin-bottom: 6px }
+  .kicker:lang(zh) { font-size: 12px }
+  .headline, .headline:lang(zh) { font-size: 24px; margin-bottom: 12px }
+  .headline:lang(zh) { font-size: 22px }
+  .text .future { padding-left: 13px }
+  .sources { gap: 8px 15px }
+  .group h2, .group h2:lang(zh) { font-size: 25px }
+  .group p { font-size: 16px }
+  .tail { padding-block: 24px 30px }
+  .foot { font-size: 13px }
+  #toc a { grid-template-columns: 1fr; gap: 2px }
+}
+@media (max-width: 410px) {
+  :root { --gutter: 18px }
+  #contents svg { display: none }
+  .bar { gap: 8px }
+  .brand, .brand:lang(zh) { font-size: 15px }
+  .brand svg { width: 23px }
+  .summary span:nth-child(2) { display: none }
+}
+@media (max-width: 360px) {
+  #lang svg { display: none }
+  .panel { grid-template-columns: 1fr }
+  .switch { grid-row: 2; grid-column: 1 }
+  details { grid-row: 3 }
+}
+@page { margin: 15mm }
+@media print {
+  :root { --paper: white; --year: 24mm; --indent: 5mm; --bar: 0px }
+  body { font-size: 10pt }
+  .shell { width: 100%; max-width: none }
+  .mast { position: static }
+  .brand, .brand:lang(zh) { font-size: 12pt }
+  .bar { height: 10mm }
+  .period { display: flex }
+  .utility, #progress, .panel, .foot, dialog, #art, .skip { display: none !important }
+  .intro { padding-block: 6mm }
+  h1, h1:lang(zh), h1:lang(en) { font-size: 28pt; margin: 2mm 0 }
+  #intro, #intro:lang(zh) { max-width: 100%; font-size: 12pt; line-height: 1.55 }
+  .summary, .summary span:nth-child(2) { display: flex; font-size: 9pt }
+  #printMethod { display: block !important; font-size: 9.5pt; margin-top: 3mm; color: var(--muted) }
+  .layout { display: block; padding-top: 6mm }
+  .group { break-after: avoid; padding-bottom: 3mm; margin-bottom: 4mm }
+  .group h2, .group h2:lang(zh) { font-size: 16pt }
+  .group p { font-size: 11pt; margin-top: 2mm }
+  .entry { display: grid; padding-left: 0; padding-bottom: 6mm; grid-template-columns: var(--year) 1fr }
+  .entry + .entry { padding-top: 6mm }
+  .year, .year.long { font-size: 17pt; margin: 0 }
+  .year.long { font-size: 11pt; line-height: 1.4 }
+  .entry::before { left: var(--year) }
+  .entry.last::before { bottom: 6mm }
+  .year::after { left: auto; top: 8px; right: -4px; width: 6px; height: 6px; border: 1px solid var(--teal) }
+  .text, .text:lang(zh) { font-size: 10.5pt; padding-left: var(--indent); line-height: 1.6 }
+  .headline, .headline:lang(zh) { font-size: 15pt; margin-bottom: 2mm }
+  .kicker, .kicker:lang(zh) { padding-top: 0; margin-bottom: 1mm; font-size: 8pt }
+  .text p + p, .text .future { margin-top: 2mm }
+  .text .future { margin-bottom: 2mm }
+  .sources, .sources .small { font-size: 8.5pt; gap: 1mm 3mm }
+  .tail { padding-block: 5mm }
+  .tail p, .tail p:lang(zh) { font-size: 11pt; line-height: 1.55 }
+}
+</style>
+</head>
+<body id="top">
+<a id="skip" class="skip" href="#entries"></a>
+<header class="mast">
+  <div class="shell bar">
+    <a class="brand" href="#top">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path d="M2 6c7 0 8 5 14 5s7-5 14-5M2 11c7 0 8 5 14 5s7-5 14-5M2 16c7 0 8 5 14 5s7-5 14-5M2 21c7 0 8 5 14 5s7-5 14-5"/>
+        <circle cx="16" cy="5" r="2.2" fill="#a85935" stroke="none"/>
+      </svg>
+      <span id="brand"></span><span class="period" id="period"></span>
+    </a>
+    <nav class="utility" id="utility">
+      <button class="tool" id="contents" aria-haspopup="dialog" aria-controls="index">
+        <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 4h2m2 0h12M1 9h2m2 0h12M1 14h2m2 0h12"/></svg>
+        <span id="openText"></span>
+      </button>
+      <button class="tool" id="print">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M5 7V2h10v5M5 15H2V7h16v8h-3M5 12h10v6H5zM14 9.5h2"/></svg>
+        <span id="printText"></span>
+      </button>
+      <button class="tool" id="lang">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10h16"/></svg>
+        <span id="langText"></span>
+      </button>
+    </nav>
+  </div>
+  <div id="progress" aria-hidden="true"></div>
+</header>
+<main class="shell">
+  <div class="intro">
+    <div class="summary"><span id="total"></span><span id="dimensions"></span><span id="cutoff"></span></div>
+    <h1 id="title"></h1>
+    <p id="intro"></p>
+    <p id="printMethod" hidden></p>
+    <svg id="art" aria-hidden="true" viewBox="0 0 360 190" fill="none"></svg>
+  </div>
+  <div class="layout" id="reading">
+    <aside class="panel" id="panel">
+      <div class="switch" role="group" id="order"><button id="time"></button><button id="topic"></button></div>
+      <div class="small" id="filterTitle"></div>
+      <div id="themes" role="group" aria-labelledby="filterTitle"></div>
+      <select id="mobile"></select>
+      <details id="methodBox"><summary id="methodTitle"></summary><p id="method"></p></details>
+    </aside>
+    <div>
+      <div class="sr" id="status" role="status" aria-atomic="true"></div>
+      <div id="entries" tabindex="-1"></div>
+      <section class="tail" id="afterword" tabindex="-1"><h2 class="small" id="tailTitle"></h2><p id="note"></p><div id="noteLinks" class="sources"></div></section>
+    </div>
+  </div>
+</main>
+<footer class="foot shell">
+  <span id="footerText"></span>
+  <a href="#top" class="return"><span id="back"></span><span aria-hidden="true">↑</span></a>
+</footer>
+<dialog id="index" aria-labelledby="indexTitle">
+  <div class="bar"><h2 id="indexTitle"></h2><button id="close" autofocus><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m3 3 14 14m0-14L3 17"/></svg></button></div>
+  <ul id="toc"></ul>
+</dialog>
+<noscript>请启用 JavaScript 阅读大事记。 Please enable JavaScript to read the timeline.</noscript>
+<script>
+"use strict";
+const data = {
+  "title": [
+    "人工智能大事记",
+    "AI Milestones"
+  ],
+  "intro": [
+    "1956 年，研究者为一组科学问题取了一个共同的名字。七十年后，农户会参考 AI 预报决定何时播种，医生会借助 AI 分配阅片任务。这段历史中，最值得追问的是谁开始依赖机器的判断，谁又有能力纠正它。",
+    "In 1956, researchers gave a common name to a set of scientific questions. Seventy years later, farmers consult AI forecasts about when to sow and doctors use AI to allocate screening work. Across these milestones, two questions recur. Who comes to rely on a machine’s judgment, and who can correct it?"
+  ],
+  "method": [
+    "只收录改变了长期实践、产生跨国影响或具有跨国借鉴价值，并已有可查证社会后果的转折点。按主要影响归类，每项只收录一次。年份标记事件或关键证据发表的时间。后续案例说明技术如何扩散，单项研究的结论限于其样本。长期影响均为有条件的推测。",
+    "Each entry marks a lasting change in practice, has international reach or lessons for other countries, and has documented social effects. Each appears once under its main impact. Dates mark the event or the publication of decisive evidence. Later examples trace how a technique spread. Study findings apply to the populations examined. Long-term effects are conditional judgments."
+  ],
+  "cutoff": [
+    "2026 年 12 月 22 日",
+    "22 December 2026"
+  ],
+  "themes": [
+    {
+      "id": "research",
+      "title": [
+        "研究与技术基础",
+        "Research and technology"
+      ],
+      "question": [
+        "机器怎样学会从数据中识别规律？",
+        "How did machines learn to find patterns in data?"
+      ]
+    },
+    {
+      "id": "expertise",
+      "title": [
+        "文化与专业训练",
+        "Culture and expertise"
+      ],
+      "question": [
+        "机器战胜冠军后，高手怎样向它学习？",
+        "How did experts learn from machines that beat them?"
+      ]
+    },
+    {
+      "id": "information",
+      "title": [
+        "信息获取与公共讨论",
+        "Information and public debate"
+      ],
+      "question": [
+        "谁能读懂一条信息，谁又能看见它？",
+        "Who can understand a message, and who gets to see it?"
+      ]
+    },
+    {
+      "id": "work",
+      "title": [
+        "劳动与教育",
+        "Work and education"
+      ],
+      "question": [
+        "当工具能代做一部分工作，人还需要学什么？",
+        "What must people learn when they can delegate part of a task?"
+      ]
+    },
+    {
+      "id": "science",
+      "title": [
+        "科学、医疗与农业",
+        "Science, health and agriculture"
+      ],
+      "question": [
+        "一项预测如何走进实验室、诊室和农田？",
+        "How does a prediction reach a lab, a clinic or a farm?"
+      ]
+    },
+    {
+      "id": "power",
+      "title": [
+        "权利、治理与技术控制",
+        "Rights, governance and control"
+      ],
+      "question": [
+        "谁能检查、约束或重新使用模型？",
+        "Who can audit, regulate or reuse a model?"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "dartmouth",
+      "date": "1956",
+      "theme": "research",
+      "title": [
+        "达特茅斯夏季研究项目确立 AI 研究议程",
+        "Dartmouth gives AI a common name"
+      ],
+      "what": [
+        "麦卡锡、明斯基、罗切斯特和香农在 1955 年的提案中使用了“人工智能”一词。次年夏天，研究者在达特茅斯学院聚集，讨论机器能否学习、使用语言和解决问题。",
+        "John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon used the term “artificial intelligence” in a 1955 proposal. Researchers met at Dartmouth the next summer to explore whether machines could learn, use language and solve problems."
+      ],
+      "now": [
+        "分散的研究有了共同的学科身份。到 1969 年，首届国际人工智能联合会议已把机器人控制、语言分析和定理证明等工作编入同一份论文集，研究者可以跨领域比较方法。",
+        "Researchers gained a shared disciplinary identity. By 1969 the first International Joint Conference on Artificial Intelligence brought robot control, language analysis and theorem proving into one proceedings volume, giving specialists a common forum to compare methods."
+      ],
+      "future": [
+        "如果大学和资助机构继续把差异很大的任务归入 AI，跨学科合作会更容易。评审若只看一套通用成绩，语言保护、无障碍等需要专门评价的工作也可能被低估。",
+        "A shared field can make joint research easier to fund. If funders also adopt one standard of success, work that needs its own measures, such as language preservation or accessibility, may lose out."
+      ],
+      "sources": [
+        {
+          "label": [
+            "1955 年提案原文",
+            "1955 proposal"
+          ],
+          "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1904"
+        },
+        {
+          "label": [
+            "AI Magazine · 会议回顾",
+            "AI Magazine · retrospective"
+          ],
+          "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1911"
+        },
+        {
+          "label": [
+            "首届 IJCAI 论文集",
+            "First IJCAI proceedings"
+          ],
+          "url": "https://ijcai.org/proceedings/1969/"
+        }
+      ]
+    },
+    {
+      "id": "backprop",
+      "date": "1986",
+      "theme": "research",
+      "title": [
+        "反向传播让神经网络从样本中学习特征",
+        "Backpropagation helps networks learn features"
+      ],
+      "what": [
+        "鲁梅尔哈特、辛顿和威廉斯展示了如何把输出误差逐层传回网络，让中间层自行学到对任务有用的特征。这篇论文推动了已有方法的普及。",
+        "David Rumelhart, Geoffrey Hinton and Ronald Williams showed how sending errors back through a network could teach its hidden layers useful features. Their paper popularised a method with earlier roots."
+      ],
+      "now": [
+        "识别手写数字时，工程师可以用样本训练系统，减少逐条编写笔画规则的工作。到 1998 年，勒昆等人报告，一套采用这类训练方法的商业系统每月已能读取上百万张银行支票。",
+        "Engineers could train a system on handwriting examples, reducing the need to specify stroke patterns by hand. By 1998, Yann LeCun and colleagues reported a commercial system using this approach to read over a million bank cheques a month."
+      ],
+      "future": [
+        "档案馆若能收集足够的地方文字样本，更多手稿可能变得可检索。训练集中少见的写法也最容易漏检，因此原件和人工校订通道仍然重要。",
+        "Archives with enough examples of local scripts could make more handwritten records searchable. Rare forms may go missing from search results, making access to originals and human correction especially valuable."
+      ],
+      "sources": [
+        {
+          "label": [
+            "Nature · 1986 年论文",
+            "Nature · 1986 paper"
+          ],
+          "url": "https://www.nature.com/articles/323533a0"
+        },
+        {
+          "label": [
+            "IEEE · 文档识别应用",
+            "IEEE · document recognition"
+          ],
+          "url": "https://leon.bottou.org/publications/pdf/ieee-1998.pdf"
+        },
+        {
+          "label": [
+            "Nature · 深度学习综述",
+            "Nature · deep learning review"
+          ],
+          "url": "https://www.nature.com/articles/nature14539"
+        }
+      ]
+    },
+    {
+      "id": "deep-blue",
+      "date": "1997",
+      "theme": "expertise",
+      "title": [
+        "深蓝赢得与国际象棋世界冠军的对抗赛",
+        "Deep Blue beats the world chess champion"
+      ],
+      "what": [
+        "1997 年 5 月，IBM 深蓝以 3.5 比 2.5 战胜卡斯帕罗夫。这是计算机首次在标准比赛用时下，赢得与在任国际象棋世界冠军的多局对抗赛。",
+        "In May 1997 IBM’s Deep Blue beat Garry Kasparov 3½–2½. It was the first computer to win a match against the reigning world chess champion under standard tournament time controls."
+      ],
+      "now": [
+        "全球媒体的报道让公众可以逐手复盘机器如何赢棋。此后，计算机分析也进入顶级棋手的备战。托帕洛夫在准备 2010 年世界冠军赛时就使用了超级计算机。",
+        "Global coverage gave the public a contest in which to judge a machine move by move. Computer analysis also became part of elite preparation. Veselin Topalov used a supercomputer while preparing for the 2010 world championship match."
+      ],
+      "future": [
+        "如果高水平对弈工具更便宜，缺少名师的棋手也能反复检验思路。教练的价值可能更多体现在解释局面和训练选手在没有提示时做出判断。",
+        "Cheaper access to strong opponents could give players far from elite coaching centres more ways to test ideas. Coaches may spend more time explaining positions and preparing players to judge them unaided."
+      ],
+      "sources": [
+        {
+          "label": [
+            "IBM 史料 · 深蓝与棋手备战",
+            "IBM history · the match and later training"
+          ],
+          "url": "https://www.ibm.com/history/deep-blue"
+        }
+      ]
+    },
+    {
+      "id": "imagenet",
+      "date": "2012",
+      "theme": "research",
+      "title": [
+        "AlexNet 在 ImageNet 图像识别赛中胜出",
+        "AlexNet wins the ImageNet challenge"
+      ],
+      "what": [
+        "多伦多大学团队用图形处理器训练深层卷积网络。按赛事组织者列出的相同训练数据口径，冠军的前五候选错误率为 16.4%，第二名为 26.2%。这个指标统计正确类别未进入前五个答案的图片比例。",
+        "A Toronto team trained a deep convolutional network using graphics processors. With the same training data, the winning entry missed the correct label in its top five guesses 16.4% of the time, compared with 26.2% for the runner-up."
+      ],
+      "now": [
+        "深度学习迅速改变了计算机视觉研究。一个直接惠及用户的后续应用出现在 2016 年。当年 Facebook 开始为照片自动生成替代文字，盲人用户通过屏幕阅读器就能听到照片里可能有哪些物体。",
+        "Deep learning changed computer vision research. One later use reached people who could not see the images on their screens. In 2016 Facebook began generating alternative text so a screen reader could describe objects likely to be in a photo."
+      ],
+      "future": [
+        "如果设备能在本地可靠地识别环境，视障人士可能更独立地获取标牌和物品信息。系统也需要在拿不准时明确提示，尤其是在涉及出行安全的场景。",
+        "Reliable on-device vision could help people with visual impairments read signs and identify objects independently. Clear warnings about uncertainty would matter most when an error could put a traveller at risk."
+      ],
+      "sources": [
+        {
+          "label": [
+            "AlexNet 论文",
+            "AlexNet paper"
+          ],
+          "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+        },
+        {
+          "label": [
+            "赛事回顾 · 表 5",
+            "Challenge review · table 5"
+          ],
+          "url": "https://arxiv.org/pdf/1409.0575"
+        },
+        {
+          "label": [
+            "Facebook · 照片替代文字",
+            "Facebook · automatic alt text"
+          ],
+          "url": "https://about.fb.com/news/2016/04/using-artificial-intelligence-to-help-blind-people-see-facebook/"
+        }
+      ]
+    },
+    {
+      "id": "alphago",
+      "date": "2016",
+      "theme": "expertise",
+      "title": [
+        "AlphaGo 击败李世石，职业棋手重新审视定式",
+        "AlphaGo beats Lee Sedol and players rethink convention"
+      ],
+      "what": [
+        "2016 年 3 月，AlphaGo 在首尔以 4 比 1 战胜李世石。第二局第 37 手出乎许多高手的意料，棋手们开始重新审视沿用已久的布局经验。",
+        "In March 2016 AlphaGo beat Lee Sedol 4–1 in Seoul. Move 37 in the second game surprised leading players and gave them a concrete example of a machine challenging accepted play."
+      ],
+      "now": [
+        "一项研究分析了 1950 至 2021 年间职业棋手的 580 多万手棋。随着超强围棋程序出现并逐渐可用，棋手下出了更多棋谱中未曾出现的招法，按 AI 评估的决策质量也提高了。这段趋势不能全部归因于一场比赛。",
+        "A study of over 5.8 million professional moves from 1950 to 2021 found that previously unseen moves became more frequent and AI-rated decision quality improved after superhuman Go programs became available. The historical comparison cannot isolate the effect of a single match."
+      ],
+      "future": [
+        "在结果可以反复检验的领域，专家可能让机器先提出反常方案，再亲自寻找解释。若评判新想法的仍是同一种模型，有价值的异议也可能被过早淘汰。",
+        "Where results can be tested repeatedly, experts may invite a machine to suggest unconventional options and then work out why they succeed. Using the same model to judge every proposal could also screen out valuable dissent."
+      ],
+      "sources": [
+        {
+          "label": [
+            "DeepMind · 对局记录",
+            "DeepMind · match record"
+          ],
+          "url": "https://deepmind.google/research/alphago/"
+        },
+        {
+          "label": [
+            "PNAS · 职业棋谱研究",
+            "PNAS · professional game records"
+          ],
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10041097/"
+        }
+      ]
+    },
+    {
+      "id": "feeds",
+      "date": "2016",
+      "theme": "information",
+      "title": [
+        "YouTube 披露大规模深度学习推荐系统",
+        "YouTube reveals how deep learning ranks videos"
+      ],
+      "what": [
+        "YouTube 的研究团队公开了平台挑选视频的两个步骤。一个模型从海量视频中选出候选内容，另一个模型决定每位观众先看见什么。",
+        "YouTube researchers described two decisions their service made for each viewer. One network picked candidates from a vast catalogue and another ranked the videos the viewer would see first."
+      ],
+      "now": [
+        "到 2021 年，YouTube 称推荐带来的观看量已超过订阅或搜索。其他平台的实验还揭示了排序对公共讨论的影响。一项于 2023 年在美国开展、2026 年发表的实验发现，X 用户从时间顺序切换到算法排序后，参与度上升，对部分议题的看法更趋保守，党派认同则没有显著变化。",
+        "By 2021 YouTube reported that recommendations drove more viewing than subscriptions or search. Separate evidence shows why ranking matters for public debate. A US experiment conducted in 2023 and published in 2026 found that switching X users from chronological to algorithmic feeds raised engagement and shifted some views in a conservative direction, with no significant change in party identification."
+      ],
+      "future": [
+        "若平台允许用户选择排序目标，创作者可能更愿意为特定社群长期服务。监管者要判断推荐是否加剧分化，需要分别考察平台、受众和时间跨度。",
+        "If people can choose what a feed optimises for, creators may have stronger reasons to serve a particular community over time. Assessing effects on polarisation will require studies specific to each platform, audience and time span."
+      ],
+      "sources": [
+        {
+          "label": [
+            "YouTube · 推荐系统论文",
+            "YouTube · system paper"
+          ],
+          "url": "https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/"
+        },
+        {
+          "label": [
+            "YouTube · 观看来源",
+            "YouTube · viewing sources"
+          ],
+          "url": "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/"
+        },
+        {
+          "label": [
+            "Nature · 2026 年发表的 X 平台实验",
+            "Nature · X experiment published in 2026"
+          ],
+          "url": "https://www.nature.com/articles/s41586-026-10098-2"
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "date": "2016",
+      "theme": "information",
+      "title": [
+        "神经机器翻译进入大众服务",
+        "Neural translation reaches a mass audience"
+      ],
+      "what": [
+        "2016 年 11 月，谷歌翻译将英语与中文、法语等八种语言之间的双向翻译切换到神经网络系统。这些语言对当时覆盖该服务超过 35% 的翻译请求。",
+        "In November 2016 Google Translate rolled out neural translation between English and eight other languages, including Chinese and French, in both directions. Those language pairs accounted for over 35% of queries on the service."
+      ],
+      "now": [
+        "到 2024 年，谷歌一次增加了 110 种语言，包括粤语和沃洛夫语。另一套系统 NLLB-200 上线四个月后，维基媒体统计的已发布译文中有 3.8% 用过它。读者能用更多语言查阅资料，编辑也开始借助模型写作。",
+        "In 2024 Google added 110 languages in one expansion, including Cantonese and Wolof. Four months after a different system, NLLB-200, launched, it had helped produce 3.8% of published translations in Wikimedia’s analysis. Translation tools were helping people publish as well as read."
+      ],
+      "future": [
+        "如果本地社群能参与术语选择和校对，小语种教材和公共服务信息的更新可能加快。缺乏母语审校时，一处误译也可能随转载长期流传。",
+        "Local review of vocabulary and translations could speed up updates to school materials and public notices in underserved languages. Without fluent reviewers, a mistranslation could persist through many rounds of republication."
+      ],
+      "sources": [
+        {
+          "label": [
+            "谷歌 · 2016 年上线记录",
+            "Google · 2016 rollout"
+          ],
+          "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+        },
+        {
+          "label": [
+            "谷歌 · 2024 年语种扩展",
+            "Google · 2024 expansion"
+          ],
+          "url": "https://blog.google/products/translate/google-translate-new-languages-2024/"
+        },
+        {
+          "label": [
+            "Nature · NLLB-200 与维基百科",
+            "Nature · NLLB-200 and Wikipedia"
+          ],
+          "url": "https://www.nature.com/articles/s41586-024-07335-x"
+        }
+      ]
+    },
+    {
+      "id": "transformer",
+      "date": "2017",
+      "theme": "information",
+      "title": [
+        "Transformer 从机器翻译走向搜索与生成",
+        "The Transformer spreads from translation to search and generation"
+      ],
+      "what": [
+        "《Attention Is All You Need》提出 Transformer 架构。它让模型能在一句话中直接衡量不同词之间的关系，团队最初用翻译任务展示了这种方法。",
+        "The paper “Attention Is All You Need” introduced the Transformer. It let a model weigh relationships between words anywhere in a sentence. The team first demonstrated the design on translation tasks."
+      ],
+      "now": [
+        "谷歌用基于 Transformer 的 BERT 改进搜索。以签证问题为例，系统能更好地区分“巴西人去美国”和“美国人去巴西”。据谷歌披露，到 2020 年，几乎每次英语搜索都会用到 BERT。后来，GPT-4 也沿用了 Transformer 架构来生成文本。",
+        "Google used BERT, a Transformer model, to improve search. In one visa query, it could better distinguish a Brazilian travelling to the US from an American going to Brazil. By 2020, Google said BERT was involved in almost every English-language query. GPT-4 later used the architecture to generate text."
+      ],
+      "future": [
+        "当搜索系统越来越多地代用户综合答案时，读者可能更容易提出复杂问题，却更难看见不同来源间的分歧。能否回到原文核查，将影响作者获得的关注和读者纠错的机会。",
+        "As search systems synthesise answers, readers may find it easier to ask complex questions and harder to spot disagreements between sources. Access to original passages will shape both the attention authors receive and readers’ ability to catch errors."
+      ],
+      "sources": [
+        {
+          "label": [
+            "Transformer 原始论文",
+            "Original Transformer paper"
+          ],
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "label": [
+            "谷歌 · 搜索实例",
+            "Google · search example"
+          ],
+          "url": "https://blog.google/products/search/search-language-understanding-bert/"
+        },
+        {
+          "label": [
+            "谷歌 · BERT 使用范围",
+            "Google · BERT deployment"
+          ],
+          "url": "https://blog.google/products/search/search-on/"
+        },
+        {
+          "label": [
+            "GPT-4 技术报告",
+            "GPT-4 technical report"
+          ],
+          "url": "https://arxiv.org/pdf/2303.08774"
+        }
+      ]
+    },
+    {
+      "id": "gender-shades",
+      "date": "2018",
+      "theme": "power",
+      "title": [
+        "Gender Shades 揭示人脸分析的群体误差差距",
+        "Gender Shades exposes unequal error rates"
+      ],
+      "what": [
+        "乔伊·布奥拉姆维尼和蒂姆尼特·格布鲁按肤色与性别交叉分组，测试三个商业系统对人脸图像进行二元性别分类的表现。这项测试测量的是性别分类，不能用来推算身份比对的错误率。",
+        "Joy Buolamwini and Timnit Gebru tested three commercial systems that assigned binary gender labels to faces. They broke results down by both skin tone and gender. This task does not measure how often a system misidentifies a person."
+      ],
+      "now": [
+        "在这组测试里，深色皮肤女性组的最高错误率为 34.7%，浅色皮肤男性组为 0.8%。后续研究发现，IBM、微软和旷视均在七个月内更新了系统，复测时各系统的群体差距都缩小了。",
+        "Across the systems, error rates in the test reached 34.7% for darker-skinned women and at most 0.8% for lighter-skinned men. A follow-up found that IBM, Microsoft and Megvii all released updates within seven months. The gaps narrowed on retesting for all three."
+      ],
+      "future": [
+        "如果采购方要求按人群披露表现，受影响者将更容易质疑系统的使用决定。即使各组误差相近，公众仍需决定某项用途是否合理，以及谁能拒绝被分析。",
+        "If purchasers require results by group, people affected by a system may find it easier to challenge its deployment. Even with similar error rates, communities will still have to decide which uses are legitimate and who can opt out."
+      ],
+      "sources": [
+        {
+          "label": [
+            "原始审计 · PMLR",
+            "Original audit · PMLR"
+          ],
+          "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+        },
+        {
+          "label": [
+            "AIES · 厂商更新与复测",
+            "AIES · vendor updates and retesting"
+          ],
+          "url": "https://dam-prod.media.mit.edu/x/2019/01/24/AIES-19_paper_223.pdf"
+        }
+      ]
+    },
+    {
+      "id": "alphafold",
+      "date": "2020–2021",
+      "theme": "science",
+      "title": [
+        "AlphaFold 让蛋白质结构预测成为公共科研资源",
+        "AlphaFold turns structure predictions into a shared resource"
+      ],
+      "what": [
+        "2020 年，AlphaFold2 在国际蛋白质结构预测盲测 CASP14 中大幅领先。2021 年，DeepMind 与欧洲生物信息学研究所将首批预测结果放入开放数据库。",
+        "AlphaFold2 led the international CASP14 blind assessment of protein structure prediction in 2020. In 2021 DeepMind and the European Bioinformatics Institute made the first set of predictions available in an open database."
+      ],
+      "now": [
+        "到 2024 年，数据库已收录超过 2.14 亿个预测结构，并与 UniProt 等常用数据库连接。诺贝尔奖委员会当年指出，已有来自 190 个国家的 200 多万人使用 AlphaFold2。研究者可以在设计实验前先查阅结构假说。",
+        "By 2024 the database contained over 214 million predicted structures and linked to resources such as UniProt. The Nobel committee reported that more than two million people in 190 countries had used AlphaFold2. Researchers could look up a structural hypothesis before planning an experiment."
+      ],
+      "future": [
+        "如果科研团队能把预测与独立实验结合，设备有限的实验室也可能更早参与研究选题。若把低置信度区域当成实测结构，一次错误就可能沿着共享数据库传播。",
+        "Access to predictions and independent experimental checks could give less well-equipped labs a larger role in setting research priorities. Treating low-confidence regions as measured structures could spread an error across shared databases."
+      ],
+      "sources": [
+        {
+          "label": [
+            "Nature · CASP14 评估",
+            "Nature · CASP14 assessment"
+          ],
+          "url": "https://www.nature.com/articles/s41586-021-03819-2"
+        },
+        {
+          "label": [
+            "数据库论文 · 2024",
+            "Database paper · 2024"
+          ],
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/"
+        },
+        {
+          "label": [
+            "诺贝尔化学奖委员会 · 使用范围",
+            "Nobel Prize in Chemistry · reach"
+          ],
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "date": "2022",
+      "theme": "work",
+      "title": [
+        "ChatGPT 将生成式 AI 带进日常学习与工作",
+        "ChatGPT brings generative AI into everyday work and study"
+      ],
+      "what": [
+        "2022 年 11 月 30 日，OpenAI 开放 ChatGPT 研究预览。人们可以用日常语言要求系统起草、解释和修改内容，再用追问补充条件。",
+        "OpenAI released ChatGPT as a research preview on 30 November 2022. People could ask for drafts, explanations and revisions in everyday language and refine their requests in conversation."
+      ],
+      "now": [
+        "2025 年对 150 万段 ChatGPT 消费者对话的研究发现，实用指导、查询信息和写作约占四分之三。两项独立研究显示了同类工具的不同效果。一项覆盖 5,172 名客服人员的研究发现，获得助手支持后，他们平均每小时解决的问题数提高了 15%。土耳其一所高中的数学实验中，用普通聊天助手练习的学生，在撤去工具后的考试中比对照组低 17%。引导式辅导组没有出现显著差距。",
+        "A 2025 study of 1.5 million consumer ChatGPT conversations found that practical guidance, information and writing accounted for about three quarters. Separate studies of related tools show why design matters. Among 5,172 support agents, access to an assistant raised issues resolved per hour by 15% on average. In a Turkish high school, pupils who practised maths with a basic chatbot scored 17% below controls on a later unaided exam. The guided tutor group showed no significant gap."
+      ],
+      "future": [
+        "企业和学校若只考核眼前产出，可能高估使用者的独立能力。把无辅助测验、解释理由和核对来源纳入考核，可能让更多初学者在借力的同时学会判断。",
+        "Assessments based on immediate output could overstate what a person can do alone. Asking learners to explain choices, verify sources and sometimes work unaided may help them build judgment while using assistance."
+      ],
+      "sources": [
+        {
+          "label": [
+            "OpenAI · 发布记录",
+            "OpenAI · launch"
+          ],
+          "url": "https://openai.com/index/chatgpt/"
+        },
+        {
+          "label": [
+            "OpenAI · 使用研究",
+            "OpenAI · usage study"
+          ],
+          "url": "https://openai.com/index/how-people-are-using-chatgpt/"
+        },
+        {
+          "label": [
+            "QJE · 客服研究",
+            "QJE · customer support"
+          ],
+          "url": "https://doi.org/10.1093/qje/qjae044"
+        },
+        {
+          "label": [
+            "PNAS · 数学课堂实验",
+            "PNAS · maths experiment"
+          ],
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
+        }
+      ]
+    },
+    {
+      "id": "ai-act",
+      "date": "2024–2026",
+      "theme": "power",
+      "title": [
+        "欧盟《人工智能法》分阶段适用",
+        "The EU AI Act takes effect in stages"
+      ],
+      "what": [
+        "欧盟《人工智能法》于 2024 年 8 月 1 日生效，按用途及风险规定责任。首批禁令于 2025 年 2 月开始适用，通用 AI 模型的相关义务于同年 8 月起分阶段实施。",
+        "The EU AI Act entered into force on 1 August 2024, assigning duties according to use and risk. The first prohibitions began to apply in February 2025. Obligations for general-purpose AI models began to apply that August."
+      ],
+      "now": [
+        "谷歌、微软、Mistral 和 OpenAI 等公司签署了自愿性的通用 AI 行为准则，为合规提供共同的文档规范。多数条款从 2026 年 8 月 2 日起适用。根据 7 月生效的修法，附件三所列高风险系统的相关规则推迟至 2027 年 12 月，附件一所涉产品中的高风险系统推迟至 2028 年 8 月。",
+        "Google, Microsoft, Mistral, OpenAI and others signed a voluntary code of practice that gives providers a common way to document compliance. The Act became generally applicable on 2 August 2026. A July amendment deferred rules for Annex III high-risk systems to December 2027 and those for high-risk systems in Annex I products to August 2028."
+      ],
+      "future": [
+        "供应商若在多个市场沿用同一套记录，其他国家的采购方也可能更容易比较产品。固定合规成本对小型机构的影响可能更大，实施效果还要看审查与申诉能否真正纠正损害。",
+        "Suppliers may reuse documentation across markets, making products easier for buyers elsewhere to compare. Fixed compliance costs could weigh more heavily on smaller providers. The practical value of oversight will depend on whether reviews and complaints lead to remedies."
+      ],
+      "sources": [
+        {
+          "label": [
+            "欧盟委员会 · 实施时间表",
+            "European Commission · timeline"
+          ],
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "label": [
+            "2026 年修法与延期",
+            "2026 amendment and deferrals"
+          ],
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        },
+        {
+          "label": [
+            "行为准则与签署方",
+            "Code and signatories"
+          ],
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "date": "2025",
+      "theme": "power",
+      "title": [
+        "DeepSeek-R1 开放推理模型权重",
+        "DeepSeek releases R1 reasoning model weights"
+      ],
+      "what": [
+        "2025 年 1 月，中国团队 DeepSeek 发布 R1。原版模型权重采用 MIT 许可，允许其他团队下载、修改、商用，并用它生成的答案训练其他模型。仅凭权重仍无法还原完整的训练数据。",
+        "In January 2025 China’s DeepSeek released R1. The MIT licence on the original weights allowed other teams to download, modify and commercialise the model and train others on its answers. Access to weights alone does not disclose the full training data."
+      ],
+      "now": [
+        "微软当月就通过 Azure AI Foundry 和 GitHub Models 提供 R1。英伟达随后披露，其一款模型的训练材料包括 R1 更新版生成的 500 万条回答。到 2026 年 11 月 23 日当周，所有开放权重模型合计占 OpenRouter 平台处理词元的 78%。这一比例只反映该平台流量，不能换算成全球用户份额。",
+        "Microsoft offered R1 through Azure AI Foundry and GitHub Models that month. NVIDIA later listed five million answers generated by an updated R1 among one model’s training inputs. In the week of 23 November 2026, all open-weight models together handled 78% of tokens on OpenRouter. That figure measures traffic on one platform and says little about global user shares."
+      ],
+      "future": [
+        "若本地团队有足够算力和评测能力，医院、学校和企业可能更容易更换供应商或在本地部署模型。模型衍生版本越多，追踪错误来源、通知使用者更新也越困难。",
+        "Where local teams have computing power and evaluation skills, hospitals, schools and firms could switch suppliers or run models on site. As derivatives multiply, tracing a defect and reaching everyone who needs an update may become harder."
+      ],
+      "sources": [
+        {
+          "label": [
+            "DeepSeek · 模型与许可",
+            "DeepSeek · weights and licence"
+          ],
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+        },
+        {
+          "label": [
+            "微软 · 上线记录",
+            "Microsoft · availability"
+          ],
+          "url": "https://azure.microsoft.com/en-us/blog/deepseek-r1-is-now-available-on-azure-ai-foundry-and-github/"
+        },
+        {
+          "label": [
+            "英伟达 · 训练数据说明",
+            "NVIDIA · training data"
+          ],
+          "url": "https://huggingface.co/nvidia/OpenReasoning-Nemotron-32B"
+        },
+        {
+          "label": [
+            "OpenRouter · 2026 年流量",
+            "OpenRouter · 2026 traffic"
+          ],
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "date": "2025",
+      "theme": "science",
+      "title": [
+        "AI 气象预报投入日常运行，服务印度农户",
+        "Operational AI forecasts reach farmers by text"
+      ],
+      "what": [
+        "2025 年 2 月 25 日，欧洲中期天气预报中心将 AI 预报系统 AIFS 投入日常运行，每六小时更新一次，与传统物理模型并行。同年，印度利用 AIFS、NeuralGCM 和本国历史降雨数据预测各地季风到来的时间。",
+        "On 25 February 2025 the European Centre for Medium-Range Weather Forecasts put its AI system, AIFS, into routine operation alongside a physics-based model, with updates every six hours. India combined AIFS, NeuralGCM and local rainfall records to forecast when the monsoon would arrive."
+      ],
+      "now": [
+        "印度农业部门用五种语言向 13 个邦的约 3,885 万名农民发送短信。在印度中央邦和比哈尔邦的电话回访中，31% 至 52% 的受访者表示调整了种植决策，主要涉及整地或播种时间。两地的自报结果不足以证明全国增产。",
+        "India’s agriculture ministry sent texts in five languages to about 38.85 million farmers across 13 states. In follow-up calls in Madhya Pradesh and Bihar, 31% to 52% of respondents reported changing planting decisions, mainly when to prepare land or sow. These local self-reports cannot establish a national yield gain."
+      ],
+      "future": [
+        "如果预报能配合地方农技服务和及时的种子供应，农户或许能够减少过早播种的损失。反之，许多人依据同一份错误预报行动，也可能让损失集中在同一地区。",
+        "With local advice and timely seed supplies, farmers might lose less to premature planting. If many households act on the same inaccurate forecast, losses could also become concentrated in one region."
+      ],
+      "sources": [
+        {
+          "label": [
+            "欧洲中期天气预报中心 · 业务公告",
+            "ECMWF · operational launch"
+          ],
+          "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational"
+        },
+        {
+          "label": [
+            "芝加哥大学 · 预报项目",
+            "University of Chicago · project"
+          ],
+          "url": "https://humancenteredforecasts.climate.uchicago.edu/forecasting-the-onset-of-the-indian-monsoon/"
+        },
+        {
+          "label": [
+            "印度农业部 · 短信与回访",
+            "Indian agriculture ministry · outreach and survey"
+          ],
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201004&reg=3&lang=1"
+        }
+      ]
+    },
+    {
+      "id": "coding-agents",
+      "date": "2025–2026",
+      "theme": "work",
+      "title": [
+        "编程智能体开始提交代码供人审查",
+        "Coding agents submit changes for human review"
+      ],
+      "what": [
+        "2025 年 5 月，GitHub 推出可接收任务的 Copilot 编程智能体。开发者将问题指派给它后，它能在后台修改项目、运行测试并提交合并请求草稿，供维护者审阅。",
+        "In May 2025 GitHub introduced a Copilot coding agent that could take an assigned issue, change a project in the background, run tests and open a draft pull request for a maintainer to review."
+      ],
+      "now": [
+        "2026 年公布的 AIDev 数据集在 116,211 个 GitHub 仓库中收集了五种智能体提交的 932,791 份合并请求。维护者已经需要审核整批机器提出的改动。提交数量本身无法说明多少改动被采纳，也无法衡量节省了多少工时。",
+        "The AIDev dataset published in 2026 documented 932,791 pull requests from five agents across 116,211 GitHub repositories. Maintainers were receiving entire proposed changes for review. Those counts alone cannot tell us how many changes were accepted or how much time anyone saved."
+      ],
+      "future": [
+        "如果生成改动的速度超过审查能力，维护者的时间可能成为项目瓶颈。能清晰定义任务、设计验收测试并追溯改动责任的团队，更有可能从自动执行中获益。",
+        "If agents propose changes faster than maintainers can check them, review time could become the bottleneck. Teams that specify work clearly, test outcomes and keep responsibility traceable may gain the most from delegation."
+      ],
+      "sources": [
+        {
+          "label": [
+            "GitHub · 智能体发布记录",
+            "GitHub · agent launch"
+          ],
+          "url": "https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/"
+        },
+        {
+          "label": [
+            "AIDev · 跨仓库数据集",
+            "AIDev · cross-repository dataset"
+          ],
+          "url": "https://arxiv.org/abs/2602.09185"
+        }
+      ]
+    },
+    {
+      "id": "screening",
+      "date": "2026",
+      "theme": "science",
+      "title": [
+        "瑞典公布 AI 辅助乳腺癌筛查试验随访结果",
+        "Swedish trial reports follow-up on AI-assisted breast screening"
+      ],
+      "what": [
+        "2026 年 1 月，瑞典 MASAI 随机试验发表主要随访结果，分析了 105,915 名女性的数据。AI 标出可疑区域，并帮助决定一份乳腺影像由一名还是两名放射科医生判读。对照组采用常规双人阅片。",
+        "In January 2026 Sweden’s randomised MASAI trial reported its main follow-up analysis, covering 105,915 women. AI flagged suspicious areas and helped assign mammograms to one or two radiologists. The comparison group received standard double reading."
+      ],
+      "now": [
+        "2025 年报告显示，AI 辅助组每千人筛查检出 6.4 例乳腺癌，对照组为 5.0 例，阅片次数减少 44.2%。2026 年随访发现，就两轮筛查之间确诊的癌症比例而言，AI 辅助组达到了预先设定的非劣效标准。德国一项覆盖逾 46 万人的观察研究也发现，AI 辅助组检出率较高。研究尚未证明死亡率下降。",
+        "The 2025 report found 6.4 cancers detected per 1,000 screened with AI versus 5.0 in the control group, with 44.2% fewer screen readings. In 2026, the rate of cancers diagnosed between screening rounds met the trial’s prespecified non-inferiority criterion. A German observational study of over 460,000 women also found higher detection with AI. A reduction in mortality has yet to be demonstrated."
+      ],
+      "future": [
+        "如果其他地区能在当地人群和设备上复现结果，医生或可把更多时间留给复杂病例。判断患者最终是否受益，还要跟踪过度诊断、后续治疗和长期生存情况。",
+        "If the results hold with other populations and equipment, radiologists could devote more time to complex cases. Assessing the eventual benefit to patients will require tracking overdiagnosis, subsequent treatment and long-term survival."
+      ],
+      "sources": [
+        {
+          "label": [
+            "柳叶刀数字健康 · 2025 年筛查结果",
+            "Lancet Digital Health · 2025 screening results"
+          ],
+          "url": "https://doi.org/10.1016/S2589-7500%2824%2900267-X"
+        },
+        {
+          "label": [
+            "柳叶刀 · 2026 年随访",
+            "The Lancet · 2026 follow-up"
+          ],
+          "url": "https://doi.org/10.1016/S0140-6736%2825%2902464-X"
+        },
+        {
+          "label": [
+            "德国常规筛查对照研究",
+            "German routine screening study"
+          ],
+          "url": "https://www.nature.com/articles/s41591-024-03408-6"
+        }
+      ]
+    }
+  ],
+  "note": [
+    "AI 的用电成本也关系到数据中心周边的居民。国际能源署在 2026 年报告中估计，2025 年全球数据中心用电量同比增长 17%，其中以 AI 为主的数据中心用电量增长 50%。两者统计范围不同。电网扩容费用由谁负担，将影响当地居民能否分享技术带来的收益。",
+    "The cost of powering AI also matters to people living near data centres. The International Energy Agency estimated in 2026 that electricity use rose 17% in 2025 across data centres worldwide and 50% in the subset focused on AI. Who pays for grid upgrades will help determine how much local households benefit from the technology."
+  ],
+  "noteSource": {
+    "label": [
+      "国际能源署 · 2026 年能源与 AI 报告",
+      "IEA · Key Questions on Energy and AI, 2026"
+    ],
+    "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+  }
+};
+const $ = id => document.getElementById(id);
+const langTag = ["zh-Hans", "en"];
+let lang = new URL(location.href).searchParams.get("lang") === "en" ? 1 : 0;
+let selected = "", byTheme = false;
+const t = values => values[lang];
+const set = (id, text) => { $(id).textContent = text; };
+const label = (id, text) => $(id).setAttribute("aria-label", text);
+const pressed = (button, value) => button.setAttribute("aria-pressed", String(value));
+const themeMap = new Map(data.themes.map(x => [x.id, x]));
+const entries = () => data.events.filter(e => !selected || e.theme === selected);
+const counts = n => t([n + " 件大事", n + (n === 1 ? " milestone" : " milestones")]);
+
+function el(name, cls, text) {
+  const node = document.createElement(name);
+  if (cls) node.className = cls;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function sources(box, links) {
+  box.replaceChildren(el("span","small",t(["资料来源",links.length === 1 ? "Source" : "Sources"])));
+  for (const source of links) {
+    const a = el("a","",t(source.label));
+    a.href = source.url;
+    a.rel = "noopener noreferrer";
+    a.target = "_blank";
+    a.append(el("span","sr", t(["（在新标签页打开）"," (opens in a new tab)"])));
+    box.append(a);
+  }
+}
+function impact(kind, title, text) {
+  const p = el("p",kind);
+  p.append(el("strong","",title), document.createTextNode(" " + text));
+  return p;
+}
+function article(e, first, last, grouped) {
+  const a = el("article", "entry" + (first ? " first" : "") + (last ? " last" : ""));
+  a.id = e.id;
+  a.tabIndex = -1;
+  const year = el("div","year" + (e.date.length > 5 ? " long" : ""),e.date);
+  const text = el("div","text");
+  const heading = el(grouped ? "h3" : "h2","headline",t(e.title));
+  heading.id = "title-" + e.id;
+  a.setAttribute("aria-labelledby",heading.id);
+  if (!grouped) text.append(el("div","small kicker",t(themeMap.get(e.theme).title)));
+  const links = el("div","sources");
+  sources(links,e.sources);
+  text.append(heading, el("p","event",t(e.what)),
+    impact("observed",t(["实际影响","Observed impact"]),t(e.now)),
+    impact("future",t(["潜在长期影响","Long-term outlook"]),t(e.future)), links);
+  a.append(year,text);
+  return a;
+}
+function renderList() {
+  const list = entries();
+  const grouped = byTheme || !!selected;
+  const items = document.createDocumentFragment();
+  for (const th of grouped ? data.themes : [null]) {
+    const group = th ? list.filter(e => e.theme === th.id) : list;
+    if (!group.length) continue;
+    if (th) {
+      const h = el("div","group");
+      h.append(el("h2","",t(th.title)), el("p","",t(th.question)));
+      items.append(h);
+    }
+    group.forEach((e,i) => items.append(article(e,i === 0,i === group.length-1,grouped)));
+  }
+  $("entries").replaceChildren(items);
+  pressed($("time"), !byTheme);
+  pressed($("topic"), byTheme);
+  for (const b of $("themes").children) pressed(b,b.dataset.key === selected);
+  $("mobile").value = selected;
+  const status = (selected ? t(themeMap.get(selected).title) : t(["全部主题","All themes"])) + " · " + counts(list.length);
+  set("status", status);
+  set("printMethod",t(data.method) + (selected ? "  " + status : ""));
+  progress();
+}
+function filter(key) {
+  selected = key;
+  renderList();
+  if ($("reading").getBoundingClientRect().top < document.querySelector(".mast").offsetHeight) {
+    $("reading").scrollIntoView({block:"start"});
+  }
+}
+function renderMenu() {
+  $("themes").replaceChildren();
+  $("mobile").replaceChildren();
+  const all = {id:"", title:["全部主题","All themes"]};
+  for (const th of [all,...data.themes]) {
+    const n = th.id ? data.events.filter(e => e.theme === th.id).length : data.events.length;
+    const b = el("button","",t(th.title));
+    b.dataset.key = th.id;
+    b.append(el("span","count",String(n)));
+    b.onclick = () => filter(th.id);
+    $("themes").append(b);
+    $("mobile").add(new Option(t(th.title) + " (" + n + ")",th.id));
+  }
+  $("toc").replaceChildren();
+  function link(id, date, title) {
+    const a = el("a","",title);
+    a.href = "#" + id;
+    a.prepend(el("span","",date));
+    a.onclick = ev => {
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      ev.preventDefault();
+      $("index").close();
+      if (!$(id)) { selected = ""; renderList(); }
+      if (location.hash !== "#" + id) location.hash = id;
+      $(id).focus({preventScroll:true});
+      $(id).scrollIntoView({block:"start"});
+    };
+    const li = el("li");
+    li.append(a);
+    $("toc").append(li);
+  }
+  data.events.forEach(e => link(e.id,e.date,t(e.title)));
+  link("afterword", t(["后记","Afterword"]),t(["人工智能与能源","AI and energy"]));
+}
+function render() {
+  document.documentElement.lang = langTag[lang];
+  document.title = t(data.title) + " · 1956–2026";
+  const labels = {
+    skip:["跳到大事记正文","Skip to milestones"], brand:["AI 与社会","AI & Society"],
+    period:["1956 — 2026","1956 — 2026"], openText:["目录","Contents"],
+    printText:["打印","Print"], total:[data.events.length + " 件大事",data.events.length + " milestones"],
+    dimensions:[data.themes.length + " 个主题",data.themes.length + " themes"],
+    cutoff:["截至 " + data.cutoff[0],"As of " + data.cutoff[1]],
+    title:data.title, intro:data.intro, method:data.method, methodTitle:["选取标准","Selection criteria"],
+    filterTitle:["按主题筛选","Filter by theme"], time:["按时间","By date"], topic:["按主题","By theme"],
+    tailTitle:["后记 · 人工智能与能源","Afterword · AI and energy"],
+    note:data.note, back:["返回顶部","Back to top"], indexTitle:["大事记目录","Contents"],
+    footerText:[data.title[0] + " · 1956–2026", data.title[1] + " · 1956–2026"]
+  };
+  for (const [id,values] of Object.entries(labels)) set(id,t(values));
+  set("langText", t(["English","简体中文"]));
+  $("langText").lang = langTag[1-lang];
+  label("lang", t(["切换至 English","Switch to 简体中文"]));
+  label("print",t(labels.printText));
+  label("mobile",t(labels.filterTitle));
+  label("order",t(["排序方式","Sort order"]));
+  label("panel",t(["阅读选项","Reading options"]));
+  label("utility",t(["阅读工具","Reader tools"]));
+  label("close",t(["关闭目录","Close contents"]));
+  $("print").title = t(labels.printText);
+  sources($("noteLinks"),[data.noteSource]);
+  renderMenu();
+  renderList();
+}
+function switchLanguage() {
+  const y = document.querySelector(".mast").offsetHeight + 24;
+  const focus = [...document.querySelectorAll("article, #afterword")].find(a => a.getBoundingClientRect().bottom > y);
+  const offset = focus?.getBoundingClientRect().top;
+  const preserve = focus && $("reading").getBoundingClientRect().top < 0;
+  lang = 1 - lang;
+  render();
+  if (preserve) window.scrollBy(0,$(focus.id).getBoundingClientRect().top - offset);
+  const url = new URL(location.href);
+  url.searchParams.set("lang",lang ? "en" : "zh");
+  try { history.replaceState(null,"",url); } catch { /* Some local file readers disable URL updates. */ }
+}
+function progress() {
+  const length = document.documentElement.scrollHeight - innerHeight;
+  const fraction = length > 0 ? Math.min(1, Math.max(0, scrollY / length)) : 0;
+  $("progress").style.transform = "scaleX(" + fraction + ")";
+}
+function restoreHash() {
+  const id = location.hash.slice(1);
+  if (!$(id) && data.events.some(e => e.id === id)) {
+    selected = "";
+    renderList();
+    $(id).scrollIntoView({block:"start"});
+  }
+}
+function draw() {
+  const art = $("art");
+  const add = (name, attrs) => {
+    const item = document.createElementNS("http://www.w3.org/2000/svg", name);
+    for (const [key,value] of Object.entries(attrs)) item.setAttribute(key,value);
+    art.append(item);
+  };
+  for (let i=0;i<29;i++) {
+    const k = i / 28;
+    const path = "M 6 " + (122-58*k) + " C 84 " + (208-223*k) + ", 104 " + (-84+346*k) +
+      ", 183 " + (69+45*k) + " S 287 " + (225-274*k) + ", 353 " + (52+83*k);
+    add("path", {d:path,stroke:"#14645a","stroke-opacity":.69,"stroke-width":.85});
+  }
+  for (const [x,y] of [[6,122],[183,69],[353,135]]) {
+    add("circle",{cx:x,cy:y,r:4.5,fill:"#a85935",stroke:"#fbfaf6","stroke-width":1.8});
+  }
+}
+$("lang").onclick = switchLanguage;
+$("print").onclick = () => window.print();
+$("time").onclick = () => { byTheme = false; filter(selected); };
+$("topic").onclick = () => { byTheme = true; filter(selected); };
+$("mobile").onchange = e => filter(e.target.value);
+$("contents").onclick = () => { $("index").showModal(); $("index").scrollTop = 0; };
+$("close").onclick = () => $("index").close();
+$("index").onclick = e => {
+  if (e.target !== $("index")) return;
+  const r = e.target.getBoundingClientRect();
+  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) $("index").close();
+};
+window.addEventListener("scroll",progress,{passive:true});
+window.addEventListener("resize",progress);
+window.addEventListener("hashchange",restoreHash);
+draw();
+render();
+restoreHash();
+</script>
+</body>
+</html>
