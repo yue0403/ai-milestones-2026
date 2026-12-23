@@ -38,6 +38,11 @@ def stamp(e, l):
     return e["date"]
 
 
+def topic_ids(e):
+    # A reader may reach one event from evidence in one chapter and a question in another.
+    return list(dict.fromkeys(e["topics"] + e.get("potentialTopics", [])))
+
+
 def read_data():
     d = load(SRC / "overview.json")
     d["events"] = sorted((e for p in sorted((SRC / "records").glob("*.json"))
@@ -51,12 +56,12 @@ def read_data():
         for field in ("title", "short", "answer", "intro", "season", "what", "now", "future"):
             if field in item:
                 pair(item[field])
-    for item in d["kinds"] + [d[k] for k in ("title", "cutoff", "intro", "method")]:
+    for item in d["kinds"] + [d[k] for k in ("title", "cutoff", "intro", "method", "pending", "pendingNote")]:
         pair(item)
     if [p["start"] for p in d["periods"]] != sorted(set(p["start"] for p in d["periods"])):
         raise ValueError("Period starts must increase")
     for e in d["events"]:
-        k, day, topics = e["id"], e["date"], e["topics"]
+        k, day = e["id"], e["date"]
         if not re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", day):
             raise ValueError(f"Bad date: {k}")
         date.fromisoformat(day + {4: "-01-01", 7: "-01", 10: ""}[len(day)])
@@ -65,8 +70,14 @@ def read_data():
         e["period"] = [p["id"] for p in d["periods"] if p["start"] <= day][-1]
         if not 1 <= e["kind"] <= len(d["kinds"]) or not e["sources"]:
             raise ValueError(f"Missing sources or category: {k}")
-        if not topics or len(set(topics)) != len(topics) or not all(1 <= t <= len(d["themes"]) for t in topics):
-            raise ValueError(f"Invalid topics: {k}")
+        if not topic_ids(e) or not e.get("what"):
+            raise ValueError(f"Missing event or impact: {k}")
+        for field, link_key in (("now", "topics"), ("future", "potentialTopics")):
+            topics = e.get(link_key, [])
+            if (field in e) != bool(topics):
+                raise ValueError(f"{field} and {link_key} must agree for {k}")
+            if len(set(topics)) != len(topics) or not all(1 <= t <= len(d["themes"]) for t in topics):
+                raise ValueError(f"Invalid {link_key}: {k}")
         for r in e["sources"]:
             pair(r["label"])
             u = urlsplit(r["url"])
@@ -131,8 +142,8 @@ def home():
              a("questions") + "## 02　AI 如何影响人类社会？ · How does AI affect society?",
              table(["序号", "从问题读起", "Start with a question"],
                    ([f"{t['number']:02}"] + [md(t["title"][l], f"book/{LANGS[l]}/{filename(t)}") for l in (0, 1)] for t in themes)),
-             "每章先给结论，再分别说明现实证据与未来可能，附相关事件年表。下载离线版后，用浏览器打开即可检索两种语言。",
-             f"Explore {len(events)} milestones and {len(themes)} questions through {data['cutoff'][1]}. Each chapter separates evidence from possibilities. Open the downloaded HTML in a browser to search both languages.",
+             "年表以已经发生的影响为主。标有“待观察”的事件，在该领域还缺少结果证据。下载离线版后，用浏览器打开即可检索两种语言。",
+             f"Explore {len(events)} milestones and {len(themes)} questions through {data['cutoff'][1]}. Entries marked “Pending evidence” describe effects on that topic that remain unverified. Open the downloaded HTML in a browser to search both languages.",
              md("维护与来源说明 · Editorial notes", "src/README.md")]
     save("README.md", "\n\n".join(lines))
 
@@ -151,14 +162,21 @@ def chapter(l, t, separate=False):
         lines.append(a("science").rstrip())
     lines.extend([a(anchor) + f"{head} {t['number']:02} · {t['title'][l]}",
                   "> **" + ["核心结论", "Conclusion"][l] + "**　" + t["answer"][l],
-                  "**" + ["现实影响", "Evidence"][l] + "**　" + t["now"][l],
+                  "**" + ["已经发生的影响", "Observed effects"][l] + "**　" + t["now"][l],
                   join(md(by_id[k]["title"][l], base + "#" + k) for k in t["refs"]),
-                  "**" + ["未来可能", "Outlook"][l] + "**　" + t["future"][l]])
-    related = [e for e in events if t["number"] in e["topics"]]
+                  "**" + ["未来可能的影响", "Potential effects"][l] + "**　" + t["future"][l]])
+    related = [e for e in events if t["number"] in topic_ids(e)]
     lines.append(f"{head}# " + ["相关历史事件", "Related milestones"][l] + f" · {len(related)}")
+    if any(t["number"] not in e["topics"] for e in related):
+        lines.append(data["pendingNote"][l])
+
     def row(e):
         bookmark = a(e["id"]).strip() if separate else ""
-        return [bookmark + stamp(e, l), md(e["title"][l], base + "#" + e["id"])]
+        title = md(e["title"][l], base + "#" + e["id"])
+        if t["number"] not in e["topics"]:
+            title += " · *" + data["pending"][l] + "*"
+        return [bookmark + stamp(e, l), title]
+
     lines.append(table([["时间", "Date"][l], ["事件与史料", "Events and sources"][l]],
                        (row(e) for e in related)))
     if separate:
@@ -176,14 +194,23 @@ def chapter(l, t, separate=False):
 
 def entry(l, e):
     kind = data["kinds"][e["kind"]-1][l]
-    related = join(md(themes[i-1]["short"][l], "#" + themes[i-1]["id"]) for i in e["topics"])
     prefix = a("afterword") if e["id"] == "iea-power" else ""
-    return "\n\n".join([prefix + a(e["id"]) + f"#### {stamp(e, l)}　{e['title'][l]}",
-                        f"*{kind}*　{e['what'][l]}",
-                        "**" + ["实际影响", "Observed effects"][l] + "**　" + e["now"][l],
-                        "**" + ["未来可能", "Outlook"][l] + "**　" + e["future"][l],
-                        "**" + ["影响领域", "Topics"][l] + "**　" + related,
-                        "**" + ["来源", "Sources"][l] + "**　" + refs(e, l)])
+    lines = [prefix + a(e["id"]) + f"#### {stamp(e, l)}　{e['title'][l]}",
+             f"*{kind}*　{e['what'][l]}"]
+    if "now" in e:
+        lines.append("**" + ["已经发生的影响", "Observed effects"][l] + "**　" + e["now"][l])
+    if "future" in e:
+        lines.append("**" + ["潜在影响", "Potential effects"][l] + "**　" + e["future"][l])
+    links = []
+    for n in topic_ids(e):
+        topic = themes[n-1]
+        title = topic["short"][l]
+        if n not in e["topics"]:
+            title += ["（待观察）", " (pending evidence)"][l]
+        links.append(md(title, "#" + topic["id"]))
+    lines.append("**" + ["影响领域", "Topics"][l] + "**　" + join(links))
+    lines.append("**" + ["来源", "Sources"][l] + "**　" + refs(e, l))
+    return "\n\n".join(lines)
 
 
 def previous_links(l):

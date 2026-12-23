@@ -6,23 +6,22 @@
 
 > **Conclusion**　A purpose-built tool relieved some symptoms in a short trial. The long-term effects of everyday companion chat remain unclear.
 
-**Evidence**　A Therabot trial with 210 adults found greater improvement on some symptoms at weeks four and eight versus a waitlist. In a separate four-week study, heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation is unclear.
+**Observed effects**　In a randomized trial of 210 adults, Therabot users reported greater improvement in some symptoms at weeks four and eight than those on a waitlist. In another study, 981 of 2,539 enrollees finished. Heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation remains unclear.
 
-[A mental health chatbot enters a randomized trial](../../en.md#therabot) · [A four-week study tracks attachment to chatbots](../../en.md#chatbot-dependence) · [Simulated counseling reveals chatbot bias](../../en.md#therapy-safety)
+[A mental health chatbot enters a randomized trial](../../en.md#therabot) · [A four-week study tracks attachment to chatbots](../../en.md#chatbot-dependence)
 
-**Outlook**　Links to human support could shorten waits. Delayed care could increase risk. Longer follow-up and direct comparisons are needed.
+**Potential effects**　Links to human support could shorten waits. Delayed care could increase risk. Longer follow-up and direct comparisons are needed.
 
-## Related milestones · 8
+## Related milestones · 5
+
+“Pending evidence” marks an effect on this topic that has yet to be established.
 
 | Date | Events and sources |
 | :--- | :--- |
-| <a name="eliza"></a>1966-01 | [ELIZA imitates a listener](../../en.md#eliza) |
-| <a name="deepfakes"></a>2018-02-07 | [Reddit bans communities sharing nonconsensual deepfakes](../../en.md#deepfakes) |
 | <a name="peer-empathy"></a>2023-01-23 | [AI helps peer supporters find words for empathy](../../en.md#peer-empathy) |
 | <a name="therabot"></a>2024-03-11 | [A mental health chatbot enters a randomized trial](../../en.md#therabot) |
 | <a name="chatbot-dependence"></a>2024-11 | [A four-week study tracks attachment to chatbots](../../en.md#chatbot-dependence) |
-| <a name="therapy-safety"></a>2025-04-25 | [Simulated counseling reveals chatbot bias](../../en.md#therapy-safety) |
-| <a name="companion-inquiry"></a>2025-09-11 | [US regulators open an inquiry into AI companions](../../en.md#companion-inquiry) |
-| <a name="character-teens"></a>2025-11-24 | [Character.AI begins ending open-ended chat for minors](../../en.md#character-teens) |
+| <a name="therapy-safety"></a>2025-04-25 | [Simulated counseling reveals chatbot bias](../../en.md#therapy-safety) · *Pending evidence* |
+| <a name="character-teens"></a>2025-11-24 | [Character.AI begins ending open-ended chat for minors](../../en.md#character-teens) · *Pending evidence* |
 
 [← Relationships](08-relations.md) · [Contents](../../README.md#questions) · [Privacy and safety →](10-trust.md)　·　23 December 2026

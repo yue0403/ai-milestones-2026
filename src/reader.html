@@ -282,6 +282,9 @@ dialog h2 { font-size: 22px }
   .tail { padding-block: 5mm }
   .tail p, .tail p:lang(zh) { font-size: 11pt; line-height: 1.55 }
 }
+.observed + .sources { margin-top: 19px }
+.pending { font: 500 13px/1.5 var(--sans); color: var(--accent) }
+.pending-note { font-size:14px; margin:10px 0 6px; color:var(--muted) }
 .sources.related { margin-top: 12px; font-size: 14px }
 @media print { .sources.related { display:none } }
 
@@ -441,12 +444,14 @@ function draw() {
 const {themes, periods, events, kinds} = data;
 const eventMap = new Map(events.map(e => [e.id, e]));
 const byPeriod = new Map(periods.map(p => [p.id, events.filter(e => e.period === p.id)]));
-const byTopic = new Map(themes.map(th => [th.id, events.filter(e => e.topics.includes(th.number))]));
+const topicIds = e => [...new Set([...e.topics, ...(e.potentialTopics || [])])];
+const byTopic = new Map(themes.map(th => [th.id, events.filter(e => topicIds(e).includes(th.number))]));
 const pad = n => String(n).padStart(2, "0");
 const fold = s => s.normalize("NFKC").toLowerCase().replace(/[‐‑–—]/gu, "-");
 const index = new Map(events.map(e => [e.id, fold(JSON.stringify([
   e.date, e.title, e.what, e.now, e.future, e.sources, kinds[e.kind-1],
-  e.topics.map(i => themes[i-1].title)
+  topicIds(e).map(i => themes[i-1].title),
+  e.potentialTopics?.some(i => !e.topics.includes(i)) ? data.pending : []
 ]))]));
 let topicMode = false, selected = "";
 function link(id, text, cls = "") {
@@ -496,9 +501,11 @@ function shortDate(e) {
   if (!e.season) return e.date;
   return t([e.date + " 年" + e.season[0],e.season[1]+" "+e.date]);
 }
-function dated(e, li) {
+function dated(e, li, n) {
   const a = link(e.id,"");
-  a.append(el("time","",shortDate(e)),document.createTextNode(t(e.title)));
+  const title = el("span","",t(e.title));
+  if (!e.topics.includes(n)) title.append(el("small","pending"," · "+t(data.pending)));
+  a.append(el("time","",shortDate(e)),title);
   li.append(a);
 }
 function article(e, first, last) {
@@ -523,13 +530,16 @@ function article(e, first, last) {
   sources(refs,e.sources);
   const topics = el("div","sources related");
   topics.append(el("span","small",t(["影响领域","Topics"])));
-  for (const i of e.topics) {
+  for (const i of topicIds(e)) {
     const th = themes[i-1];
-    topics.append(link(th.id,t(th.short)));
+    const a = link(th.id,t(th.short));
+    if (!e.topics.includes(i)) a.append(el("small","pending",t(["（待观察）"," (pending evidence)"])));
+    topics.append(a);
   }
-  text.append(el("div","small kicker",t(kinds[e.kind-1])),headline,el("p","event",t(e.what)),
-    impact("observed",t(["实际影响","Observed effects"]),t(e.now)),
-    impact("future",t(["未来可能","Outlook"]),t(e.future)),refs,topics);
+  text.append(el("div","small kicker",t(kinds[e.kind-1])),headline,el("p","event",t(e.what)));
+  if (e.now) text.append(impact("observed",t(["已经发生的影响","Observed effects"]),t(e.now)));
+  if (e.future) text.append(impact("future",t(["潜在影响","Potential effects"]),t(e.future)));
+  text.append(refs,topics);
   a.append(year,text);
   return a;
 }
@@ -551,13 +561,15 @@ function question(th, open) {
   const ul = el("ul");
   for (const e of items) {
     const li = el("li");
-    dated(e,li);
+    dated(e,li,th.number);
     ul.append(li);
   }
-  more.append(el("summary","",t(["相关历史事件","Related milestones"])+" · "+items.length),ul);
+  more.append(el("summary","",t(["相关历史事件","Related milestones"])+" · "+items.length));
+  if (items.some(e => !e.topics.includes(th.number))) more.append(el("p","pending-note",t(data.pendingNote)));
+  more.append(ul);
   block.append(el("p","sub",t(th.answer)),
-    impact("answer",t(["现实影响","Evidence"]),t(th.now)),cited,
-    impact("answer forecast",t(["未来可能","Outlook"]),t(th.future)),more);
+    impact("answer",t(["已经发生的影响","Observed effects"]),t(th.now)),cited,
+    impact("answer forecast",t(["未来可能的影响","Potential effects"]),t(th.future)),more);
   return block;
 }
 function menu() {

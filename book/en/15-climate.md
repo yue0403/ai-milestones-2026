@@ -4,13 +4,13 @@
 
 # 15 · How does AI affect agriculture, energy and the environment?
 
-> **Conclusion**　Forecasts have changed planting decisions for some farmers. Facilities running models are also drawing more power.
+> **Conclusion**　Some surveyed farmers said they adjusted planting after receiving AI-assisted forecasts. Meanwhile, power use at AI-focused data centers grew rapidly.
 
-**Evidence**　India texted monsoon forecasts to about 38.85 million farmers. In two states, 31–52% of surveyed farmers reported changing planting decisions. Yield gains remain unproven. The IEA estimated 2025 power use grew 17% across all data centers and 50% at AI-focused sites.
+**Observed effects**　India texted monsoon forecasts to about 38.85 million farmers. In two states, 31–52% of surveyed farmers reported changing planting decisions. Yield gains remain unproven. The IEA estimated 2025 power use grew 17% across all data centers and 50% at AI-focused sites.
 
 [ECMWF puts its AI forecasting system into operation](../../en.md#weather) · [India reports feedback on monsoon forecast texts](../../en.md#monsoon) · [IEA reports on data center power demand](../../en.md#iea-power)
 
-**Outlook**　Forecasts paired with local farm advice could reduce losses. Environmental costs depend on the source of additional power and where peak demand lands.
+**Potential effects**　Forecasts paired with local farm advice could reduce losses. Environmental costs depend on the source of additional power and where peak demand lands.
 
 ## Related milestones · 9
 

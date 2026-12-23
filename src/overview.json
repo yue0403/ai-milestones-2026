@@ -12,8 +12,8 @@
     "Is a first job harder to find? Can students solve a problem after the hints disappear? Follow AI into everyday life through the timeline, or start with a question."
   ],
   "method": [
-    "收录改变了后续研究、日常生活或制度的事件，也记录曾引发公共争议的失败。日期指标题所述事件，史料只支持到年或月时保留该精度。后来的证据写在实际影响里，未来影响是推测。分期只为方便阅读，各地进程不同。2025 年以 5 月 19 日 GitHub 发布编程智能体为分界。",
-    "Entries document shifts in research, daily life or institutions, including failures that sparked public debate. Dates refer to the named events and retain the precision of the evidence. Later findings appear under observed effects. Outlooks are conditional. Periods are editorial guides and vary by region. The final period begins with GitHub’s coding agent announcement on 19 May 2025."
+    "先记已经发生的变化。只有出现具体、可追踪的问题，才写未来可能的影响。标有“待观察”的事件，在该领域仍缺少结果证据。后来的研究补在原事件下。最后一个时期从 2025 年 5 月 19 日起算，仅为方便查阅。",
+    "The timeline gives priority to documented changes. It includes possible effects when there is a specific outcome to track. “Pending evidence” marks a topic where an effect remains unverified. Later findings appear under the original event. For navigation, the final period starts on 19 May 2025."
   ],
   "kinds": [
     [
@@ -212,16 +212,16 @@
         "How does AI affect jobs?"
       ],
       "answer": [
-        "AI 能让部分新人更快上手，也让一些入门任务更难接到。对刚毕业的人，最直接的变化可能是第一份工作的机会。",
-        "AI helps some beginners get up to speed, while some entry-level assignments have become harder to find. For graduates, the first change may be in who gets hired."
+        "客服新人借助 AI 处理了更多问题。与此同时，一些原本适合新人接手的写作和编程任务变少了。",
+        "New support staff resolved more issues with AI. At the same time, some writing and coding assignments suitable for beginners became scarcer."
       ],
       "now": [
-        "一项覆盖 5,172 名客服的研究发现，获得助手后，每小时解决的问题平均增加 15%，新手受益更大。另一项研究发现，ChatGPT 上线后八个月内，一家自由职业平台上易自动化的写作和编程任务发帖量相对手工技能类下降了 21%。两项研究都不能推算全社会失业人数。",
-        "Across 5,172 support agents, access to an assistant raised resolutions per hour by 15% on average, with larger gains for beginners. On a freelance platform, postings for automation-prone writing and coding fell 21% relative to manual work in the eight months after ChatGPT launched. Neither study counts economy-wide job losses."
+        "在一项覆盖 5,172 名客服的研究中，获得助手后，每小时解决的问题平均增加 15%，新手受益更大。ChatGPT 上线后八个月，一家自由职业平台上易自动化的写作和编程任务发帖量相对手工技能类下降 21%。美国工资记录也显示，部分职业招聘的年轻人减少了，尚无法单独归因于 AI。",
+        "Across 5,172 support agents, access to an assistant raised resolutions per hour by 15% on average, with larger gains for beginners. In the eight months after ChatGPT launched, postings for automation-prone writing and coding work fell 21% relative to manual work on one freelance platform. US payroll data also show slower hiring of young people in some occupations. The data cannot isolate the role of AI."
       ],
       "future": [
-        "若公司减少初级岗位，新人从哪里获得经验会成为问题。比起企业用了多少工具，更值得看的是新人招聘量和入职后的晋升率。",
-        "If junior openings shrink, where will beginners gain experience? Hiring and promotion rates for new entrants will help answer that question."
+        "若初级岗位持续减少，新人可能更难在工作中积累经验。首次入职人数和后续晋升率能帮助检验这一判断。",
+        "If junior openings keep shrinking, gaining experience at work may become harder. First hires and later promotion rates could help test this concern."
       ],
       "refs": [
         "support",
@@ -241,21 +241,20 @@
         "How does AI affect income and inequality?"
       ],
       "answer": [
-        "做得更快，未必挣得更多。现有研究能看到部分任务的能力差距缩小，尚不能断言贫富差距随之缩小。",
-        "Working faster does not guarantee higher pay. Gaps in task performance have narrowed in some studies. The effect on wealth inequality remains open."
+        "工作提速，工资未必跟着涨。部分行业已经谈妥了怎样计酬，但现有证据还不能说明贫富差距如何变化。",
+        "Faster work does not guarantee higher pay. Some industries have negotiated rules for compensation. The effect on wealth inequality remains unclear."
       ],
       "now": [
-        "453 人的职业写作实验中，用时平均缩短 40%，表现差距缩小。丹麦研究跟踪 11 类职业到 2024 年底，未测出聊天机器人对平均收入或登记工时的显著影响。两项研究分别测量工作表现和实际收入。",
-        "In a writing experiment with 453 professionals, average time fell 40% and performance gaps narrowed. A Danish study of 11 occupations through 2024 found no significant average effect on earnings or recorded hours. The studies measured different outcomes."
+        "2023 年美国编剧协议保护了部分编剧的初稿报酬。2026 年新协议又允许工会就特定训练授权讨论报酬，没有约定自动分成。丹麦研究追踪 11 类职业到 2024 年底，未测出聊天机器人对平均收入或登记工时的显著影响。",
+        "A 2023 US writers’ agreement protected first-draft pay in covered cases. The 2026 agreement allows the guild to discuss pay for certain training licenses without guaranteeing royalties. A Danish study of 11 occupations through 2024 found no significant average effect of chatbot use on earnings or recorded hours."
       ],
       "future": [
-        "按件计酬的人可能遇到单价下降，也可能靠多接单增加收入。要判断收益归谁，还要比较单价、订单量、工资和企业利润。",
-        "Piece rates could fall or workers could earn more by taking extra assignments. Tracking rates, volume, wages and profits would show who keeps the gains."
+        "如果按件收费下降，劳动者要多接多少订单才能维持原有收入？比较单价、订单量、工资和企业利润，才能看出效率收益最终归谁。",
+        "If piece rates fall, workers may need more assignments to maintain their income. Comparing rates, order volume, wages and profits could show who keeps the gains."
       ],
       "refs": [
-        "writing",
-        "danish-pay",
         "writers",
+        "danish-pay",
         "wga-license"
       ]
     },
@@ -279,8 +278,8 @@
         "At one Turkish high school both GPT-4 tools improved practice scores. On a test without tools, the standard chat group scored 17% below controls. Guided help showed no significant gap. In a separate trial giving suggestions to tutors, student pass rates rose from 62% to 66%."
       ],
       "future": [
-        "若课堂让学生先独立尝试、再看提示，数周后的独立测验能检验他们是否真的学会了。",
-        "If students attempt problems before seeing hints, independent tests weeks later could show what they retained."
+        "若学生习惯先看完整解答，独立练习的机会可能减少。可以在几周后撤掉工具，用新题检验他们能否独立解题。",
+        "Students who routinely see complete solutions first may get less independent practice. New problems several weeks later, without the tool, could reveal what they retained."
       ],
       "refs": [
         "math-tutors",
@@ -300,8 +299,8 @@
         "How does AI affect how we think?"
       ],
       "answer": [
-        "AI 会改变人把精力花在哪一步。有人把时间转向核查，有人更少质疑答案。",
-        "AI shifts where people put mental effort. Some spend more time verifying work, while others question answers less."
+        "使用 AI 时，一些人把精力转向核查，另一些人更少质疑答案。现有证据无法说明所有人的思考能力都在减弱。",
+        "Some users redirect their effort toward checking answers. Others question them less. The evidence does not establish a general decline in thinking skills."
       ],
       "now": [
         "319 名知识工作者的调查记录了 936 个实例。对 AI 越有信心，受访者越少报告主动质疑。调查无法证明能力退化。另一项棋谱研究发现，超强围棋程序出现后，职业棋手反而尝试了更多新招。",
@@ -329,12 +328,12 @@
         "How does AI affect health care and life expectancy?"
       ],
       "answer": [
-        "AI 已经让一些人更容易完成筛查。多查出病例能否延长寿命，还要看治疗与长期随访。",
-        "AI has made screening easier to complete in some settings. Any gain in life expectancy also depends on treatment and long-term outcomes."
+        "在一些诊所，当场提供 AI 检查让更多人完成了筛查。现有试验还不能说明患者因此活得更久。",
+        "Offering on-site AI exams has helped more patients complete screening in some clinics. The trials have yet to establish a gain in life expectancy."
       ],
       "now": [
-        "美国 ACCESS 试验中，门诊当场检查组 81 人全部完成筛查，另约专科的组半年内只有 22% 完成。瑞典 MASAI 试验减少了 44.2% 的阅片次数，后续比较了两轮间确诊的病例，尚未证明死亡率下降。",
-        "In the US ACCESS trial, all 81 patients offered on-site exams completed screening, versus 22% after referral within six months. Sweden’s MASAI trial reduced readings by 44.2% and later assessed cancers diagnosed between screens. A mortality benefit remains unproven."
+        "美国 ACCESS 试验中，当场检查组 81 人全部完成筛查，转诊组半年内只有 22% 完成。瑞典 MASAI 试验的阅片次数减少 44.2%。2026 年随访发现，两轮筛查之间，AI 组每千人确诊 1.55 例乳腺癌，对照组为 1.76 例，差异未达统计显著。",
+        "In the US ACCESS trial all 81 patients offered on-site exams completed screening, versus 22% within six months after referral. Sweden’s MASAI trial reduced reading volume by 44.2%. Its 2026 follow-up found 1.55 cancers per 1,000 between screens in the AI group and 1.76 in controls. The difference was not statistically significant."
       ],
       "future": [
         "若专科复查和治疗没有跟上，等待可能从筛查转到确诊。要追踪异常者多久得到治疗，以及过度诊断和死亡率怎样变化。",
@@ -358,8 +357,8 @@
         "How does AI affect art and copyright?"
       ],
       "answer": [
-        "生成工具让一些创作者交出更多作品。作品中哪些部分受保护，已经直接影响创作者如何署名、签约和收费。",
-        "Generative tools can raise output. Which parts of a work receive legal protection already matters for credit, contracts and pay."
+        "一部分创作者用 AI 提高了作品发布量。在美国，版权登记和编剧合同已经开始区分人写的内容与机器生成的内容。",
+        "Some creators published more work after adopting AI. US copyright decisions and screenwriting agreements now distinguish human contributions from generated material."
       ],
       "now": [
         "一项平台研究估计，使用文生图后月发布量约增 25%，平均视觉新颖度下降。美国漫画登记案中，作者的文字和编排获认可，生成的单幅图像被排除。2026 年美国编剧新协议又加入特定训练授权的通知条款。",
@@ -372,6 +371,7 @@
       "refs": [
         "stable-diffusion",
         "comic",
+        "writers",
         "wga-license"
       ]
     },
@@ -450,8 +450,8 @@
         "A purpose-built tool relieved some symptoms in a short trial. The long-term effects of everyday companion chat remain unclear."
       ],
       "now": [
-        "210 名成人参加的 Therabot 试验以等待组作比较，第四周和第八周部分症状改善更多。另一项四周实验中，使用较久的人更孤独，但随机分组间没有显著差异，无法判断是孤独让人用得更久，还是反过来。",
-        "A Therabot trial with 210 adults found greater improvement on some symptoms at weeks four and eight versus a waitlist. In a separate four-week study, heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation is unclear."
+        "Therabot 试验中，210 名成人被随机分组，使用组在第四周和第八周的部分症状比等待组改善更多。另一项研究中，2,539 人入组，981 人完成。聊天较久的人报告了更强的孤独感，但随机分组之间没有显著差异，因果方向不明。",
+        "In a randomized trial of 210 adults, Therabot users reported greater improvement in some symptoms at weeks four and eight than those on a waitlist. In another study, 981 of 2,539 enrollees finished. Heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation remains unclear."
       ],
       "future": [
         "若聊天工具能及时接通真人支持，可能缩短求助等待。若人因此推迟就医，风险也可能增加。需要更长随访和直接对照。",
@@ -459,8 +459,7 @@
       ],
       "refs": [
         "therabot",
-        "chatbot-dependence",
-        "therapy-safety"
+        "chatbot-dependence"
       ]
     },
     {
@@ -512,13 +511,12 @@
         "By March 2021 OpenAI reported over 300 apps using GPT-3 via its API. In 2025 Microsoft offered hosted access to DeepSeek-R1 the month its weights appeared. Teams could choose hosting or self-deployment. Adoption alone says little about profits."
       ],
       "future": [
-        "若供应商调价或停用旧版本，迁移数据、重做测试和处理客户投诉的成本可能超过最初开发费。",
-        "If suppliers change prices or retire models, migration, testing and customer support could cost more than the initial build."
+        "如果更换模型的成本降低，小团队可能更有议价能力。要判断它们是否真的省了钱，还需对照服务报价、数据迁移和重新测试的开支。",
+        "If switching models gets cheaper, small teams may gain bargaining power. Service prices, data migration and retesting costs will show whether they save money overall."
       ],
       "refs": [
         "gpt-3",
-        "deepseek",
-        "open-traffic"
+        "deepseek"
       ]
     },
     {
@@ -566,8 +564,8 @@
         "AI speeds up the search for testable ideas. Blind evaluation, open data and independent checks help turn a prediction into a public resource."
       ],
       "now": [
-        "2020 年 AlphaFold2 在盲测中领先。2021 年开放数据库时约有 30 万个预测结构，到 2024 年超过 2.14 亿。实验室能先查已有预测，再选择值得验证的对象。数据库里的数字是预测数量。",
-        "AlphaFold2 led a blind assessment in 2020. Its public database grew from roughly 300,000 predictions in 2021 to over 214 million by 2024. Labs could look up a prediction before deciding what to test. The count refers to predictions."
+        "AlphaFold2 在 2020 年的盲测中领先。2021 年开放数据库时约有 30 万个预测结构，到 2024 年超过 2.14 亿。同年，蛋白质结构预测获诺贝尔化学奖。研究者能先查预测，再决定验证哪些结构。",
+        "AlphaFold2 led a blind assessment in 2020. Its public database grew from about 300,000 predictions in 2021 to over 214 million by 2024, the year protein structure prediction shared the chemistry Nobel. Labs could look up a prediction before deciding what to test."
       ],
       "future": [
         "若实验室能共享验证失败的记录，其他团队可能少走弯路。成功率和复现率比预测总量更能说明科研收益。",
@@ -620,8 +618,8 @@
         "How does AI affect agriculture, energy and the environment?"
       ],
       "answer": [
-        "AI 预报已经改变部分农户的播种决定。与此同时，运行模型的设施也在增加用电。",
-        "Forecasts have changed planting decisions for some farmers. Facilities running models are also drawing more power."
+        "部分受访农户说，他们看过 AI 辅助预报后调整了播种安排。与此同时，以 AI 为主的数据中心用电增长很快。",
+        "Some surveyed farmers said they adjusted planting after receiving AI-assisted forecasts. Meanwhile, power use at AI-focused data centers grew rapidly."
       ],
       "now": [
         "印度向约 3,885 万名农民发送季风预报，两邦回访中 31% 至 52% 的受访者称调整了种植决策，尚未证实增产。国际能源署估计，2025 年全球数据中心用电增长 17%，其中以 AI 为主的中心增长 50%。",
@@ -725,5 +723,13 @@
       ]
     }
   ],
-  "asOf": "2026-12-23"
+  "asOf": "2026-12-23",
+  "pending": [
+    "待观察",
+    "Pending evidence"
+  ],
+  "pendingNote": [
+    "“待观察”表示该事件对本主题的影响尚待验证。",
+    "“Pending evidence” marks an effect on this topic that has yet to be established."
+  ]
 }

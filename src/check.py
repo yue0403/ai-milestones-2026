@@ -30,13 +30,26 @@ assert len(data["events"]) == len(records)
 for e in data["events"]:
     assert {k: v for k, v in e.items() if k != "period"} == records[e["id"]]
 assert set(e["period"] for e in data["events"]) == {p["id"] for p in data["periods"]}
-for lang in ("zh-CN", "en"):
+for l, lang in enumerate(("zh-CN", "en")):
     path = ROOT / f"{lang}.md"
     assert [s for s in anchors[path] if s in records] == [e["id"] for e in data["events"]]
+    for event in data["events"]:
+        section = pages[path].split(f'<a name="{event["id"]}"></a>', 1)[1].split('<a name=', 1)[0]
+        assert event["what"][l] in section
+        for field, label in (("now", ("已经发生的影响", "Observed effects")),
+                             ("future", ("潜在影响", "Potential effects"))):
+            assert (field in event) == (f"**{label[l]}**" in section), event["id"]
+            if field in event:
+                assert event[field][l] in section, event["id"]
     for theme in data["themes"]:
         n, k = theme["number"], theme["id"]
         f = ROOT / f"book/{lang}/{n:02}-{k}.md"
-        assert anchors[f] == [k] + [e["id"] for e in data["events"] if n in e["topics"]], f
+        related = [e for e in data["events"] if n in e["topics"] + e.get("potentialTopics", [])]
+        assert anchors[f] == [k] + [e["id"] for e in related], f
+        assert set(theme["refs"]) <= {e["id"] for e in related if n in e["topics"]}
+        for e in related:
+            row = pages[f].split(f'<a name="{e["id"]}"></a>', 1)[1].splitlines()[0]
+            assert (data["pending"][l] in row) == (n not in e["topics"]), (f, e["id"])
     old = json.loads((ROOT / "src/bookmarks.json").read_text(encoding="utf-8"))
     for n, obj in enumerate(old, 1):
         f = ROOT / f"book/{lang}/{n:02}-{obj['id']}.md"

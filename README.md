@@ -56,8 +56,8 @@ A [support assistant](en.md#support) was piloted in 2020. The study of 5,172 age
 | 17 | [AI 如何影响战争与国际格局？](book/zh-CN/17-geopolitics.md) | [How does AI affect war and international relations?](book/en/17-geopolitics.md) |
 | 18 | [AI 如何影响人类对自身价值的认识？](book/zh-CN/18-meaning.md) | [How does AI affect our sense of human worth?](book/en/18-meaning.md) |
 
-每章先给结论，再分别说明现实证据与未来可能，附相关事件年表。下载离线版后，用浏览器打开即可检索两种语言。
+年表以已经发生的影响为主。标有“待观察”的事件，在该领域还缺少结果证据。下载离线版后，用浏览器打开即可检索两种语言。
 
-Explore 163 milestones and 18 questions through 23 December 2026. Each chapter separates evidence from possibilities. Open the downloaded HTML in a browser to search both languages.
+Explore 163 milestones and 18 questions through 23 December 2026. Entries marked “Pending evidence” describe effects on that topic that remain unverified. Open the downloaded HTML in a browser to search both languages.
 
 [维护与来源说明 · Editorial notes](src/README.md)

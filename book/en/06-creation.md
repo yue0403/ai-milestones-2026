@@ -4,13 +4,13 @@
 
 # 06 · How does AI affect art and copyright?
 
-> **Conclusion**　Generative tools can raise output. Which parts of a work receive legal protection already matters for credit, contracts and pay.
+> **Conclusion**　Some creators published more work after adopting AI. US copyright decisions and screenwriting agreements now distinguish human contributions from generated material.
 
-**Evidence**　A platform study estimated about 25% more monthly posts after image tool adoption and a decline in average visual novelty. In a US comic registration, text and arrangement were protected while generated images were excluded. A 2026 US writers’ contract added notice for certain training licenses.
+**Observed effects**　A platform study estimated about 25% more monthly posts after image tool adoption and a decline in average visual novelty. In a US comic registration, text and arrangement were protected while generated images were excluded. A 2026 US writers’ contract added notice for certain training licenses.
 
-[Stable Diffusion releases model weights](../../en.md#stable-diffusion) · [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) · [US writers secure notice of AI training licenses](../../en.md#wga-license)
+[Stable Diffusion releases model weights](../../en.md#stable-diffusion) · [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) · [US screenwriters negotiate AI clauses](../../en.md#writers) · [US writers secure notice of AI training licenses](../../en.md#wga-license)
 
-**Outlook**　Clients seeking exclusive rights may request sketches, layered files and revision records. Protection will depend on local law.
+**Potential effects**　Clients seeking exclusive rights may request sketches, layered files and revision records. Protection will depend on local law.
 
 ## Related milestones · 12
 

@@ -19,10 +19,6 @@
       "疫情期间，口罩遮住了说话者的嘴，听障用户向谷歌讲述了如何靠实时字幕听懂医生的话、与家人交谈。到 2022 年 3 月，谷歌报告这款应用的日用户已超过 100 万。",
       "When masks made lipreading difficult, users described relying on captions at medical visits and in conversations with family. In March 2022, Google reported over a million daily users of the app."
     ],
-    "future": [
-      "若方言和人名识别仍有差距，医院就得给患者留出核对关键信息、请求人工协助的机会。",
-      "If accuracy varies across accents or names, clinics will need ways for patients to check key details and request human help."
-    ],
     "sources": [
       {
         "label": [
@@ -53,8 +49,7 @@
     "kind": 5,
     "topics": [
       17,
-      16,
-      18
+      16
     ],
     "title": [
       "红十字国际委员会要求限制自主武器",
@@ -67,10 +62,6 @@
     "now": [
       "2023 年 10 月 5 日，联合国秘书长与红十字国际委员会主席联合呼吁各国启动谈判。双方把保护平民和保留人的判断写进了共同主张，呼吁本身没有创设新禁令。",
       "On 5 October 2023, the UN Secretary-General and the ICRC president jointly called for negotiations. Their appeal put civilian protection and human judgment on a shared agenda without creating a legal ban."
-    ],
-    "future": [
-      "如果各国明确谁有权叫停系统、谁须对伤害负责，受害家庭追查责任时可能少一些障碍。",
-      "If states specify who must intervene and who answers for harm, families may face fewer obstacles in seeking accountability."
     ],
     "sources": [
       {
@@ -103,7 +94,7 @@
     "topics": [
       17,
       16,
-      2
+      3
     ],
     "title": [
       "联合国教科文组织通过 AI 伦理建议书",
@@ -116,10 +107,6 @@
     "now": [
       "2024 年 8 月至 10 月，哥伦比亚有超过 3,380 人参与配套评估。随后，来自 22 家公共机构的 240 多名公务员接受了 AI 素养培训。",
       "Over 3,380 people took part in Colombia’s assessment between August and October 2024. More than 240 civil servants from 22 public institutions subsequently received AI literacy training."
-    ],
-    "future": [
-      "如果政府公开各项建议如何影响预算和服务，参与评估的社区就能追踪意见有没有被采纳。",
-      "If governments publish how recommendations affect budgets and services, participating communities could track whether their input changed decisions."
     ],
     "sources": [
       {
@@ -150,8 +137,7 @@
     "date": "2023",
     "kind": 2,
     "topics": [
-      3,
-      4
+      3
     ],
     "title": [
       "哈佛物理课让学生轮流体验 AI 辅导",
@@ -164,10 +150,6 @@
     "now": [
       "2025 年 6 月 3 日发表的结果显示，AI 辅导后的即时测验中位数为 4.5 分，课堂教学后为 3.5 分。试验只涉及表面张力和流体流动两节课。",
       "Results published on 3 June 2025 put median immediate test scores at 4.5 after tutoring and 3.5 after class. The comparison covered just two lessons, on surface tension and fluid flow."
-    ],
-    "future": [
-      "如果学生数月后不用提示仍能解决新问题，学校才更有理由将这类辅导用于长期课程。",
-      "Schools would have stronger grounds for extending this approach if students could solve unfamiliar problems unaided months later."
     ],
     "sources": [
       {
@@ -189,8 +171,7 @@
     "kind": 6,
     "topics": [
       8,
-      9,
-      18
+      9
     ],
     "title": [
       "AI 给同伴互助者提写作建议",
@@ -203,10 +184,6 @@
     "now": [
       "收到建议的一组，回复的共情评分平均高出 19.6%。这是对文字表达的评价，研究没有测量求助者的病情变化。",
       "Replies in the assisted group scored 19.6% higher on conversational empathy. The experiment evaluated the wording of messages and did not measure changes in recipients’ symptoms."
-    ],
-    "future": [
-      "若支持者能逐渐学会倾听和追问，即使关闭提示，他们也可能更善于安慰人。",
-      "If supporters learn to listen and ask follow-up questions, their replies may remain more supportive even after the prompts disappear."
     ],
     "sources": [
       {
@@ -223,9 +200,7 @@
     "date": "2023-04-04",
     "kind": 6,
     "topics": [
-      8,
-      18,
-      4
+      8
     ],
     "title": [
       "自动回复改变了人们对彼此的印象",
@@ -238,10 +213,6 @@
     "now": [
       "用上建议后，参与者交流更快、措辞更积极，彼此也觉得更亲近。但怀疑对方依赖自动回复的人往往给对方更低的评价。",
       "People using suggestions exchanged messages faster, used warmer language and felt closer to each other. Those who suspected their partner of using suggestions tended to rate that person less favorably."
-    ],
-    "future": [
-      "如果自动代写越来越常见，人们可能更看重只有对方才知道的细节，借此判断一条关心自己的消息是否真诚。",
-      "As suggested replies spread, people may look for details only a friend would know when judging the sincerity of a caring message."
     ],
     "sources": [
       {
@@ -259,8 +230,7 @@
     "kind": 1,
     "topics": [
       15,
-      13,
-      17
+      13
     ],
     "title": [
       "卫星图像揭示工业捕鱼的监测盲区",
@@ -273,10 +243,6 @@
     "now": [
       "研究估计，全球约 72% 至 76% 的工业渔船没有出现在公开追踪系统中，南亚、东南亚和非洲附近尤为突出。缺少公开记录本身不能证明违法。",
       "Researchers estimated that 72–76% of industrial fishing vessels worldwide were absent from public tracking systems, with major gaps near South Asia, Southeast Asia and Africa. Missing records alone do not establish illegal fishing."
-    ],
-    "future": [
-      "若沿海国家用实地抽查核对识别结果，渔业配额可能更接近真实捕捞压力，也能降低误判渔民的风险。",
-      "If coastal authorities check the estimates against local observations, quotas could better reflect fishing pressure while reducing the risk of falsely accusing fishers."
     ],
     "sources": [
       {
@@ -294,8 +260,7 @@
     "kind": 2,
     "topics": [
       9,
-      5,
-      8
+      5
     ],
     "title": [
       "专门设计的心理支持聊天机器人进入随机试验",
@@ -335,6 +300,10 @@
         ],
         "url": "https://pubmed.ncbi.nlm.nih.gov/42932588/"
       }
+    ],
+    "potentialTopics": [
+      9,
+      5
     ]
   },
   {
@@ -343,8 +312,7 @@
     "kind": 2,
     "topics": [
       3,
-      1,
-      4
+      1
     ],
     "title": [
       "数学辅导老师开始收到实时提示",
@@ -357,10 +325,6 @@
     "now": [
       "试验持续至 5 月 17 日。研究团队在 2024 年 10 月公布结果，老师能用该工具时，学生通过课末测验的比例从对照组的 62% 提高到 66%。",
       "The trial ran through 17 May. Results first reported in October 2024 showed that 66% of students passed end-of-session checks when tutors had access, compared with 62% in the control group."
-    ],
-    "future": [
-      "如果经验较少的老师能学会判断提示是否适合学生的年级，教学资源不足的学校可能最先受益。",
-      "Schools short of experienced tutors may benefit most if new tutors learn to spot suggestions pitched at the wrong grade level."
     ],
     "sources": [
       {
@@ -400,10 +364,6 @@
       "到 10 月 24 日，西门子报告已有 100 多家企业在使用。蒂森克虏伯自动化工程公司把它用于电动车电池检测设备，协助配置传感器、记录检测步骤。",
       "By 24 October, Siemens reported use at over 100 companies. At thyssenkrupp Automation Engineering, the assistant helped configure sensors and document inspection steps for electric vehicle battery testing equipment."
     ],
-    "future": [
-      "如果工厂要求逐项核对自动生成的检测记录，工程师能节省多少时间将取决于纠错工作量。",
-      "Where factories require engineers to verify each generated inspection record, time savings will depend on how many corrections they need to make."
-    ],
     "sources": [
       {
         "label": [
@@ -420,8 +380,7 @@
     "kind": 6,
     "topics": [
       4,
-      7,
-      18
+      7
     ],
     "title": [
       "针对个人疑问的对话能改变阴谋论信念",
@@ -434,10 +393,6 @@
     "now": [
       "在这项实验中，参与者对相关说法的相信程度平均下降约 20%，两个月后仍能观察到变化。研究测量的是信念强弱，无法据此推算谣言转发量。",
       "The intervention reduced participants’ stated belief by about 20% on average, with an effect still visible two months later. The experiment measured beliefs and did not establish how often people shared rumors."
-    ],
-    "future": [
-      "如果平台允许读者逐条核对证据，这类对话可能帮助更多人修正判断，但同样的说服力也可能被用来误导人。",
-      "If readers can check each source, such exchanges may help them reconsider a claim, although the same persuasive power could also be used to mislead."
     ],
     "sources": [
       {
@@ -469,8 +424,7 @@
     "kind": 6,
     "topics": [
       8,
-      9,
-      18
+      9
     ],
     "title": [
       "四周实验追踪人们对聊天机器人的依赖",
@@ -483,10 +437,6 @@
     "now": [
       "2,539 人入组，981 人完成实验。2025 年分析未发现随机分组间有显著差异。自愿使用较久的人报告了更强的孤独感和情感依赖，因果方向不明。",
       "Of 2,539 people enrolled, 981 completed the study. The 2025 analysis found no significant differences between assigned groups. Longer voluntary use went with greater reported loneliness and emotional dependence. Causality remains unclear."
-    ],
-    "future": [
-      "如果后续研究能区分孤独感出现的先后，平台就能更准确地判断何时应提醒用户联系身边的人。",
-      "If follow-up research establishes when loneliness emerges, platforms could better judge when to encourage contact with people in a user’s life."
     ],
     "sources": [
       {
@@ -511,8 +461,7 @@
     "kind": 5,
     "topics": [
       17,
-      16,
-      18
+      16
     ],
     "title": [
       "联大通过首份专门讨论军事领域 AI 的决议",
@@ -525,10 +474,6 @@
     "now": [
       "秘书长随后提交 A/80/78 号报告，重点讨论致命自主武器以外的风险。联合国公开了各国、红十字国际委员会、民间团体等提交的意见。",
       "The Secretary-General subsequently submitted report A/80/78, focusing on issues beyond lethal autonomous weapons. The UN made submissions by states, the ICRC, civil society and others publicly available."
-    ],
-    "future": [
-      "如果各国把平民受害风险和人工复核要求写进审查程序，公众就能更具体地追问决策责任。",
-      "If national reviews specify risks to civilians and require human scrutiny, the public could ask more precise questions about who is accountable for decisions."
     ],
     "sources": [
       {
@@ -546,8 +491,7 @@
     "kind": 2,
     "topics": [
       15,
-      13,
-      11
+      13
     ],
     "title": [
       "航空公司用 AI 预报避开易形成尾迹云的区域",
@@ -580,6 +524,9 @@
         ],
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-research/"
       }
+    ],
+    "potentialTopics": [
+      15
     ]
   },
   {
@@ -588,9 +535,7 @@
     "kind": 5,
     "topics": [
       17,
-      16,
-      11,
-      10
+      16
     ],
     "title": [
       "广岛 AI 进程启用跨国风险报告框架",
@@ -603,10 +548,6 @@
     "now": [
       "经合组织汇总了 20 家机构的报告，公开比较它们如何识别风险、验证内容来源和开展安全研究。这些信息来自机构自报，仍需独立核验。",
       "The OECD compared reports from 20 organizations on identifying risks, authenticating content and conducting safety research. The disclosures are self-reported and still require independent verification."
-    ],
-    "future": [
-      "若采购方把披露内容与实际事故记录对照，企业就更有动力说明保护措施何时会失效。",
-      "If buyers compare disclosures with incident records, developers will have stronger incentives to explain when safeguards fail."
     ],
     "sources": [
       {
@@ -624,8 +565,7 @@
     "kind": 6,
     "topics": [
       4,
-      1,
-      18
+      1
     ],
     "title": [
       "职场调查发现，越信任 AI 的人越少主动质疑",
@@ -658,32 +598,28 @@
         ],
         "url": "https://doi.org/10.1145/3706598.3713778"
       }
+    ],
+    "potentialTopics": [
+      4,
+      1
     ]
   },
   {
     "id": "therapy-safety",
     "date": "2025-04-25",
     "kind": 6,
-    "topics": [
-      9,
-      5,
-      16
-    ],
+    "topics": [],
     "title": [
       "模拟心理咨询暴露聊天机器人的偏见",
       "Simulated counseling reveals chatbot bias"
     ],
     "what": [
-      "斯坦福大学研究团队公开心理咨询场景测试，检查语言模型和面向公众的聊天机器人如何回应不同症状。",
-      "Stanford researchers released tests of how language models and public-facing chatbots respond to different symptoms in simulated counseling."
-    ],
-    "now": [
-      "在模拟案例中，一些模型对精神分裂症的回答比对抑郁症的回答表现出更多偏见，部分聊天机器人还附和了脱离现实的判断。测试无法估算真实患者受到伤害的比例。",
-      "Some models displayed more stigma toward schizophrenia than toward depression, and some chatbots reinforced unrealistic beliefs. Simulations cannot estimate the proportion of actual patients harmed."
+      "斯坦福团队用模拟咨询情境测试聊天机器人。部分系统对不同病症表现出不同程度的偏见，有的还附和了脱离现实的判断。研究没有测量真实患者受伤害的比例。",
+      "Stanford researchers used simulated counseling scenarios to test chatbots. Some systems showed more bias toward certain conditions or reinforced unrealistic beliefs. The tests did not measure harm to actual patients."
     ],
     "future": [
-      "若医疗机构采购前分别检验不同症状，并要求高风险情形转交专业人员，脆弱用户可能更少收到不当回应。",
-      "If health services test responses across conditions and require referral to professionals in high-risk situations, vulnerable users may receive fewer inappropriate replies."
+      "若实际求助者也收到类似回复，他们可能推迟向专业人员求助。这一风险还需要在真实使用中跟踪。",
+      "If people seeking help receive similar replies, they could delay contacting a professional. That risk needs follow-up in real use."
     ],
     "sources": [
       {
@@ -700,6 +636,10 @@
         ],
         "url": "https://hai.stanford.edu/news/exploring-the-dangers-of-ai-in-mental-health-care"
       }
+    ],
+    "potentialTopics": [
+      9,
+      5
     ]
   },
   {
@@ -708,7 +648,6 @@
     "kind": 1,
     "topics": [
       14,
-      1,
       11
     ],
     "title": [
@@ -722,10 +661,6 @@
     "now": [
       "亚马逊科学团队在 2025 年 8 月报告，用预测拥堵来调整路线后，机器人调度效率提高 10%。这是企业报告的运行指标，无法推算员工人数变化。",
       "In August 2025 Amazon scientists reported a 10% gain in robot deployment efficiency from routing around predicted congestion. This company metric does not measure changes in staffing."
-    ],
-    "future": [
-      "若机器人调度减少了搬运等待，一线员工能否转到技术岗位，将取决于培训名额和招聘条件。",
-      "If better routing cuts time spent waiting for goods, training places and hiring criteria will help determine whether frontline workers can move into technical roles."
     ],
     "sources": [
       {
@@ -783,6 +718,9 @@
         ],
         "url": "https://blog.google/innovation-and-ai/technology/research/first-firesat-images/"
       }
+    ],
+    "potentialTopics": [
+      10
     ]
   },
   {
@@ -790,8 +728,6 @@
     "date": "2025-09-11",
     "kind": 5,
     "topics": [
-      8,
-      9,
       10,
       16
     ],
@@ -806,10 +742,6 @@
     "now": [
       "包括 OpenAI、Meta 和 Character Technologies 在内的公司须说明如何从用户互动获利、评估潜在伤害，以及使用或分享聊天中的个人信息。调查令本身没有认定违法。",
       "Companies including OpenAI, Meta and Character Technologies were required to explain how they monetize engagement, assess potential harms and use or share personal information from chats. The orders made no finding of wrongdoing."
-    ],
-    "future": [
-      "如果各平台公开可比较的评估结果，家庭就更容易判断哪些服务会持续鼓励孩子延长聊天时间。",
-      "If platforms publish comparable evaluations, families could more easily tell which services keep nudging children into longer conversations."
     ],
     "sources": [
       {
@@ -826,9 +758,7 @@
     "date": "2025-11-19",
     "kind": 2,
     "topics": [
-      14,
-      1,
-      11
+      14
     ],
     "title": [
       "人形机器人在宝马工厂搬运车身钣金件",
@@ -854,6 +784,10 @@
         ],
         "url": "https://www.figure.ai/news/production-at-bmw"
       }
+    ],
+    "potentialTopics": [
+      1,
+      14
     ]
   },
   {
@@ -862,7 +796,6 @@
     "kind": 2,
     "topics": [
       8,
-      9,
       10
     ],
     "title": [
@@ -896,6 +829,9 @@
         ],
         "url": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/"
       }
+    ],
+    "potentialTopics": [
+      9
     ]
   }
 ]

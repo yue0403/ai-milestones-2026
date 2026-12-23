@@ -17,12 +17,8 @@
       "IBM’s Deep Blue beat Garry Kasparov 3½–2½, becoming the first computer to win a match against the reigning world chess champion under standard tournament time controls."
     ],
     "now": [
-      "比赛让世界各地的观众可以逐手评判机器的棋力。到 2010 年，挑战世界冠军的托帕洛夫已用超级计算机备战。",
-      "Viewers around the world could judge a machine move by move. By 2010, challenger Veselin Topalov was using a supercomputer to prepare for the world championship."
-    ],
-    "future": [
-      "如果强大的对弈工具随处可得，教练可能更重视让棋手在没有提示时解释自己的判断。",
-      "As strong chess engines become widely available, coaches may ask players to spend more time defending their moves without computer hints."
+      "当时，媒体把比赛看作机器能否赶上人类智力的一次考验。此后，计算机也成了棋手的训练工具。2010 年，托帕洛夫用超级计算机备战世界冠军赛。",
+      "The press framed the match as a test of whether machines could catch up with human intelligence. Computers also became training tools for elite players. Veselin Topalov used a supercomputer to prepare for the 2010 world championship."
     ],
     "sources": [
       {
@@ -39,7 +35,6 @@
     "date": "1997-11",
     "kind": 1,
     "topics": [
-      4,
       7,
       13
     ],
@@ -52,12 +47,8 @@
       "Sepp Hochreiter and Jürgen Schmidhuber introduced long short-term memory (LSTM), a network that learns to retain useful information across many steps."
     ],
     "now": [
-      "2015 年，谷歌将采用 LSTM 的语音模型用于手机搜索和安卓听写。模型能借助前后相邻的语音，辨别连读时模糊的音。",
-      "In 2015 Google deployed LSTM speech models in mobile search and Android dictation. Listening to surrounding sounds helped the system distinguish sounds that run together."
-    ],
-    "future": [
-      "如果口音多样的语音能进入测试，依靠听写输入的用户可能少花时间纠正误听。",
-      "Testing a wider range of accents could reduce the time people who rely on dictation spend correcting misheard words."
+      "2015 年，谷歌把采用 LSTM 的语音模型用于手机搜索和安卓听写。团队报告，识别准确率有所提高，在嘈杂环境中尤其明显。",
+      "In 2015 Google deployed LSTM speech models in mobile search and Android dictation. The team reported improved recognition accuracy, especially in noisy settings."
     ],
     "sources": [
       {
@@ -81,8 +72,7 @@
     "date": "1998",
     "kind": 1,
     "topics": [
-      7,
-      11
+      7
     ],
     "title": [
       "PageRank 用链接给网页排序",
@@ -93,12 +83,8 @@
       "Sergey Brin and Larry Page described a Google search prototype in which PageRank weighted incoming links by the importance of the pages linking in."
     ],
     "now": [
-      "同样包含关键词的网页有了区分先后的依据。谷歌至今仍把经过改造的 PageRank 列为核心排序系统之一。",
-      "Searchers saw pages ranked using evidence beyond matching words. Google still lists an evolved version of PageRank among its core ranking systems."
-    ],
-    "future": [
-      "如果搜索结果过分依赖已有链接，刚建立的网站即使提供一手资料，也可能很难被读者找到。",
-      "If links carry too much weight, readers may struggle to find original reporting on newly established sites."
+      "即使两个网页都包含搜索词，其他网站的引用也能影响它们在结果中的先后。谷歌仍把改进后的 PageRank 列为核心排序系统之一。",
+      "When two pages matched the same keywords, links from other sites could affect which one appeared first. Google still lists an evolved version of PageRank among its core ranking systems."
     ],
     "sources": [
       {
@@ -122,8 +108,7 @@
     "date": "1998-10-24",
     "kind": 2,
     "topics": [
-      13,
-      14
+      13
     ],
     "title": [
       "深空一号把自主导航带上太空",
@@ -134,12 +119,8 @@
       "NASA launched Deep Space 1 to test autonomous navigation and software that could plan activities aboard the spacecraft."
     ],
     "now": [
-      "任务的 12 项技术试验全部成功。2021 年，毅力号火星车也能在前进中绘制地形图，绕开障碍，无须地球逐步指路。",
-      "All 12 technology tests succeeded. In 2021 the Perseverance rover on Mars could map terrain as it drove and steer around hazards without step-by-step instructions from Earth."
-    ],
-    "future": [
-      "如果探测器能识别值得追踪的短暂现象，科学家可能在无线电指令到达前就获得观测资料。",
-      "If spacecraft can recognise fleeting events worth tracking, scientists may get observations before a radio command could reach the craft."
+      "深空一号完成了包括自主导航在内的全部 12 项技术试验。到 2021 年，另一项航天任务中的毅力号火星车已能边行驶边绘制地形图，自主避开障碍。",
+      "Deep Space 1 completed all 12 technology tests, including autonomous navigation. In a separate mission in 2021, the Perseverance rover could map terrain as it drove on Mars and steer around hazards on its own."
     ],
     "sources": [
       {
@@ -164,8 +145,7 @@
     "kind": 1,
     "topics": [
       11,
-      1,
-      14
+      1
     ],
     "title": [
       "卷积网络读懂手写支票",
@@ -178,10 +158,6 @@
     "now": [
       "这类技术已进入银行后台。据团队后来回顾，到 20 世纪 90 年代末，采用卷积网络的系统已处理全美超过一成的支票。",
       "Banks were already using this approach. The researchers later reported that by the late 1990s a system using convolutional networks was reading over a tenth of US cheques."
-    ],
-    "future": [
-      "如果机器接手大批常规单据，银行职员的时间可能更多地用于核对涂改和处理争议。",
-      "As machines take over routine forms, bank staff may spend more time resolving disputed amounts and checking alterations."
     ],
     "sources": [
       {
@@ -206,7 +182,7 @@
     "kind": 1,
     "topics": [
       10,
-      7
+      13
     ],
     "title": [
       "摄像头能实时找到人脸",
@@ -219,10 +195,6 @@
     "now": [
       "开源工具 OpenCV 提供了训练好的检测器和示例，开发者可以直接在视频中框出人脸和眼睛。定位人脸本身并不能确认身份。",
       "OpenCV supplied trained detectors and examples so developers could locate faces and eyes in video. Finding a face alone does not identify its owner."
-    ],
-    "future": [
-      "如果发布视频前自动遮挡旁观者的脸，侧脸和光线不足时的漏检率将决定隐私保护有多可靠。",
-      "If publishers automatically blur bystanders, the privacy they offer will depend on how often detectors miss faces in profile or in poor light."
     ],
     "sources": [
       {
@@ -246,9 +218,7 @@
     "date": "2003-01",
     "kind": 2,
     "topics": [
-      11,
-      10,
-      12
+      11
     ],
     "title": [
       "亚马逊公开商品推荐方法",
@@ -259,12 +229,8 @@
       "Amazon engineers described how patterns in what people bought together could suggest products related to a shopper’s browsing or purchase history."
     ],
     "now": [
-      "商店能提前算好商品间的关联，让顾客每选一件商品就看到更新的建议，无须临时搜索所有其他顾客的记录。",
-      "The store could compute relationships between products in advance. Shoppers saw suggestions change with each selection without waiting for a fresh search through every other customer’s history."
-    ],
-    "future": [
-      "如果推荐栏决定新品能否被看见，商家可能越来越依赖平台留出展示冷门商品的位置。",
-      "If recommendations determine which new products get noticed, sellers may increasingly depend on platforms reserving space for less familiar items."
+      "顾客每选一件商品，推荐就能更新。亚马逊工程师报告，个性化推荐的点击率和购买转化率高于畅销榜等面向所有顾客的内容。",
+      "Recommendations updated with each selection. Amazon engineers reported higher click-through and purchase conversion rates for personalized suggestions than for untargeted content such as bestseller lists."
     ],
     "sources": [
       {
@@ -288,9 +254,8 @@
     "date": "2005-10-08",
     "kind": 2,
     "topics": [
-      14,
       13,
-      17
+      14
     ],
     "title": [
       "无人车跑完沙漠挑战赛",
@@ -303,10 +268,6 @@
     "now": [
       "2004 年没有车辆跑完赛程的 5%，次年已有五支队伍完赛。工程师得以比较不同系统在同一条真实路线上的表现。",
       "In 2004 no vehicle made it past 5% of the course. A year later five teams finished, giving engineers a chance to compare different systems on the same real route."
-    ],
-    "future": [
-      "如果矿山或农场采用类似车辆，工人的安全将取决于车辆能否在尘土遮蔽视野时及时停下。",
-      "If mines or farms use similar vehicles, worker safety may hinge on whether they stop when dust obstructs their sensors."
     ],
     "sources": [
       {
@@ -323,9 +284,7 @@
     "date": "2006",
     "kind": 1,
     "topics": [
-      13,
-      11,
-      12
+      13
     ],
     "title": [
       "CUDA 让研究者用显卡做通用计算",
@@ -338,10 +297,6 @@
     "now": [
       "2012 年，AlexNet 团队在两块消费级显卡上用五六天完成训练，并公开了用 CUDA 编写的卷积计算工具。",
       "In 2012 the AlexNet team trained its network on two consumer graphics cards in five to six days and shared its CUDA convolution software."
-    ],
-    "future": [
-      "如果研究软件紧密依赖某一家的硬件，大学实验室换用更便宜的设备时可能要重写大量代码。",
-      "If research software depends heavily on one supplier’s hardware, university labs may face costly rewrites to switch to cheaper equipment."
     ],
     "sources": [
       {
@@ -365,9 +320,8 @@
     "date": "2006-04",
     "kind": 2,
     "topics": [
-      8,
-      3,
-      7
+      7,
+      8
     ],
     "title": [
       "谷歌翻译上线",
@@ -380,10 +334,6 @@
     "now": [
       "到 2016 年 4 月，谷歌公布的用户已超过五亿。手机用户在没有网络时也能用相机翻译路牌和菜单。",
       "By April 2016 Google reported over 500 million users. Travellers could point a phone at signs and menus and read translations even without an internet connection."
-    ],
-    "future": [
-      "如果离线工具也能听懂当地方言，移居者在陌生城市问路或办事时可能更少依赖亲友。",
-      "Offline tools that understand local dialects could help new arrivals navigate unfamiliar cities with less reliance on friends and family."
     ],
     "sources": [
       {
@@ -415,16 +365,12 @@
       "Deep networks learn one layer at a time"
     ],
     "what": [
-      "辛顿、奥辛德罗和Yee Whye Teh提出先逐层学习数据中的规律，再整体调整深度信念网络的方法。",
+      "辛顿等人提出一种训练深度信念网络的方法。网络先逐层学习数据中的规律，再整体调整。",
       "Geoffrey Hinton, Simon Osindero and Yee Whye Teh proposed training a deep belief network one layer at a time before refining the whole system."
     ],
     "now": [
       "这一研究方向随后进入语音识别。2012 年谷歌将预训练的深度网络用于安卓语音服务，报告识别错误率相对下降超过两成。",
       "The approach was later adapted to speech. In 2012 Google put pretrained deep networks into Android speech recognition and reported a relative reduction in errors of over 20%."
-    ],
-    "future": [
-      "如果预训练能充分利用没有人工转写的录音，缺少标注经费的语言社群也可能开发自己的听写工具。",
-      "If pretraining can make better use of untranscribed audio, language communities with little money for annotation could build their own dictation tools."
     ],
     "sources": [
       {
@@ -464,10 +410,6 @@
       "研究人员证明部分记录仍能与个人关联。到 2010 年，Netflix 已向美国联邦贸易委员会表示，将暂停第二轮竞赛计划。",
       "Researchers showed that some records could still be linked to individuals. By 2010 Netflix had told the US Federal Trade Commission it would suspend plans for a second contest."
     ],
-    "future": [
-      "如果更多数据只能在受控环境下查阅，独立研究者能否获得公平的访问机会将影响外部监督。",
-      "If more data can be studied only under controlled conditions, independent scrutiny will depend on who gets access."
-    ],
     "sources": [
       {
         "label": [
@@ -490,9 +432,7 @@
     "date": "2009",
     "kind": 1,
     "topics": [
-      13,
-      1,
-      7
+      13
     ],
     "title": [
       "ImageNet 用人工标注建立图像库",
@@ -505,10 +445,6 @@
     "now": [
       "2010 年起，参赛团队在同一批图像上比较识别能力。到 2014 年，赛事组织者已记录逾 50 家机构参与，标注人员的判断也成为评判模型的依据。",
       "From 2010 teams could compare their models on common images. By 2014 the organisers reported participation from over 50 institutions, all relying on judgements made by annotators."
-    ],
-    "future": [
-      "如果数据集允许标注者保留不同意见，研究者可能更容易区分模型失误和类别本身的歧义。",
-      "Preserving disagreements between annotators could help researchers distinguish model errors from ambiguous categories."
     ],
     "sources": [
       {
@@ -532,9 +468,8 @@
     "date": "2010-11",
     "kind": 2,
     "topics": [
-      14,
       6,
-      10
+      13
     ],
     "title": [
       "Kinect 用动作控制游戏",
@@ -545,12 +480,8 @@
       "Microsoft launched Kinect for Xbox 360, using a depth camera and machine learning to estimate the positions of players’ joints."
     ],
     "now": [
-      "玩家可以直接用身体动作控制屏幕角色。微软团队随后公开了从单帧深度图识别身体部位的方法，其他研究者得以检验这套设计。",
-      "Players could control an on-screen character by moving their bodies. Microsoft’s researchers subsequently published their method for locating body parts in a single depth image, opening it to scrutiny."
-    ],
-    "future": [
-      "如果康复师用动作跟踪评估居家练习，系统能否正确识别使用助行器的患者将影响反馈质量。",
-      "If therapists use motion tracking to assess home exercises, useful feedback will depend on how well systems track patients using mobility aids."
+      "玩家可以用身体动作控制屏幕角色。微软团队随后公开了从单帧深度图识别身体部位的方法，其他研究者得以检验这套设计。",
+      "Players could control an on-screen character by moving their bodies. Microsoft researchers subsequently published their method for locating body parts in a single depth image, opening it to scrutiny."
     ],
     "sources": [
       {
@@ -574,9 +505,10 @@
     "date": "2011-02",
     "kind": 6,
     "topics": [
+      18,
       4,
-      7,
-      18
+      1,
+      11
     ],
     "title": [
       "沃森赢得电视知识竞赛",
@@ -589,10 +521,6 @@
     "now": [
       "数百万观众看到了机器处理双关语和常识题的表现。IBM 后来把沃森系列技术用于客服中心，帮助员工回答顾客提问。",
       "Millions watched a machine tackle wordplay and trivia. IBM later deployed technology from the Watson family in call centres to help staff answer customers’ questions."
-    ],
-    "future": [
-      "如果答题系统能同时展示相互矛盾的证据，客服人员可能更容易识别需要转交专家的问题。",
-      "Showing conflicting evidence alongside an answer could help support staff spot questions that need an expert."
     ],
     "sources": [
       {
@@ -609,7 +537,6 @@
     "date": "2011-10-04",
     "kind": 2,
     "topics": [
-      8,
       10
     ],
     "title": [
@@ -623,10 +550,6 @@
     "now": [
       "到 2017 年，手机能在本地识别唤醒词。2019 年，用户对人工听取录音提出质疑后，苹果宣布改为由用户主动选择是否允许使用语音样本改进服务。",
       "By 2017 phones could detect the wake phrase locally. After users questioned human review of recordings in 2019, Apple announced that sharing audio samples to improve Siri would require opting in."
-    ],
-    "future": [
-      "如果家庭共用的助手能识别不同说话人，儿童和访客也可能需要各自控制录音的保留期限。",
-      "If shared assistants distinguish speakers, children and visitors may need their own controls over how long recordings are kept."
     ],
     "sources": [
       {
@@ -658,8 +581,7 @@
     "kind": 1,
     "topics": [
       13,
-      7,
-      3
+      7
     ],
     "title": [
       "AlexNet 在 ImageNet 图像识别赛中胜出",
@@ -672,10 +594,6 @@
     "now": [
       "在相同训练数据下，正确类别未进入前五个答案的比例为 16.4%，亚军为 26.2%。到 2016 年，Facebook 已用深度学习给照片生成替代文字，视障用户可通过屏幕阅读器听取描述。",
       "With identical training data, the correct label fell outside the top five guesses 16.4% of the time versus 26.2% for the runner-up. By 2016 Facebook used deep learning to generate photo descriptions for screen reader users."
-    ],
-    "future": [
-      "如果手机能在认不清物体时明确提醒，视障人士在陌生环境中可能更容易判断何时需要他人协助。",
-      "If phones signal when they cannot reliably identify an object, blind travellers may find it easier to decide when to ask for help."
     ],
     "sources": [
       {
@@ -722,10 +640,6 @@
       "部分仓库的工人开始在工位上拣货和上架。到 2025 年 6 月，亚马逊称已在全球部署第一百万台机器人，统计包括多种机型。",
       "Workers in some warehouses began picking and stowing items at stations. In June 2025 Amazon reported deploying its millionth robot worldwide across several types of machines."
     ],
-    "future": [
-      "如果少走的路换成更密集的重复动作，评估工人是否受益还得看受伤率和休息时间。",
-      "If less walking gives way to more repetitive reaching, injury rates and rest breaks will help show whether workers benefit."
-    ],
     "sources": [
       {
         "label": [
@@ -755,9 +669,8 @@
     "date": "2013-01-16",
     "kind": 1,
     "topics": [
-      7,
       16,
-      4
+      13
     ],
     "title": [
       "词向量让语言中的关联可以测量",
@@ -770,10 +683,6 @@
     "now": [
       "2016 年，研究者发现从谷歌新闻语料学到的词向量把职业和性别刻板印象联系在一起，还提出了减轻这些偏差的方法。",
       "In 2016 researchers found occupational gender stereotypes in vectors trained on Google News text and demonstrated ways to reduce those associations."
-    ],
-    "future": [
-      "如果招聘工具借助词义匹配简历，比较仅在人名上有差别的简历排名，可能揭示求职者面临的隐性障碍。",
-      "Where recruiters match résumés by meaning, testing identical qualifications under different names could reveal hidden barriers for applicants."
     ],
     "sources": [
       {
@@ -798,7 +707,6 @@
     "kind": 1,
     "topics": [
       6,
-      7,
       11
     ],
     "title": [
@@ -812,10 +720,6 @@
     "now": [
       "2018 年 10 月，法国团体 Obvious 用 GAN 制作的肖像《埃德蒙·贝拉米》在佳士得以 43.25 万美元成交，画面上的签名是一段数学公式。",
       "In October 2018 a GAN portrait by the French collective Obvious, Edmond de Belamy, sold for $432,500 at Christie’s. A mathematical formula served as its signature."
-    ],
-    "future": [
-      "如果这类作品进入更多馆藏，策展人可能需要分别记录训练素材、程序作者与最终选画者的贡献。",
-      "As more such works enter collections, curators may need to document the contributions of source artists, programmers and the people who chose the final image."
     ],
     "sources": [
       {
@@ -839,7 +743,6 @@
     "date": "2015-02-25",
     "kind": 1,
     "topics": [
-      4,
       13,
       18
     ],
@@ -854,10 +757,6 @@
     "now": [
       "研究者有了横跨 49 款游戏的比较结果。到 2020 年，后续系统 Agent57 在扩充后的全部 57 款游戏中都超过了测试采用的人类基准分数。",
       "Researchers could compare results across 49 games. In 2020 a successor, Agent57, beat the human reference score on every game in the expanded set of 57."
-    ],
-    "future": [
-      "如果这类系统用于机器人训练，工程师还得验证换到陌生场地后，靠试错学到的动作是否仍然安全。",
-      "Engineers training robots this way will need to test whether actions learned by trial and error remain safe in unfamiliar surroundings."
     ],
     "sources": [
       {
@@ -882,7 +781,8 @@
     "kind": 1,
     "topics": [
       13,
-      11
+      11,
+      10
     ],
     "title": [
       "谷歌开源 TensorFlow",
@@ -893,12 +793,8 @@
       "Google released TensorFlow, software for training and running machine learning models, so outside researchers could use and modify its code."
     ],
     "now": [
-      "同一工具被用于不同专业。谷歌用它改进照片搜索，支付平台 PayPal 用它识别随时间变化的欺诈交易模式。",
-      "Google used it for photo search. PayPal used the same software to recognise patterns of fraudulent transactions that change over time."
-    ],
-    "future": [
-      "如果公开模型还附有可重现实验的软件版本，小型研究团队可能更有能力复核大型机构的结果。",
-      "If model releases specify the software versions needed to reproduce experiments, smaller labs may be better able to check results from larger institutions."
+      "谷歌用 TensorFlow 改进照片搜索。支付平台 PayPal 则用它识别随时间变化的欺诈交易模式。据项目案例介绍，这提高了拦截欺诈交易的准确性。",
+      "Google used TensorFlow for photo search. PayPal used it to recognize changing patterns of fraudulent transactions. The project’s case study reported greater accuracy in blocking fraud."
     ],
     "sources": [
       {
@@ -922,9 +818,7 @@
     "date": "2015-12-10",
     "kind": 1,
     "topics": [
-      13,
-      14,
-      7
+      13
     ],
     "title": [
       "残差网络让上百层的模型更容易训练",
@@ -937,10 +831,6 @@
     "now": [
       "团队拿下 2015 年 ImageNet 分类赛冠军。2017 年，Mask R-CNN 团队用 ResNet 区分照片中的不同物体，并逐个勾出轮廓。",
       "The team won the 2015 ImageNet classification challenge. In 2017 researchers used ResNet in Mask R-CNN to trace the outlines of individual objects in a photograph."
-    ],
-    "future": [
-      "如果工厂用这类模型定位缺陷，质检员可能把更多时间花在辨别新型瑕疵和复核边界模糊的样本上。",
-      "If factories use such models to locate defects, inspectors may spend more time identifying unfamiliar flaws and reviewing ambiguous cases."
     ],
     "sources": [
       {
@@ -980,10 +870,6 @@
       "一项涵盖 1950 至 2021 年间 580 多万手职业棋谱的研究发现，超强围棋程序出现后，棋手尝试的新招更多，AI 评估的决策质量也提高了。研究无法单独测出这场比赛的影响。",
       "A study of over 5.8 million professional moves from 1950 to 2021 found more novel moves and better AI-rated decisions after superhuman Go programs emerged. It could not isolate the effect of this match."
     ],
-    "future": [
-      "如果所有学员都用同一款程序评判新招，教练可能需要专门留出时间，检验机器最初不看好的构想。",
-      "If every student uses the same program to judge new moves, coaches may need to set aside time to explore ideas it initially dismisses."
-    ],
     "sources": [
       {
         "label": [
@@ -1022,10 +908,6 @@
       "Tay 在约 16 小时后停止发帖，微软删除了部分言论并宣布调整系统。公开对话中的其他人也看到了这些攻击性内容。",
       "Tay stopped posting after about 16 hours. Microsoft removed some public messages and announced changes after bystanders as well as participants had been exposed to the abuse."
     ],
-    "future": [
-      "如果公开聊天系统在上线前接受多人协同挑衅测试，旁观者可能少受由此引发的骚扰。",
-      "Testing how public chatbots handle coordinated provocation before launch could reduce harassment faced by bystanders."
-    ],
     "sources": [
       {
         "label": [
@@ -1048,8 +930,7 @@
     "date": "2016-05-23",
     "kind": 3,
     "topics": [
-      16,
-      10
+      16
     ],
     "title": [
       "再犯风险评分受到公开质疑",
@@ -1062,10 +943,6 @@
     "now": [
       "同年 7 月，威斯康星州最高法院在另一起案件中允许法官有限度地参考评分，并要求随报告说明局限，评分不得决定是否监禁或刑罚轻重。",
       "In a separate case that July, Wisconsin’s supreme court allowed limited use of the score with written cautions. It could not determine incarceration or the severity of a sentence."
-    ],
-    "future": [
-      "如果被告能够核对评分所用的记录，辩护律师可能在量刑前发现身份混淆或资料过时等错误。",
-      "Giving defendants access to the records behind a score could help lawyers catch mistaken identities or stale information before sentencing."
     ],
     "sources": [
       {
@@ -1090,8 +967,7 @@
     "kind": 2,
     "topics": [
       15,
-      11,
-      14
+      11
     ],
     "title": [
       "机器学习为数据中心调节制冷",
@@ -1104,10 +980,6 @@
     "now": [
       "团队报告测试期间制冷耗电量最多降低 40%。该比例只衡量制冷，不能据此推算整个机房或全球数据中心的节电量。",
       "The team reported savings of up to 40% in electricity used for cooling during the test. That percentage applies only to cooling, leaving the change in total electricity demand a separate question."
-    ],
-    "future": [
-      "如果算力需求增长得更快，当地电网仍可能需要扩容，居民更关心的指标会是用电高峰时的总负荷。",
-      "If computing demand grows faster than efficiency improves, local grids may still need upgrades, making total peak load a key measure for residents."
     ],
     "sources": [
       {
@@ -1125,7 +997,6 @@
     "kind": 2,
     "topics": [
       7,
-      8,
       11
     ],
     "title": [
@@ -1139,10 +1010,6 @@
     "now": [
       "到 2021 年，YouTube 称推荐带来的观看量已超过订阅或搜索。创作者可以接触到从未订阅自己频道的观众。",
       "By 2021 YouTube reported that recommendations generated more viewing than subscriptions or search. Creators could reach viewers who had never subscribed to their channels."
-    ],
-    "future": [
-      "如果观众能自行选择排序目标，创作者可能更愿意为固定社群长期制作内容。",
-      "If viewers can choose what a feed prioritises, creators may have stronger incentives to make work for a lasting community."
     ],
     "sources": [
       {
@@ -1167,7 +1034,6 @@
     "kind": 2,
     "topics": [
       7,
-      3,
       8
     ],
     "title": [
@@ -1181,10 +1047,6 @@
     "now": [
       "到 2024 年，谷歌翻译一次增加了包括粤语和沃洛夫语在内的 110 种语言，更多使用者可以用母语查阅外文资料。",
       "In 2024 Google Translate added 110 languages in one release, including Cantonese and Wolof. More people could read foreign material in their own languages."
-    ],
-    "future": [
-      "如果当地社群参与选词和校对，小语种教材和公共服务信息的更新可能更快。",
-      "Local review of vocabulary and translations could speed up updates to school materials and public notices in underserved languages."
     ],
     "sources": [
       {
@@ -1209,8 +1071,7 @@
     "kind": 1,
     "topics": [
       13,
-      7,
-      4
+      7
     ],
     "title": [
       "Transformer 改变语言模型的设计",
@@ -1221,12 +1082,8 @@
       "The paper “Attention Is All You Need” introduced the Transformer, using attention to weigh relationships between words at different positions in a sentence."
     ],
     "now": [
-      "团队最初用翻译展示这项设计。此后，谷歌用它构建理解搜索请求的 BERT，OpenAI 则在 2023 年公布的 GPT-4 技术报告中介绍了它在生成文本中的应用。",
-      "The authors demonstrated the design on translation. Google adapted it for BERT to interpret searches, and OpenAI described its use for generating text in the 2023 GPT-4 report."
-    ],
-    "future": [
-      "如果搜索工具越来越多地代读者综合答案，能否追溯到具体原文将影响人们发现来源之间分歧的机会。",
-      "As search tools synthesise answers for readers, links to specific passages could determine whether people notice disagreements between sources."
+      "最初的论文用翻译验证了这套架构。到 2020 年，谷歌称基于它开发的 BERT 已参与处理几乎所有英语搜索。2023 年，OpenAI 的技术报告确认 GPT-4 也采用了这套架构。",
+      "The paper tested the design on translation. By 2020 Google said BERT, built on the Transformer, helped process almost every English-language search. In 2023 OpenAI confirmed in its technical report that GPT-4 used the architecture too."
     ],
     "sources": [
       {
@@ -1266,8 +1123,7 @@
     "topics": [
       17,
       11,
-      13,
-      3
+      13
     ],
     "title": [
       "中国公布新一代人工智能发展规划",
@@ -1280,10 +1136,6 @@
     "now": [
       "科技部随后制定了开放创新平台的建设指引。仅 2019 年 8 月下旬就有十个新平台启动，企业和研究机构开始围绕专门领域共享开发资源。",
       "The Ministry of Science and Technology issued guidelines for open innovation platforms. Ten new platforms launched in late August 2019 alone, bringing companies and researchers together to share development resources in specialised fields."
-    ],
-    "future": [
-      "如果中小企业能够以较低成本使用这些平台，更多地方团队可能有能力开发适合本地行业的工具。",
-      "If smaller firms can afford access to these platforms, more regional teams may be able to develop tools for local industries."
     ],
     "sources": [
       {
@@ -1307,8 +1159,7 @@
     "date": "2018-02",
     "kind": 3,
     "topics": [
-      16,
-      10
+      16
     ],
     "title": [
       "Gender Shades 评估商业人脸分析系统",
@@ -1321,10 +1172,6 @@
     "now": [
       "深色皮肤女性组的最高错误率为 34.7%，浅色皮肤男性组为 0.8%，这两个数字只衡量性别分类。IBM、微软和旷视都在七个月内更新了系统，复测时各组差距缩小。",
       "Error rates reached 34.7% for darker-skinned women and at most 0.8% for lighter-skinned men on this classification task. IBM, Microsoft and Megvii all released updates within seven months and the gaps narrowed on retesting."
-    ],
-    "future": [
-      "如果采购方要求按人群披露表现，受影响者可能更容易质疑系统是否适合某种用途。",
-      "If purchasers require results by group, people affected by a system may find it easier to challenge its suitability for a particular use."
     ],
     "sources": [
       {
@@ -1350,8 +1197,7 @@
     "topics": [
       10,
       16,
-      7,
-      9
+      7
     ],
     "title": [
       "Reddit 封禁传播非自愿换脸影像的社群",
@@ -1364,10 +1210,6 @@
     "now": [
       "即使当事人从未参加拍摄，伪造影像也纳入了平台的删除范围。美国政府问责局在 2020 年指出，此类滥用对女性的伤害尤其突出。",
       "The removal policy covered fabricated images even when the person depicted had never been filmed. In 2020 the US Government Accountability Office documented the disproportionate harm to women."
-    ],
-    "future": [
-      "如果平台能够识别并阻止已举报影像的重复上传，受害者可能无须反复搜寻和举报同一份内容。",
-      "If platforms can block copies of reported images, victims may be spared repeatedly finding and reporting the same material."
     ],
     "sources": [
       {
@@ -1391,9 +1233,9 @@
     "date": "2018-03-18",
     "kind": 3,
     "topics": [
+      10,
       14,
-      16,
-      10
+      16
     ],
     "title": [
       "优步自动驾驶测试车撞死行人",
@@ -1406,10 +1248,6 @@
     "now": [
       "优步暂停了北美所有城市的自动驾驶道路测试。美国国家运输安全委员会和国家公路交通安全管理局派员调查。",
       "Uber suspended self-driving tests in every North American city where it was testing. Two US transportation safety agencies sent investigators to Tempe."
-    ],
-    "future": [
-      "如果监管者要求公开车辆未能及时停车的险情，居民可能在下一起事故前就能判断测试路线的风险。",
-      "If regulators require disclosure of near misses, residents could assess risks along test routes before another fatal crash."
     ],
     "sources": [
       {
@@ -1434,7 +1272,6 @@
     "kind": 5,
     "topics": [
       5,
-      13,
       16
     ],
     "title": [
@@ -1446,12 +1283,8 @@
       "The US Food and Drug Administration authorised IDx-DR to screen adults with diabetes who had no prior diagnosis of diabetic retinopathy."
     ],
     "now": [
-      "基层诊所可以在现场拍摄眼底照片，取得是否需要转诊的建议，无须眼科医生逐张判读。该设备不能排除其他眼病。",
-      "Primary care clinics could photograph the retina and obtain a referral recommendation on site without an eye specialist reading each image. The device could not rule out other eye diseases."
-    ],
-    "future": [
-      "如果基层筛查覆盖更多人，能否及时约到专科医生将影响早期发现能否真正保护视力。",
-      "As screening expands, timely access to specialists may determine whether earlier detection actually preserves sight."
+      "基层诊所可以当场得到转诊建议。美国 10 家诊所共招募 900 人参加验证试验，在可分析的样本中，系统识别出约 87% 达到转诊标准的患者。",
+      "Primary care clinics could get a referral recommendation on site. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients the system identified about 87% of those meeting the disease threshold for referral."
     ],
     "sources": [
       {
@@ -1497,10 +1330,6 @@
       "2023 年，欧盟法院裁定，如果银行在发放贷款时把征信机构 SCHUFA 的评分当作决定性依据，这种评分本身就可能受自动决策规则约束。",
       "In 2023 the EU’s Court of Justice ruled that a score from the credit agency SCHUFA falls under these rules when a bank gives it a determining role in granting credit."
     ],
-    "future": [
-      "如果人工复核人员有权改变结果，借款人可能更有机会纠正错误资料造成的拒贷。",
-      "If human reviewers have authority to change the outcome, borrowers may have a better chance of reversing refusals based on faulty records."
-    ],
     "sources": [
       {
         "label": [
@@ -1530,9 +1359,7 @@
     "date": "2018-10-11",
     "kind": 1,
     "topics": [
-      7,
-      4,
-      11
+      7
     ],
     "title": [
       "BERT 同时利用词语的上下文",
@@ -1543,12 +1370,8 @@
       "Google researchers introduced BERT, a model trained to interpret a word using context from both sides."
     ],
     "now": [
-      "2019 年，谷歌用签证查询展示搜索引擎如何区分巴西人去美国和美国人去巴西。到 2020 年，谷歌称几乎每次英语查询都会用到 BERT。",
-      "In 2019 Google showed how a visa search could distinguish a Brazilian travelling to the US from an American going to Brazil. By 2020 it said BERT was used in almost every English-language query."
-    ],
-    "future": [
-      "如果同样的改进覆盖更多语言，旅客可能更少因为一个介词被误读而查到错误的入境要求。",
-      "If similar improvements reach more languages, travellers may be less likely to get the wrong entry rules because a preposition was misread."
+      "2019 年，谷歌演示了 BERT 如何读懂旅行者的签证问题。旧系统曾把巴西人赴美的查询误解成美国人去巴西，新系统根据介词判断出行方向，返回正确目的地的资料。",
+      "In 2019 Google showed how BERT handled a visa query about a Brazilian traveling to the US. The old system had returned results for Americans going to Brazil. BERT used the word “to” to resolve the direction of travel."
     ],
     "sources": [
       {
@@ -1580,7 +1403,6 @@
     "kind": 1,
     "topics": [
       7,
-      10,
       13
     ],
     "title": [
@@ -1594,10 +1416,6 @@
     "now": [
       "在等待更大版本公开的几个月里，外部合作者研究了合成新闻的可信度和识别难度。11 月，OpenAI 公开了拥有 15 亿个参数的完整模型。",
       "During the delay, external collaborators studied how credible machine-written news seemed and how difficult it was to detect. In November OpenAI released the full model with 1.5 billion parameters."
-    ],
-    "future": [
-      "如果开发者提前公开扩大访问的判断标准，独立研究者就更容易检验延后发布是否真正降低了风险。",
-      "Publishing criteria for wider access in advance could help independent researchers test whether delaying release actually reduces harm."
     ],
     "sources": [
       {
@@ -1615,8 +1433,7 @@
     "kind": 5,
     "topics": [
       17,
-      16,
-      10
+      16
     ],
     "title": [
       "经合组织通过人工智能原则",
@@ -1629,10 +1446,6 @@
     "now": [
       "成员国在 2023 年修订了人工智能系统的共同定义，2024 年又更新原则。各国监管者由此有了可用于比较不同制度适用范围的共同术语。",
       "Members revised their shared definition of an AI system in 2023 and updated the principles in 2024. Regulators gained common terms for comparing which systems different national rules cover."
-    ],
-    "future": [
-      "如果各国也采用相近的事故报告标准，跨境运营的系统造成的重复伤害可能更早被发现。",
-      "If countries also align incident reporting standards, recurring harms from systems operating across borders may become visible sooner."
     ],
     "sources": [
       {
@@ -1657,7 +1470,6 @@
     "kind": 3,
     "topics": [
       5,
-      2,
       16
     ],
     "title": [
@@ -1669,12 +1481,8 @@
       "Ziad Obermeyer and colleagues reported in Science that a widely used US health algorithm predicted medical costs to decide who needed extra care."
     ],
     "now": [
-      "同一风险分数下，黑人患者实际病情更重，因为同等病情下他们获得的医疗开支更少。研究者改用健康需求作为预测目标后，在测试中消除了这项差异。",
-      "At the same risk score, Black patients were sicker because spending on them was lower for comparable illness. Changing the prediction target to health needs eliminated this disparity in the researchers’ test."
-    ],
-    "future": [
-      "如果医院在采购前比较相似病情患者的入选率，照护资源可能更容易到达以往就医不足的人群。",
-      "If hospitals compare enrolment rates for equally ill patients before buying a system, extra care may reach more people who previously lacked access."
+      "病情相近时，黑人患者的医疗开支较低。研究者估计，用开支判断病情让入选额外照护的黑人患者人数减少了一半以上。测试中改用健康需求后，这项差异消失。",
+      "Less was spent on Black patients with comparable illness. Researchers estimated that using cost as a proxy for need cut the number of Black patients flagged for extra care by more than half. Predicting health needs removed that disparity in their test."
     ],
     "sources": [
       {
