@@ -20,16 +20,16 @@
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
   --gutter: clamp(24px, 4vw, 62px);
   --bar: 64px;
-  --rail: 224px;
+  --rail: 232px;
   --year: 126px;
   --indent: 30px;
 }
 * { box-sizing: border-box }
 html { background: var(--paper) }
-#reading, #entries, .entry, .tail, .sources a { scroll-margin-top: calc(var(--bar) + 18px) }
+#reading, #entries, .entry, .tail, .group, .search-box, .sources a { scroll-margin-top: calc(var(--bar) + 18px) }
 body { margin: 0; color: var(--body); font: 16px/1.68 var(--sans); overflow-wrap: anywhere }
 :lang(zh) { line-break: strict }
-button, select, a { color: inherit; font: inherit; -webkit-tap-highlight-color: transparent }
+button, input, select, a { color: inherit; font: inherit; -webkit-tap-highlight-color: transparent }
 button, select { background: none; border: 0; padding: 0; cursor: pointer }
 a { text-underline-offset: .22em; text-decoration-thickness: 1px }
 a:hover, button:hover { color: var(--teal) }
@@ -59,33 +59,64 @@ svg { flex: none; display: block }
 .intro { position: relative; padding-block: clamp(40px, 4.1vw, 60px) clamp(32px, 3.45vw, 52px); border-bottom: 1px solid #92aaa1 }
 .summary { gap: 12px; flex-wrap: wrap; font-size: 13px; letter-spacing: .04em; line-height: 1.5; font-weight: 600; color: var(--teal) }
 .summary span + span::before { content: '·'; margin-right: 12px; color: var(--accent) }
-h1 { margin: 15px 0 17px; font-size: clamp(48px, 5vw, 72px); line-height: 1.12; font-weight: 500; letter-spacing: -.045em }
+h1 { max-width: 71%; margin: 15px 0 17px; font-size: clamp(48px, 5vw, 72px); line-height: 1.12; font-weight: 500; letter-spacing: -.045em }
 h1:lang(zh) { font-size: clamp(42px, 4.3vw, 62px); font-weight: 700; line-height: 1.26; letter-spacing: .025em }
 #intro { font: 21px/1.51 var(--serif); max-width: min(68%, 730px); text-wrap: pretty }
 #intro:lang(zh) { font: 17px/1.9 var(--sans) }
 #art { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 29.7%; pointer-events: none }
 .layout { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: clamp(38px, 4.55vw, 72px); align-items: start; padding-top: 38px }
 .panel { position: sticky; top: calc(var(--bar) + 26px); max-height: calc(100dvh - var(--bar) - 48px); overflow-y: auto; scrollbar-width: thin; padding: 5px; margin: -5px }
-.switch { display: flex; padding: 3px; border: 1px solid #bdccc3; border-radius: 6px; margin-bottom: 30px }
+.switch { display: flex; padding: 3px; border: 1px solid #bdccc3; border-radius: 6px; margin-bottom: 17px }
 .switch button { flex: 1; border-radius: 3px; min-height: 36px; font-size: 14px; font-weight: 600; line-height: 1.25; padding: 5px }
 .switch button[aria-pressed="true"] { color: #fff; background: var(--teal) }
 .small { font: 600 12px/1.55 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted) }
 .small:lang(zh) { font-size: 13px; letter-spacing: .095em }
 #themes { margin-top: 10px }
-#themes button { display: flex; align-items: baseline; gap: 10px; justify-content: space-between; text-align: left; width: 100%; padding: 10px 10px 10px 13px; line-height: 1.55; border-left: 2px solid transparent; font-size: 14px }
+#themes button { display: flex; align-items: baseline; gap: 10px; justify-content: space-between; text-align: left; width: 100%; padding: 7px 9px 7px 12px; line-height: 1.55; border-left: 2px solid transparent; font-size: 14px }
 #themes button:hover { background: #eff3ef }
 #themes button[aria-pressed="true"] { color: var(--teal); background: var(--soft); border-color: var(--teal); font-weight: 700 }
 .count { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums }
 #themes button[aria-pressed="true"] .count { color: var(--teal) }
 #mobile { display: none }
-details { margin-top: 24px; padding-top: 15px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px }
+details { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px }
 summary { cursor: pointer; font-weight: 600; color: var(--teal); min-height: 36px; padding: 5px 0 }
 summary:hover { text-decoration: underline; text-underline-offset: .25em }
 details p { margin-top: 8px; line-height: 1.75 }
-.group { border-bottom: 1px solid var(--rule); margin: 0 0 24px; padding: 0 0 22px }
-.group h2 { font-size: 33px; font-weight: 600; line-height: 1.28; letter-spacing: -.02em }
-.group h2:lang(zh) { font-size: 29px; letter-spacing: .02em }
-.group p { margin-top: 9px; color: var(--teal); font-size: 17px }
+.group { border-bottom: 1px solid var(--rule); margin: 0 0 26px; padding: 0 0 24px }
+.entry + .group { border-top: 1px solid #92aaa1; padding-top: 32px; margin-top: 9px }
+.group .chapter { color: var(--accent); margin-bottom: 7px; font-variant-numeric: tabular-nums }
+.group .sub { font-family: var(--serif); font-size: 20px; line-height: 1.46; margin-top: 9px; color: var(--teal) }
+.group .sub:lang(zh) { font-size: 17px; font-weight: 600 }
+.group .answer { font-size: 17px; margin-top: 8px; line-height: 1.68; color: var(--body); text-wrap: pretty }
+.group .answer:lang(zh) { line-height: 1.9; font-size: 16.5px }
+.text .takeaway { font: 20px/1.5 var(--serif); color: var(--teal); margin-bottom: 18px }
+.text .takeaway:lang(zh) { font: 600 17px/1.82 var(--sans) }
+.event-title { font: 600 15px/1.6 var(--sans); color: var(--ink); margin: 0 0 4px }
+.evidence { display: inline-block; vertical-align: baseline; font: 500 13px/1.5 var(--sans); color: var(--muted); margin-inline-start: .75em; padding-left: .75em; border-left: 1px solid #9eb4aa }
+#find { display: none }
+.search-box { display: flex; align-items: center; gap: 8px; padding-inline: 11px 2px; background: #fffefa; border: 1px solid #a8beb2; border-radius: 6px; margin-bottom: 14px; color: var(--teal); height: 44px }
+.search-box:focus-within { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--teal); border-color: var(--teal) }
+#search { width: 100%; min-width: 0; padding: 0; margin: 0; border: 0; outline: none; background: transparent; color: var(--ink); font-size: 14px; height: 100%; appearance: none }
+#search::placeholder { color: var(--muted); opacity: 1 }
+#search::-webkit-search-cancel-button { display: none }
+#clear { flex: 0 0 36px; height: 38px; border-radius: 4px }
+#clear:hover { background: var(--soft) }
+#clear svg { margin-inline: auto }
+#themes .unmatched { color: #6a766e }
+#results { margin-bottom: 23px; padding: 10px 0 12px; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: 14px }
+#results:not([hidden]) { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: baseline; justify-content: space-between }
+.reset { color: var(--teal); font-weight: 600; text-decoration: underline; text-underline-offset: .24em }
+.empty { padding: 22px 0 60px }
+.empty h2 { margin-bottom: 10px; font-size: 26px; line-height: 1.4 }
+.empty p { color: var(--muted); margin-bottom: 15px }
+#toc .chapter-link { padding: 18px 5px 11px; color: var(--ink); font: 700 19px/1.4 var(--serif) }
+#toc .chapter-link span { color: var(--accent); font-family: var(--sans) }
+#toc li:has(.chapter-link):not(:first-child) { border-top: 1px solid #92aaa1; margin-top: 8px }
+#toc a { overflow-wrap: anywhere }
+#afterword[hidden], [hidden] { display: none !important }
+.group h2 { font-size: clamp(32px, 3.1vw, 41px); font-weight: 600; line-height: 1.28; letter-spacing: -.02em }
+.group h2:lang(zh) { font-size: clamp(29px, 2.75vw, 36px); letter-spacing: .02em }
+
 .entry { display: grid; grid-template-columns: var(--year) minmax(0, 1fr); position: relative; break-inside: avoid; padding-bottom: 42px }
 .entry + .entry { padding-top: 36px; border-top: 1px solid var(--rule) }
 .entry::before { content: ""; position: absolute; left: var(--year); top: -1px; bottom: 0; border-left: 1px solid #a6beb2 }
@@ -97,8 +128,8 @@ details p { margin-top: 8px; line-height: 1.75 }
 .text { padding-left: var(--indent); min-width: 0; line-height: 1.72; font-size: 17px; text-wrap: pretty }
 .text:lang(zh) { font-size: 16.5px; line-height: 1.94 }
 .kicker { color: var(--teal); padding-top: 5px; margin-bottom: 9px }
-.headline { font-size: clamp(28px, 2.3vw, 34px); letter-spacing: -.024em; line-height: 1.24; font-weight: 600; margin-bottom: 14px }
-.headline:lang(zh) { font-size: clamp(25px, 2.1vw, 31px); line-height: 1.5; letter-spacing: .01em }
+.headline { font-size: clamp(27px, 2.17vw, 32px); letter-spacing: -.024em; line-height: 1.24; font-weight: 600; margin-bottom: 14px }
+.headline:lang(zh) { font-size: clamp(24px, 2vw, 28px); line-height: 1.5; letter-spacing: .01em }
 .text p + p { margin-top: 15px }
 .text strong { font-size: .91em; letter-spacing: .01em; color: var(--teal); margin-right: .7em }
 .text .future { border-left: 2px solid #bd7e56; padding-left: 17px; margin-block: 19px; color: #4b3d33 }
@@ -135,11 +166,14 @@ dialog h2 { font-size: 22px }
 @media (max-width: 935px) {
   :root { --bar: 58px; --year: 125px; --indent: 28px }
   .layout { display: block; padding-top: 22px }
+  #find { display: inline-flex }
+  .search-box { grid-column: 1 / -1; grid-row: 1; margin-bottom: 2px; padding-left: 13px }
+  #search { font-size: 16px }
   .panel { position: static; max-height: none; overflow: visible; margin: 0 0 27px; padding: 0 0 16px; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 1fr) 226px; gap: 8px 16px; align-items: start }
-  #mobile { display: block; width: 100%; height: 44px; border: 1px solid #bdccc3; border-radius: 6px; padding-inline: 12px; font-weight: 600; font-size: 15px; background: var(--paper); color: var(--teal); text-overflow: ellipsis }
-  .switch { margin: 0; grid-column: 2; grid-row: 1 }
+  #mobile { grid-row: 2; grid-column: 1; display: block; width: 100%; height: 44px; border: 1px solid #bdccc3; border-radius: 6px; padding-inline: 12px; font-weight: 600; font-size: 15px; background: var(--paper); color: var(--teal); text-overflow: ellipsis }
+  .switch { margin: 0; grid-column: 2; grid-row: 2 }
   #themes, #filterTitle { display: none }
-  details { border-top: 0; padding: 0; margin: 0; grid-row: 2; grid-column: 1 / -1 }
+  details { border-top: 0; padding: 0; margin: 0; grid-row: 3; grid-column: 1 / -1 }
   #intro { max-width: 74%; font-size: 19px }
   #art { width: 24% }
 }
@@ -157,7 +191,7 @@ dialog h2 { font-size: 22px }
   #intro:lang(zh) { font-size: 16px; line-height: 1.85 }
   .summary { gap: 6px; font-size: 12px; letter-spacing: 0 }
   .summary span + span::before { margin-right: 6px }
-  h1, h1:lang(zh) { margin-block: 10px 12px; font-size: clamp(35px, 8.7vw, 46px) }
+  h1, h1:lang(zh) { max-width: none; margin-block: 10px 12px; font-size: clamp(35px, 8.7vw, 46px) }
   h1:lang(en) { font-size: clamp(39px, 10vw, 50px) }
   .panel { grid-template-columns: 1fr auto; gap: 8px 10px; padding-bottom: 11px; margin-bottom: 24px }
   .switch button { min-width: 63px; font-size: 13px }
@@ -177,8 +211,18 @@ dialog h2 { font-size: 22px }
   .headline:lang(zh) { font-size: 22px }
   .text .future { padding-left: 13px }
   .sources { gap: 8px 15px }
-  .group h2, .group h2:lang(zh) { font-size: 25px }
-  .group p { font-size: 16px }
+  .group h2, .group h2:lang(zh) { font-size: 28px; line-height: 1.35 }
+  .group h2:lang(zh) { font-size: 26px }
+  .group { padding-bottom: 21px; margin-bottom: 23px }
+  .entry + .group { padding-top: 25px }
+  .group .sub { font-size: 18px }
+  .group .sub:lang(zh), .group .answer, .group .answer:lang(zh) { font-size: 16px }
+  .text .takeaway { font-size: 18px; margin-bottom: 15px }
+  .text .takeaway:lang(zh) { font-size: 16px }
+  .event-title { font-size: 14px }
+  .evidence { font-size: 12px }
+  #results { margin-top: -12px; margin-bottom: 18px }
+  #toc .chapter-link { font-size: 17px }
   .tail { padding-block: 24px 30px }
   .foot { font-size: 13px }
   #toc a { grid-template-columns: 1fr; gap: 2px }
@@ -193,9 +237,10 @@ dialog h2 { font-size: 22px }
 }
 @media (max-width: 360px) {
   #lang svg { display: none }
+  .utility { gap: 5px }
   .panel { grid-template-columns: 1fr }
-  .switch { grid-row: 2; grid-column: 1 }
-  details { grid-row: 3 }
+  .switch { grid-row: 3; grid-column: 1 }
+  details { grid-row: 4 }
 }
 @page { margin: 15mm }
 @media print {
@@ -208,14 +253,19 @@ dialog h2 { font-size: 22px }
   .period { display: flex }
   .utility, #progress, .panel, .foot, dialog, #art, .skip { display: none !important }
   .intro { padding-block: 6mm }
-  h1, h1:lang(zh), h1:lang(en) { font-size: 28pt; margin: 2mm 0 }
+  h1, h1:lang(zh), h1:lang(en) { max-width: none; font-size: 28pt; margin: 2mm 0 }
   #intro, #intro:lang(zh) { max-width: 100%; font-size: 12pt; line-height: 1.55 }
   .summary, .summary span:nth-child(2) { display: flex; font-size: 9pt }
   #printMethod { display: block !important; font-size: 9.5pt; margin-top: 3mm; color: var(--muted) }
   .layout { display: block; padding-top: 6mm }
   .group { break-after: avoid; padding-bottom: 3mm; margin-bottom: 4mm }
   .group h2, .group h2:lang(zh) { font-size: 16pt }
-  .group p { font-size: 11pt; margin-top: 2mm }
+  .group .sub, .group .sub:lang(zh), .group .answer, .group .answer:lang(zh), .text .takeaway, .text .takeaway:lang(zh) { font-size: 11pt; line-height: 1.5; margin-top: 1.5mm }
+  .text .takeaway, .text .takeaway:lang(zh) { margin-bottom: 2.5mm }
+  .entry + .group { padding-top: 3mm; margin-top: 0 }
+  .event-title { font-size: 10pt }
+  .evidence { font-size: 9pt }
+  #results, .reset { display: none !important }
   .entry { display: grid; padding-left: 0; padding-bottom: 6mm; grid-template-columns: var(--year) 1fr }
   .entry + .entry { padding-top: 6mm }
   .year, .year.long { font-size: 17pt; margin: 0 }
@@ -232,6 +282,8 @@ dialog h2 { font-size: 22px }
   .tail { padding-block: 5mm }
   .tail p, .tail p:lang(zh) { font-size: 11pt; line-height: 1.55 }
 }
+.sources.related { margin-top: 12px; font-size: 14px }
+@media print { .sources.related { display:none } }
 </style>
 </head>
 <body id="top">
@@ -246,6 +298,9 @@ dialog h2 { font-size: 22px }
       <span id="brand"></span><span class="period" id="period"></span>
     </a>
     <nav class="utility" id="utility">
+      <button class="tool" id="find" aria-controls="search">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>
+      </button>
       <button class="tool" id="contents" aria-haspopup="dialog" aria-controls="index">
         <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 4h2m2 0h12M1 9h2m2 0h12M1 14h2m2 0h12"/></svg>
         <span id="openText"></span>
@@ -272,7 +327,13 @@ dialog h2 { font-size: 22px }
   </div>
   <div class="layout" id="reading">
     <aside class="panel" id="panel">
-      <div class="switch" role="group" id="order"><button id="time"></button><button id="topic"></button></div>
+      <div class="search-box" role="search">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>
+        <input id="search" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-controls="entries" aria-describedby="searchHelp">
+        <span id="searchHelp" class="sr"></span>
+        <button id="clear" hidden><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m4 4 12 12m0-12L4 16"/></svg></button>
+      </div>
+      <div class="switch" role="group" id="order"><button id="topic"></button><button id="time"></button></div>
       <div class="small" id="filterTitle"></div>
       <div id="themes" role="group" aria-labelledby="filterTitle"></div>
       <select id="mobile"></select>
@@ -280,6 +341,7 @@ dialog h2 { font-size: 22px }
     </aside>
     <div>
       <div class="sr" id="status" role="status" aria-atomic="true"></div>
+      <div id="results" hidden><span id="matchText"></span><button id="reset" class="reset"></button></div>
       <div id="entries" tabindex="-1"></div>
       <section class="tail" id="afterword" tabindex="-1"><h2 class="small" id="tailTitle"></h2><p id="note"></p><div id="noteLinks" class="sources"></div></section>
     </div>
@@ -302,82 +364,206 @@ const data = {
     "AI Milestones"
   ],
   "intro": [
-    "1956 年，研究者为一组科学问题取了一个共同的名字。七十年后，农户会参考 AI 预报决定何时播种，医生会借助 AI 分配阅片任务。这段历史中，最值得追问的是谁开始依赖机器的判断，谁又有能力纠正它。",
-    "In 1956, researchers gave a common name to a set of scientific questions. Seventy years later, farmers consult AI forecasts about when to sow and doctors use AI to allocate screening work. Across these milestones, two questions recur. Who comes to rely on a machine’s judgment, and who can correct it?"
+    "AI 会让第一份工作更难找吗？用 AI 做对了练习，关掉它还能做对吗？视频里的人看起来很熟，能相信吗？从你关心的问题读起，也可以按年份回看每一次变化。",
+    "Is AI making it harder to get a first job? Will a student who solves a problem with AI still be able to do it alone? Can you trust a familiar face on a video call? Start with a question or follow the changes by year."
   ],
   "method": [
-    "只收录改变了长期实践、产生跨国影响或具有跨国借鉴价值，并已有可查证社会后果的转折点。按主要影响归类，每项只收录一次。年份标记事件或关键证据发表的时间。后续案例说明技术如何扩散，单项研究的结论限于其样本。长期影响均为有条件的推测。",
-    "Each entry marks a lasting change in practice, has international reach or lessons for other countries, and has documented social effects. Each appears once under its main impact. Dates mark the event or the publication of decisive evidence. Later examples trace how a technique spread. Study findings apply to the populations examined. Long-term effects are conditional judgments."
+    "收录已经改变工作、学习、公共服务或制度的事件。论文和模型要有可查的实际应用或社会反响。年份指事件发生或研究发表的时间。研究结果只适用于相应样本，法规和合同有适用范围，长期影响是有条件的推测。",
+    "Each entry documents a change in work, learning, public services or institutions. Papers and models qualify through use or public response. Dates mark events or publication. Findings apply to the groups studied, laws and agreements have limited scope, and the outlooks describe possible futures."
   ],
   "cutoff": [
-    "2026 年 12 月 22 日",
-    "22 December 2026"
+    "2026 年 12 月 23 日",
+    "23 December 2026"
   ],
   "themes": [
     {
-      "id": "research",
+      "id": "work",
+      "short": [
+        "就业",
+        "Jobs"
+      ],
       "title": [
-        "研究与技术基础",
-        "Research and technology"
+        "AI 如何影响就业？",
+        "How does AI affect jobs?"
       ],
       "question": [
-        "机器怎样学会从数据中识别规律？",
-        "How did machines learn to find patterns in data?"
+        "接单机会少了吗？刚毕业的人还容易入行吗？",
+        "Are there fewer freelance assignments? Is it harder to get a first job?"
+      ],
+      "answer": [
+        "AI 让部分客服每小时能解决更多问题。一家外包平台上，部分写作和编程任务的需求却相对下降了。对刚入行的人来说，值得留意的是公司还招多少新人，以及哪些工作能让新人积累经验。",
+        "Some support staff resolve more cases with AI, while some writing and coding assignments have become scarcer. For newcomers, two things matter in particular. How many people are employers hiring, and which tasks still give beginners a chance to learn?"
       ]
     },
     {
       "id": "expertise",
+      "short": [
+        "学习与训练",
+        "Learning"
+      ],
       "title": [
-        "文化与专业训练",
-        "Culture and expertise"
+        "AI 如何影响学习和训练？",
+        "How does AI affect learning and training?"
       ],
       "question": [
-        "机器战胜冠军后，高手怎样向它学习？",
-        "How did experts learn from machines that beat them?"
+        "AI 帮我做对了题，我真的学会了吗？",
+        "If I get the right answer with AI, have I learnt how to solve the problem?"
+      ],
+      "answer": [
+        "棋手能从反常的招法中学到新思路，学生也可能在撤去提示后表现更差。检验学习效果，可以看一个人能否独立解释理由，再解出一道新题。",
+        "Players can learn from surprising moves, yet students may struggle after hints disappear. One test of learning is whether someone can explain the reasoning and solve a fresh problem unaided."
+      ]
+    },
+    {
+      "id": "creation",
+      "short": [
+        "创作与版权",
+        "Creative work"
+      ],
+      "title": [
+        "AI 如何影响创作与版权？",
+        "How does AI affect creative work and copyright?"
+      ],
+      "question": [
+        "图片由模型生成，谁有版权？制片方能只付改稿费吗？",
+        "Who owns a generated illustration? Can a studio pay only for a rewrite?"
+      ],
+      "answer": [
+        "出图速度、作品的权利归属和创作者拿到的报酬是三个问题。美国漫画登记案看作者具体创作了什么，编剧报酬还要看适用的集体合同。",
+        "Making more images, owning rights and getting paid are separate questions. In a US comic-book case the deciding factor was the author’s own contribution. Screenwriting pay also depends on the agreement covering the production."
       ]
     },
     {
       "id": "information",
+      "short": [
+        "获取信息",
+        "Information"
+      ],
       "title": [
-        "信息获取与公共讨论",
-        "Information and public debate"
+        "AI 如何影响我们看到的内容？",
+        "How does AI shape access to information?"
       ],
       "question": [
-        "谁能读懂一条信息，谁又能看见它？",
-        "Who can understand a message, and who gets to see it?"
+        "谁能读懂照片和外语文章？哪条内容会先出现在我面前？",
+        "Who can read a photo or a foreign-language article? What gets shown first?"
+      ],
+      "answer": [
+        "自动描述和翻译让更多人接触到原本看不见、读不懂的内容。推荐和搜索系统还会决定哪些内容排在前面，影响读者把时间和注意力给谁。",
+        "Descriptions and translations open material to people who could not see or read it before. Search and recommendation systems also rank that material, influencing where readers direct their time and attention."
       ]
     },
     {
-      "id": "work",
+      "id": "trust",
+      "short": [
+        "信息真伪",
+        "Trust"
+      ],
       "title": [
-        "劳动与教育",
-        "Work and education"
+        "AI 如何影响我们对音视频的信任？",
+        "How does AI affect trust in audio and video?"
       ],
       "question": [
-        "当工具能代做一部分工作，人还需要学什么？",
-        "What must people learn when they can delegate part of a task?"
+        "视频里出现了熟悉的脸，或画面上没有 AI 标识，就能相信吗？",
+        "Can I trust a familiar face or an unlabelled video?"
+      ],
+      "answer": [
+        "熟悉的面孔可能出现在伪造的会议中，标识也只能说明素材的部分来源。涉及付款等重要决定时，独立核实请求比凭画面认人更可靠。",
+        "A familiar face can appear in a fabricated meeting. Labels offer clues about how material was made. For an important decision such as a payment, an independent check is stronger evidence than visual recognition alone."
       ]
     },
     {
-      "id": "science",
+      "id": "health",
+      "short": [
+        "就医与体检",
+        "Health care"
+      ],
       "title": [
-        "科学、医疗与农业",
-        "Science, health and agriculture"
+        "AI 如何影响就医和体检？",
+        "How does AI affect health care and screening?"
       ],
       "question": [
-        "一项预测如何走进实验室、诊室和农田？",
-        "How does a prediction reach a lab, a clinic or a farm?"
+        "能少跑一次医院吗？查出更多病，是否就能延长寿命？",
+        "Can a patient avoid an extra trip? Does finding more disease mean longer lives?"
+      ],
+      "answer": [
+        "在一些诊所，当场做检查能让更多患者完成筛查。部分影像也可以由一名医生判读，减少重复阅片。判断患者最终是否受益，还要看后续诊治、误诊和长期健康结果。",
+        "Offering a test during a routine visit can reduce missed appointments. Radiologists may also need fewer readings. Benefits to patients depend on follow-up care, diagnostic mistakes and long-term health outcomes."
       ]
     },
     {
       "id": "power",
+      "short": [
+        "公平与隐私",
+        "Fairness and privacy"
+      ],
       "title": [
-        "权利、治理与技术控制",
-        "Rights, governance and control"
+        "AI 如何影响公平与隐私？",
+        "How does AI affect fairness and privacy?"
       ],
       "question": [
-        "谁能检查、约束或重新使用模型？",
-        "Who can audit, regulate or reuse a model?"
+        "机器认错人会有什么后果？谁有权要求企业纠正？",
+        "What happens after a mistaken match, and who can demand a remedy?"
+      ],
+      "answer": [
+        "一项总体准确率会掩盖某些人群更高的错误率。一次错误会不会变成公开指控，还取决于工作人员怎样处理警报、有没有人复核和申诉。",
+        "An overall accuracy figure can hide higher error rates for some groups. Whether a false alert becomes a public accusation depends on how staff respond, who checks the result and how people can challenge it."
+      ]
+    },
+    {
+      "id": "climate",
+      "short": [
+        "防灾与农业",
+        "Disasters and farming"
+      ],
+      "title": [
+        "AI 如何影响防灾和农业？",
+        "How does AI affect disaster preparedness and farming?"
+      ],
+      "question": [
+        "没有水文站能预报洪水吗？农户会根据短信改变播种时间吗？",
+        "Can a river be forecast without a local gauge? Do farmers act on a text message?"
+      ],
+      "answer": [
+        "预报能覆盖更多地区，部分农户也确实调整了种植安排。预报能否减少损失，还取决于消息是否及时送达，以及当地人能否采取行动。",
+        "Forecasts reach more places, and some farmers report changing their plans. Reducing losses also depends on whether the message arrives in time and whether people can act on it."
+      ]
+    },
+    {
+      "id": "research",
+      "short": [
+        "科学研究",
+        "Research"
+      ],
+      "title": [
+        "AI 如何影响科学研究？",
+        "How does AI change scientific research?"
+      ],
+      "question": [
+        "一篇论文如何走出实验室？没有昂贵设备也能研究蛋白质吗？",
+        "How does a paper become a practical tool? What can a lab do without expensive equipment?"
+      ],
+      "answer": [
+        "共同的研究议题让不同学科交流方法，训练算法让机器从样本里学规律，开放数据库让全球实验室共享预测。科学家仍要判断哪些结论值得做实验验证。",
+        "A shared research field helps ideas travel. Learning algorithms find patterns in examples, and public databases put predictions within reach of labs worldwide. Scientists still have to decide which ideas merit experimental checks."
+      ]
+    },
+    {
+      "id": "business",
+      "short": [
+        "企业竞争",
+        "Competition"
+      ],
+      "title": [
+        "AI 如何影响企业竞争？",
+        "How does AI affect competition between companies?"
+      ],
+      "question": [
+        "小团队一定要自己训练大模型吗？换一家供应商有多难？",
+        "Must a small team train a large model? How easily can it change providers?"
+      ],
+      "answer": [
+        "调用现成服务让小团队更快推出功能，下载开放权重则让团队有机会自己运行和修改模型。两条路径分别要承担供应商依赖和自建运维的成本。",
+        "An existing service can help a small team ship a feature quickly. Downloadable weights give a team the option to run and adapt a model itself. The trade-off is between dependence on a supplier and the cost of operating the system."
       ]
     }
   ],
@@ -387,8 +573,8 @@ const data = {
       "date": "1956",
       "theme": "research",
       "title": [
-        "达特茅斯夏季研究项目确立 AI 研究议程",
-        "Dartmouth gives AI a common name"
+        "达特茅斯夏季研究项目",
+        "The Dartmouth summer research project"
       ],
       "what": [
         "麦卡锡、明斯基、罗切斯特和香农在 1955 年的提案中使用了“人工智能”一词。次年夏天，研究者在达特茅斯学院聚集，讨论机器能否学习、使用语言和解决问题。",
@@ -424,6 +610,21 @@ const data = {
           ],
           "url": "https://ijcai.org/proceedings/1969/"
         }
+      ],
+      "question": [
+        "把许多研究叫作“人工智能”，有什么用？",
+        "What did giving AI a name achieve?"
+      ],
+      "takeaway": [
+        "研究语言、推理和机器学习的人有了共同的学术会议和讨论空间。",
+        "People studying language, reasoning and machine learning gained shared venues for presenting and comparing work."
+      ],
+      "kind": [
+        "提案与会议档案",
+        "Proposal and proceedings"
+      ],
+      "related": [
+        "backprop"
       ]
     },
     {
@@ -431,15 +632,15 @@ const data = {
       "date": "1986",
       "theme": "research",
       "title": [
-        "反向传播让神经网络从样本中学习特征",
-        "Backpropagation helps networks learn features"
+        "反向传播论文推动多层网络训练",
+        "A landmark paper popularises backpropagation"
       ],
       "what": [
         "鲁梅尔哈特、辛顿和威廉斯展示了如何把输出误差逐层传回网络，让中间层自行学到对任务有用的特征。这篇论文推动了已有方法的普及。",
         "David Rumelhart, Geoffrey Hinton and Ronald Williams showed how sending errors back through a network could teach its hidden layers useful features. Their paper popularised a method with earlier roots."
       ],
       "now": [
-        "识别手写数字时，工程师可以用样本训练系统，减少逐条编写笔画规则的工作。到 1998 年，勒昆等人报告，一套采用这类训练方法的商业系统每月已能读取上百万张银行支票。",
+        "识别手写数字时，工程师可以用样本训练系统，减少逐条编写笔画规则的工作。到 1998 年，杨立昆等人报告，一套采用这类训练方法的商业系统每月已能读取上百万张银行支票。",
         "Engineers could train a system on handwriting examples, reducing the need to specify stroke patterns by hand. By 1998, Yann LeCun and colleagues reported a commercial system using this approach to read over a million bank cheques a month."
       ],
       "future": [
@@ -468,6 +669,22 @@ const data = {
           ],
           "url": "https://www.nature.com/articles/nature14539"
         }
+      ],
+      "question": [
+        "机器怎么学会认字，不用人写下每一条规则？",
+        "How can a machine read handwriting without a rule for every stroke?"
+      ],
+      "takeaway": [
+        "让模型根据错误反复调整，它就能从样本中找出有用的笔画特征。这种方法后来进入银行的支票处理流程。",
+        "Learning from mistakes lets a model discover useful features of handwriting. Banks later used this approach to read cheques."
+      ],
+      "kind": [
+        "原始论文与商业应用",
+        "Research and commercial use"
+      ],
+      "related": [
+        "imagenet",
+        "alphafold"
       ]
     },
     {
@@ -475,8 +692,8 @@ const data = {
       "date": "1997",
       "theme": "expertise",
       "title": [
-        "深蓝赢得与国际象棋世界冠军的对抗赛",
-        "Deep Blue beats the world chess champion"
+        "深蓝击败卡斯帕罗夫",
+        "Deep Blue beats Garry Kasparov"
       ],
       "what": [
         "1997 年 5 月，IBM 深蓝以 3.5 比 2.5 战胜卡斯帕罗夫。这是计算机首次在标准比赛用时下，赢得与在任国际象棋世界冠军的多局对抗赛。",
@@ -498,12 +715,27 @@ const data = {
           ],
           "url": "https://www.ibm.com/history/deep-blue"
         }
+      ],
+      "question": [
+        "机器赢了世界冠军，棋手还练什么？",
+        "What do players practise once a computer beats the champion?"
+      ],
+      "takeaway": [
+        "顶尖棋手开始借助计算机反复推演比赛中可能遇到的局面。",
+        "Elite players began using computers to rehearse positions they might face over the board."
+      ],
+      "kind": [
+        "历史档案",
+        "Historical record"
+      ],
+      "related": [
+        "alphago"
       ]
     },
     {
       "id": "imagenet",
       "date": "2012",
-      "theme": "research",
+      "theme": "information",
       "title": [
         "AlexNet 在 ImageNet 图像识别赛中胜出",
         "AlexNet wins the ImageNet challenge"
@@ -542,6 +774,22 @@ const data = {
           ],
           "url": "https://about.fb.com/news/2016/04/using-artificial-intelligence-to-help-blind-people-see-facebook/"
         }
+      ],
+      "question": [
+        "看不见屏幕上的照片，能知道里面有什么吗？",
+        "How can someone who cannot see a photo find out what is in it?"
+      ],
+      "takeaway": [
+        "图像识别可以让屏幕阅读器报出可能出现的物体，照片背后的故事仍需要人来补充。",
+        "Image recognition can tell a screen reader which objects are likely to appear. A person can supply the story behind them."
+      ],
+      "kind": [
+        "竞赛数据与产品记录",
+        "Benchmark and rollout"
+      ],
+      "related": [
+        "translation",
+        "gender-shades"
       ]
     },
     {
@@ -549,8 +797,8 @@ const data = {
       "date": "2016",
       "theme": "expertise",
       "title": [
-        "AlphaGo 击败李世石，职业棋手重新审视定式",
-        "AlphaGo beats Lee Sedol and players rethink convention"
+        "AlphaGo 战胜李世石",
+        "AlphaGo beats Lee Sedol"
       ],
       "what": [
         "2016 年 3 月，AlphaGo 在首尔以 4 比 1 战胜李世石。第二局第 37 手出乎许多高手的意料，棋手们开始重新审视沿用已久的布局经验。",
@@ -579,6 +827,22 @@ const data = {
           ],
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10041097/"
         }
+      ],
+      "question": [
+        "跟 AI 学棋，会让人越来越像机器吗？",
+        "Does learning from AI make players imitate it?"
+      ],
+      "takeaway": [
+        "棋谱显示，强大围棋程序普及后，职业棋手反而尝试了更多新招。",
+        "Professional game records show more experimentation with novel moves after strong Go programs became available."
+      ],
+      "kind": [
+        "历史棋谱分析",
+        "Historical game analysis"
+      ],
+      "related": [
+        "deep-blue",
+        "math-tutors"
       ]
     },
     {
@@ -586,8 +850,8 @@ const data = {
       "date": "2016",
       "theme": "information",
       "title": [
-        "YouTube 披露大规模深度学习推荐系统",
-        "YouTube reveals how deep learning ranks videos"
+        "YouTube 披露深度学习推荐系统",
+        "YouTube describes its neural recommender"
       ],
       "what": [
         "YouTube 的研究团队公开了平台挑选视频的两个步骤。一个模型从海量视频中选出候选内容，另一个模型决定每位观众先看见什么。",
@@ -623,6 +887,22 @@ const data = {
           ],
           "url": "https://www.nature.com/articles/s41586-026-10098-2"
         }
+      ],
+      "question": [
+        "我没关注的人，为什么总出现在首页？",
+        "Why do I keep seeing people I never followed?"
+      ],
+      "takeaway": [
+        "推荐系统会从订阅列表之外挑选内容。调整排序方式，会改变人们看到什么以及花多少时间观看。",
+        "Platforms select material beyond subscriptions. Changing the order can affect both what people see and how much time they spend on it."
+      ],
+      "kind": [
+        "平台记录与随机实验",
+        "Platform data and experiment"
+      ],
+      "related": [
+        "transformer",
+        "labels"
       ]
     },
     {
@@ -667,6 +947,22 @@ const data = {
           ],
           "url": "https://www.nature.com/articles/s41586-024-07335-x"
         }
+      ],
+      "question": [
+        "一篇文章没有中文版，谁在帮读者跨过语言障碍？",
+        "Who makes an article accessible in another language?"
+      ],
+      "takeaway": [
+        "机器翻译已经参与百科全书的编写，选词、事实和语境仍要依靠懂当地语言的人审校。",
+        "Machine translation helps editors publish encyclopaedia articles. Fluent speakers still bring judgement about terminology, facts and context."
+      ],
+      "kind": [
+        "上线记录与使用数据",
+        "Rollout and usage data"
+      ],
+      "related": [
+        "transformer",
+        "imagenet"
       ]
     },
     {
@@ -674,8 +970,8 @@ const data = {
       "date": "2017",
       "theme": "information",
       "title": [
-        "Transformer 从机器翻译走向搜索与生成",
-        "The Transformer spreads from translation to search and generation"
+        "《Attention Is All You Need》提出 Transformer",
+        "Attention Is All You Need introduces the Transformer"
       ],
       "what": [
         "《Attention Is All You Need》提出 Transformer 架构。它让模型能在一句话中直接衡量不同词之间的关系，团队最初用翻译任务展示了这种方法。",
@@ -718,6 +1014,22 @@ const data = {
           ],
           "url": "https://arxiv.org/pdf/2303.08774"
         }
+      ],
+      "question": [
+        "同样几个关键词，搜索引擎怎么判断谁去哪里？",
+        "How can a search engine tell who is travelling where?"
+      ],
+      "takeaway": [
+        "词之间的关系能改变整个问题的含义。一个介词就可能决定搜索返回哪国的签证要求。",
+        "A single preposition can change which country’s visa rules are relevant. A model can use the surrounding words to recover that relationship."
+      ],
+      "kind": [
+        "论文与搜索实例",
+        "Paper and search example"
+      ],
+      "related": [
+        "translation",
+        "gpt-3"
       ]
     },
     {
@@ -725,11 +1037,11 @@ const data = {
       "date": "2018",
       "theme": "power",
       "title": [
-        "Gender Shades 揭示人脸分析的群体误差差距",
-        "Gender Shades exposes unequal error rates"
+        "Gender Shades 评估商业人脸分析系统",
+        "Gender Shades audits commercial face analysis"
       ],
       "what": [
-        "乔伊·布奥拉姆维尼和蒂姆尼特·格布鲁按肤色与性别交叉分组，测试三个商业系统对人脸图像进行二元性别分类的表现。这项测试测量的是性别分类，不能用来推算身份比对的错误率。",
+        "研究者 Joy Buolamwini 和 Timnit Gebru 按肤色与性别交叉分组，测试三个商业系统对人脸图像进行二元性别分类的表现。这项测试测量的是性别分类，不能用来推算身份比对的错误率。",
         "Joy Buolamwini and Timnit Gebru tested three commercial systems that assigned binary gender labels to faces. They broke results down by both skin tone and gender. This task does not measure how often a system misidentifies a person."
       ],
       "now": [
@@ -755,15 +1067,91 @@ const data = {
           ],
           "url": "https://dam-prod.media.mit.edu/x/2019/01/24/AIES-19_paper_223.pdf"
         }
+      ],
+      "question": [
+        "一个模型总体准确，为什么有人总被分错？",
+        "How can a model look accurate yet fail some groups often?"
+      ],
+      "takeaway": [
+        "把不同肤色和性别的人放在一起算平均数，人数较少群体的错误可能被掩盖。",
+        "An average across skin tones and genders can conceal frequent errors in a smaller group."
+      ],
+      "kind": [
+        "独立审计与复测",
+        "Independent audit and retest"
+      ],
+      "related": [
+        "rite-aid",
+        "imagenet"
+      ]
+    },
+    {
+      "id": "gpt-3",
+      "date": "2020",
+      "theme": "business",
+      "title": [
+        "GPT-3 论文发表，OpenAI 推出模型接口",
+        "The GPT-3 paper and the OpenAI API"
+      ],
+      "what": [
+        "2020 年，GPT-3 论文展示了如何在输入中给出少量示例，让同一个模型完成多种文字任务。OpenAI 同年推出开发接口，团队可以按需调用模型。",
+        "The 2020 GPT-3 paper showed how a few examples in a prompt could guide one model through many language tasks. OpenAI introduced an application programming interface that year, letting developers call the model as a service."
+      ],
+      "now": [
+        "到 2021 年 3 月，OpenAI 报告已有超过 300 个应用通过接口使用 GPT-3，提供搜索、对话和文本补全等功能。小团队可以直接开发产品，省去从头训练模型的步骤。接入数量无法反映这些产品是否盈利。",
+        "By March 2021 OpenAI reported that over 300 applications used GPT-3 through its API for search, conversation and text completion. Small teams could build products without training a model from scratch. The count tells us little about profitability."
+      ],
+      "future": [
+        "如果许多产品依赖同一供应商，调价、服务中断或模型退役就可能同时影响多家公司。能把数据和测试迁往另一家服务的团队，谈判时可能更有余地。",
+        "When many products rely on one provider, a price change, outage or model retirement can affect many companies at once. Teams able to move data and tests between services may have greater bargaining power."
+      ],
+      "sources": [
+        {
+          "label": [
+            "GPT-3 原始论文",
+            "GPT-3 paper"
+          ],
+          "url": "https://arxiv.org/abs/2005.14165"
+        },
+        {
+          "label": [
+            "OpenAI · 接口发布",
+            "OpenAI · API launch"
+          ],
+          "url": "https://openai.com/index/openai-api/"
+        },
+        {
+          "label": [
+            "OpenAI · 2021 年应用数据",
+            "OpenAI · adoption in 2021"
+          ],
+          "url": "https://openai.com/index/gpt-3-apps/"
+        }
+      ],
+      "question": [
+        "小公司要做 AI 产品，需要自己训练模型吗？",
+        "Does a small company need to train its own model?"
+      ],
+      "takeaway": [
+        "开发者可以直接调用现成模型，把精力用在产品上，代价是依赖外部服务。",
+        "Developers can use a model as a service and focus on the product. That also ties them to a provider."
+      ],
+      "kind": [
+        "研究论文与厂商统计",
+        "Paper and provider data"
+      ],
+      "related": [
+        "deepseek",
+        "transformer"
       ]
     },
     {
       "id": "alphafold",
       "date": "2020–2021",
-      "theme": "science",
+      "theme": "research",
       "title": [
-        "AlphaFold 让蛋白质结构预测成为公共科研资源",
-        "AlphaFold turns structure predictions into a shared resource"
+        "AlphaFold2 与开放蛋白质结构数据库",
+        "AlphaFold2 and the open protein structure database"
       ],
       "what": [
         "2020 年，AlphaFold2 在国际蛋白质结构预测盲测 CASP14 中大幅领先。2021 年，DeepMind 与欧洲生物信息学研究所将首批预测结果放入开放数据库。",
@@ -799,6 +1187,75 @@ const data = {
           ],
           "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
         }
+      ],
+      "question": [
+        "实验室没有昂贵的设备，也能研究蛋白质结构吗？",
+        "Can a lab study protein structures without expensive equipment?"
+      ],
+      "takeaway": [
+        "研究者可以先查询公开的结构预测，筛选值得检验的问题。确认具体结构还要靠实验证据。",
+        "Researchers can consult public predictions to choose questions worth testing. Confirming a structure still takes experimental evidence."
+      ],
+      "kind": [
+        "盲测与数据库统计",
+        "Blind assessment and database"
+      ],
+      "related": [
+        "backprop",
+        "screening"
+      ]
+    },
+    {
+      "id": "stable-diffusion",
+      "date": "2022",
+      "theme": "creation",
+      "title": [
+        "Stable Diffusion 公开发布",
+        "Public release of Stable Diffusion"
+      ],
+      "what": [
+        "2022 年 8 月，Stable Diffusion 公开了模型权重和代码。创作者可以在许可条件下使用文字生成图像，开发者也能把模型接入自己的工具。",
+        "In August 2022 Stable Diffusion made its weights and code available. Artists could generate images from text under the licence terms, and developers could integrate the model into their own tools."
+      ],
+      "now": [
+        "2024 年一项研究分析了一个艺术分享平台上逾 5 万名用户的 400 多万件作品。研究估计，采用文生图工具后，创作者每月发布量提高约 25%，作品的平均视觉新颖度却下降了。研究覆盖多种工具，平台指标无法直接衡量艺术价值或收入。",
+        "A 2024 study of over four million works by more than 50,000 users on an art platform estimated that creators posted about 25% more per month after adopting text-to-image tools. Average visual novelty declined. The study covered several tools. Its metrics cannot establish artistic merit or income."
+      ],
+      "future": [
+        "如果草图越来越便宜，委托方可能要求更多方案。创作者花在筛选、修改和维持个人风格上的时间，可能决定一笔订单是否划算。",
+        "Cheaper drafts could prompt clients to ask for more alternatives. Time spent selecting, revising and maintaining a distinctive style may determine whether a commission pays off."
+      ],
+      "sources": [
+        {
+          "label": [
+            "Stability AI · 发布公告",
+            "Stability AI · announcement"
+          ],
+          "url": "https://stability.ai/news-updates/stable-diffusion-public-release"
+        },
+        {
+          "label": [
+            "PNAS Nexus · 创作平台研究",
+            "PNAS Nexus · art platform study"
+          ],
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10914360/"
+        }
+      ],
+      "question": [
+        "画得更快，作品也更新颖吗？",
+        "Do faster tools produce more original art?"
+      ],
+      "takeaway": [
+        "一个艺术平台上的创作者发图更多了，但平均视觉新颖度没有跟着上升。",
+        "Creators on one art platform posted more often, but the average visual novelty of their work did not rise."
+      ],
+      "kind": [
+        "平台观察研究",
+        "Observational study"
+      ],
+      "related": [
+        "comic",
+        "writers"
       ]
     },
     {
@@ -806,20 +1263,20 @@ const data = {
       "date": "2022",
       "theme": "work",
       "title": [
-        "ChatGPT 将生成式 AI 带进日常学习与工作",
-        "ChatGPT brings generative AI into everyday work and study"
+        "ChatGPT 开放使用",
+        "ChatGPT opens to the public"
       ],
       "what": [
-        "2022 年 11 月 30 日，OpenAI 开放 ChatGPT 研究预览。人们可以用日常语言要求系统起草、解释和修改内容，再用追问补充条件。",
-        "OpenAI released ChatGPT as a research preview on 30 November 2022. People could ask for drafts, explanations and revisions in everyday language and refine their requests in conversation."
+        "2022 年 11 月 30 日，OpenAI 开放 ChatGPT 研究预览。人们可以用日常语言要求系统起草、解释和修改内容，再用追问补充条件。2025 年一项对 150 万段消费者对话的研究发现，约四分之三涉及实用指导、信息查询和写作。",
+        "OpenAI released ChatGPT as a research preview on 30 November 2022. People could ask for drafts, explanations and revisions in everyday language and refine their requests in conversation. A 2025 study of 1.5 million consumer conversations found that practical guidance, information and writing accounted for about three quarters."
       ],
       "now": [
-        "2025 年对 150 万段 ChatGPT 消费者对话的研究发现，实用指导、查询信息和写作约占四分之三。两项独立研究显示了同类工具的不同效果。一项覆盖 5,172 名客服人员的研究发现，获得助手支持后，他们平均每小时解决的问题数提高了 15%。土耳其一所高中的数学实验中，用普通聊天助手练习的学生，在撤去工具后的考试中比对照组低 17%。引导式辅导组没有出现显著差距。",
-        "A 2025 study of 1.5 million consumer ChatGPT conversations found that practical guidance, information and writing accounted for about three quarters. Separate studies of related tools show why design matters. Among 5,172 support agents, access to an assistant raised issues resolved per hour by 15% on average. In a Turkish high school, pupils who practised maths with a basic chatbot scored 17% below controls on a later unaided exam. The guided tutor group showed no significant gap."
+        "ChatGPT 上线后八个月内，一个全球自由职业平台上，易被自动化的写作和编程任务的发帖量，相对于依赖手工技能的任务下降了 21%。留下的项目往往更复杂，开价更高。另一项对 5,172 名客服人员的研究发现，使用同类助手时，平均每小时解决的问题数提高 15%，新手受益更明显。两项研究分别衡量订单需求和工作效率，都不能直接推算失业人数。",
+        "In the eight months after launch, postings for writing and coding tasks vulnerable to automation fell 21% relative to manual-skill postings on one global freelance platform. Remaining assignments tended to be more complex and pay more. In a separate study of 5,172 support agents, access to a similar assistant raised issues resolved per hour by 15% on average, with larger gains for novices. Neither measure gives a count of jobs lost."
       ],
       "future": [
-        "企业和学校若只考核眼前产出，可能高估使用者的独立能力。把无辅助测验、解释理由和核对来源纳入考核，可能让更多初学者在借力的同时学会判断。",
-        "Assessments based on immediate output could overstate what a person can do alone. Asking learners to explain choices, verify sources and sometimes work unaided may help them build judgment while using assistance."
+        "如果入门级写作、编程任务继续减少，雇主可能要为新人安排更多带反馈的实践机会。能判断成稿是否可靠的人，也可能在接单时更有优势。",
+        "If routine assignments keep shrinking, employers may need to offer beginners more supervised practice. People who can judge whether a draft is reliable may have an advantage when competing for contracts."
       ],
       "sources": [
         {
@@ -838,18 +1295,388 @@ const data = {
         },
         {
           "label": [
+            "Management Science · 自由职业平台",
+            "Management Science · freelance postings"
+          ],
+          "url": "https://doi.org/10.1287/mnsc.2024.05420"
+        },
+        {
+          "label": [
             "QJE · 客服研究",
             "QJE · customer support"
           ],
           "url": "https://doi.org/10.1093/qje/qjae044"
+        }
+      ],
+      "question": [
+        "AI 帮人干得更快，为什么有人反而接不到单？",
+        "How can AI speed up work while making some assignments harder to find?"
+      ],
+      "takeaway": [
+        "同一类工具可以帮客服多处理几单，也可以让客户自己写初稿，少发一笔外包订单。",
+        "An assistant can help a support agent handle more requests and let a client draft a document without hiring a freelancer."
+      ],
+      "kind": [
+        "平台数据与企业研究",
+        "Platform and workplace studies"
+      ],
+      "related": [
+        "early-career",
+        "writers"
+      ]
+    },
+    {
+      "id": "comic",
+      "date": "2023",
+      "theme": "creation",
+      "title": [
+        "美国版权局重新审查漫画《黎明的扎里娅》",
+        "US Copyright Office review of Zarya of the Dawn"
+      ],
+      "what": [
+        "漫画作者写了文字，并用 Midjourney 生成画面。2023 年 2 月，美国版权局重新审查原登记，分别判断文字、编排和单幅图片的权利。",
+        "The author wrote the text and used Midjourney to create illustrations. In February 2023 the US Copyright Office reviewed the registration, considering the text, arrangement and individual images separately."
+      ],
+      "now": [
+        "版权局认可作者对文字及图文选择、协调与编排的著作权，把本案中由模型生成的单幅图像排除在登记保护之外。3 月发布的美国登记指南要求申请人说明人类贡献，并排除超过微量的 AI 生成部分。",
+        "The Office recognised authorship of the text and of the selection, coordination and arrangement of words and images. It excluded the individual generated images in this case. US guidance issued in March required applicants to describe human contributions and exclude more than minimal AI-generated material from their claims."
+      ],
+      "future": [
+        "出版方可能更常要求保留分镜、草稿和修改记录，以便区分人的创作与工具的输出。其他国家的判断仍取决于当地法律和个案。",
+        "Publishers may increasingly request storyboards, drafts and revisions to document human contributions. Decisions elsewhere will depend on local law and the facts of each case."
+      ],
+      "sources": [
+        {
+          "label": [
+            "美国版权局 · 个案决定",
+            "US Copyright Office · decision"
+          ],
+          "url": "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf"
         },
         {
           "label": [
-            "PNAS · 数学课堂实验",
-            "PNAS · maths experiment"
+            "美国联邦公报 · 登记指南",
+            "Federal Register · guidance"
+          ],
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-16/html/2023-05321.htm"
+        }
+      ],
+      "question": [
+        "我写故事，AI 画插图，哪些部分有版权？",
+        "If I write the story and AI illustrates it, what is protected?"
+      ],
+      "takeaway": [
+        "美国的一起漫画登记案分别看待文字、编排和图片，作者保留了自己写作和编排部分的权利。",
+        "In one US comic-book case, the author retained rights to the writing and arrangement. The individual illustrations were assessed separately."
+      ],
+      "kind": [
+        "美国登记决定",
+        "US registration decision"
+      ],
+      "related": [
+        "stable-diffusion",
+        "writers"
+      ]
+    },
+    {
+      "id": "math-tutors",
+      "date": "2023–2025",
+      "theme": "expertise",
+      "title": [
+        "GPT-4 发布与土耳其数学课堂试验",
+        "GPT-4 and a classroom trial in Türkiye"
+      ],
+      "what": [
+        "GPT-4 于 2023 年 3 月发布。当年秋天，研究者在土耳其一所高中开展随机试验，近千名学生分别使用普通聊天助手、以提示引导解题的助手，或按常规方式练习。论文于 2025 年发表。",
+        "GPT-4 launched in March 2023. That autumn, a randomised trial with nearly 1,000 pupils at one Turkish high school compared a basic chatbot, a tutor designed to give hints and standard practice. The researchers published their findings in 2025."
+      ],
+      "now": [
+        "两个 AI 组在练习时都做得更好。撤掉助手后，普通聊天组的独立考试成绩比对照组低 17%，引导组与对照组没有显著差距。这是一所学校的数学课，不能据此判断所有学生和学科。",
+        "Both AI groups performed better during practice. On a later unaided exam, the basic chatbot group scored 17% below the control group. The guided group showed no significant difference from controls. The trial covered maths in one school."
+      ],
+      "future": [
+        "如果学校同时考察解题过程和独立作答，辅导软件可能更倾向于指出卡在哪一步，把关键推理留给学生完成。",
+        "If schools assess reasoning and unaided performance together, tutors may focus on locating a sticking point and leave the crucial reasoning to the student."
+      ],
+      "sources": [
+        {
+          "label": [
+            "OpenAI · GPT-4 发布",
+            "OpenAI · GPT-4 launch"
+          ],
+          "url": "https://openai.com/index/gpt-4-research/"
+        },
+        {
+          "label": [
+            "PNAS · 课堂随机试验",
+            "PNAS · classroom trial"
           ],
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
         }
+      ],
+      "question": [
+        "练习时有 AI 帮忙，考试就能考得更好吗？",
+        "Does AI-assisted practice lead to better exam results?"
+      ],
+      "takeaway": [
+        "不一定。直接给答案和引导学生思考，在撤去助手后留下的效果不同。",
+        "Not necessarily. The kind of help students received during practice mattered once the tool was taken away."
+      ],
+      "kind": [
+        "随机对照试验",
+        "Randomised trial"
+      ],
+      "related": [
+        "alphago",
+        "coding-agents"
+      ]
+    },
+    {
+      "id": "writers",
+      "date": "2023–2026",
+      "theme": "creation",
+      "title": [
+        "美国编剧工会把 AI 写入集体合同",
+        "Writers Guild of America agreements on AI"
+      ],
+      "what": [
+        "2023 年，美国编剧工会与制片方达成协议，明确怎样计算 AI 材料涉及的稿酬和署名。2026 年的协议又涉及编剧作品被许可用于模型训练时的通知。",
+        "In 2023 the Writers Guild of America and producers agreed on how AI material would count towards pay and credits. The 2026 agreement addressed notice when writers’ work is licensed for training."
+      ],
+      "now": [
+        "对适用协议的项目，制片方不能拿从未发表或使用的 AI 剧本当成已有剧本，只付编剧改稿费，也不能强迫编剧使用 AI。2026 年协议规定，企业许可编剧作品用于训练商业生成式 AI 时须书面通知工会。工会可要求讨论报酬，协议没有自动分成的承诺。",
+        "On covered productions, a company cannot use an unpublished, previously unused AI script to pay a writer only a rewrite fee or require the writer to use AI. Under the 2026 deal, companies must notify the guild in writing when licensing writers’ work to train commercial generative systems. The guild can request talks about compensation. There is no automatic royalty."
+      ],
+      "future": [
+        "如果类似条款扩展到翻译、配音等行业，劳动者或许能在签约时就确定使用范围和报酬。没有集体谈判渠道的创作者可能仍需逐单争取。",
+        "Similar terms in translation or voice work could let workers negotiate uses and pay upfront. Creators outside collective agreements may still need to negotiate each commission individually."
+      ],
+      "sources": [
+        {
+          "label": [
+            "美国编剧工会 · 权利说明",
+            "WGA · rights overview"
+          ],
+          "url": "https://www.wga.org/contracts/know-your-rights/artificial-intelligence"
+        },
+        {
+          "label": [
+            "2026 年协议摘要",
+            "2026 agreement summary"
+          ],
+          "url": "https://www.wga.org/contracts/contracts/mba/summary-of-the-2026-wga-mba"
+        }
+      ],
+      "question": [
+        "制片方拿来 AI 初稿，就能只付改稿费吗？",
+        "Can a studio use an AI draft to pay only a rewrite fee?"
+      ],
+      "takeaway": [
+        "在美国编剧工会协议覆盖的特定情形下，编剧仍按第一位写作者的标准获得报酬。",
+        "For qualifying work under the US guild agreement, the writer must still be paid as the first writer."
+      ],
+      "kind": [
+        "集体合同",
+        "Collective agreement"
+      ],
+      "related": [
+        "chatgpt",
+        "comic"
+      ]
+    },
+    {
+      "id": "rite-aid",
+      "date": "2023–2024",
+      "theme": "power",
+      "title": [
+        "美国 Rite Aid 零售人脸识别案",
+        "The Rite Aid facial recognition case in the US"
+      ],
+      "what": [
+        "2023 年 12 月，美国联邦贸易委员会对连锁药店 Rite Aid 提起诉讼，指控其在使用人脸识别防盗时缺少必要的防护措施。这个系统试图比对身份，任务与Gender Shades 研究中的性别分类不同。",
+        "In December 2023 the US Federal Trade Commission brought a case against pharmacy chain Rite Aid over alleged failures to protect customers using its theft-prevention system. The system matched identities, a different task from the gender classification tested in Gender Shades."
+      ],
+      "now": [
+        "据起诉书，错误警报曾导致顾客被跟踪、搜查或当众指责。2024 年的和解令规定，被告五年内不得在适用的零售场景使用或协助部署人脸识别或分析系统。被告没有承认上述指控。",
+        "The complaint described customers being followed, searched or publicly accused after false alerts. A 2024 stipulated order barred the defendants from using or helping deploy facial recognition or analysis systems in covered retail settings for five years. The defendants did not admit the allegations."
+      ],
+      "future": [
+        "如果商家记录每次误报如何处理，顾客就可能更容易申请复核。要减少伤害，还得看店员在采取行动前是否需要独立证据。",
+        "Keeping records of disputed alerts could help customers obtain a review. Preventing harm will also depend on whether staff need independent evidence before acting."
+      ],
+      "sources": [
+        {
+          "label": [
+            "美国联邦贸易委员会 · 起诉说明",
+            "FTC · allegations"
+          ],
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+        },
+        {
+          "label": [
+            "联邦法院 · 和解令与附件 A",
+            "Federal court · order and Attachment A"
+          ],
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/DE019-StipulatedOrderforPermanentInjunctionandOtherRelief.pdf"
+        }
+      ],
+      "question": [
+        "进店买东西却被系统认错，谁来承担后果？",
+        "What happens when a store wrongly flags a shopper?"
+      ],
+      "takeaway": [
+        "顾客可能当场遭到质疑，商家也可能因缺少防护措施而被限制使用人脸识别。",
+        "Shoppers can face accusations on the spot. A retailer can also lose permission to use the system if safeguards fail."
+      ],
+      "kind": [
+        "监管指控与法院命令",
+        "Allegations and court order"
+      ],
+      "related": [
+        "gender-shades",
+        "ai-act"
+      ]
+    },
+    {
+      "id": "eye-exams",
+      "date": "2024",
+      "theme": "health",
+      "title": [
+        "美国 ACCESS 糖尿病眼底筛查随机试验",
+        "The US ACCESS trial of diabetic eye screening"
+      ],
+      "what": [
+        "2024 年 1 月发表的 ACCESS 研究把 8 至 21 岁糖尿病患者随机分组。一组在糖尿病门诊当场接受 AI 眼底检查，另一组得到常规转诊和提醒。试验为安全起见还安排眼科专家复核全部影像。",
+        "In the ACCESS trial published in January 2024, patients aged 8–21 with diabetes were randomly assigned to an AI eye exam during a diabetes visit or to referral and education. A retinal specialist also reviewed all images as a safety measure."
+      ],
+      "now": [
+        "当场检查组的 81 人全部完成了筛查，转诊组在六个月内的完成率为 22%。检查异常的 25 人中，16 人完成了后续就诊。研究比较了两套就诊安排，不能把全部差距归功于算法的准确度。",
+        "All 81 patients in the on-site group completed screening, compared with 22% in the referral group within six months. Of the 25 patients flagged by the system, 16 attended follow-up care. The comparison covers two ways of organising care and cannot isolate the contribution of algorithmic accuracy."
+      ],
+      "future": [
+        "如果基层诊所能提供设备、培训和转诊服务，更多患者可能免去一次专程检查。若专科门诊没有余量，等待也可能转移到确诊环节。",
+        "With equipment, training and referral support, more clinics could spare patients a separate screening trip. If specialists are fully booked, the delay may move to the next stage of diagnosis."
+      ],
+      "sources": [
+        {
+          "label": [
+            "Nature Communications · ACCESS 试验",
+            "Nature Communications · ACCESS trial"
+          ],
+          "url": "https://www.nature.com/articles/s41467-023-44676-z"
+        }
+      ],
+      "question": [
+        "去糖尿病门诊，能顺便做完眼底检查吗？",
+        "Can a diabetes visit include an eye screening?"
+      ],
+      "takeaway": [
+        "在一项门诊试验里，把检查安排在同一次就诊中，让更多患者完成了筛查。",
+        "In a clinic trial, offering both services at one appointment meant more patients completed screening."
+      ],
+      "kind": [
+        "随机对照试验",
+        "Randomised trial"
+      ],
+      "related": [
+        "screening"
+      ]
+    },
+    {
+      "id": "video-call",
+      "date": "2024",
+      "theme": "trust",
+      "title": [
+        "香港警方接报预录视频会议诈骗案",
+        "Hong Kong police receive a report of a fabricated video meeting"
+      ],
+      "what": [
+        "2024 年 1 月，香港一家公司的职员收到要求转账的指示，随后参加了看似有英国总部财务总监在场的视频会议。香港特区政府在 6 月向立法会说明了案情。",
+        "In January 2024 an employee in Hong Kong received a payment request and attended what appeared to be a video meeting with the finance chief of the UK head office. The Hong Kong government described the case to legislators in June."
+      ],
+      "now": [
+        "公司损失约 2 亿港元。警方调查认为，会议是预先制作的，职员没有与画面中的人实时互动。警方提醒市民，遇到索款请求应另行致电核实。这一宗案件的损失金额不能用来估算同类诈骗的发生率。",
+        "The company lost about HK$200 million. Police concluded the meeting appeared to have been prerecorded, with no live interaction between the employee and the people on screen. They advised checking payment requests through a separate call. A single loss says little about how frequent such fraud is."
+      ],
+      "future": [
+        "如果企业把独立确认纳入大额付款流程，冒充熟人可能更难得逞，紧急付款也可能多一道等待。",
+        "Independent confirmation for major payments could make impersonation less effective while adding a delay to urgent transfers."
+      ],
+      "sources": [
+        {
+          "label": [
+            "香港特区政府 · 立法会答复（中文）",
+            "Hong Kong government · reply in Chinese"
+          ],
+          "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600193.htm"
+        },
+        {
+          "label": [
+            "立法会答复（英文）",
+            "Legislative Council reply in English"
+          ],
+          "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
+        }
+      ],
+      "question": [
+        "视频里见到了上司，转账指示就可信吗？",
+        "Can I trust a payment request if I saw my boss on a call?"
+      ],
+      "takeaway": [
+        "一次看似多人参加的会议也可能是预录的。香港一宗案件让企业为此损失约 2 亿港元。",
+        "An apparent group meeting can be prerecorded. One company in Hong Kong lost about HK$200 million in such a case."
+      ],
+      "kind": [
+        "政府披露的个案",
+        "Government case report"
+      ],
+      "related": [
+        "labels"
+      ]
+    },
+    {
+      "id": "floods",
+      "date": "2024",
+      "theme": "climate",
+      "title": [
+        "缺少水文站的河流也有了实时洪水预报",
+        "Flood forecasting reaches rivers without local gauges"
+      ],
+      "what": [
+        "2024 年 3 月，《自然》发表一项研究。研究者利用多个流域的观测数据训练模型，测试它在缺少本地流量记录的河段能否提前预测极端洪水。",
+        "A March 2024 Nature study tested whether a model trained on observations from many rivers could forecast extremes where local flow records were missing."
+      ],
+      "now": [
+        "在研究的测试条件下，模型最多提前五天的极端河流事件预报，可靠性可与一套全球预报系统对当天情况的估计相当。论文发表时，相关模型已经用于覆盖 80 多个国家的免费实时预报服务。覆盖范围无法说明多少人收到了预警并安全撤离。",
+        "In the study, forecasts of extreme river flows up to five days ahead could match the reliability of a global system’s same-day estimates. By publication the model was part of a free real-time service covering more than 80 countries. Coverage cannot tell us how many people received a warning and evacuated safely."
+      ],
+      "future": [
+        "如果地方机构把预报与交通安排、避难场所和多语种通知衔接起来，提前量就可能变成更多撤离时间。缺少通信服务的地区仍可能收不到消息。",
+        "If local authorities coordinate forecasts with transport, shelters and multilingual notices, extra lead time could translate into more time to evacuate. Communities with weak communications may still miss the warning."
+      ],
+      "sources": [
+        {
+          "label": [
+            "Nature · 全球洪水预测研究",
+            "Nature · global flood forecasting study"
+          ],
+          "url": "https://www.nature.com/articles/s41586-024-07145-1"
+        }
+      ],
+      "question": [
+        "没有长期水文记录的河流，还能提前预警吗？",
+        "Can a river without long-term records get an early warning?"
+      ],
+      "takeaway": [
+        "其他流域的观测可以帮助预测当地风险。最大的挑战之一，是把预警及时送到需要撤离的人手里。",
+        "Observations from other rivers can help predict local risk. One challenge is reaching people while they still have time to leave."
+      ],
+      "kind": [
+        "模型评估与实际部署",
+        "Evaluation and deployment"
+      ],
+      "related": [
+        "weather"
       ]
     },
     {
@@ -861,8 +1688,8 @@ const data = {
         "The EU AI Act takes effect in stages"
       ],
       "what": [
-        "欧盟《人工智能法》于 2024 年 8 月 1 日生效，按用途及风险规定责任。首批禁令于 2025 年 2 月开始适用，通用 AI 模型的相关义务于同年 8 月起分阶段实施。",
-        "The EU AI Act entered into force on 1 August 2024, assigning duties according to use and risk. The first prohibitions began to apply in February 2025. Obligations for general-purpose AI models began to apply that August."
+        "欧盟《人工智能法》于 2024 年 8 月 1 日生效，按用途及风险规定责任。首批禁令于 2025 年 2 月开始适用，通用 AI 模型的相关义务于同年 8 月起分阶段实施。例如，招聘中的简历筛选可能被归入高风险用途，聊天机器人的典型要求则是告知用户正在与 AI 互动。",
+        "The EU AI Act entered into force on 1 August 2024, assigning duties according to use and risk. The first prohibitions began to apply in February 2025. Obligations for general-purpose AI models began to apply that August. For example, CV screening in recruitment can count as high risk. A typical duty for chatbots is to disclose that the user is interacting with AI."
       ],
       "now": [
         "谷歌、微软、Mistral 和 OpenAI 等公司签署了自愿性的通用 AI 行为准则，为合规提供共同的文档规范。多数条款从 2026 年 8 月 2 日起适用。根据 7 月生效的修法，附件三所列高风险系统的相关规则推迟至 2027 年 12 月，附件一所涉产品中的高风险系统推迟至 2028 年 8 月。",
@@ -894,12 +1721,28 @@ const data = {
           ],
           "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
         }
+      ],
+      "question": [
+        "招聘系统、聊天机器人和通用模型都受同样的约束吗？",
+        "Do hiring tools, chatbots and general-purpose models face the same rules?"
+      ],
+      "takeaway": [
+        "欧盟根据用途和角色分配义务。判断一项要求今天是否适用，还得看具体条款的生效安排。",
+        "EU duties differ by use and by the role of the organisation. The timetable for each provision determines whether it applies today."
+      ],
+      "kind": [
+        "欧盟法规与实施记录",
+        "EU rules and implementation"
+      ],
+      "related": [
+        "rite-aid",
+        "labels"
       ]
     },
     {
       "id": "deepseek",
       "date": "2025",
-      "theme": "power",
+      "theme": "business",
       "title": [
         "DeepSeek-R1 开放推理模型权重",
         "DeepSeek releases R1 reasoning model weights"
@@ -909,7 +1752,7 @@ const data = {
         "In January 2025 China’s DeepSeek released R1. The MIT licence on the original weights allowed other teams to download, modify and commercialise the model and train others on its answers. Access to weights alone does not disclose the full training data."
       ],
       "now": [
-        "微软当月就通过 Azure AI Foundry 和 GitHub Models 提供 R1。英伟达随后披露，其一款模型的训练材料包括 R1 更新版生成的 500 万条回答。到 2026 年 11 月 23 日当周，所有开放权重模型合计占 OpenRouter 平台处理词元的 78%。这一比例只反映该平台流量，不能换算成全球用户份额。",
+        "微软当月就通过 Azure AI Foundry 和 GitHub Models 提供 R1。英伟达随后披露，其一款模型的训练材料包括 R1 更新版生成的 500 万条回答。到 2026 年 11 月 23 日当周，所有开放权重模型合计占 OpenRouter 平台处理的文本单位（词元）总量的 78%。这一比例只反映该平台流量，不能换算成全球用户份额。",
         "Microsoft offered R1 through Azure AI Foundry and GitHub Models that month. NVIDIA later listed five million answers generated by an updated R1 among one model’s training inputs. In the week of 23 November 2026, all open-weight models together handled 78% of tokens on OpenRouter. That figure measures traffic on one platform and says little about global user shares."
       ],
       "future": [
@@ -945,15 +1788,31 @@ const data = {
           ],
           "url": "https://openrouter.ai/state-of-ai/2026"
         }
+      ],
+      "question": [
+        "能下载模型，企业就能摆脱供应商依赖吗？",
+        "Do downloadable models end dependence on suppliers?"
+      ],
+      "takeaway": [
+        "企业可以选择部署地点，也能借助模型训练其他系统。运行所需的芯片、工程人员和评测仍然要花钱。",
+        "Firms can choose where to run a model and use it to train others. They still need computing infrastructure, engineers and evaluation."
+      ],
+      "kind": [
+        "模型许可与行业数据",
+        "Licence and industry data"
+      ],
+      "related": [
+        "gpt-3",
+        "coding-agents"
       ]
     },
     {
       "id": "weather",
       "date": "2025",
-      "theme": "science",
+      "theme": "climate",
       "title": [
         "AI 气象预报投入日常运行，服务印度农户",
-        "Operational AI forecasts reach farmers by text"
+        "Operational AI forecasts reach Indian farmers"
       ],
       "what": [
         "2025 年 2 月 25 日，欧洲中期天气预报中心将 AI 预报系统 AIFS 投入日常运行，每六小时更新一次，与传统物理模型并行。同年，印度利用 AIFS、NeuralGCM 和本国历史降雨数据预测各地季风到来的时间。",
@@ -989,6 +1848,21 @@ const data = {
           ],
           "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201004&reg=3&lang=1"
         }
+      ],
+      "question": [
+        "一条季风预报短信，真能改变农户何时播种吗？",
+        "Can a monsoon forecast by text change when farmers sow?"
+      ],
+      "takeaway": [
+        "在印度两个邦的电话调查里，一部分农户明确说自己改了种植安排。收成是否增加还需要另行测量。",
+        "Farmers surveyed in two Indian states reported changing their plans. Measuring the effect on harvests would require additional evidence."
+      ],
+      "kind": [
+        "政府记录与电话回访",
+        "Official data and survey"
+      ],
+      "related": [
+        "floods"
       ]
     },
     {
@@ -996,8 +1870,8 @@ const data = {
       "date": "2025–2026",
       "theme": "work",
       "title": [
-        "编程智能体开始提交代码供人审查",
-        "Coding agents submit changes for human review"
+        "GitHub 发布 Copilot 编程智能体",
+        "GitHub launches the Copilot coding agent"
       ],
       "what": [
         "2025 年 5 月，GitHub 推出可接收任务的 Copilot 编程智能体。开发者将问题指派给它后，它能在后台修改项目、运行测试并提交合并请求草稿，供维护者审阅。",
@@ -1026,15 +1900,77 @@ const data = {
           ],
           "url": "https://arxiv.org/abs/2602.09185"
         }
+      ],
+      "question": [
+        "AI 写完代码，程序员还要做什么？",
+        "What is left for programmers once AI writes the code?"
+      ],
+      "takeaway": [
+        "有人仍需确认它解决了正确的问题、检查改动，并决定能否合并。",
+        "Someone still has to check that the change solves the right problem, review it and decide whether to merge it."
+      ],
+      "kind": [
+        "产品记录与公开数据集",
+        "Product record and dataset"
+      ],
+      "related": [
+        "math-tutors",
+        "early-career"
+      ]
+    },
+    {
+      "id": "labels",
+      "date": "2025",
+      "theme": "trust",
+      "title": [
+        "中国《人工智能生成合成内容标识办法》施行",
+        "China’s AI content labelling measures take effect"
+      ],
+      "what": [
+        "2025 年 9 月 1 日起，中国施行《人工智能生成合成内容标识办法》。办法区分用户能感知的显式标识，以及写入文件元数据的隐式标识，涉及文字、图片、音频和视频等。",
+        "On 1 September 2025 China brought rules on AI-generated and synthetic content into force. They distinguish notices that people can see or hear from information stored in file metadata, covering text, images, audio and video, among other formats."
+      ],
+      "now": [
+        "适用范围内的传播平台须核验文件标识、提供声明功能，并根据核验情况作出相应提示。用户发布生成合成内容时也有主动声明义务。这些规定改变了发布责任，但不能保证每条合成内容都被识别。",
+        "Covered distribution platforms must check metadata, offer a declaration feature and display notices as required by the findings. Users also have a duty to declare generated content when posting it. These rules assign responsibility for disclosure. They cannot guarantee detection of every synthetic item."
+      ],
+      "future": [
+        "如果不同平台能在转载时保留来源信息，读者会更容易追溯素材。真实拍摄的画面仍可能被配上错误的时间和地点，核查事实还要看上下文。",
+        "If platforms preserve provenance across reposts, people may find it easier to trace a clip. Real footage can still be paired with a false date or location, so context will remain essential."
+      ],
+      "sources": [
+        {
+          "label": [
+            "国家网信办等四部门 · 第三至六条、第十及十四条",
+            "Chinese authorities · Articles 3–6, 10 and 14"
+          ],
+          "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+        }
+      ],
+      "question": [
+        "视频没有 AI 标识，就说明是真实拍摄的吗？",
+        "Does an unlabelled video prove a real camera captured it?"
+      ],
+      "takeaway": [
+        "不能。标识提供制作线索，内容是否属实还要核对原始来源和上下文。",
+        "No. A label is a clue to how something was made. Checking what actually happened takes sources and context."
+      ],
+      "kind": [
+        "中国政策原文",
+        "Chinese regulatory text"
+      ],
+      "related": [
+        "video-call",
+        "feeds"
       ]
     },
     {
       "id": "screening",
       "date": "2026",
-      "theme": "science",
+      "theme": "health",
       "title": [
-        "瑞典公布 AI 辅助乳腺癌筛查试验随访结果",
-        "Swedish trial reports follow-up on AI-assisted breast screening"
+        "瑞典 MASAI 试验公布随访结果",
+        "Sweden reports follow-up from the MASAI trial"
       ],
       "what": [
         "2026 年 1 月，瑞典 MASAI 随机试验发表主要随访结果，分析了 105,915 名女性的数据。AI 标出可疑区域，并帮助决定一份乳腺影像由一名还是两名放射科医生判读。对照组采用常规双人阅片。",
@@ -1070,6 +2006,75 @@ const data = {
           ],
           "url": "https://www.nature.com/articles/s41591-024-03408-6"
         }
+      ],
+      "question": [
+        "医生少读一些片子，会漏掉更多乳腺癌吗？",
+        "Do fewer readings mean more breast cancers are missed?"
+      ],
+      "takeaway": [
+        "瑞典试验中，医生阅片次数减少，两次筛查之间确诊的癌症比例仍在预设的安全比较范围内。还要继续观察长期健康结果。",
+        "In the Swedish trial, radiologists performed fewer readings and the rate of cancers diagnosed between screens stayed within the trial’s prespecified margin. Longer-term health effects remain open."
+      ],
+      "kind": [
+        "随机试验与观察研究",
+        "Trial and observational study"
+      ],
+      "related": [
+        "eye-exams",
+        "alphafold"
+      ]
+    },
+    {
+      "id": "early-career",
+      "date": "2026",
+      "theme": "work",
+      "title": [
+        "美国和丹麦的青年就业研究",
+        "US and Danish studies of early-career employment"
+      ],
+      "what": [
+        "2026 年更新的两篇工作论文从不同角度研究新人的处境。美国研究按工作任务受 AI 影响的程度把职业分成五组，丹麦研究比较单位是否鼓励员工使用聊天机器人。",
+        "Two working papers updated in 2026 examined early careers. The US study divided occupations into five groups based on how much of the work AI could affect. The Danish study compared workplaces that encouraged chatbot use with those that did not."
+      ],
+      "now": [
+        "在美国 ADP 工资记录样本里，2022 年 11 月至 2026 年 6 月，22 至 25 岁员工在受影响程度最高的两组职业中人数约降 11%，在其余三组约增 10%。差距主要来自少招人。丹麦研究追踪到 2024 年底，发现鼓励使用聊天机器人的单位与其他单位相比，这一年龄段的员工占比变化没有显著差异。两者衡量的指标不同，都不能单独证明 AI 导致了岗位变化。",
+        "In US ADP payroll records from November 2022 to June 2026, employment of 22–25-year-olds fell about 11% in the two groups most exposed to AI and rose about 10% in the other three. Slower hiring accounted for much of the gap. Through the end of 2024 the Danish study found no significant difference in how this age group’s share of employment changed at workplaces encouraging chatbot use. The studies measure different outcomes and do not establish that AI caused the US divergence."
+      ],
+      "future": [
+        "如果企业减少招聘新人，却继续依赖资深员工审查机器产出，几年后可能缺少有经验的接班人。可以继续跟踪入职人数和新人晋升率。",
+        "If companies cut junior hiring while relying on experienced staff for review, they could face a shortage of successors. Hiring numbers and promotion rates would help test that concern."
+      ],
+      "sources": [
+        {
+          "label": [
+            "斯坦福大学 · 美国工资记录",
+            "Stanford · US payroll records"
+          ],
+          "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+        },
+        {
+          "label": [
+            "Humlum 与 Vestergaard · 丹麦研究",
+            "Humlum and Vestergaard · Denmark"
+          ],
+          "url": "https://www.andershumlum.com/s/chatbots_260313.pdf"
+        }
+      ],
+      "question": [
+        "刚毕业的人更难找到第一份工作了吗？",
+        "Has it become harder to land a first job?"
+      ],
+      "takeaway": [
+        "美国部分职业的年轻员工人数确实下降了。要判断有多少变化由 AI 引起，还需要分清行业景气、招聘节奏和企业实际使用情况。",
+        "Some US occupations employed fewer young people. Isolating AI’s role requires evidence on business conditions, hiring patterns and actual use at work."
+      ],
+      "kind": [
+        "两篇工作论文",
+        "Two working papers"
+      ],
+      "related": [
+        "chatgpt",
+        "coding-agents"
       ]
     }
   ],
@@ -1088,14 +2093,29 @@ const data = {
 const $ = id => document.getElementById(id);
 const langTag = ["zh-Hans", "en"];
 let lang = new URL(location.href).searchParams.get("lang") === "en" ? 1 : 0;
-let selected = "", byTheme = false;
+
+let selected = "", byTheme = true;
 const t = values => values[lang];
 const set = (id, text) => { $(id).textContent = text; };
-const label = (id, text) => $(id).setAttribute("aria-label", text);
-const pressed = (button, value) => button.setAttribute("aria-pressed", String(value));
-const themeMap = new Map(data.themes.map(x => [x.id, x]));
-const entries = () => data.events.filter(e => !selected || e.theme === selected);
-const counts = n => t([n + " 件大事", n + (n === 1 ? " milestone" : " milestones")]);
+const label = (id, text) => $(id).setAttribute("aria-label",text);
+const pressed = (button, value) => button.setAttribute("aria-pressed",String(value));
+const themeMap = new Map(data.themes.map(x => [x.id,x]));
+const topicName = th => t(th.short || th.title);
+const chapterId = th => "chapter-" + th.id;
+const chapterNo = th => String(data.themes.indexOf(th) + 1).padStart(2,"0");
+const counts = n => t([n + " 件大事",n + (n === 1 ? " milestone" : " milestones")]);
+const afterwordTitle = data.noteTitle || ["人工智能与能源","AI and energy"];
+const all = {id:"",title:["全部主题","All topics"]};
+
+// Match every term, even if a query combines Chinese and English or spans fields.
+const fold = str => str.normalize("NFKC").toLowerCase().replace(/[‐‑‒–—]/gu,"-");
+const indexText = parts => fold(parts.flat(Infinity).filter(Boolean).join(" "));
+const searchIndex = new Map(data.events.map(e => {
+  const th = themeMap.get(e.theme);
+  return [e.id,indexText([th.title,th.short,th.question,th.answer,e.date,e.title,e.question,
+    e.takeaway,e.kind,e.what,e.now,e.future,e.sources.map(s => [s.label,s.url])])];
+}));
+const noteIndex = indexText([afterwordTitle,data.note,data.noteSource?.label,data.noteSource?.url]);
 
 function el(name, cls, text) {
   const node = document.createElement(name);
@@ -1120,77 +2140,161 @@ function impact(kind, title, text) {
   return p;
 }
 function article(e, first, last, grouped) {
-  const a = el("article", "entry" + (first ? " first" : "") + (last ? " last" : ""));
+  const a = el("article","entry" + (first ? " first" : "") + (last ? " last" : ""));
   a.id = e.id;
   a.tabIndex = -1;
   const year = el("div","year" + (e.date.length > 5 ? " long" : ""),e.date);
   const text = el("div","text");
-  const heading = el(grouped ? "h3" : "h2","headline",t(e.title));
+  const heading = el(grouped ? "h3" : "h2","headline",t(e.question || e.title));
   heading.id = "title-" + e.id;
   a.setAttribute("aria-labelledby",heading.id);
-  if (!grouped) text.append(el("div","small kicker",t(themeMap.get(e.theme).title)));
+  if (!grouped) text.append(el("div","small kicker",topicName(themeMap.get(e.theme))));
+  text.append(heading);
+  if (e.takeaway) text.append(el("p","takeaway",t(e.takeaway)));
+  if (e.question) {
+    const descriptor = el("div","event-title",t(e.title));
+    if (e.kind) descriptor.append(el("span","evidence",t(e.kind)));
+    text.append(descriptor);
+  }
   const links = el("div","sources");
   sources(links,e.sources);
-  text.append(heading, el("p","event",t(e.what)),
+  text.append(el("p","event",t(e.what)),
     impact("observed",t(["实际影响","Observed impact"]),t(e.now)),
-    impact("future",t(["潜在长期影响","Long-term outlook"]),t(e.future)), links);
+    impact("future",t(["潜在长期影响","Long-term outlook"]),t(e.future)),links);
+  const next = el("div", "sources related");
+  next.append(el("span","small",t(["接着读","Related questions"])));
+  for (const id of e.related) {
+    const other = data.events.find(item => item.id === id);
+    const link = el("a","",t(other.question));
+    link.href = "#" + id;
+    link.onclick = ev => {
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      ev.preventDefault();
+      if (!reveal(id)) return;
+      if (location.hash !== "#" + id) location.hash = id;
+      $(id).focus({preventScroll:true});
+      $(id).scrollIntoView({block:"start"});
+    };
+    next.append(link);
+  }
+  text.append(next);
   a.append(year,text);
   return a;
 }
+function chapter(th) {
+  const h = el("section","group");
+  h.id = chapterId(th);
+  h.tabIndex = -1;
+  const title = el("h2","",t(th.title));
+  title.id = "question-" + th.id;
+  h.setAttribute("aria-labelledby",title.id);
+  h.append(el("div","small chapter",chapterNo(th) + (th.short ? "  ·  " + topicName(th) : "")),
+    title,el("p","sub",t(th.question)));
+  if (th.answer) h.append(el("p","answer",t(th.answer)));
+  return h;
+}
 function renderList() {
-  const list = entries();
-  const grouped = byTheme || !!selected;
+  const terms = fold($("search").value).trim().split(/\s+/u).filter(Boolean);
+  const matches = text => terms.every(term => text.includes(term));
+  const found = data.events.filter(e => matches(searchIndex.get(e.id)));
+  const list = found.filter(e => !selected || e.theme === selected);
+  const noteShown = !!data.note && !selected && matches(noteIndex);
+  const empty = !list.length && !noteShown;
   const items = document.createDocumentFragment();
-  for (const th of grouped ? data.themes : [null]) {
+  for (const th of byTheme ? data.themes : [null]) {
     const group = th ? list.filter(e => e.theme === th.id) : list;
     if (!group.length) continue;
-    if (th) {
-      const h = el("div","group");
-      h.append(el("h2","",t(th.title)), el("p","",t(th.question)));
-      items.append(h);
-    }
-    group.forEach((e,i) => items.append(article(e,i === 0,i === group.length-1,grouped)));
+    if (th) items.append(chapter(th));
+    group.forEach((e,i) => items.append(article(e,i === 0,i === group.length-1,!!th)));
+  }
+  if (empty) {
+    const block = el("div","empty");
+    const reset = el("button","reset",t(["清除搜索和筛选","Clear search and filters"]));
+    reset.onclick = resetFilters;
+    block.append(el("h2","",t(["没有找到匹配的大事","No matching milestones"])),
+      el("p","",t(["可以更换关键词，或在全部主题中重新查找。","Try another term or search across all topics."])),reset);
+    items.append(block);
   }
   $("entries").replaceChildren(items);
-  pressed($("time"), !byTheme);
-  pressed($("topic"), byTheme);
-  for (const b of $("themes").children) pressed(b,b.dataset.key === selected);
+  $("afterword").hidden = !noteShown;
+  $("clear").hidden = !$("search").value;
+  pressed($("time"),!byTheme);
+  pressed($("topic"),byTheme);
+  for (const [i,b] of [...$("themes").children].entries()) {
+    const key = b.dataset.key;
+    const n = key ? found.filter(e => e.theme === key).length : found.length;
+    pressed(b,key === selected);
+    b.querySelector(".count").textContent = n;
+    b.classList.toggle("unmatched",n === 0);
+    $("mobile").options[i].text = topicName(themeMap.get(key) || all) + " (" + n + ")";
+  }
   $("mobile").value = selected;
-  const status = (selected ? t(themeMap.get(selected).title) : t(["全部主题","All themes"])) + " · " + counts(list.length);
-  set("status", status);
-  set("printMethod",t(data.method) + (selected ? "  " + status : ""));
+  const status = topicName(themeMap.get(selected) || all) + " · " + counts(list.length)
+    + (noteShown && terms.length ? t(["及后记"," and afterword"]) : "");
+  set("status",empty ? t(["未找到匹配结果","No results found"]) : status);
+  $("results").hidden = empty || !terms.length;
+  set("matchText",status);
+  set("printMethod",t(data.method) + (selected || terms.length ? "  " + status : ""));
   progress();
+}
+function update() {
+  const move = $("reading").getBoundingClientRect().top < document.querySelector(".mast").offsetHeight;
+  renderList();
+  if (move) $("reading").scrollIntoView({block:"start"});
 }
 function filter(key) {
   selected = key;
-  renderList();
-  if ($("reading").getBoundingClientRect().top < document.querySelector(".mast").offsetHeight) {
-    $("reading").scrollIntoView({block:"start"});
+  update();
+}
+function focusSearch() {
+  $("search").focus({preventScroll:true});
+  const box = $("search").parentElement;
+  if (box.getBoundingClientRect().top < document.querySelector(".mast").offsetHeight ||
+      box.getBoundingClientRect().bottom > innerHeight) box.scrollIntoView({block:"start"});
+}
+function clearSearch() {
+  $("search").value = "";
+  update();
+  focusSearch();
+}
+function resetFilters() {
+  selected = "";
+  clearSearch();
+}
+function reveal(id) {
+  const isChapter = data.themes.some(th => chapterId(th) === id);
+  const isNote = id === "afterword" && !!data.note;
+  if (!isChapter && !isNote && !data.events.some(e => e.id === id)) return false;
+  if (!$(id) || $(id).hidden) {
+    if (isChapter) byTheme = true;
+    selected = "";
+    $("search").value = "";
+    renderList();
   }
+  return true;
 }
 function renderMenu() {
   $("themes").replaceChildren();
   $("mobile").replaceChildren();
-  const all = {id:"", title:["全部主题","All themes"]};
   for (const th of [all,...data.themes]) {
-    const n = th.id ? data.events.filter(e => e.theme === th.id).length : data.events.length;
-    const b = el("button","",t(th.title));
+    const b = el("button","",topicName(th));
     b.dataset.key = th.id;
-    b.append(el("span","count",String(n)));
+    b.title = t(th.title);
+    b.append(el("span","count"));
     b.onclick = () => filter(th.id);
     $("themes").append(b);
-    $("mobile").add(new Option(t(th.title) + " (" + n + ")",th.id));
+    $("mobile").add(new Option(topicName(th),th.id));
   }
   $("toc").replaceChildren();
-  function link(id, date, title) {
-    const a = el("a","",title);
+  function link(id, date, title, isChapter = false) {
+    const a = el("a",isChapter ? "chapter-link" : "",title);
     a.href = "#" + id;
     a.prepend(el("span","",date));
     a.onclick = ev => {
       if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
       ev.preventDefault();
       $("index").close();
-      if (!$(id)) { selected = ""; renderList(); }
+      reveal(id);
       if (location.hash !== "#" + id) location.hash = id;
       $(id).focus({preventScroll:true});
       $(id).scrollIntoView({block:"start"});
@@ -1199,8 +2303,13 @@ function renderMenu() {
     li.append(a);
     $("toc").append(li);
   }
-  data.events.forEach(e => link(e.id,e.date,t(e.title)));
-  link("afterword", t(["后记","Afterword"]),t(["人工智能与能源","AI and energy"]));
+  for (const th of data.themes) {
+    link(chapterId(th),chapterNo(th),t(th.title),true);
+    for (const e of data.events.filter(e => e.theme === th.id)) {
+      link(e.id,e.date,t(e.question || e.title));
+    }
+  }
+  if (data.note) link("afterword",t(["后记","Afterword"]),t(afterwordTitle),true);
 }
 function render() {
   document.documentElement.lang = langTag[lang];
@@ -1212,9 +2321,11 @@ function render() {
     dimensions:[data.themes.length + " 个主题",data.themes.length + " themes"],
     cutoff:["截至 " + data.cutoff[0],"As of " + data.cutoff[1]],
     title:data.title, intro:data.intro, method:data.method, methodTitle:["选取标准","Selection criteria"],
-    filterTitle:["按主题筛选","Filter by theme"], time:["按时间","By date"], topic:["按主题","By theme"],
-    tailTitle:["后记 · 人工智能与能源","Afterword · AI and energy"],
-    note:data.note, back:["返回顶部","Back to top"], indexTitle:["大事记目录","Contents"],
+    filterTitle:["按主题筛选","Filter by topic"], time:["按时间","By date"], topic:["按问题","By question"],
+    reset:["清除搜索和筛选","Clear search and filters"],
+    searchHelp:["可以用中英文搜索问题、回答、事件和资料来源。","Search questions, answers, events and sources in both English and Chinese."],
+    tailTitle:["后记 · " + afterwordTitle[0],"Afterword · " + afterwordTitle[1]],
+    note:data.note || ["",""], back:["返回顶部","Back to top"], indexTitle:["问题目录","Contents"],
     footerText:[data.title[0] + " · 1956–2026", data.title[1] + " · 1956–2026"]
   };
   for (const [id,values] of Object.entries(labels)) set(id,t(values));
@@ -1228,13 +2339,18 @@ function render() {
   label("utility",t(["阅读工具","Reader tools"]));
   label("close",t(["关闭目录","Close contents"]));
   $("print").title = t(labels.printText);
-  sources($("noteLinks"),[data.noteSource]);
+  $("search").placeholder = t(["中英文搜索","Search both languages"]);
+  label("search",t(["中英文全文搜索","Search in English and Chinese"]));
+  label("clear",t(["清除搜索","Clear search"]));
+  label("find",t(["搜索","Search"]));
+  $("find").title = $("find").getAttribute("aria-label");
+  if (data.noteSource) sources($("noteLinks"),[data.noteSource]);
   renderMenu();
   renderList();
 }
 function switchLanguage() {
   const y = document.querySelector(".mast").offsetHeight + 24;
-  const focus = [...document.querySelectorAll("article, #afterword")].find(a => a.getBoundingClientRect().bottom > y);
+  const focus = [...document.querySelectorAll(".group, article, #afterword:not([hidden])")].find(a => a.getBoundingClientRect().bottom > y);
   const offset = focus?.getBoundingClientRect().top;
   const preserve = focus && $("reading").getBoundingClientRect().top < 0;
   lang = 1 - lang;
@@ -1251,11 +2367,7 @@ function progress() {
 }
 function restoreHash() {
   const id = location.hash.slice(1);
-  if (!$(id) && data.events.some(e => e.id === id)) {
-    selected = "";
-    renderList();
-    $(id).scrollIntoView({block:"start"});
-  }
+  if (reveal(id)) $(id).scrollIntoView({block:"start"});
 }
 function draw() {
   const art = $("art");
@@ -1274,6 +2386,31 @@ function draw() {
     add("circle",{cx:x,cy:y,r:4.5,fill:"#a85935",stroke:"#fbfaf6","stroke-width":1.8});
   }
 }
+$("find").onclick = focusSearch;
+$("reset").onclick = resetFilters;
+$("clear").onclick = clearSearch;
+$("search").oninput = ev => { if (!ev.isComposing) update(); };
+$("search").oncompositionend = update;
+$("search").onkeydown = ev => {
+  if (ev.isComposing) return;
+  if (ev.key === "Escape") {
+    ev.preventDefault();
+    clearSearch();
+  }
+  if (ev.key === "Enter") {
+    ev.preventDefault();
+    const target = $("entries").firstElementChild || $("afterword");
+    $("entries").focus({preventScroll:true});
+    target.scrollIntoView({block:"start"});
+  }
+};
+document.addEventListener("keydown",ev => {
+  if (ev.key === "/" && !ev.isComposing && !ev.ctrlKey && !ev.metaKey && !ev.altKey &&
+      ev.target !== $("search") && !$("index").open) {
+    ev.preventDefault();
+    focusSearch();
+  }
+});
 $("lang").onclick = switchLanguage;
 $("print").onclick = () => window.print();
 $("time").onclick = () => { byTheme = false; filter(selected); };
