@@ -303,8 +303,9 @@ dialog h2 { font-size: 22px }
 .group li a { display:grid; grid-template-columns:106px 1fr; text-decoration:none; gap:12px; line-height:1.5; padding:10px 0 }
 .group li a:hover { text-decoration:underline }
 .group li time { font-size:14px; font-variant-numeric:tabular-nums; color:var(--teal) }
-.group .sources a::after { display:none }
-.group .sources { margin-top:16px }
+.group .answer a { color:var(--teal); text-decoration-color:#88aaa0; text-underline-offset:.2em }
+.group .answer + .answer { margin-top:14px }
+.group .answer a:hover { text-decoration-color:currentColor }
 .group summary { font-size:16px }
 #entries .group:last-child { border-bottom:none }
 @media(max-width:690px){
@@ -553,8 +554,21 @@ function group(item, text) {
 function question(th, open) {
   const block = group(th,pad(th.number) + "　/　" + t(th.short));
   block.classList.add("question");
-  const cited = el("div","sources");
-  for (const id of th.refs) cited.append(link(id,t(eventMap.get(id).title)));
+  block.append(el("p","sub",t(th.answer)));
+  // Each translated paragraph contains links to the milestones it discusses.
+  for (const [i,paragraph] of t(th.now).split("\n\n").entries()) {
+    const p = el("p","answer");
+    if (!i) p.append(el("strong","",t(["已经发生的影响","Observed effects"]))," ");
+    let start = 0;
+    for (const m of paragraph.matchAll(/\[([^\]\n]+)\]\(#([a-z0-9-]+)\)/g)) {
+      const a = link(m[2],m[1]);
+      a.title = t(eventMap.get(m[2]).title);
+      p.append(paragraph.slice(start,m.index),a);
+      start = m.index + m[0].length;
+    }
+    p.append(paragraph.slice(start));
+    block.append(p);
+  }
   const more = el("details");
   more.open = open;
   const items = byTopic.get(th.id);
@@ -567,9 +581,7 @@ function question(th, open) {
   more.append(el("summary","",t(["相关历史事件","Related milestones"])+" · "+items.length));
   if (items.some(e => !e.topics.includes(th.number))) more.append(el("p","pending-note",t(data.pendingNote)));
   more.append(ul);
-  block.append(el("p","sub",t(th.answer)),
-    impact("answer",t(["已经发生的影响","Observed effects"]),t(th.now)),cited,
-    impact("answer forecast",t(["未来可能的影响","Potential effects"]),t(th.future)),more);
+  block.append(impact("answer forecast",t(["未来可能的影响","Potential effects"]),t(th.future)),more);
   return block;
 }
 function menu() {

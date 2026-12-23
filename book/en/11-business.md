@@ -6,11 +6,11 @@
 
 > **Conclusion**　Small teams can build products around existing models. Running costs depend on usage, maintenance and the ability to switch suppliers.
 
-**Observed effects**　By March 2021 OpenAI reported over 300 apps using GPT-3 via its API. In 2025 Microsoft offered hosted access to DeepSeek-R1 the month its weights appeared. Teams could choose hosting or self-deployment. Adoption alone says little about profits.
+**Observed effects**　What does a small company need to help customers find answers inside a collection of documents? The [GPT-3 interface](../../en.md#gpt-3) let teams call an existing model. Search provider Algolia used it to lead readers to relevant passages. By March 2021 OpenAI reported over 300 applications using GPT-3.
 
-[GPT-3 demonstrates few-shot learning](../../en.md#gpt-3) · [DeepSeek releases R1 reasoning model weights](../../en.md#deepseek)
+When [DeepSeek released R1’s weights](../../en.md#deepseek), teams could download the trained model files and run them on their own equipment. They could also use Microsoft’s hosted service, available that same month. The first choice entails hardware and upkeep, the second recurring service fees. These choices change the cost of getting started without guaranteeing a profit.
 
-**Potential effects**　If switching models gets cheaper, small teams may gain bargaining power. Service prices, data migration and retesting costs will show whether they save money overall.
+**Potential effects**　If a supplier changes prices, access to portable data and tests could affect a team’s bargaining position. Over several years, usage, human review and switching costs may matter more than the introductory price.
 
 ## Related milestones · 35
 

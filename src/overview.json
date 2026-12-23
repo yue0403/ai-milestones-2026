@@ -216,12 +216,12 @@
         "New support staff resolved more issues with AI. At the same time, some writing and coding assignments suitable for beginners became scarcer."
       ],
       "now": [
-        "在一项覆盖 5,172 名客服的研究中，获得助手后，每小时解决的问题平均增加 15%，新手受益更大。ChatGPT 上线后八个月，一家自由职业平台上易自动化的写作和编程任务发帖量相对手工技能类下降 21%。美国工资记录也显示，部分职业招聘的年轻人减少了，尚无法单独归因于 AI。",
-        "Across 5,172 support agents, access to an assistant raised resolutions per hour by 15% on average, with larger gains for beginners. In the eight months after ChatGPT launched, postings for automation-prone writing and coding work fell 21% relative to manual work on one freelance platform. US payroll data also show slower hiring of young people in some occupations. The data cannot isolate the role of AI."
+        "2020 年，一家软件公司开始[给客服配备 AI 助手](#support)。遇到陌生问题，新人能一边和客户交谈，一边查看同事过去积累的解决办法。后来发表的研究覆盖 5,172 名员工，获得助手后，平均每小时解决的问题多了 15%，经验少的人提升更大。\n\n对还在找工作的人，变化发生在另一端。[ChatGPT 上线](#chatgpt)后八个月，一家自由职业平台上易自动化的写作和编程任务发帖量相对手工技能类下降 21%。[美国工资记录](#early-career)也显示，部分职业中青年就业减少，主要因为新招的人少了。两项研究都不足以把全部变化归因于 AI。",
+        "In 2020 a software company introduced [an assistant for support staff](#support). A new hire could draw on colleagues’ earlier solutions while speaking to a customer. A later study of 5,172 agents found that access increased problems resolved per hour by 15% on average, with larger gains for beginners.\n\nFor people looking for work, the change appeared earlier in the hiring process. In the eight months after [ChatGPT launched](#chatgpt), postings for automation-prone writing and coding work on one freelance platform fell 21% relative to manual work. [US payroll data](#early-career) also showed fewer young workers in some occupations, largely through slower hiring. These studies cannot attribute all of the changes to AI."
       ],
       "future": [
-        "若初级岗位持续减少，新人可能更难在工作中积累经验。首次入职人数和后续晋升率能帮助检验这一判断。",
-        "If junior openings keep shrinking, gaining experience at work may become harder. First hires and later promotion rates could help test this concern."
+        "如果初级任务长期减少，毕业生可能更难通过工作积累经验。企业几年后能否从内部找到接班人，要看它们保留了多少入门岗位、怎样带新人，以及有多少人从初级岗位升上去。",
+        "If junior assignments keep disappearing, graduates may have fewer ways to gain experience. Employers’ ability to fill senior positions later may depend on how many entry jobs they retain, what mentoring they provide and how many beginners advance."
       ],
       "refs": [
         "support",
@@ -245,12 +245,12 @@
         "Faster work does not guarantee higher pay. Some industries have negotiated rules for compensation. The effect on wealth inequality remains unclear."
       ],
       "now": [
-        "2023 年美国编剧协议保护了部分编剧的初稿报酬。2026 年新协议又允许工会就特定训练授权讨论报酬，没有约定自动分成。丹麦研究追踪 11 类职业到 2024 年底，未测出聊天机器人对平均收入或登记工时的显著影响。",
-        "A 2023 US writers’ agreement protected first-draft pay in covered cases. The 2026 agreement allows the guild to discuss pay for certain training licenses without guaranteeing royalties. A Danish study of 11 occupations through 2024 found no significant average effect of chatbot use on earnings or recorded hours."
+        "一份剧本交到编剧手上时，合同把这笔活算作写初稿还是改稿，会直接影响稿酬。[2023 年美国编剧协议](#writers)规定，在适用条件下，公司不能先拿一份 AI 生成的剧本当底稿，再只付编剧改稿费。[2026 年新协议](#wga-license)增加了训练授权的通知和讨论权，尚未保证自动分成。\n\n对按月领薪的人，省下时间也不一定反映在工资单上。[丹麦研究](#danish-pay)追踪 11 类职业到 2024 年底，发现一些人开始审核 AI 的输出，却没有测出平均收入或登记工时显著变化。平均数也可能掩盖了个人之间的差异。",
+        "A writer’s fee can depend on whether a contract pays for a first draft or a rewrite. Under the [2023 US writers’ agreement](#writers), producers cannot use certain AI drafts to pay only a rewrite fee. The [2026 agreement](#wga-license) added notice and discussion rights for training licenses, without guaranteeing a royalty.\n\nFor salaried workers, saved time may never appear on a pay slip. A [Danish study](#danish-pay) following 11 occupations through 2024 found new tasks such as reviewing AI output but no significant average change in pay or recorded hours. Averages can also conceal individual differences."
       ],
       "future": [
-        "如果按件收费下降，劳动者要多接多少订单才能维持原有收入？比较单价、订单量、工资和企业利润，才能看出效率收益最终归谁。",
-        "If piece rates fall, workers may need more assignments to maintain their income. Comparing rates, order volume, wages and profits could show who keeps the gains."
+        "如果按件收费下降，有人能靠多接单增加收入，有人却要花同样的时间才能维持生计。判断贫富差距怎样变化，需要把不同收入群体的工资、接单量和企业利润放在一起看。",
+        "If piece rates fall, some people may earn more by taking extra work while others need the same hours just to break even. Tracking wages across income groups alongside order volume and business profits could show how the gains are distributed."
       ],
       "refs": [
         "writers",
@@ -274,12 +274,12 @@
         "A correct answer during practice may not carry over to a test. How the tutor helps matters."
       ],
       "now": [
-        "土耳其一所高中的试验中，两种 GPT-4 助手都提高了练习成绩。撤掉工具后，普通聊天组考分比对照组低 17%，分步提示组与对照组没有显著差异。另一项把提示给老师的试验中，学生课末测验通过率从 62% 升到 66%。",
-        "At one Turkish high school both GPT-4 tools improved practice scores. On a test without tools, the standard chat group scored 17% below controls. Guided help showed no significant gap. In a separate trial giving suggestions to tutors, student pass rates rose from 62% to 66%."
+        "[土耳其一所高中](#math-tutors)让近千名学生按班级分组做数学题。普通聊天助手和分步提示助手都提高了练习成绩。撤掉工具独立考试时，普通助手组比常规组低 17%，提示组和常规组没有显著差异。课堂上交出的答案，可能高估了学生独立解题的能力。\n\n[美国另一项试验](#tutor-copilot)把 AI 建议给老师，老师再决定怎样追问，学生课末测验通过率从 62% 升至 66%。[哈佛物理课](#physics-tutor)则让学生轮流体验互动课堂和定制辅导，AI 辅导后的即时成绩更高。三项研究中，谁使用工具、工具给出什么帮助、考试在何时举行，都改变了结果的含义。",
+        "At [one Turkish high school](#math-tutors), nearly a thousand students practiced math in groups assigned by class. Both standard chat and guided hints improved practice scores. Without the tools, the standard chat group scored 17% below controls. Guided help showed no significant difference from controls. A completed worksheet could overstate independent mastery.\n\nIn [another trial in the US](#tutor-copilot), tutors received suggestions and chose how to question students. End-of-session pass rates rose from 62% to 66%. In [a Harvard physics class](#physics-tutor), students alternated between interactive lessons and a custom AI tutor, scoring higher immediately after tutoring. Who used the tool, what help it gave and when students were tested all matter."
       ],
       "future": [
-        "若学生习惯先看完整解答，独立练习的机会可能减少。可以在几周后撤掉工具，用新题检验他们能否独立解题。",
-        "Students who routinely see complete solutions first may get less independent practice. New problems several weeks later, without the tool, could reveal what they retained."
+        "如果学生习惯先看完整解答，自己选择解题方法的机会可能减少。几周后换一道陌生的新题，让学生独立完成并讲清理由，更能看出哪些知识留了下来。",
+        "Students who see complete solutions first may get less practice choosing a method. An unfamiliar problem several weeks later, solved independently and explained in the student’s own words, could reveal what they retained."
       ],
       "refs": [
         "math-tutors",
@@ -303,12 +303,12 @@
         "Some users redirect their effort toward checking answers. Others question them less. The evidence does not establish a general decline in thinking skills."
       ],
       "now": [
-        "319 名知识工作者的调查记录了 936 个实例。对 AI 越有信心，受访者越少报告主动质疑。调查无法证明能力退化。另一项棋谱研究发现，超强围棋程序出现后，职业棋手反而尝试了更多新招。",
-        "A survey of 319 knowledge workers covered 936 examples. Greater confidence in AI went with less reported critical scrutiny. It could not show a decline in ability. A study of professional Go games found more novel moves after superhuman programs appeared."
+        "[一项职场调查](#critical-thinking)记录了 319 人使用生成式 AI 的 936 个例子。有些人原来从头写报告，现在从核查草稿开始。对 AI 越有信心的人，越少报告自己主动质疑结果。调查测量的是工作习惯，无法据此认定一个人的思考能力已经退化。\n\n也有不同的学习过程。[AlphaGo 战胜李世石](#alphago)后，研究者回看数百万手职业棋谱，发现超强围棋程序出现后，棋手尝试了更多新招。[数学课堂中的实验](#math-tutors)则发现，直接获得答案和收到分步提示的学生，在撤掉工具后表现不同。人怎样使用一个答案，关系到他还有没有机会自己推理。",
+        "[A workplace survey](#critical-thinking) collected 936 examples from 319 people. Some who used to draft reports from scratch now began by checking a draft. Greater confidence in AI went with less reported scrutiny. The survey measured work habits and could not establish a decline in anyone’s ability to reason.\n\nA study of millions of professional Go moves published after [AlphaGo beat Lee Sedol](#alphago) found that players tried more original moves after superhuman programs emerged. In [a math experiment](#math-tutors), students who had access to ordinary chat and those who received guided hints performed differently once the tools were removed. How a person uses an answer changes how much reasoning they get to practice."
       ],
       "future": [
-        "若人们长期只负责接受建议，独立提出方案的练习可能减少。可以比较同一批人在有无工具时发现错误、解释理由的表现。",
-        "People who only approve suggestions may get less practice forming alternatives. A useful test would compare the same people spotting errors and explaining decisions with and without help."
+        "若工作只奖励交付速度，初学者可能少了尝试不同方案的机会。更值得长期追踪的是，面对一条听起来很有道理的错误建议，人能否指出错处、说明理由，并提出替代方案。",
+        "When workplaces reward speed alone, beginners may have fewer chances to try alternatives. A longer-term test is whether people can spot a plausible but wrong suggestion, explain what went wrong and propose a better solution."
       ],
       "refs": [
         "critical-thinking",
@@ -332,12 +332,12 @@
         "Offering on-site AI exams has helped more patients complete screening in some clinics. The trials have yet to establish a gain in life expectancy."
       ],
       "now": [
-        "美国 ACCESS 试验中，当场检查组 81 人全部完成筛查，转诊组半年内只有 22% 完成。瑞典 MASAI 试验的阅片次数减少 44.2%。2026 年随访发现，两轮筛查之间，AI 组每千人确诊 1.55 例乳腺癌，对照组为 1.76 例，差异未达统计显著。",
-        "In the US ACCESS trial all 81 patients offered on-site exams completed screening, versus 22% within six months after referral. Sweden’s MASAI trial reduced reading volume by 44.2%. Its 2026 follow-up found 1.55 cancers per 1,000 between screens in the AI group and 1.76 in controls. The difference was not statistically significant."
+        "美国的[糖尿病眼底筛查试验](#eye-exams)把检查带进患者原本就要去的门诊。能当场检查的 81 人全部完成了筛查，另约专科的患者半年内只有 22% 完成。可在当场发现异常的 25 人中，后来只有 16 人到眼科复查。从发现异常到接受治疗，中间仍有患者掉队。\n\n瑞典[乳腺癌筛查试验](#masai-detection)改变了医生的分工，部分影像由两人判读改为一人判读，阅片次数减少 44.2%。[次年公布的随访](#screening)又追踪了两轮筛查间确诊的病例。AI 组每千人 1.55 例，常规组 1.76 例，差异未达统计显著。至于患者有没有因此活得更久，还要继续追踪。",
+        "A [US diabetic eye trial](#eye-exams) brought screening into appointments patients already attended. All 81 offered on-site screening completed it, compared with 22% within six months after referral. Of 25 patients with abnormal on-site results, only 16 attended follow-up. Some people still fell through the gap between detection and care.\n\n[Sweden’s breast screening trial](#masai-detection) shifted some mammograms from two readers to one, cutting reading volume by 44.2%. [The follow-up published the next year](#screening) tracked diagnoses between rounds of screening. Rates were 1.55 versus 1.76 per 1,000, a difference that was not statistically significant. Whether patients live longer remains open."
       ],
       "future": [
-        "若专科复查和治疗没有跟上，等待可能从筛查转到确诊。要追踪异常者多久得到治疗，以及过度诊断和死亡率怎样变化。",
-        "If follow-up capacity lags, queues may move from screening to diagnosis. Time to treatment, overdiagnosis and mortality will matter."
+        "如果复查和治疗跟不上，排队可能从筛查环节转到确诊环节。要判断健康收益，还得看患者多久接受治疗、是否发生不必要的干预，以及长期死亡率怎样变化。",
+        "Without enough follow-up capacity, queues could move from screening to diagnosis. Time to treatment, unnecessary interventions and long-term mortality will help establish the benefit to patients."
       ],
       "refs": [
         "eye-exams",
@@ -361,12 +361,12 @@
         "Some creators published more work after adopting AI. US copyright decisions and screenwriting agreements now distinguish human contributions from generated material."
       ],
       "now": [
-        "一项平台研究估计，使用文生图后月发布量约增 25%，平均视觉新颖度下降。美国漫画登记案中，作者的文字和编排获认可，生成的单幅图像被排除。2026 年美国编剧新协议又加入特定训练授权的通知条款。",
-        "A platform study estimated about 25% more monthly posts after image tool adoption and a decline in average visual novelty. In a US comic registration, text and arrangement were protected while generated images were excluded. A 2026 US writers’ contract added notice for certain training licenses."
+        "[Stable Diffusion 等文生图工具](#stable-diffusion)让人用几句话试出不同构图。一项研究追踪了一个平台上逾 5 万名创作者，估算采用这类工具后，月发布量约增 25%，作品平均视觉新颖度却下降。这个指标比较画面之间的差异，无法判定画作的艺术价值。\n\n[美国版权局重审一部漫画](#comic)时，认可作者写的文字和编排，排除了本案中由模型生成的单幅图片。对编剧来说，问题还涉及谁拿稿酬。[2023 年工会协议](#writers)保护了特定情形下的初稿报酬，[2026 年协议](#wga-license)进一步规定了作品被授权训练模型时的通知义务。",
+        "[Text-to-image tools such as Stable Diffusion](#stable-diffusion) let artists try different compositions from written descriptions. A study of over 50,000 creators on one platform estimated that monthly output rose about 25% after adoption while average visual novelty fell. The measure compared visual differences and could not settle the artistic merit of a work.\n\nWhen the [US Copyright Office reviewed a comic](#comic), it recognized the writer’s text and arrangement while excluding the individual generated images. For screenwriters, pay was also at stake. The [2023 guild agreement](#writers) protected first-draft fees in covered cases. The [2026 agreement](#wga-license) added notice requirements for certain training licenses."
       ],
       "future": [
-        "若委托方更在意作品能否独家授权，创作者可能需要保留草图、分层文件和修改过程。各地权利范围仍取决于当地法律。",
-        "Clients seeking exclusive rights may request sketches, layered files and revision records. Protection will depend on local law."
+        "如果出版方要求独家授权，创作者可能需要用草图、分层文件和修改记录说明哪些表达由自己完成。作品被再次用于训练时能否带来收入，还取决于合同约定和当地法律。",
+        "Publishers seeking exclusive rights may ask creators to document their contributions with sketches, layers and revisions. Income from subsequent training use will depend on contracts and local law."
       ],
       "refs": [
         "stable-diffusion",
@@ -391,12 +391,12 @@
         "Rankings influence what people see first. Readers also click through to the original source less often when a search shows an AI summary."
       ],
       "now": [
-        "皮尤研究中心观察到，美国用户看到搜索摘要时，8% 的访问点开常规结果，没有摘要时为 15%。两类搜索可能不同。另一次实验中，X 的排序变化影响部分政治观点，却没有显著改变党派认同。",
-        "In US data from Pew, 8% of visits with an AI summary led to a traditional result click, compared with 15% without one. Queries may differ. A randomized experiment on X found shifts in some political views but no significant change in party identification."
+        "同一个人打开社交平台时，换一种排序就会看到不同的消息。[X 平台的随机实验](#x-feed)发现，从时间排序切换到推荐排序会增加互动，还改变了部分政治观点。进入搜索页面后，读者又遇到另一道选择。[皮尤的浏览记录研究](#overviews)发现，有摘要时点击常规链接的访问占 8%，没有摘要时是 15%。两类搜索的问题本身可能不同。\n\n信息的来源也更难判断。[美国新罕布什尔州初选前](#robocalls)，9,581 通电话用合成声音模仿拜登，劝人不要投票。[中国的标识办法](#labels)则要求平台核验合成内容标识。辨认一段录音是怎样制作的，与核实里面说的事情是否属实，仍需要两套证据。",
+        "A different feed order puts different messages in front of the same person. In [a randomized experiment on X](#x-feed), switching to ranked posts increased engagement and shifted some political views. Search offers another choice. [Pew’s browsing study](#overviews) found clicks on traditional links in 8% of visits with a summary and 15% without. The queries themselves may differ.\n\nThe origin of a message can be difficult to judge. [Before the New Hampshire primary](#robocalls), 9,581 calls imitated Joe Biden’s voice to discourage voting. [China’s labeling measures](#labels) require platforms to check synthetic content marks. Establishing how a recording was made and whether its claims are true takes two kinds of evidence."
       ],
       "future": [
-        "若越来越多人只看摘要，原文更正能否传回读者将更重要。合成标识可以说明制作方式，却不能保证内容属实。",
-        "If more people stop at summaries, corrections will need to reach them there. A synthetic media label can describe production without settling truth."
+        "如果更多人只看摘要，原文更正以后，读者能否看到更新将越来越重要。可以追踪一则有明确更正记录的报道，看不同平台多久改正摘要，是否仍在向读者推荐旧说法。",
+        "If more readers stop at summaries, corrections will need to reach them there. A story with a documented correction offers a way to measure how long summaries take to update and whether platforms continue to recommend outdated claims."
       ],
       "refs": [
         "overviews",
@@ -421,12 +421,12 @@
         "AI can help people express care. How others interpret that help also shapes the conversation."
       ],
       "now": [
-        "在 300 人参与的互助平台实验中，获得建议的一组回复的共情评分高出 19.6%。另两项聊天实验发现，自动建议让交流更快、更积极，但怀疑对方依赖自动回复的人往往给对方更低评价。",
-        "In a peer-support experiment with 300 participants, replies written with suggestions scored 19.6% higher on empathy. Two chat experiments found faster, more positive exchanges, yet people who suspected reliance on suggested replies often rated their partner less favorably."
+        "早在 1966 年，[ELIZA](#eliza)就能把用户说的话改成追问，让一些人感觉自己得到了倾听。今天，AI 还会帮人回复另一个人。[TalkLife 互助平台](#peer-empathy)让部分回复者在落笔时收到建议，他们的文字共情评分平均提高了 19.6%。这个数字衡量回复怎样表达理解，不能说明求助者的状况改善了多少。\n\n[自动回复实验](#smart-replies)发现，用了候选回复的谈话往往更快、更积极。可一旦有人怀疑对方在依赖自动回复，他对谈话伙伴的评价往往降低。同一句安慰，一个人怎样读懂其中的诚意，既取决于措辞，也取决于他认为对方付出了多少心思。",
+        "In 1966 [ELIZA](#eliza) turned users’ words into questions, giving some people a sense of being heard. AI now also helps one person respond to another. On [the peer-support platform TalkLife](#peer-empathy), suggestions raised empathy ratings for replies by 19.6% on average. The score measured how people expressed understanding, not the recipient’s recovery.\n\nIn [experiments with suggested replies](#smart-replies), exchanges often became faster and more positive. Yet people who suspected that their partners relied on automatic replies tended to rate them less favorably. The perceived care behind a message mattered alongside the wording itself."
       ],
       "future": [
-        "如果自动代写普及，具体的共同记忆、后续行动和坦诚说明可能更影响对方是否感到被重视。",
-        "If assisted writing spreads, specific shared memories, follow-through and openness about help may carry more weight."
+        "如果代写越来越普遍，收信人可能更看重只有双方知道的细节，以及对方之后有没有兑现承诺。这种变化是否也出现在长期关系里，需要跟踪同一批人反复交流后的感受。",
+        "As assisted writing spreads, recipients may give more weight to shared details and whether the sender follows through. Repeated exchanges between the same people could show whether that pattern extends to established relationships."
       ],
       "refs": [
         "peer-empathy",
@@ -450,12 +450,12 @@
         "A purpose-built tool relieved some symptoms in a short trial. The long-term effects of everyday companion chat remain unclear."
       ],
       "now": [
-        "Therabot 试验中，210 名成人被随机分组，使用组在第四周和第八周的部分症状比等待组改善更多。另一项研究中，2,539 人入组，981 人完成。聊天较久的人报告了更强的孤独感，但随机分组之间没有显著差异，因果方向不明。",
-        "In a randomized trial of 210 adults, Therabot users reported greater improvement in some symptoms at weeks four and eight than those on a waitlist. In another study, 981 of 2,539 enrollees finished. Heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation remains unclear."
+        "[一项专门设计的心理支持试验](#therabot)让 210 名成年人随机进入聊天工具使用组或等待组。使用组在第四周和第八周的部分症状改善更多。等待组能帮助研究者估计时间本身带来的变化。若要知道这种工具与专业治疗效果有何差异，还需直接比较。\n\n[另一项日常聊天实验](#chatbot-dependence)中，2,539 人入组，981 人完成。参加者可以自己决定每天聊多久。聊得更久的人报告了更强的孤独感，但随机分配的对话方式之间没有显著差异。原本更孤独的人也可能更愿意长聊，现有数据还不能判断因果方向。",
+        "[A trial of a purpose-built mental health tool](#therabot) randomly assigned 210 adults to chatbot access or a waiting list. Some symptoms improved more in the access group at weeks four and eight. The waitlist helped estimate changes over time. Comparing the tool with professional treatment would require a direct trial.\n\nIn [a different study of everyday chat](#chatbot-dependence), 981 of 2,539 enrollees finished. Participants chose how long to chat beyond a daily minimum. Heavier users reported greater loneliness, yet randomly assigned conversation modes showed no significant differences. People who were already lonely might also have stayed longer. The direction of causation remains open."
       ],
       "future": [
-        "若聊天工具能及时接通真人支持，可能缩短求助等待。若人因此推迟就医，风险也可能增加。需要更长随访和直接对照。",
-        "Links to human support could shorten waits. Delayed care could increase risk. Longer follow-up and direct comparisons are needed."
+        "如果工具能把需要帮助的人及时转介给专业人员，等待期间可能多一种支持。如果使用者因此推迟就医，风险也会增加。长期随访需要记录他们后续得到了什么帮助、症状有没有持续改善。",
+        "Tools that connect people promptly to professionals could offer support while they wait. Delays in seeking care could increase risks. Longer studies need to track which help users receive afterward and whether improvements last."
       ],
       "refs": [
         "therabot",
@@ -478,12 +478,12 @@
         "Cameras can misidentify customers and a video can impersonate a colleague. The stakes rise when a single match triggers a search or payment."
       ],
       "now": [
-        "美国监管机构指控 Rite Aid 的人脸识别误报曾导致跟踪、搜查等后果。和解令限制其零售场景使用五年。香港一家企业的职员则因预录视频会议受骗，公司损失约 2 亿港元。",
-        "US regulators alleged that false matches at Rite Aid led to customers being followed or searched. A settlement restricted retail use for five years. In Hong Kong a staged video meeting deceived an employee and cost a company about HK$200 million."
+        "在美国连锁药店 [Rite Aid 的人脸识别案](#rite-aid)中，监管机构指控系统误报曾使顾客遭到尾随、搜查，甚至被当众指责。2024 年法院和解令限制了相关零售用途五年，被告没有承认指控。一次相似度比对之后，店员如何核实、顾客能否申诉，直接影响误判的后果。\n\n反过来，伪造的面孔也可能让人放松警惕。[香港一家公司](#video-call)的职员以为自己参加了有财务总监在场的视频会议，公司因此损失约 2 亿港元。警方认为整段会议是预先制作的。[美国初选前的仿声电话](#robocalls)还说明，一段合成录音可以同时送到成千上万的人耳边。",
+        "In the [Rite Aid facial recognition case](#rite-aid), US regulators alleged that false alerts led to customers being followed, searched or accused in public. A 2024 settlement restricted covered retail uses for five years. Defendants did not admit the allegations. What staff check after a match and how customers can contest it shape the consequences of a mistake.\n\nA fabricated face can also persuade someone to trust a false identity. At [a company in Hong Kong](#video-call), an employee believed the finance chief was present in a video meeting. The company lost about HK$200 million. Police concluded the meeting had been prerecorded. [Voice-cloned election calls](#robocalls) in the US showed how one recording could also reach thousands of people."
       ],
       "future": [
-        "如果重要决定必须经过独立核实，错误造成的损害可能减少。能否查到记录并让真人复核，会影响受害者纠错的成本。",
-        "Independent checks before consequential decisions could limit harm. Access to records and human review may determine the cost of correcting mistakes."
+        "如果商家保留核查过程，顾客可能更容易追查误报从哪里来。企业若通过原有通讯录独立确认大额转账，伪造一次会议可能更难直接造成损失。",
+        "Keeping review records could help customers trace a false alert. Independently confirming large transfers through an existing contact directory could make it harder for a single staged meeting to lead to a loss."
       ],
       "refs": [
         "rite-aid",
@@ -507,12 +507,12 @@
         "Small teams can build products around existing models. Running costs depend on usage, maintenance and the ability to switch suppliers."
       ],
       "now": [
-        "到 2021 年 3 月，OpenAI 报告超过 300 个应用通过接口使用 GPT-3。2025 年 DeepSeek-R1 开放权重后，微软当月就提供托管服务。团队既可自己运行模型，也可购买服务。接入量说明不了利润。",
-        "By March 2021 OpenAI reported over 300 apps using GPT-3 via its API. In 2025 Microsoft offered hosted access to DeepSeek-R1 the month its weights appeared. Teams could choose hosting or self-deployment. Adoption alone says little about profits."
+        "一家小公司想让客户在一堆文档里直接找到答案，需要准备多少技术资源？[GPT-3 的开发接口](#gpt-3)让团队可以调用现成模型。搜索服务商 Algolia 用它把提问者带到文档中的相关段落。到 2021 年 3 月，OpenAI 报告已有超过 300 个应用接入。\n\n[DeepSeek-R1 开放模型权重](#deepseek)后，开发者又有了一种选择。团队能下载训练后的模型文件，在自己的设备上运行，也能使用微软当月推出的托管服务。前者要承担设备和维护费用，后者要持续支付服务费。能开出一家公司的门和能长期盈利，是两个不同的问题。",
+        "What does a small company need to help customers find answers inside a collection of documents? The [GPT-3 interface](#gpt-3) let teams call an existing model. Search provider Algolia used it to lead readers to relevant passages. By March 2021 OpenAI reported over 300 applications using GPT-3.\n\nWhen [DeepSeek released R1’s weights](#deepseek), teams could download the trained model files and run them on their own equipment. They could also use Microsoft’s hosted service, available that same month. The first choice entails hardware and upkeep, the second recurring service fees. These choices change the cost of getting started without guaranteeing a profit."
       ],
       "future": [
-        "如果更换模型的成本降低，小团队可能更有议价能力。要判断它们是否真的省了钱，还需对照服务报价、数据迁移和重新测试的开支。",
-        "If switching models gets cheaper, small teams may gain bargaining power. Service prices, data migration and retesting costs will show whether they save money overall."
+        "如果供应商调整价格，团队能否把历史数据和测试迁走会影响议价能力。一个产品运行几年后的总成本，可能更多取决于调用量、人工复核和切换服务的费用。",
+        "If a supplier changes prices, access to portable data and tests could affect a team’s bargaining position. Over several years, usage, human review and switching costs may matter more than the introductory price."
       ],
       "refs": [
         "gpt-3",
@@ -535,12 +535,12 @@
         "A faster task cannot by itself establish economy-wide growth. Review time, equipment and power all carry costs."
       ],
       "now": [
-        "客服研究发现每小时解决的问题平均多了 15%。另一项实验中，16 名资深开发者在熟悉的项目上使用当时的工具，平均多花 19% 时间。国际能源署还记录到，2025 年以 AI 为主的数据中心用电增长 50%。",
-        "Support agents resolved 15% more issues per hour in one study. In another, 16 experienced developers took 19% longer on familiar projects with the tools then available. The IEA also recorded 50% growth in electricity use at AI-focused data centers in 2025."
+        "在[一家软件公司的客服部门](#support)，有了实时建议，员工平均每小时多解决 15% 的问题。只看这个指标，同样一班人有能力服务更多客户。可在[另一项开源软件实验](#metr)中，16 名资深开发者维护自己熟悉的项目，允许使用当时的 AI 工具时，完成任务平均多花 19% 的时间。\n\n两项研究的职业、任务和工具都不同，不能把百分比相减来计算经济增长。还有一笔成本落在企业之外。[国际能源署](#iea-power)估计，2025 年以 AI 为主的数据中心用电增长了 50%。要估计整个经济的收益，需要同时算进新增的产出、审核工时和基础设施投入。",
+        "In [one software company’s support department](#support), access to suggestions raised issues resolved per hour by 15% on average. At that rate, a shift could serve more customers. In [a separate software experiment](#metr), 16 experienced developers maintaining familiar projects took 19% longer on average when allowed to use the AI tools available then.\n\nThe studies covered different people, tasks and tools. Subtracting the percentages would tell us little about growth. Deployment also needs infrastructure. The [International Energy Agency](#iea-power) estimated that electricity use at AI-focused data centers rose 50% in 2025. Measuring economy-wide gains requires accounting for additional output, review time and investment."
       ],
       "future": [
-        "如果节省的时间能用于更多有效产出，收益才可能扩大。还要看行业增加值、人均工时以及基础设施投资的回报。",
-        "Gains could spread if saved hours lead to useful additional output. Sector value added, hours per worker and infrastructure returns will help test that possibility."
+        "如果节省的工时能用来服务更多客户，效率收益可能扩展到企业之外。若反复返工或新增设备成本很高，净收益就可能缩小。按行业追踪每小时产出和投资回报更有参考价值。",
+        "If saved time serves more customers, gains may spread beyond the firm. Repeated rework or costly equipment could diminish them. Output per hour and investment returns by industry would give a clearer picture."
       ],
       "refs": [
         "support",
@@ -564,12 +564,12 @@
         "AI speeds up the search for testable ideas. Blind evaluation, open data and independent checks help turn a prediction into a public resource."
       ],
       "now": [
-        "AlphaFold2 在 2020 年的盲测中领先。2021 年开放数据库时约有 30 万个预测结构，到 2024 年超过 2.14 亿。同年，蛋白质结构预测获诺贝尔化学奖。研究者能先查预测，再决定验证哪些结构。",
-        "AlphaFold2 led a blind assessment in 2020. Its public database grew from about 300,000 predictions in 2021 to over 214 million by 2024, the year protein structure prediction shared the chemistry Nobel. Labs could look up a prediction before deciding what to test."
+        "蛋白质的氨基酸排列顺序已知时，科学家仍要弄清它会折成什么形状。[2020 年的一场盲测](#alphafold)让参赛团队在实验结果公布前提交预测。AlphaFold2 对许多蛋白质给出了与实测结构很接近的答案。这个顺序很重要，研究者可以用后来公开的实验结果独立核对预测。\n\n真正改变日常科研的是研究者可以直接查到预测结果。[公开数据库](#afdb)从 2021 年约 30 万个预测结构扩展到 2024 年逾 2.14 亿个。实验室能先看结构和可信程度，再决定优先验证哪一个。到[这项工作获得诺贝尔化学奖](#nobel-chemistry)时，已有 190 个国家的逾 200 万人用过 AlphaFold2。",
+        "Knowing the sequence of amino acids in a protein leaves a question about how it folds. In [a blind assessment in 2020](#alphafold), teams submitted predictions before experimental structures were disclosed. AlphaFold2 came close on many targets. Submitting first allowed researchers to check the predictions independently against later disclosures.\n\nDaily practice changed when labs could look predictions up. The [public database](#afdb) grew from roughly 300,000 predicted structures in 2021 to more than 214 million in 2024. Researchers could check a prediction and its confidence before choosing an experiment. By the time [the work shared the chemistry Nobel](#nobel-chemistry), more than two million people in 190 countries had used AlphaFold2."
       ],
       "future": [
-        "若实验室能共享验证失败的记录，其他团队可能少走弯路。成功率和复现率比预测总量更能说明科研收益。",
-        "Sharing failed validations could prevent repeated work. Success and replication rates would say more about scientific gains than the volume of predictions."
+        "如果实验室也能共享哪些预测经不起验证，其他团队可能少做重复实验。长期看，预测中有多少被独立验证、节省了多少实验时间，更能说明对科学发现的帮助。",
+        "Sharing predictions that fail validation could help other teams avoid repeated work. The share independently confirmed and the experimental time saved would help measure the contribution to discovery."
       ],
       "refs": [
         "alphafold",
@@ -593,12 +593,12 @@
         "Robots take over specific motions such as lifting and loading. Workload also depends on pace, safety and who handles failures."
       ],
       "now": [
-        "1961 年，Unimate 让工人远离高温取件位置。2025 年 Figure 报告，人形机器人在宝马工厂累计装载超过 9 万件钣金件，前臂也是最常出现硬件故障的部位。产量记录不能推算替代了多少工人。",
-        "In 1961 Unimate moved workers away from hot casting removal. In 2025 Figure reported that its humanoid loaded more than 90,000 parts at a BMW plant. The forearm was the most common hardware failure point. Part counts cannot tell us how many jobs changed."
+        "1961 年，通用汽车让[第一代工业机械臂 Unimate](#unimate)从机器里取出高温铸件，工人可以离开最热的取件位置。半个世纪后，亚马逊采用 [Kiva 仓储机器人](#kiva)，改成让货架移动到人面前。员工仍要挑选和核对商品，原来在货架间来回走动的环节变了。\n\n[宝马工厂的试验](#bmw-humanoid)又把车身钣金件的取放交给了人形机器人。Figure 报告累计装载超过 9 万件，前臂最常出现硬件故障。这些记录能指明哪道工序由设备承担，以及设备哪里需要维护。要推算整个工厂减少了多少工人，还缺少岗位和工时记录。",
+        "In 1961 General Motors used [the Unimate arm](#unimate) to remove hot castings, letting workers step away from the pickup point. Half a century later Amazon adopted [Kiva warehouse robots](#kiva) to bring shelves to people. Employees still picked and checked items, but the movement between shelving aisles changed.\n\nIn [a BMW plant deployment](#bmw-humanoid), a humanoid moved sheet metal into fixtures. Figure reported over 90,000 parts loaded and identified the forearm as the most frequent failure point. These records show which operation the machine handled and where maintenance was needed. Staffing and hours would be needed to measure plant-wide changes in employment."
       ],
       "future": [
-        "若工厂用节省的时间加快流水线，体力负担可能转移到别的工位。工伤率、轮班和维修岗位能显示变化落在谁身上。",
-        "A faster line could shift strain to other stations. Injury rates, shifts and maintenance roles would show where the burden moves."
+        "如果机器加快上一道工序，下一道工序的工人可能需要跟着提速。把换线前后的搬运距离、工伤、轮班和维修工时放在一起看，才能判断体力负担是减轻了还是换了地方。",
+        "When machines speed up one operation, the next station may face a faster pace. Comparing lifting, walking distances, injuries, shifts and maintenance hours could show whether physical strain fell or moved elsewhere."
       ],
       "refs": [
         "unimate",
@@ -622,12 +622,12 @@
         "Some surveyed farmers said they adjusted planting after receiving AI-assisted forecasts. Meanwhile, power use at AI-focused data centers grew rapidly."
       ],
       "now": [
-        "印度向约 3,885 万名农民发送季风预报，两邦回访中 31% 至 52% 的受访者称调整了种植决策，尚未证实增产。国际能源署估计，2025 年全球数据中心用电增长 17%，其中以 AI 为主的中心增长 50%。",
-        "India texted monsoon forecasts to about 38.85 million farmers. In two states, 31–52% of surveyed farmers reported changing planting decisions. Yield gains remain unproven. The IEA estimated 2025 power use grew 17% across all data centers and 50% at AI-focused sites."
+        "农民要决定哪天整地，关心的是雨何时到自己的田里。[欧洲的 AI 天气预报](#weather)投入日常运行后，印度团队把它与另一套模型和本地降雨记录结合，向约 3,885 万名农民[发送季风预报短信](#monsoon)。两邦回访中，31% 至 52% 的受访者称调整了种植决策。调查尚未证实增产。\n\n运行模型本身也要用电。[国际能源署的数据](#iea-power)显示，2025 年全球数据中心用电增长 17%，其中以 AI 为主的设施增长 50%。用电增幅能说明基础设施面临的压力，算出相应的排放还需要知道电来自哪些能源。",
+        "A farmer preparing a field needs to know when the rain will reach that location. After [Europe’s AI forecasting system](#weather) entered routine use, an Indian team combined it with another model and local records. [Monsoon forecasts](#monsoon) reached about 38.85 million farmers by text. In two states, 31–52% of survey respondents reported changing planting decisions. Yield gains remain unproven.\n\nRunning models also draws electricity. [IEA estimates](#iea-power) put growth in 2025 power use at 17% for all data centers and 50% for the subset focused on AI. Electricity demand indicates pressure on infrastructure. Calculating emissions also requires knowing how the power was generated."
       ],
       "future": [
-        "若预报能配合地方农技服务，损失可能减少。评估环境代价还要看新增电力来自哪里、用电高峰落在哪个地区。",
-        "Forecasts paired with local farm advice could reduce losses. Environmental costs depend on the source of additional power and where peak demand lands."
+        "预报能否减少损失，取决于农户有没有时间和资源改变安排。把同一地区的预警时间、实际收成、额外用电和电源结构连续记录下来，有助于比较具体应用的收益和环境代价。",
+        "Forecasts may reduce losses where farmers have time and resources to act. Local records of warning times, harvests, additional electricity and power sources could help compare benefits and environmental costs."
       ],
       "refs": [
         "weather",
@@ -651,12 +651,12 @@
         "Past inequalities can enter scoring rules. Even a system that predicts its target accurately can push people most in need down the list."
       ],
       "now": [
-        "1988 年曝光的英国医学院招生程序复制了以往评审的偏见。2019 年美国医疗研究又发现，当系统用花费估计医疗需求时，同分的黑人患者实际病情更重。改用健康需求作为目标后，测试中的这项差异消失。",
-        "A British medical school admissions system exposed in 1988 copied earlier reviewers’ biases. A 2019 US study found that when cost stood for need, Black patients were sicker at the same score. Predicting health needs removed that disparity in a test."
+        "英国一家医学院曾把以往招生人员的决定写进筛选程序。[1988 年曝光的调查](#st-georges-admissions)发现，程序也学会了过去的偏见。据当时估计，每年约 2,000 名申请者中，可能有多达 60 人仅因性别或族裔失去面试机会。\n\n[美国医疗算法研究](#health-cost-bias)指出另一条路径。系统用医疗开支估计照护需要，但病情相近的黑人患者实际支出更低，因而可能被低估。改用健康需求后，测试中的差异消失。[纽约市的招聘规则](#nyc-hiring)要求部分工具接受偏差审计，发现差异后如何整改还要单独跟进。",
+        "A British medical school built past admissions decisions into a screening program. [An investigation reported in 1988](#st-georges-admissions) found that the program also reproduced earlier biases. Contemporary estimates suggested that up to 60 of about 2,000 applicants each year could lose an interview because of sex or ethnicity.\n\n[A US health study](#health-cost-bias) found a different mechanism. A tool used spending to estimate care needs. Black patients had lower spending at similar levels of illness, so the tool could underrate their needs. Changing the target removed the disparity in tests. [New York City hiring rules](#nyc-hiring) require audits for certain tools, leaving remedies as a separate question."
       ],
       "future": [
-        "若机构公开评分依据并接受申诉，个人或许更容易纠正错误。还要查申诉后有多少人真正得到面试、治疗或补偿。",
-        "Published criteria and appeals may make errors easier to contest. Follow-up should count who actually received an interview, care or compensation."
+        "如果申请者可以了解评分依据、提交补充资料并申请复核，错误决定可能更容易纠正。要检验申诉是否有效，还要追踪提出异议的人最后有没有得到面试、治疗或补偿。",
+        "Access to scoring criteria, supporting documents and review could make mistakes easier to correct. To evaluate appeals, follow the people who challenged decisions and see who ultimately received an interview, treatment or compensation."
       ],
       "refs": [
         "st-georges-admissions",
@@ -680,12 +680,12 @@
         "Competition extends to supplies of advanced chips. The role of human judgment in weapons decisions is on the international agenda."
       ],
       "now": [
-        "2022 年美国对部分输往中国的先进芯片设置许可门槛。2023 年联合国秘书长和红十字国际委员会主席呼吁就自主武器启动谈判。2024 年联大通过军事 AI 决议，随后形成秘书长报告。呼吁和决议没有创设全球禁令。",
-        "In 2022 the US imposed licensing requirements for certain advanced chips destined for China. In 2023 the UN and ICRC chiefs urged talks on autonomous weapons. A 2024 General Assembly resolution on military AI led to a report by the Secretary-General. These steps created no worldwide ban."
+        "训练大型模型需要大量计算能力，先进芯片的供应也因此成为国际竞争的一部分。[美国在 2022 年公布的管制措施](#chip-controls)要求部分输往中国的芯片和制造设备先取得许可。供应商接到订单时，需要核查产品性能、目的地和最终用途。\n\n另一场争议涉及谁可以决定使用武力。[红十字国际委员会](#autonomous-weapons)主张限制自主武器，后来与联合国秘书长共同呼吁谈判。[2024 年联大决议](#military-ai-resolution)又把讨论扩大到其他军事用途，促成秘书长报告和各方意见的公开。公开记录可以追踪各方立场，全球禁令并未由此生效。",
+        "Training large models takes substantial computing power, making advanced chip supplies part of international competition. [US controls announced in 2022](#chip-controls) required licenses for certain chips and manufacturing equipment destined for China. Suppliers had to check product capabilities, destination and end use before filling affected orders.\n\nA second debate concerns who decides to use force. The [International Committee of the Red Cross](#autonomous-weapons) urged limits on autonomous weapons and later joined the UN Secretary-General in calling for talks. [A 2024 General Assembly resolution](#military-ai-resolution) widened the discussion to other military uses and led to a report and published submissions. These steps documented positions without creating a global ban."
       ],
       "future": [
-        "若各国能商定审查和问责要求，平民受害后的调查可能更有依据。若供应限制延续，科研合作也可能按地区分化。",
-        "Agreed review and accountability rules could help investigations after civilian harm. Persistent supply restrictions may also divide research collaborations by region."
+        "如果各国同意保存审查记录、明确决策责任，平民受害后的调查可能更容易查明经过。供应限制若长期延续，哪些研究机构还能共享设备、参与合作，也值得持续记录。",
+        "Agreed review records and clearer responsibility could help investigators reconstruct events after civilian harm. If supply restrictions persist, a related question is which research institutions retain access to shared equipment and collaboration."
       ],
       "refs": [
         "chip-controls",
@@ -709,12 +709,12 @@
         "People learned new moves after machines surpassed elite players. A contest measures a skill. It cannot settle a person’s worth."
       ],
       "now": [
-        "1997 年深蓝击败卡斯帕罗夫，2016 年 AlphaGo 战胜李世石。研究者后来分析 580 多万手职业围棋棋谱，发现超强程序出现后，新招更多，决策质量也提高了。研究无法把变化单独归因于一场比赛。",
-        "Deep Blue beat Garry Kasparov in 1997 and AlphaGo beat Lee Sedol in 2016. A later study of over 5.8 million professional Go moves found more novel play and better rated decisions after superhuman programs emerged. It could not isolate a single match."
+        "[1997 年深蓝击败卡斯帕罗夫](#deep-blue)，许多人把这场国际象棋比赛看作对人类智力的考验。到 2010 年，世界冠军挑战者托帕洛夫已经用超级计算机备战。曾经坐在棋盘对面的对手，后来也成了棋手训练的一部分。\n\n[AlphaGo 与李世石的对局](#alphago)让围棋界重新审视一些看似不合常规的走法。研究者回看 580 多万手职业棋谱，发现超强程序出现后，棋手尝试了更多新招。这也让[“中文房间”的争论](#chinese-room)有了日常例子。机器走出好棋、机器理解棋局和人为什么愿意下棋，原来是三个可以分开追问的问题。",
+        "[Deep Blue’s 1997 victory over Garry Kasparov](#deep-blue) was widely treated as a test of human intelligence. By 2010 the world championship challenger Veselin Topalov used a supercomputer to prepare. Technology once seen across the chessboard had become part of a player’s training.\n\n[AlphaGo’s games with Lee Sedol](#alphago) invited a second look at unconventional moves. A study of more than 5.8 million professional Go moves found more novel play after superhuman programs emerged. An older debate, [the Chinese room argument](#chinese-room), offers a way to separate three questions. Can a machine choose a good move? Does it understand the position? Why do people value playing?"
       ],
       "future": [
-        "当机器也能完成高难度任务，学校和职业团体可能更重视一个人选择什么问题、如何解释判断，以及是否愿意承担后果。",
-        "As machines master difficult tasks, schools and professions may give more weight to choosing problems, explaining judgments and accepting responsibility."
+        "当机器也能解出难题，学校和职业团体可能更重视一个人为什么选择这个问题、怎样判断答案是否值得采用，以及谁愿意承担后果。评价标准是否真的改变，可以从考试、招聘和评奖规则中继续观察。",
+        "As machines solve difficult problems, schools and professions may place greater weight on choosing questions, defending judgments and taking responsibility. Changes to exams, hiring criteria and awards could show whether those values enter formal evaluations."
       ],
       "refs": [
         "deep-blue",

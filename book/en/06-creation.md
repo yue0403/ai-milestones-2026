@@ -6,11 +6,11 @@
 
 > **Conclusion**　Some creators published more work after adopting AI. US copyright decisions and screenwriting agreements now distinguish human contributions from generated material.
 
-**Observed effects**　A platform study estimated about 25% more monthly posts after image tool adoption and a decline in average visual novelty. In a US comic registration, text and arrangement were protected while generated images were excluded. A 2026 US writers’ contract added notice for certain training licenses.
+**Observed effects**　[Text-to-image tools such as Stable Diffusion](../../en.md#stable-diffusion) let artists try different compositions from written descriptions. A study of over 50,000 creators on one platform estimated that monthly output rose about 25% after adoption while average visual novelty fell. The measure compared visual differences and could not settle the artistic merit of a work.
 
-[Stable Diffusion releases model weights](../../en.md#stable-diffusion) · [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) · [US screenwriters negotiate AI clauses](../../en.md#writers) · [US writers secure notice of AI training licenses](../../en.md#wga-license)
+When the [US Copyright Office reviewed a comic](../../en.md#comic), it recognized the writer’s text and arrangement while excluding the individual generated images. For screenwriters, pay was also at stake. The [2023 guild agreement](../../en.md#writers) protected first-draft fees in covered cases. The [2026 agreement](../../en.md#wga-license) added notice requirements for certain training licenses.
 
-**Potential effects**　Clients seeking exclusive rights may request sketches, layered files and revision records. Protection will depend on local law.
+**Potential effects**　Publishers seeking exclusive rights may ask creators to document their contributions with sketches, layers and revisions. Income from subsequent training use will depend on contracts and local law.
 
 ## Related milestones · 12
 

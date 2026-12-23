@@ -6,11 +6,11 @@
 
 > **Conclusion**　A faster task cannot by itself establish economy-wide growth. Review time, equipment and power all carry costs.
 
-**Observed effects**　Support agents resolved 15% more issues per hour in one study. In another, 16 experienced developers took 19% longer on familiar projects with the tools then available. The IEA also recorded 50% growth in electricity use at AI-focused data centers in 2025.
+**Observed effects**　In [one software company’s support department](../../en.md#support), access to suggestions raised issues resolved per hour by 15% on average. At that rate, a shift could serve more customers. In [a separate software experiment](../../en.md#metr), 16 experienced developers maintaining familiar projects took 19% longer on average when allowed to use the AI tools available then.
 
-[A company pilots an AI assistant for support staff](../../en.md#support) · [Experienced open-source developers slow down in a trial](../../en.md#metr) · [IEA reports on data center power demand](../../en.md#iea-power)
+The studies covered different people, tasks and tools. Subtracting the percentages would tell us little about growth. Deployment also needs infrastructure. The [International Energy Agency](../../en.md#iea-power) estimated that electricity use at AI-focused data centers rose 50% in 2025. Measuring economy-wide gains requires accounting for additional output, review time and investment.
 
-**Potential effects**　Gains could spread if saved hours lead to useful additional output. Sector value added, hours per worker and infrastructure returns will help test that possibility.
+**Potential effects**　If saved time serves more customers, gains may spread beyond the firm. Repeated rework or costly equipment could diminish them. Output per hour and investment returns by industry would give a clearer picture.
 
 ## Related milestones · 12
 

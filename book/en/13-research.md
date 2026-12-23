@@ -6,11 +6,11 @@
 
 > **Conclusion**　AI speeds up the search for testable ideas. Blind evaluation, open data and independent checks help turn a prediction into a public resource.
 
-**Observed effects**　AlphaFold2 led a blind assessment in 2020. Its public database grew from about 300,000 predictions in 2021 to over 214 million by 2024, the year protein structure prediction shared the chemistry Nobel. Labs could look up a prediction before deciding what to test.
+**Observed effects**　Knowing the sequence of amino acids in a protein leaves a question about how it folds. In [a blind assessment in 2020](../../en.md#alphafold), teams submitted predictions before experimental structures were disclosed. AlphaFold2 came close on many targets. Submitting first allowed researchers to check the predictions independently against later disclosures.
 
-[AlphaFold2 leads the CASP14 blind assessment](../../en.md#alphafold) · [The AlphaFold database opens](../../en.md#afdb) · [Protein design and structure prediction win the chemistry Nobel](../../en.md#nobel-chemistry)
+Daily practice changed when labs could look predictions up. The [public database](../../en.md#afdb) grew from roughly 300,000 predicted structures in 2021 to more than 214 million in 2024. Researchers could check a prediction and its confidence before choosing an experiment. By the time [the work shared the chemistry Nobel](../../en.md#nobel-chemistry), more than two million people in 190 countries had used AlphaFold2.
 
-**Potential effects**　Sharing failed validations could prevent repeated work. Success and replication rates would say more about scientific gains than the volume of predictions.
+**Potential effects**　Sharing predictions that fail validation could help other teams avoid repeated work. The share independently confirmed and the experimental time saved would help measure the contribution to discovery.
 
 ## Related milestones · 58
 

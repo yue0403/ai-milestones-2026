@@ -6,11 +6,11 @@
 
 > **Conclusion**　Faster work does not guarantee higher pay. Some industries have negotiated rules for compensation. The effect on wealth inequality remains unclear.
 
-**Observed effects**　A 2023 US writers’ agreement protected first-draft pay in covered cases. The 2026 agreement allows the guild to discuss pay for certain training licenses without guaranteeing royalties. A Danish study of 11 occupations through 2024 found no significant average effect of chatbot use on earnings or recorded hours.
+**Observed effects**　A writer’s fee can depend on whether a contract pays for a first draft or a rewrite. Under the [2023 US writers’ agreement](../../en.md#writers), producers cannot use certain AI drafts to pay only a rewrite fee. The [2026 agreement](../../en.md#wga-license) added notice and discussion rights for training licenses, without guaranteeing a royalty.
 
-[US screenwriters negotiate AI clauses](../../en.md#writers) · [Danish researchers link chatbot surveys to pay records](../../en.md#danish-pay) · [US writers secure notice of AI training licenses](../../en.md#wga-license)
+For salaried workers, saved time may never appear on a pay slip. A [Danish study](../../en.md#danish-pay) following 11 occupations through 2024 found new tasks such as reviewing AI output but no significant average change in pay or recorded hours. Averages can also conceal individual differences.
 
-**Potential effects**　If piece rates fall, workers may need more assignments to maintain their income. Comparing rates, order volume, wages and profits could show who keeps the gains.
+**Potential effects**　If piece rates fall, some people may earn more by taking extra work while others need the same hours just to break even. Tracking wages across income groups alongside order volume and business profits could show how the gains are distributed.
 
 ## Related milestones · 5
 

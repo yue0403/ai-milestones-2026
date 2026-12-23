@@ -6,11 +6,11 @@
 
 > **Conclusion**　Rankings influence what people see first. Readers also click through to the original source less often when a search shows an AI summary.
 
-**Observed effects**　In US data from Pew, 8% of visits with an AI summary led to a traditional result click, compared with 15% without one. Queries may differ. A randomized experiment on X found shifts in some political views but no significant change in party identification.
+**Observed effects**　A different feed order puts different messages in front of the same person. In [a randomized experiment on X](../../en.md#x-feed), switching to ranked posts increased engagement and shifted some political views. Search offers another choice. [Pew’s browsing study](../../en.md#overviews) found clicks on traditional links in 8% of visits with a summary and 15% without. The queries themselves may differ.
 
-[Google rolls out AI Overviews in US search](../../en.md#overviews) · [Nature publishes a field experiment on X’s feed](../../en.md#x-feed) · [China’s generated content labeling measures take effect](../../en.md#labels) · [Voice-cloned calls precede the New Hampshire primary](../../en.md#robocalls)
+The origin of a message can be difficult to judge. [Before the New Hampshire primary](../../en.md#robocalls), 9,581 calls imitated Joe Biden’s voice to discourage voting. [China’s labeling measures](../../en.md#labels) require platforms to check synthetic content marks. Establishing how a recording was made and whether its claims are true takes two kinds of evidence.
 
-**Potential effects**　If more people stop at summaries, corrections will need to reach them there. A synthetic media label can describe production without settling truth.
+**Potential effects**　If more readers stop at summaries, corrections will need to reach them there. A story with a documented correction offers a way to measure how long summaries take to update and whether platforms continue to recommend outdated claims.
 
 ## Related milestones · 34
 

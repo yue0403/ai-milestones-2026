@@ -6,11 +6,11 @@
 
 > **Conclusion**　Cameras can misidentify customers and a video can impersonate a colleague. The stakes rise when a single match triggers a search or payment.
 
-**Observed effects**　US regulators alleged that false matches at Rite Aid led to customers being followed or searched. A settlement restricted retail use for five years. In Hong Kong a staged video meeting deceived an employee and cost a company about HK$200 million.
+**Observed effects**　In the [Rite Aid facial recognition case](../../en.md#rite-aid), US regulators alleged that false alerts led to customers being followed, searched or accused in public. A 2024 settlement restricted covered retail uses for five years. Defendants did not admit the allegations. What staff check after a match and how customers can contest it shape the consequences of a mistake.
 
-[The FTC sues Rite Aid over facial recognition](../../en.md#rite-aid) · [Hong Kong police receive a report of a staged video call](../../en.md#video-call) · [Voice-cloned calls precede the New Hampshire primary](../../en.md#robocalls)
+A fabricated face can also persuade someone to trust a false identity. At [a company in Hong Kong](../../en.md#video-call), an employee believed the finance chief was present in a video meeting. The company lost about HK$200 million. Police concluded the meeting had been prerecorded. [Voice-cloned election calls](../../en.md#robocalls) in the US showed how one recording could also reach thousands of people.
 
-**Potential effects**　Independent checks before consequential decisions could limit harm. Access to records and human review may determine the cost of correcting mistakes.
+**Potential effects**　Keeping review records could help customers trace a false alert. Independently confirming large transfers through an existing contact directory could make it harder for a single staged meeting to lead to a loss.
 
 ## Related milestones · 17
 

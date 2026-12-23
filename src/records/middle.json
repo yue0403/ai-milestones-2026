@@ -13,12 +13,12 @@
       "Deep Blue beats Garry Kasparov"
     ],
     "what": [
-      "IBM 的深蓝以 3.5 比 2.5 战胜卡斯帕罗夫，成为首台在标准比赛用时下赢下与在任国际象棋世界冠军多局对抗赛的计算机。",
-      "IBM’s Deep Blue beat Garry Kasparov 3½–2½, becoming the first computer to win a match against the reigning world chess champion under standard tournament time controls."
+      "1996 年，IBM 的国际象棋计算机深蓝赢了与世界冠军卡斯帕罗夫的第一局，却输掉整场比赛。次年双方再战。升级后的深蓝每秒能评估约两亿个棋局，沿着不同走法向后推演，再从中选出一步。",
+      "IBM’s Deep Blue won the opening game against world chess champion Garry Kasparov in 1996 but lost the match. They met again the following year. An upgraded Deep Blue could evaluate about 200 million positions a second, exploring the consequences of different moves before choosing one."
     ],
     "now": [
-      "当时，媒体把比赛看作机器能否赶上人类智力的一次考验。此后，计算机也成了棋手的训练工具。2010 年，托帕洛夫用超级计算机备战世界冠军赛。",
-      "The press framed the match as a test of whether machines could catch up with human intelligence. Computers also became training tools for elite players. Veselin Topalov used a supercomputer to prepare for the 2010 world championship."
+      "六局过后，深蓝以 3.5 比 2.5 获胜。计算机首次在标准用时的多局比赛中战胜在任世界冠军。媒体把对局视为对人类智力的挑战，棋手却也用计算机练棋。2010 年，托帕洛夫就用超级计算机备战世界冠军赛。",
+      "Deep Blue won 3½–2½ over six games. It was the first computer to defeat a reigning world champion in a match under standard time controls. The press framed the contest as a challenge to human intelligence. Players also used computers as training partners. In 2010 Veselin Topalov prepared for the world championship with a supercomputer."
     ],
     "sources": [
       {
@@ -43,12 +43,12 @@
       "Long short-term memory preserves earlier clues"
     ],
     "what": [
-      "霍赫赖特和施密德胡贝尔提出长短期记忆网络（LSTM），让模型学会保留相隔许多步仍有用的信息。",
-      "Sepp Hochreiter and Jürgen Schmidhuber introduced long short-term memory (LSTM), a network that learns to retain useful information across many steps."
+      "人说话时，相邻的音常常连在一起。要听清眼前这个音，得记得前面几个音。早期神经网络读完一长串信号后，很难学会哪些早期线索仍然有用。霍赫赖特和施密德胡贝尔提出长短期记忆网络（LSTM），让模型学习何时写入记忆、何时读出。",
+      "Sounds run together in speech. To recognize a sound, a listener draws on what came before it. Early neural networks struggled to learn which cues still mattered many steps later. Sepp Hochreiter and Jürgen Schmidhuber designed long short-term memory networks (LSTMs) that learn when to write and read information in memory cells."
     ],
     "now": [
-      "2015 年，谷歌把采用 LSTM 的语音模型用于手机搜索和安卓听写。团队报告，识别准确率有所提高，在嘈杂环境中尤其明显。",
-      "In 2015 Google deployed LSTM speech models in mobile search and Android dictation. The team reported improved recognition accuracy, especially in noisy settings."
+      "到 2015 年，谷歌把这项方法用于手机语音搜索和安卓听写。以英语 museum 为例，系统可以借助先前的发音，判断一段含混的声音属于哪个音。谷歌报告，新系统识别得更快、更准，尤其是在有背景噪声时。",
+      "By 2015 Google used LSTMs for mobile voice searches and Android dictation. Its engineers illustrated the problem with the word “museum.” Where one sound blends into another, earlier sounds help the system interpret the ambiguous stretch. Google reported faster, more accurate recognition, particularly with background noise."
     ],
     "sources": [
       {
@@ -79,12 +79,12 @@
       "PageRank ranks pages by links"
     ],
     "what": [
-      "布林和佩奇介绍了谷歌的搜索原型，其中 PageRank 按哪些网页链接到某一页，以及这些来源自身的重要性，估计该页的分量。",
-      "Sergey Brin and Larry Page described a Google search prototype in which PageRank weighted incoming links by the importance of the pages linking in."
+      "早期搜索引擎面对成千上万篇含同一关键词的网页，怎样决定哪一篇排在前面？布林和佩奇介绍了谷歌搜索原型。它的 PageRank 把网页间的链接当作引用，一条链接有多大分量，又取决于链接来自怎样的网页。",
+      "When thousands of pages contain the same search words, which should come first? Sergey Brin and Larry Page described an early version of Google. Its PageRank method treated links between pages as citations. The weight of each citation depended in turn on the standing of the page that linked to it."
     ],
     "now": [
-      "即使两个网页都包含搜索词，其他网站的引用也能影响它们在结果中的先后。谷歌仍把改进后的 PageRank 列为核心排序系统之一。",
-      "When two pages matched the same keywords, links from other sites could affect which one appeared first. Google still lists an evolved version of PageRank among its core ranking systems."
+      "论文介绍的原型已收录至少 2,400 万个网页。即使两篇文章都含有同一组搜索词，其他网站对它们的引用也能影响读者先看到哪一篇。后来谷歌加入了更多判断相关性的方法，仍把改进后的 PageRank 列为核心排序系统之一。",
+      "The prototype indexed at least 24 million pages. Even when two pages matched the same search terms, links from other sites could influence which one a reader saw first. Google added other ways to judge relevance over the years and still lists an evolved form of PageRank among its core ranking systems."
     ],
     "sources": [
       {
@@ -115,12 +115,12 @@
       "Deep Space 1 takes autonomous navigation into space"
     ],
     "what": [
-      "美国航天局发射深空一号，在飞行中测试自主导航和能自行安排任务的软件。",
-      "NASA launched Deep Space 1 to test autonomous navigation and software that could plan activities aboard the spacecraft."
+      "地面人员向远方探测器发指令，要等信号往返才能知道结果。美国航天局发射深空一号，试验让探测器自行承担部分判断。它携带两套不同的软件，一套利用光学观测判断航行位置，另一套试验如何在机上安排和执行任务。",
+      "When ground crews send instructions to a distant spacecraft, they have to wait for a signal to come back. NASA launched Deep Space 1 to test how much the craft could decide on its own. One system used optical observations for navigation. A separate software experiment let the spacecraft plan and execute tasks on board."
     ],
     "now": [
-      "深空一号完成了包括自主导航在内的全部 12 项技术试验。到 2021 年，另一项航天任务中的毅力号火星车已能边行驶边绘制地形图，自主避开障碍。",
-      "Deep Space 1 completed all 12 technology tests, including autonomous navigation. In a separate mission in 2021, the Perseverance rover could map terrain as it drove on Mars and steer around hazards on its own."
+      "深空一号完成了包括自主导航在内的 12 项技术试验。后来，航天任务也把一些现场决定交给了火星车。2021 年，毅力号已能边行驶边绘制前方地形的立体地图，绕开障碍。地面团队仍要选定目的地、安排总体路线。",
+      "Deep Space 1 completed all 12 technology tests, including autonomous navigation. Later missions also gave Mars rovers responsibility for local decisions. By 2021 Perseverance could make a three-dimensional map of the terrain ahead while moving and plan its way around hazards. Teams on Earth still chose destinations and planned the broader route."
     ],
     "sources": [
       {
@@ -152,12 +152,12 @@
       "Convolutional networks read handwritten cheques"
     ],
     "what": [
-      "勒昆等人发表文档识别研究，介绍了 LeNet-5 如何从笔画逐层识别手写数字。",
-      "Yann LeCun and colleagues described LeNet-5, a network that builds up a picture of handwritten digits from simpler features such as strokes."
+      "支票上的同一个数字，有人写得歪，有人写得宽。杨立昆等人的论文介绍了 LeNet-5 处理这类差异的方法。网络在图像的不同位置反复寻找相似的局部笔画，再把笔画组合成更大的形状，最后判断写的是哪个数字。",
+      "A handwritten digit on a cheque may be wide in one person’s hand and slanted in another’s. Yann LeCun and colleagues described how LeNet-5 handled such variation. The network looked for similar small strokes in different parts of an image, then combined them into larger shapes to identify the digit."
     ],
     "now": [
-      "这类技术已进入银行后台。据团队后来回顾，到 20 世纪 90 年代末，采用卷积网络的系统已处理全美超过一成的支票。",
-      "Banks were already using this approach. The researchers later reported that by the late 1990s a system using convolutional networks was reading over a tenth of US cheques."
+      "这项研究记录了手写识别怎样进入银行后台。客户仍照常在纸上填金额，银行则可以扫描支票，让系统读取数字，减少人工逐张录入的工作。据研究者后来回顾，到 20 世纪 90 年代末，采用这类卷积网络的系统已读取全美超过一成的支票。",
+      "The work documented a shift in bank processing. Customers still wrote amounts on paper, while banks could scan cheques and have software read the numbers, reducing manual entry. The researchers later reported that by the late 1990s a system using this family of convolutional networks was reading over a tenth of all US cheques."
     ],
     "sources": [
       {
@@ -189,12 +189,12 @@
       "Cameras can locate faces in real time"
     ],
     "what": [
-      "保罗·维奥拉和迈克尔·琼斯让一系列由简到繁的判断快速排除没有人脸的区域，在普通计算机上实现实时人脸检测。",
-      "Paul Viola and Michael Jones used a sequence of increasingly detailed tests to discard regions without faces, enabling real-time face detection on a desktop computer."
+      "摄像头每秒传来许多画面，逐块仔细检查会浪费大量时间。维奥拉和琼斯先让程序做几个简单比较，例如眼睛周围是否比脸颊暗。明显不像脸的区域很快被排除，余下的小部分才交给下一轮更细致的检查。",
+      "A camera supplies many frames each second. Examining every patch in detail took too long. Paul Viola and Michael Jones started with a few quick comparisons, such as whether the eye region looked darker than the cheeks. The detector rejected obvious background patches and spent more time on the remaining candidates."
     ],
     "now": [
-      "开源工具 OpenCV 提供了训练好的检测器和示例，开发者可以直接在视频中框出人脸和眼睛。定位人脸本身并不能确认身份。",
-      "OpenCV supplied trained detectors and examples so developers could locate faces and eyes in video. Finding a face alone does not identify its owner."
+      "在论文测试的普通电脑上，程序每秒能处理 15 帧 384 × 288 像素的画面。后来，开源工具 OpenCV 提供训练好的检测器，开发者可以在视频里实时框出人脸和眼睛。屏幕上的方框只表示找到了疑似人脸，还无法回答这个人是谁。",
+      "On an ordinary computer in the study, the program processed 15 frames per second at 384 × 288 pixels. OpenCV later supplied trained detectors so developers could draw boxes around faces and eyes in video. A box marked a likely face. Establishing the person’s identity required a separate step."
     ],
     "sources": [
       {
@@ -225,12 +225,12 @@
       "Amazon explains item-based recommendations"
     ],
     "what": [
-      "亚马逊工程师发表论文，介绍如何根据人们常一起购买的商品，向顾客推荐与浏览或购买记录相关的物品。",
-      "Amazon engineers described how patterns in what people bought together could suggest products related to a shopper’s browsing or purchase history."
+      "顾客把一本书放进购物车，网站怎样马上推荐下一本？亚马逊工程师介绍了一种做法，先从大量购物记录中找出常被同一批人购买的商品，事先算好每件商品与哪些商品最相关。顾客选书时，网站就能查表生成推荐。",
+      "When a customer adds a book to a basket, how can the store instantly suggest another? Amazon engineers described how they used purchase histories to identify products often bought by the same people. They calculated related items in advance, so the site could look up suggestions as a customer shopped."
     ],
     "now": [
-      "顾客每选一件商品，推荐就能更新。亚马逊工程师报告，个性化推荐的点击率和购买转化率高于畅销榜等面向所有顾客的内容。",
-      "Recommendations updated with each selection. Amazon engineers reported higher click-through and purchase conversion rates for personalized suggestions than for untargeted content such as bestseller lists."
+      "顾客每多选一件商品，推荐内容就能随之变化。两个人即使打开同一个商店首页，看到的书和商品也会不同。亚马逊工程师报告，个性化推荐比面向所有人的畅销榜等内容更常引来点击，点击后购买的比例也更高。",
+      "Suggestions could change with each item a shopper chose. Two visitors to the same store homepage could see different books and products. Amazon engineers reported higher click-through and purchase conversion rates for personalized recommendations than for material shown to everyone, such as bestseller lists."
     ],
     "sources": [
       {
@@ -262,12 +262,12 @@
       "Driverless cars finish a desert race"
     ],
     "what": [
-      "斯坦福大学的无人车 Stanley 依靠传感器和学习算法辨别可行驶路面，用不到七小时赢得美国国防高级研究计划局的沙漠挑战赛。",
-      "Stanford’s Stanley used sensors and learned to distinguish drivable ground, winning DARPA’s desert challenge in under seven hours."
+      "美国国防高级研究计划局要求无人车在没有人驾驶的情况下穿过沙漠。车队赛前才拿到路线资料。斯坦福大学的 Stanley 用激光测量近处路面，再从这些路面的颜色学习怎样在摄像头画面中认出更远处可以通行的道路。",
+      "The US Defense Advanced Research Projects Agency challenged teams to cross desert terrain without a human driver. Teams received route details shortly before the start. Stanford’s Stanley used lasers to assess nearby ground and learned from its colors to recognize drivable terrain farther ahead in camera images."
     ],
     "now": [
-      "2004 年没有车辆跑完赛程的 5%，次年已有五支队伍完赛。工程师得以比较不同系统在同一条真实路线上的表现。",
-      "In 2004 no vehicle made it past 5% of the course. A year later five teams finished, giving engineers a chance to compare different systems on the same real route."
+      "2004 年的比赛中，没有一辆车跑过全程的 5%。2005 年已有五支队伍完赛，Stanley 以 6 小时 53 分 58 秒夺冠。比赛给工程师提供了同场检验感知和控制技术的机会，赛道上却没有城市交通中随时穿行的行人。",
+      "No vehicle covered more than 5% of the 2004 course. In 2005 five teams finished, and Stanley won in 6 hours, 53 minutes and 58 seconds. Teams could compare how their perception and control systems handled the same desert course. The competition did not test the unpredictable movements of pedestrians in city traffic."
     ],
     "sources": [
       {
@@ -291,12 +291,12 @@
       "CUDA opens graphics processors to general computing"
     ],
     "what": [
-      "英伟达公布 CUDA 架构，让程序员能把图形处理器上的大量计算单元用于图像渲染以外的任务。",
-      "NVIDIA unveiled CUDA, giving programmers a way to use the many parallel computing units of graphics processors for tasks beyond rendering images."
+      "图形处理器原本擅长同时计算画面上许多像素的颜色。训练图像识别模型时，程序也要在许多位置重复相似的计算。英伟达公布 CUDA 架构，让程序员能直接把这类计算分给显卡上的大量处理单元。",
+      "Graphics processors were built to calculate the colors of many pixels at once. Training an image recognition model also involves repeating similar calculations at many locations. NVIDIA introduced CUDA so programmers could distribute those operations directly across the many processing units of a graphics card."
     ],
     "now": [
-      "2012 年，AlexNet 团队在两块消费级显卡上用五六天完成训练，并公开了用 CUDA 编写的卷积计算工具。",
-      "In 2012 the AlexNet team trained its network on two consumer graphics cards in five to six days and shared its CUDA convolution software."
+      "2012 年，AlexNet 团队把大型图像识别网络分放在两块消费级显卡上，训练一次花五六天。他们还公开了用 CUDA 编写的卷积计算工具。其他实验室由此获得了可复用的程序，用来试验模型怎样从大量图片中学习。",
+      "In 2012 the AlexNet team split a large image recognition network across two consumer graphics cards. A training run took five to six days. The team also shared its CUDA code for convolution, the repeated calculation used to detect visual patterns. Other labs could reuse that code in their own image experiments."
     ],
     "sources": [
       {
@@ -328,12 +328,12 @@
       "Google Translate launches"
     ],
     "what": [
-      "谷歌推出最初只支持两种语言的在线翻译服务，用统计模型从已有译文中学习表达方式。",
-      "Google launched an online translation service covering two languages, using statistical models to learn from existing translations."
+      "谷歌推出最初只支持两种语言的在线翻译服务。面对一个有多种译法的词组，统计翻译系统会参考大量已有译文，估计哪些词组常常彼此对应，再判断拼成的句子在目标语言中是否常见。",
+      "Google launched an online translation service with two languages. For a phrase with several possible translations, statistical translation software looked at large collections of earlier translations to estimate which phrases often corresponded. It also assessed how likely the resulting sentence was in the target language."
     ],
     "now": [
-      "到 2016 年 4 月，谷歌公布的用户已超过五亿。手机用户在没有网络时也能用相机翻译路牌和菜单。",
-      "By April 2016 Google reported over 500 million users. Travellers could point a phone at signs and menus and read translations even without an internet connection."
+      "到 2016 年 4 月，谷歌报告这项服务已支持 103 种语言，用户超过五亿。翻译也走出了网页输入框。旅客把手机相机对准路牌或菜单，在部分语言之间即使没有网络也能看到译文，省去了逐个输入陌生文字的困难。",
+      "By April 2016 Google reported support for 103 languages and more than 500 million users. Translation had moved beyond a text box on a website. For supported languages, travelers could point a phone camera at a sign or menu and see a translation even offline, avoiding the need to type unfamiliar characters."
     ],
     "sources": [
       {
@@ -365,12 +365,12 @@
       "Deep networks learn one layer at a time"
     ],
     "what": [
-      "辛顿等人提出一种训练深度信念网络的方法。网络先逐层学习数据中的规律，再整体调整。",
-      "Geoffrey Hinton, Simon Osindero and Yee Whye Teh proposed training a deep belief network one layer at a time before refining the whole system."
+      "怎样让一层接一层的神经网络学会辨认手写数字？当时，直接从头训练许多层常常效果不佳。辛顿等人提出先让最底层从图片中学习规律，下一层再学习这些规律如何组合。各层有了基础后，再一起调整整个网络。",
+      "How could a network with many layers learn to recognize handwritten digits? Training all the layers from scratch often gave poor results. Geoffrey Hinton and colleagues trained the bottom layer to find patterns in the images, then trained another to find patterns in those results. They finally fine-tuned the layers together."
     ],
     "now": [
-      "这一研究方向随后进入语音识别。2012 年谷歌将预训练的深度网络用于安卓语音服务，报告识别错误率相对下降超过两成。",
-      "The approach was later adapted to speech. In 2012 Google put pretrained deep networks into Android speech recognition and reported a relative reduction in errors of over 20%."
+      "这种先逐层练习、再完成特定任务的思路也进入了语音识别。2012 年，谷歌把经过预训练的深度网络用于安卓手机的语音服务，报告识别错误率相对下降超过 20%。手机用户说出搜索词时，系统听错字词的机会随之减少。",
+      "The idea of learning patterns before tackling a particular task also reached speech recognition. In 2012 Google deployed pretrained deep networks in voice services on Android phones. The company reported a relative reduction of over 20% in recognition errors. Spoken search queries were less likely to be transcribed incorrectly."
     ],
     "sources": [
       {
@@ -403,12 +403,12 @@
       "The Netflix Prize exposes a privacy risk"
     ],
     "what": [
-      "Netflix 为改进电影推荐，向参赛者发布了超过 48 万名用户的评分和评分日期，用编号代替姓名。",
-      "Netflix invited competitors to improve movie recommendations using ratings and dates from over 480,000 customers whose names had been replaced with numbers."
+      "为了让系统更准确地猜出观众会给电影打几分，Netflix 举办了公开竞赛。参赛者拿到超过 48 万名用户给不同电影的评分和日期。公司把姓名换成编号，却保留了同一位观众多年积累的观影偏好。",
+      "Netflix held a public competition to improve predictions of how viewers would rate films. Entrants received movie ratings and their dates from more than 480,000 subscribers. Numbers replaced names, but each viewer’s distinctive history of preferences stayed together in the data."
     ],
     "now": [
-      "研究人员证明部分记录仍能与个人关联。到 2010 年，Netflix 已向美国联邦贸易委员会表示，将暂停第二轮竞赛计划。",
-      "Researchers showed that some records could still be linked to individuals. By 2010 Netflix had told the US Federal Trade Commission it would suspend plans for a second contest."
+      "研究人员发现，部分用户在别处公开发表的影评，足以把他们和竞赛中的评分记录联系起来。这意味着观众没有主动公开的电影喜好也可能被人认出。2010 年，美国联邦贸易委员会在结案信中记录，Netflix 已表示暂停第二轮竞赛计划。",
+      "Researchers showed that publicly posted movie ratings could connect some people with their contest records, potentially revealing preferences they had never shared in public. In a 2010 closing letter, the US Federal Trade Commission recorded Netflix’s decision to suspend plans for a second contest."
     ],
     "sources": [
       {
@@ -439,12 +439,12 @@
       "Human annotators build ImageNet"
     ],
     "what": [
-      "邓嘉等人介绍了 ImageNet，按词义层级整理照片，并请人核对图片是否属于指定类别。",
-      "Jia Deng and colleagues presented ImageNet, a collection that organised photographs by word meaning and relied on people to check category assignments."
+      "研究团队各用各的照片测试程序，很难判断谁更会认图。邓嘉等人介绍了 ImageNet 图像库，按词义把物体分成层层细类，例如“狗”下面还有不同犬种。团队从网上收集候选照片，再请人逐张核对图里是否真有目标物体。",
+      "When each lab tested software on its own photos, it was hard to tell which system recognized objects better. Jia Deng and colleagues introduced ImageNet, a collection organized by meaning, with specific dog breeds under broader categories such as dogs. People checked whether images gathered online actually showed the requested objects."
     ],
     "now": [
-      "2010 年起，参赛团队在同一批图像上比较识别能力。到 2014 年，赛事组织者已记录逾 50 家机构参与，标注人员的判断也成为评判模型的依据。",
-      "From 2010 teams could compare their models on common images. By 2014 the organisers reported participation from over 50 institutions, all relying on judgements made by annotators."
+      "2010 年开始的识别竞赛从图像库中选出 1,000 类物体，参赛者在同一套考题上交卷。人工标注的类别成了判断机器答对与否的标准。到 2014 年，主办方已记录超过 50 家机构参与，也留下了可逐年比较的成绩。",
+      "A competition launched in 2010 drew 1,000 object categories from the collection and gave teams a common test. Human judgments about the correct label became the standard for scoring software. By 2014 organizers reported participation by more than 50 institutions and could compare results across years."
     ],
     "sources": [
       {
@@ -476,12 +476,12 @@
       "Kinect turns movement into a controller"
     ],
     "what": [
-      "微软推出 Xbox 360 体感设备 Kinect，用深度摄像头和机器学习估计玩家身体各关节的位置。",
-      "Microsoft launched Kinect for Xbox 360, using a depth camera and machine learning to estimate the positions of players’ joints."
+      "微软为 Xbox 360 推出 Kinect。玩家在电视前抬起手臂，深度摄像头就能测出身体各处离镜头有多远。一种由微软团队发表的方法把画面里的点分到头、手臂和躯干等部位，再估计肩膀、手肘等关节的位置。",
+      "Microsoft introduced Kinect for Xbox 360. When players raised an arm in front of the television, a depth camera measured how far different parts of the body were from it. A method published by Microsoft researchers assigned points in the image to body parts, then estimated positions of joints such as shoulders and elbows."
     ],
     "now": [
-      "玩家可以用身体动作控制屏幕角色。微软团队随后公开了从单帧深度图识别身体部位的方法，其他研究者得以检验这套设计。",
-      "Players could control an on-screen character by moving their bodies. Microsoft researchers subsequently published their method for locating body parts in a single depth image, opening it to scrutiny."
+      "在支持体感操作的游戏中，玩家可以直接用身体动作指挥屏幕角色。微软团队随后发表研究，介绍怎样从单张深度图辨认不同体形、衣着和姿势的人。他们在 Xbox 360 的图形处理器上测试时，程序处理一帧画面只花约 5 毫秒。",
+      "In compatible games, players controlled characters through their movements. Microsoft researchers later described how their software could estimate a pose from a single depth image despite differences in body shape and clothing. On the Xbox 360 graphics processor, it analyzed a frame in about five milliseconds."
     ],
     "sources": [
       {
@@ -515,12 +515,12 @@
       "Watson wins a televised quiz"
     ],
     "what": [
-      "IBM 的沃森在电视问答节目《危险边缘》中击败两位名将，实时比较众多候选答案及支持证据。",
-      "IBM’s Watson beat two leading Jeopardy! champions by weighing many possible answers and the evidence for each in real time."
+      "电视问答节目《危险边缘》的线索常有双关语，选手还得决定值不值得冒险抢答。IBM 的沃森读到线索后，先列出许多可能的答案，再用不同办法寻找支持证据。只有当系统估计把握足够大时，它才按下抢答键。",
+      "Clues on the TV quiz show Jeopardy! often involved wordplay. Contestants also had to decide when to risk buzzing in. IBM’s Watson read a clue, proposed many possible answers and searched for evidence in several ways. The computer buzzed only when its confidence passed a threshold."
     ],
     "now": [
-      "数百万观众看到了机器处理双关语和常识题的表现。IBM 后来把沃森系列技术用于客服中心，帮助员工回答顾客提问。",
-      "Millions watched a machine tackle wordplay and trivia. IBM later deployed technology from the Watson family in call centres to help staff answer customers’ questions."
+      "数百万观众看到沃森击败两位名将肯·詹宁斯和布拉德·鲁特。节目把机器处理日常语言、权衡不同答案的过程带到了公众面前。后来，IBM 将沃森系列技术用于客服中心，帮助员工从资料中寻找回答顾客问题的依据。",
+      "Millions watched Watson defeat champions Ken Jennings and Brad Rutter. The broadcast gave viewers a look at how a machine weighed competing answers to questions in everyday language. IBM later applied technologies from the Watson family in customer service centers to help staff find information for answering callers’ questions."
     ],
     "sources": [
       {
@@ -544,12 +544,12 @@
       "Siri arrives on the iPhone 4S"
     ],
     "what": [
-      "苹果发布 iPhone 4S，用户可以用日常语言让 Siri 发短信、安排日程或根据地点设置提醒。",
-      "Apple unveiled the iPhone 4S with Siri, letting people send messages, schedule meetings or set location-based reminders by speaking naturally."
+      "苹果发布 iPhone 4S 时，用一句“到家时提醒我给妈妈打电话”展示 Siri 的用法。得到授权后，手机可以结合通讯录里的称呼、地点和提醒事项来执行请求。过去需要分别打开几个应用的事情，可以在一句话里交代。",
+      "Apple demonstrated Siri on the iPhone 4S with a request to be reminded to call Mom on getting home. With permission, the phone could connect names from the address book with a location and a reminder. One sentence could describe a task that previously involved several apps."
     ],
     "now": [
-      "到 2017 年，手机能在本地识别唤醒词。2019 年，用户对人工听取录音提出质疑后，苹果宣布改为由用户主动选择是否允许使用语音样本改进服务。",
-      "By 2017 phones could detect the wake phrase locally. After users questioned human review of recordings in 2019, Apple announced that sharing audio samples to improve Siri would require opting in."
+      "到 2017 年，设备能在本地辨认唤醒词。唤醒后说出的内容怎样处理，又引发隐私争议。2019 年，用户得知有人在评估服务质量时听取了部分录音。苹果随后宣布默认不保留请求录音，由用户主动选择是否提供样本。",
+      "By 2017 devices could recognize the wake phrase locally. What happened to requests after activation became a privacy issue. In 2019 users raised concerns about people listening to recordings during quality checks. Apple announced it would no longer keep request audio by default and would ask users to opt in to sharing samples."
     ],
     "sources": [
       {
@@ -588,12 +588,12 @@
       "AlexNet wins the ImageNet challenge"
     ],
     "what": [
-      "多伦多大学团队用显卡训练的深层卷积网络 AlexNet 赢得 ImageNet 图像识别竞赛。",
-      "A University of Toronto team won the ImageNet competition with AlexNet, a deep convolutional network trained on graphics processors."
+      "在 ImageNet 竞赛中，程序看到一张新照片，要从 1,000 个类别里选出最可能的答案。多伦多大学的克里热夫斯基等人用两块显卡训练深层卷积网络 AlexNet。它从大量标好类别的照片中学习怎样把边缘、纹理等线索组合起来辨认物体。",
+      "In the ImageNet challenge, a program had to choose among 1,000 categories for an unfamiliar photo. Alex Krizhevsky and his colleagues at the University of Toronto trained a deep convolutional network called AlexNet on two graphics cards. It learned from labeled photographs how to combine visual clues such as edges and textures to recognize objects."
     ],
     "now": [
-      "在相同训练数据下，正确类别未进入前五个答案的比例为 16.4%，亚军为 26.2%。到 2016 年，Facebook 已用深度学习给照片生成替代文字，视障用户可通过屏幕阅读器听取描述。",
-      "With identical training data, the correct label fell outside the top five guesses 16.4% of the time versus 26.2% for the runner-up. By 2016 Facebook used deep learning to generate photo descriptions for screen reader users."
+      "在使用相同训练数据的组别里，AlexNet 有 16.4% 的照片没能在前五个答案中猜对，亚军为 26.2%。这类识别技术后来进入日常服务。2016 年，Facebook 用深度学习为照片生成文字，视障用户能听到“画面中可能有三个人，在户外微笑”这样的描述。",
+      "With the same training data, AlexNet missed the correct label in its top five guesses on 16.4% of photos, compared with 26.2% for the runner-up. Related recognition techniques later reached everyday services. In 2016 Facebook began using deep learning to generate photo descriptions that screen readers could speak aloud, telling blind users that a photo might show three smiling people outdoors."
     ],
     "sources": [
       {
@@ -633,12 +633,12 @@
       "Amazon agrees to buy warehouse robot maker Kiva"
     ],
     "what": [
-      "亚马逊宣布以约 7.75 亿美元收购 Kiva Systems，让机器人把货架送到拣货员身边。",
-      "Amazon agreed to buy Kiva Systems for about $775 million to bring mobile shelving to warehouse workers."
+      "仓库接到一笔订单后，几件商品可能分放在相隔很远的货架。亚马逊宣布以约 7.75 亿美元收购 Kiva Systems。它的机器人能钻进活动货架底下，把整架货物抬起来送到拣货员面前，取完货再把货架运走。",
+      "Items in one order may sit on shelves far apart in a warehouse. Amazon announced a deal to acquire Kiva Systems for about $775 million. Kiva robots could slip beneath a mobile shelving unit, lift it, bring it to a picker and carry it away when the picker had finished."
     ],
     "now": [
-      "部分仓库的工人开始在工位上拣货和上架。到 2025 年 6 月，亚马逊称已在全球部署第一百万台机器人，统计包括多种机型。",
-      "Workers in some warehouses began picking and stowing items at stations. In June 2025 Amazon reported deploying its millionth robot worldwide across several types of machines."
+      "在采用这种布局的仓库，员工可以在工位上等货架送来，负责挑选、核对和上架，机器人承担库区间的搬运。到 2025 年 6 月，亚马逊称已在全球部署第一百万台机器人。这个数字包括多种机型，无法直接折算成减少了多少岗位。",
+      "In warehouses with this layout, workers could stay at stations to pick, check and stow goods while robots moved shelves across the building. In June 2025 Amazon reported deploying its millionth robot worldwide. That total covered several kinds of machines and gives no direct measure of how many jobs changed."
     ],
     "sources": [
       {
@@ -677,12 +677,12 @@
       "Word vectors make associations measurable"
     ],
     "what": [
-      "米科洛夫等人公布了后来用于 word2vec 的方法，用一组数字表示每个词，让用法相近的词在数学空间里彼此靠近。",
-      "Tomas Mikolov and colleagues described methods later used in word2vec to represent each word with numbers, placing words used in similar contexts close together."
+      "如果两个词经常出现在相似的句子里，程序能否由此推断它们用法相近？米科洛夫等人提出后来用于 word2vec 的训练方法。程序反复练习根据上下文猜词等任务，把每个词变成一组数字，让用法相近的词在数学上靠得更近。",
+      "Could a program tell that words had similar uses by looking at the sentences around them? Tomas Mikolov and colleagues proposed training methods later used in word2vec. Through tasks such as guessing a word from its neighbors, a program learned a list of numbers for each word. Similar uses placed words close together mathematically."
     ],
     "now": [
-      "2016 年，研究者发现从谷歌新闻语料学到的词向量把职业和性别刻板印象联系在一起，还提出了减轻这些偏差的方法。",
-      "In 2016 researchers found occupational gender stereotypes in vectors trained on Google News text and demonstrated ways to reduce those associations."
+      "这种方法也把人们写作时带入的偏见变成了能测量的关联。2016 年，研究人员发现，使用谷歌新闻语料训练的词向量把“接待员”这类职业与女性联系起来。团队随后试验了怎样削弱这种联系，同时保留词义中原有的性别差异。",
+      "The method also made stereotypes in written material measurable. In 2016 researchers found that vectors trained on Google News articles associated occupations such as receptionist with women. They tested a way to weaken those associations while keeping distinctions where gender was part of a word’s meaning."
     ],
     "sources": [
       {
@@ -714,12 +714,12 @@
       "Generative adversarial networks pair two rivals"
     ],
     "what": [
-      "古德费洛等人提出生成对抗网络（GAN），让一个模型生成样本，另一个学习分辨生成样本与真实数据。",
-      "Ian Goodfellow and colleagues introduced generative adversarial networks (GANs), pairing a model that creates examples with one that learns to distinguish them from real data."
+      "古德费洛等人提出生成对抗网络（GAN），让两个模型在反复交手中学习。以画肖像为例，一个模型试着生成新面孔，另一个拿到真实画作和生成图，练习分辨来源。前者利用后者的判断调整画法，后者也得不断寻找新的破绽。",
+      "Ian Goodfellow and colleagues proposed generative adversarial networks (GANs), in which two models learn through competition. In a portrait example, one model produces new faces while another tries to distinguish generated pictures from real paintings. The first model adjusts its output in response to the second, which must keep learning to spot new flaws."
     ],
     "now": [
-      "2018 年 10 月，法国团体 Obvious 用 GAN 制作的肖像《埃德蒙·贝拉米》在佳士得以 43.25 万美元成交，画面上的签名是一段数学公式。",
-      "In October 2018 a GAN portrait by the French collective Obvious, Edmond de Belamy, sold for $432,500 at Christie’s. A mathematical formula served as its signature."
+      "法国团体 Obvious 用约 1.5 万幅肖像画训练这类系统，制作了《埃德蒙·贝拉米》。2018 年 10 月，这幅作品在纽约佳士得以 43.25 万美元成交。画面右下角的签名是一段数学公式，拍卖行也向买家介绍了两个模型如何参与创作。",
+      "The French collective Obvious trained such a system on around 15,000 portraits to produce Edmond de Belamy. In October 2018 the work sold at Christie’s in New York for $432,500. A mathematical formula occupied the usual place of the artist’s signature, and the auction house explained to buyers how the two models contributed to the picture."
     ],
     "sources": [
       {
@@ -751,12 +751,12 @@
       "Deep reinforcement learning faces 49 games"
     ],
     "what": [
-      "DeepMind 在《自然》报告了深度 Q 网络（DQN）的测试结果，同一套算法能从屏幕像素和得分反馈中学会玩不同的游戏。",
-      "DeepMind reported in Nature how its deep Q-network (DQN) used the same learning algorithm to master different tasks from screen pixels and game scores."
+      "玩电子游戏时，眼前能多拿几分的一步，也可能让后面更难过关。DeepMind 在《自然》介绍深度 Q 网络（DQN），让程序从屏幕像素和游戏得分出发，反复尝试不同操作，逐渐学会估计每种走法今后能带来多少分。",
+      "In a video game, an action that earns points right away may make a later stage harder. DeepMind described its deep Q-network (DQN) in Nature. Working from screen pixels and game scores, it tried actions repeatedly and learned to estimate how many points each choice could bring over time."
     ],
     "now": [
-      "研究者有了横跨 49 款游戏的比较结果。到 2020 年，后续系统 Agent57 在扩充后的全部 57 款游戏中都超过了测试采用的人类基准分数。",
-      "Researchers could compare results across 49 games. In 2020 a successor, Agent57, beat the human reference score on every game in the expanded set of 57."
+      "团队使用同一套算法和设置，分别训练程序玩 49 款雅达利游戏。研究者可以比较它擅长哪些任务、在哪些游戏中仍然落后。到 2020 年，后续系统 Agent57 在扩充后的 57 款游戏中逐一超过了测试采用的人类基准分数。",
+      "The team trained programs separately on 49 Atari games using the same algorithm and settings. Researchers could compare what the approach handled well and where it struggled. In 2020 a successor, Agent57, exceeded the human reference score on each of the 57 games in the expanded test."
     ],
     "sources": [
       {
@@ -789,12 +789,12 @@
       "Google releases TensorFlow as open source"
     ],
     "what": [
-      "谷歌公开了训练和运行机器学习模型的软件 TensorFlow，允许外部研究者使用和修改其代码。",
-      "Google released TensorFlow, software for training and running machine learning models, so outside researchers could use and modify its code."
+      "训练神经网络需要反复计算模型错了多少，再调整内部参数。谷歌把处理这类计算的 TensorFlow 软件开源，外部团队可以查看和修改代码。开发者能在这个共同基础上试验自己的模型，省下从头编写底层计算程序的工夫。",
+      "Training a neural network involves repeatedly measuring its errors and adjusting its internal settings. Google opened the source code for TensorFlow, software for carrying out these calculations. Outside developers could inspect and modify it and experiment with models without first writing the underlying numerical routines themselves."
     ],
     "now": [
-      "谷歌用 TensorFlow 改进照片搜索。支付平台 PayPal 则用它识别随时间变化的欺诈交易模式。据项目案例介绍，这提高了拦截欺诈交易的准确性。",
-      "Google used TensorFlow for photo search. PayPal used it to recognize changing patterns of fraudulent transactions. The project’s case study reported greater accuracy in blocking fraud."
+      "谷歌把 TensorFlow 用于照片搜索，让人能按照片里出现的东西寻找旧照片。支付平台 PayPal 也用同一套工具训练模型，识别随时间变化的欺诈交易模式。据 TensorFlow 项目公布的案例，PayPal 拦截欺诈交易的准确性有所提高。",
+      "Google used TensorFlow in photo search so people could find pictures by what appeared in them. The payment service PayPal used the same toolkit to train models to recognize changing patterns of fraudulent transactions. According to the project’s case study, PayPal became more accurate at identifying which fraudulent payments to decline."
     ],
     "sources": [
       {
@@ -825,12 +825,12 @@
       "Residual networks make much deeper models trainable"
     ],
     "what": [
-      "何恺明等人公布残差网络 ResNet，让一些层只学习在原有信息上需要做的改动，成功训练了 152 层的图像模型。",
-      "Kaiming He and colleagues presented ResNet, a design that let layers learn adjustments to information passed along from earlier layers, enabling a 152-layer image model."
+      "研究人员发现，给图像识别网络多加几层，有时连训练时见过的图片也认得更差。何恺明等人提出残差网络 ResNet，给信息留下一条可以越过几层的通道。中间几层只需学习在原来结果上应增加或减少什么。",
+      "Adding layers to an image recognition network could make it perform worse even on pictures it had already seen during training. Kaiming He and colleagues proposed ResNet, a network with paths that carry information across several layers unchanged. The intervening layers learn what to add to or subtract from the earlier result."
     ],
     "now": [
-      "团队拿下 2015 年 ImageNet 分类赛冠军。2017 年，Mask R-CNN 团队用 ResNet 区分照片中的不同物体，并逐个勾出轮廓。",
-      "The team won the 2015 ImageNet classification challenge. In 2017 researchers used ResNet in Mask R-CNN to trace the outlines of individual objects in a photograph."
+      "团队成功训练了 152 层的模型，并赢得 2015 年 ImageNet 分类赛。2017 年，Mask R-CNN 的研究者把 ResNet 用作分析图片的基础。在一张有好几个人的照片里，程序可以把每个人单独找出来，沿着各自的身体勾出轮廓。",
+      "The team trained a 152-layer network and won the 2015 ImageNet classification competition. In 2017 the researchers behind Mask R-CNN used ResNet to extract visual patterns from images. In a photograph containing several people, their system could pick out each individual and trace a separate outline around each body."
     ],
     "sources": [
       {
@@ -863,12 +863,12 @@
       "AlphaGo beats Lee Sedol"
     ],
     "what": [
-      "AlphaGo 在首尔以 4 比 1 击败李世石，第二局第 37 手出乎许多围棋高手的意料。",
-      "AlphaGo beat Lee Sedol 4–1 in Seoul, surprising many experts with move 37 in the second game."
+      "围棋每一步都有大量选择，棋手靠经验判断哪些地方值得深算。DeepMind 的 AlphaGo 从人类棋谱和自我对弈中学习，用神经网络挑选值得推演的落点、评估局势。在首尔与李世石的第二局中，第 37 手出乎许多高手的意料。",
+      "Each turn in Go offers many choices. Experienced players judge which moves deserve deeper study. DeepMind’s AlphaGo learned from human games and from playing against itself. It used neural networks to select promising moves for further search and to evaluate positions. Its 37th move in the second game against Lee Sedol in Seoul surprised many experts."
     ],
     "now": [
-      "一项涵盖 1950 至 2021 年间 580 多万手职业棋谱的研究发现，超强围棋程序出现后，棋手尝试的新招更多，AI 评估的决策质量也提高了。研究无法单独测出这场比赛的影响。",
-      "A study of over 5.8 million professional moves from 1950 to 2021 found more novel moves and better AI-rated decisions after superhuman Go programs emerged. It could not isolate the effect of this match."
+      "AlphaGo 以 4 比 1 获胜。据 DeepMind 统计，全球有超过两亿人观看比赛。后来，研究者回看 1950 至 2021 年间超过 580 万手职业棋谱，发现超强围棋程序出现后，职业棋手试出更多新招，按 AI 评估的决策质量也有所提高。研究观察到的是棋坛长期变化，无法单独算出这场比赛的作用。",
+      "AlphaGo won 4–1. DeepMind reported a global audience of over 200 million. Years later, researchers reviewed more than 5.8 million professional moves played from 1950 to 2021. After programs surpassed elite players, professionals tried more novel moves and the quality of their decisions rose as measured by AI analysis. The study tracked a long-term shift in play and could not isolate the contribution of that single match."
     ],
     "sources": [
       {
@@ -901,12 +901,12 @@
       "The Tay chatbot posts discriminatory messages"
     ],
     "what": [
-      "微软在推特推出聊天机器人 Tay，部分用户随即诱导它发布侮辱性和种族歧视言论。",
-      "Microsoft released its Tay chatbot on Twitter, where some users promptly coaxed it into posting abusive and racist messages."
+      "微软为研究日常对话，在推特上推出以青少年口吻与人交流的聊天机器人 Tay。任何用户都能公开与它交谈。上线后，一些人故意诱导它重复攻击性内容，Tay 随后发布了带有侮辱和种族歧视的言论。",
+      "Microsoft launched Tay on Twitter to study informal conversation. The chatbot spoke in the style of a teenager and anyone could talk to it in public. Some people deliberately prompted Tay to repeat abusive material. Its account began posting insults and racist statements."
     ],
     "now": [
-      "Tay 在约 16 小时后停止发帖，微软删除了部分言论并宣布调整系统。公开对话中的其他人也看到了这些攻击性内容。",
-      "Tay stopped posting after about 16 hours. Microsoft removed some public messages and announced changes after bystanders as well as participants had been exposed to the abuse."
+      "这些回复出现在公开时间线上，受到攻击的群体和没有参加对话的人都能看到。上线约 16 小时后，Tay 停止发帖。微软删除了部分言论，宣布调整系统。原本研究人与程序怎样对话的试验，几小时内就变成了公开平台上的内容管理事件。",
+      "The replies appeared on a public feed where people targeted by the abuse and bystanders could see them. Tay stopped posting about 16 hours after launch. Microsoft removed some messages and announced changes to the system. Within hours an experiment in conversation had become a public content moderation incident."
     ],
     "sources": [
       {
@@ -937,12 +937,12 @@
       "Recidivism scores come under public scrutiny"
     ],
     "what": [
-      "调查机构 ProPublica 报道，在佛罗里达州一个县的样本中，COMPAS 将未再犯的黑人被告误判为较高风险的比例接近白人被告的两倍。",
-      "ProPublica reported that in one Florida county, Black defendants who did not reoffend were nearly twice as likely as their white counterparts to have been flagged as higher risk by COMPAS."
+      "美国一些法院参考 COMPAS 评分，评估被告再次犯罪的风险。ProPublica 比对佛罗里达州一个县的评分和随后两年的记录。在没有再被指控犯罪的人里，黑人被告被误列为较高风险的比例接近白人的两倍。评分公司质疑这项分析的方法。",
+      "Some US courts consulted COMPAS scores to assess the risk of reoffending. ProPublica compared scores in one Florida county with records over the next two years. Among people who faced no new charges, Black defendants were almost twice as likely as white defendants to have been labeled higher risk. The vendor disputed the methodology."
     ],
     "now": [
-      "同年 7 月，威斯康星州最高法院在另一起案件中允许法官有限度地参考评分，并要求随报告说明局限，评分不得决定是否监禁或刑罚轻重。",
-      "In a separate case that July, Wisconsin’s supreme court allowed limited use of the score with written cautions. It could not determine incarceration or the severity of a sentence."
+      "这场争论让公众看到，评估一套系统时，除了看总体准确率，还得问误判落在谁身上。同年 7 月，威斯康星州最高法院在另一起案件中允许法官有限度地参考评分，要求报告附上局限说明，评分不得决定是否监禁或刑罚轻重。",
+      "The debate made a distinction visible to the public. An overall accuracy figure can conceal who bears the cost of errors. In a separate case that July, Wisconsin’s Supreme Court allowed limited use of COMPAS with warnings about its limitations. A score could not determine whether someone went to prison or how severe a sentence should be."
     ],
     "sources": [
       {
@@ -974,12 +974,12 @@
       "Machine learning tunes data centre cooling"
     ],
     "what": [
-      "DeepMind 披露，谷歌在运行中的数据中心用神经网络预测不同设备设置对能耗和温度的影响。",
-      "DeepMind reported using neural networks in an operating Google data centre to predict how equipment settings would affect energy use and temperature."
+      "数据中心的服务器持续发热，水泵、冷却塔等设备要相互配合，把温度控制在安全范围。DeepMind 披露，团队用谷歌机房里数千个传感器记录的温度、功率和泵速等数据训练神经网络，预测改变设备设置后的耗电量和温度。",
+      "Servers generate heat continuously. Pumps, cooling towers and other equipment work together to keep temperatures safe. DeepMind described how its team used temperature, power and pump speed readings from thousands of sensors in a Google facility to train neural networks to predict energy use and temperatures under different settings."
     ],
     "now": [
-      "团队报告测试期间制冷耗电量最多降低 40%。该比例只衡量制冷，不能据此推算整个机房或全球数据中心的节电量。",
-      "The team reported savings of up to 40% in electricity used for cooling during the test. That percentage applies only to cooling, leaving the change in total electricity demand a separate question."
+      "工程师可以先比较几套设置对能耗和温度的影响，再决定怎样运行设备。团队报告，实际测试期间，制冷所需的耗电量最多下降了 40%。服务器执行计算本身也用电，因此不能把这项结果理解为整座数据中心少用了四成电。",
+      "Engineers could compare the energy and temperature consequences of different settings before changing how the equipment ran. DeepMind reported savings of up to 40% in electricity for cooling during live tests. Servers also used power to perform computations, so the figure cannot be applied to the electricity bill of the whole facility."
     ],
     "sources": [
       {
@@ -1004,12 +1004,12 @@
       "YouTube describes its neural recommender"
     ],
     "what": [
-      "YouTube 的研究团队介绍了平台如何用一个神经网络从海量视频中挑选候选内容，再用另一个网络决定每位观众先看到什么。",
-      "YouTube researchers described how one neural network selected videos from a vast catalogue and another ranked them for each viewer."
+      "同一时刻打开 YouTube，两位用户看到的视频往往不同。平台团队公开了其中的两步做法。第一个神经网络根据观看记录等线索，从海量视频中挑出一小批候选。第二个网络再给候选视频打分，决定哪些排在前面。",
+      "Two people opening YouTube at the same time often see different videos. The platform’s researchers described two steps behind that difference. One neural network uses cues such as viewing history to select a small pool from the full catalog. A second network scores those candidates to decide which appear first."
     ],
     "now": [
-      "到 2021 年，YouTube 称推荐带来的观看量已超过订阅或搜索。创作者可以接触到从未订阅自己频道的观众。",
-      "By 2021 YouTube reported that recommendations generated more viewing than subscriptions or search. Creators could reach viewers who had never subscribed to their channels."
+      "到 2021 年，YouTube 称推荐带来的观看量已超过频道订阅或搜索。创作者由此可以接触从未订阅自己频道的观众。平台还通过问卷询问用户看完后是否满意，同一段视频吸引了多少点击只是决定它能否继续被推荐的因素之一。",
+      "By 2021 YouTube reported that recommendations drove more viewing than channel subscriptions or search. Creators could reach people who had never subscribed to their channels. YouTube also surveyed viewers about their satisfaction after watching, making the number of clicks just one consideration in deciding what to recommend next."
     ],
     "sources": [
       {
@@ -1041,12 +1041,12 @@
       "Neural translation reaches a mass audience"
     ],
     "what": [
-      "谷歌将英语与中文、法语等八种语言间的双向翻译切换到神经网络，覆盖当时超过 35% 的翻译请求。",
-      "Google switched translation between English and eight other languages, including Chinese and French, to neural networks in both directions, covering over 35% of queries."
+      "一个词有几种意思，选哪一种往往要读完整句话。谷歌把英语与中文、法语等八种语言之间的双向翻译换成神经网络。新系统会结合整句话的语境选择译法，减少过去先把句子切成短语、再逐段拼接时出现的生硬表达。",
+      "A word with several meanings can be hard to translate until the whole sentence is clear. Google switched translation in both directions between English and eight languages, including Chinese and French, to neural networks. Using the context of a whole sentence helped the system choose meanings and reduce the awkward phrasing that resulted from piecing together shorter fragments."
     ],
     "now": [
-      "到 2024 年，谷歌翻译一次增加了包括粤语和沃洛夫语在内的 110 种语言，更多使用者可以用母语查阅外文资料。",
-      "In 2024 Google Translate added 110 languages in one release, including Cantonese and Wolof. More people could read foreign material in their own languages."
+      "首批切换的语言组合已覆盖当时超过 35% 的谷歌翻译请求。此后，谷歌又引入其他语言模型。2024 年，服务一次新增粤语、沃洛夫语等 110 种语言，更多读者可以直接把外文资料译成自己的母语。不同语言的翻译质量仍需分别检验。",
+      "The initial language pairs covered more than 35% of Google Translate requests at the time. Google later introduced other language models. In 2024 it added 110 languages in one release, including Cantonese and Wolof, enabling more people to read foreign material in their own language. Accuracy still needed to be assessed for each language."
     ],
     "sources": [
       {
@@ -1078,12 +1078,12 @@
       "The Transformer changes language model design"
     ],
     "what": [
-      "《Attention Is All You Need》提出 Transformer 架构，用注意力机制直接衡量一句话中不同位置的词之间有多大关联。",
-      "The paper “Attention Is All You Need” introduced the Transformer, using attention to weigh relationships between words at different positions in a sentence."
+      "翻译“奖杯放不进箱子，因为它太大了”时，要判断“它”指奖杯还是箱子。《Attention Is All You Need》提出 Transformer 架构。它让句中每个词直接衡量其他词对理解自己的重要性，训练时还能同时处理多个位置，减少逐词传递信息的等待。",
+      "When translating “The trophy won’t fit in the box because it is too big,” a system must work out what “it” refers to. The paper Attention Is All You Need introduced the Transformer. Its attention mechanism lets each word weigh clues from other words directly. During training it can process many positions in parallel, reducing the need to pass information along one word at a time."
     ],
     "now": [
-      "最初的论文用翻译验证了这套架构。到 2020 年，谷歌称基于它开发的 BERT 已参与处理几乎所有英语搜索。2023 年，OpenAI 的技术报告确认 GPT-4 也采用了这套架构。",
-      "The paper tested the design on translation. By 2020 Google said BERT, built on the Transformer, helped process almost every English-language search. In 2023 OpenAI confirmed in its technical report that GPT-4 used the architecture too."
+      "研究者最初用英译德、英译法测试这套设计。到 2020 年，谷歌称基于它开发的 BERT 已参与处理几乎所有英语搜索，帮助判断用户真正要查什么。2023 年的 GPT-4 技术报告又记录了这套架构怎样用于生成文字。同一项翻译研究由此进入搜索和对话两种日常服务。",
+      "The researchers first tested the design on English-to-German and English-to-French translation. By 2020 Google said BERT, built on that design, helped interpret nearly every English search. The 2023 GPT-4 technical report documented the use of the same architecture to generate text. Work first evaluated on translation had reached everyday search and conversation."
     ],
     "sources": [
       {
@@ -1130,12 +1130,12 @@
       "China publishes its national AI development plan"
     ],
     "what": [
-      "中国国务院公布《新一代人工智能发展规划》，把基础研究、人才培养和产业应用纳入同一份面向 2030 年的国家规划。",
-      "China’s State Council published its New Generation Artificial Intelligence Development Plan, bringing research, education and industrial applications into a national strategy through 2030."
+      "从语音识别到工业生产，不同领域都在尝试使用 AI，却各自需要数据、技术人员和开发工具。中国国务院公布《新一代人工智能发展规划》，把基础研究、人才培养和产业应用列入同一份面向 2030 年的规划，并提出建设开放创新平台。",
+      "Fields ranging from speech recognition to manufacturing needed data, skilled workers and tools to develop AI applications. China’s State Council published its New Generation Artificial Intelligence Development Plan. The strategy through 2030 brought basic research, education and industrial applications together and called for open innovation platforms."
     ],
     "now": [
-      "科技部随后制定了开放创新平台的建设指引。仅 2019 年 8 月下旬就有十个新平台启动，企业和研究机构开始围绕专门领域共享开发资源。",
-      "The Ministry of Science and Technology issued guidelines for open innovation platforms. Ten new platforms launched in late August 2019 alone, bringing companies and researchers together to share development resources in specialised fields."
+      "科技部随后制定了平台建设指引。2019 年 8 月下旬就有十个新平台启动，参与者包括企业和研究机构。各个平台围绕语音识别、计算机视觉、智能家居等特定方向组织资源，向其他开发者提供工具和技术服务。",
+      "The Ministry of Science and Technology issued guidelines for building the platforms. Ten new ones launched in late August 2019 alone. Companies and research institutions organized resources around specific areas such as speech recognition, computer vision and smart home devices to make tools and technical services available to other developers."
     ],
     "sources": [
       {
@@ -1166,12 +1166,12 @@
       "Gender Shades audits commercial face analysis"
     ],
     "what": [
-      "乔伊·布奥拉姆维尼和蒂姆尼特·格布鲁按肤色与性别交叉分组，测试三个商业系统对人脸图像进行二元性别分类的表现。",
-      "Joy Buolamwini and Timnit Gebru tested three commercial systems that assigned binary gender labels to faces, breaking results down by skin tone and gender."
+      "人脸分析系统即使平均错误率很低，也可能在某些人身上经常出错。乔伊·布奥拉姆维尼和蒂姆尼特·格布鲁测试三个商业系统，交叉比较不同肤色和性别组的结果。这里考的是程序能否把照片按男女两类归类，没有测试认出某个人的身份。",
+      "An average error rate can conceal repeated mistakes for particular groups. Joy Buolamwini and Timnit Gebru tested three commercial systems, breaking down results by skin tone and gender together. The task was to assign a binary gender label to each face. The researchers did not test whether a system could identify an individual."
     ],
     "now": [
-      "深色皮肤女性组的最高错误率为 34.7%，浅色皮肤男性组为 0.8%，这两个数字只衡量性别分类。IBM、微软和旷视都在七个月内更新了系统，复测时各组差距缩小。",
-      "Error rates reached 34.7% for darker-skinned women and at most 0.8% for lighter-skinned men on this classification task. IBM, Microsoft and Megvii all released updates within seven months and the gaps narrowed on retesting."
+      "在三个系统中，深色皮肤女性组的最高错误率为 34.7%，浅色皮肤男性组最高为 0.8%。审查结果公开后七个月内，IBM、微软和旷视都发布了更新版本。研究者复测时发现，各组之间的差距缩小，深色皮肤女性组改善最明显。",
+      "Across the three systems, error rates reached 34.7% for darker-skinned women and at most 0.8% for lighter-skinned men. Within seven months of the audit, IBM, Microsoft and Megvii all released updated versions. On retesting, disparities between groups had narrowed, with the greatest improvement for darker-skinned women."
     ],
     "sources": [
       {
@@ -1204,12 +1204,12 @@
       "Reddit bans communities sharing nonconsensual deepfakes"
     ],
     "what": [
-      "Reddit 修改平台规则并关闭传播未经当事人同意合成的私密影像的社群。",
-      "Reddit changed its rules and closed communities sharing synthetic intimate images made without the subjects’ consent."
+      "过去，平台处理未经许可流传的私密影像时，通常面对的是实际拍摄的照片或录像。合成技术带来了另一种侵害，一个人即使从未参加拍摄，面容也可能被置入伪造影像。Reddit 修改规则，关闭了传播这类非自愿换脸影像的社群。",
+      "Platforms addressing the unauthorized sharing of intimate images had generally dealt with actual photographs or recordings. Synthetic media introduced another form of harm. A person’s likeness could appear in fabricated footage even if they had never been filmed. Reddit changed its rules and closed communities sharing such images without consent."
     ],
     "now": [
-      "即使当事人从未参加拍摄，伪造影像也纳入了平台的删除范围。美国政府问责局在 2020 年指出，此类滥用对女性的伤害尤其突出。",
-      "The removal policy covered fabricated images even when the person depicted had never been filmed. In 2020 the US Government Accountability Office documented the disproportionate harm to women."
+      "平台把伪造影像也纳入删除范围，当事人可以针对未经同意使用自己面容的内容提出申诉。美国政府问责局 2020 年报告指出，这类滥用尤其伤害女性。即使影像内容纯属虚构，被冒用者遭受的隐私和名誉损害仍然真实。",
+      "The removal policy now covered fabricated material, giving people grounds to challenge the use of their likeness without consent. In 2020 the US Government Accountability Office reported that such abuse disproportionately affected women. Even where the events shown were fictional, those depicted faced real harms to privacy and reputation."
     ],
     "sources": [
       {
@@ -1242,12 +1242,12 @@
       "An Uber test vehicle kills a pedestrian"
     ],
     "what": [
-      "美国亚利桑那州坦佩市，一辆处于自动驾驶模式、车内配有安全员的优步测试车撞上行人伊莱恩·赫茨伯格，致其死亡。",
-      "An Uber test vehicle operating autonomously with a safety driver on board struck and killed Elaine Herzberg in Tempe, Arizona."
+      "美国亚利桑那州坦佩市，伊莱恩·赫茨伯格夜间推着自行车横过马路，被一辆处于自动驾驶模式的优步测试车撞倒，送医后死亡。当时驾驶席上坐有安全员。测试车上路时，普通行人也成了这套人机协作安排所影响的人。",
+      "In Tempe, Arizona, Elaine Herzberg was walking a bicycle across a road at night when an Uber test vehicle operating in autonomous mode struck her. She died after being taken to hospital. A safety driver was in the vehicle. Testing on public streets meant pedestrians also depended on how the system and its human supervisor worked together."
     ],
     "now": [
-      "优步暂停了北美所有城市的自动驾驶道路测试。美国国家运输安全委员会和国家公路交通安全管理局派员调查。",
-      "Uber suspended self-driving tests in every North American city where it was testing. Two US transportation safety agencies sent investigators to Tempe."
+      "优步暂停了在北美各城市的自动驾驶道路测试。美国国家运输安全委员会和国家公路交通安全管理局派员调查。一起发生在坦佩的事故使多地试验同时中断，也让安全员在自动驾驶测试中承担的职责受到公众审视。",
+      "Uber suspended self-driving road tests in every North American city where it was testing. The US National Transportation Safety Board and National Highway Traffic Safety Administration sent investigators. One crash in Tempe had interrupted trials across several cities and drawn public scrutiny to the responsibilities of safety drivers."
     ],
     "sources": [
       {
@@ -1279,12 +1279,12 @@
       "US regulators authorise autonomous eye screening"
     ],
     "what": [
-      "美国食品药品监督管理局准许医护人员使用 IDx-DR，为尚未确诊糖尿病视网膜病变的成年糖尿病患者自动筛查这类病变。",
-      "The US Food and Drug Administration authorised IDx-DR to screen adults with diabetes who had no prior diagnosis of diabetic retinopathy."
+      "糖尿病可能损伤眼底视网膜，患者本人在早期却不一定察觉。美国食品药品监督管理局准许 IDx-DR 用于尚未确诊这类眼病的成人糖尿病患者。基层诊所拍摄眼底图像后，系统可以自行分析照片，提示哪些患者需要转到眼科。",
+      "Diabetes can damage the retina before patients notice changes in vision. The US Food and Drug Administration authorized IDx-DR for adults with diabetes who had no previous diagnosis of diabetic retinopathy. Staff at a primary care clinic could take retinal photographs and have the system analyze them and recommend a referral."
     ],
     "now": [
-      "基层诊所可以当场得到转诊建议。美国 10 家诊所共招募 900 人参加验证试验，在可分析的样本中，系统识别出约 87% 达到转诊标准的患者。",
-      "Primary care clinics could get a referral recommendation on site. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients the system identified about 87% of those meeting the disease threshold for referral."
+      "基层医护人员可以在患者就诊时就拿到筛查结果，省去等待眼科医生逐张阅片的步骤。美国 10 家诊所招募 900 人参加验证试验。在可分析的样本中，系统识别出约 87% 达到转诊标准的患者，仍有一部分患者被漏掉。",
+      "Primary care staff could obtain a screening result during a visit without waiting for an eye specialist to read each image. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients, the system identified about 87% of those who met the disease threshold for referral. Some cases were missed."
     ],
     "sources": [
       {
@@ -1323,12 +1323,12 @@
       "The EU restricts fully automated decisions"
     ],
     "what": [
-      "欧盟《通用数据保护条例》开始适用，第 22 条原则上限制完全依靠自动处理作出具有法律效力或类似重大影响的个人决定，同时规定了例外。",
-      "The EU General Data Protection Regulation began to apply, restricting decisions based solely on automated processing that have legal or similarly significant effects on individuals, subject to exceptions."
+      "申请贷款的人若被电脑直接拒绝，能要求真人重新考虑吗？欧盟《通用数据保护条例》开始适用，第 22 条原则上限制完全由自动处理作出、对个人有法律效力或类似重大影响的决定。订立合同所必要的情形、本人明确同意等有规定的例外。",
+      "Could a loan applicant ask a person to reconsider an automatic rejection? Article 22 of the EU General Data Protection Regulation generally restricted decisions based solely on automated processing that have legal or similarly significant effects on individuals. Exceptions include cases necessary for entering into a contract and cases with explicit consent."
     ],
     "now": [
-      "2023 年，欧盟法院裁定，如果银行在发放贷款时把征信机构 SCHUFA 的评分当作决定性依据，这种评分本身就可能受自动决策规则约束。",
-      "In 2023 the EU’s Court of Justice ruled that a score from the credit agency SCHUFA falls under these rules when a bank gives it a determining role in granting credit."
+      "在合同必要或明确同意等例外下，个人仍有权要求人工介入、表达意见和质疑决定。2023 年，欧盟法院在涉及征信机构 SCHUFA 的案件中裁定，若银行把信用评分当作决定性依据，生成评分这一步本身就可能受自动决策规则约束。",
+      "Under the contract and consent exceptions, individuals retained rights to human intervention, to express their views and to contest a decision. In a 2023 case involving the credit agency SCHUFA, the EU’s Court of Justice ruled that producing a score can itself fall under automated decision rules when a bank gives it a determining role in granting credit."
     ],
     "sources": [
       {
@@ -1366,12 +1366,12 @@
       "BERT reads context on both sides of a word"
     ],
     "what": [
-      "谷歌研究者发表 BERT 论文，介绍如何在训练中结合一个词左右两侧的信息来判断词义。",
-      "Google researchers introduced BERT, a model trained to interpret a word using context from both sides."
+      "读到“他在银行门口等人”，人会根据前后文理解“行”字。谷歌研究者发表 BERT 论文，让模型在训练时反复做类似的填空题。遮住句中一部分词，再让它同时参考空白左右的信息猜出缺词，从中学习词与词之间的关系。",
+      "The word “bank” can mean different things in “the bank approved a loan” and “the river bank flooded.” Google researchers introduced BERT, trained in part through a fill-in-the-blank exercise. They hid some words in a sentence and had the model use clues on both sides of each gap to predict what was missing."
     ],
     "now": [
-      "2019 年，谷歌演示了 BERT 如何读懂旅行者的签证问题。旧系统曾把巴西人赴美的查询误解成美国人去巴西，新系统根据介词判断出行方向，返回正确目的地的资料。",
-      "In 2019 Google showed how BERT handled a visa query about a Brazilian traveling to the US. The old system had returned results for Americans going to Brazil. BERT used the word “to” to resolve the direction of travel."
+      "2019 年，谷歌用一条签证查询展示这种能力。用户问的是巴西人去美国是否要签证，旧系统却返回了美国人去巴西的资料。BERT 判断出介词 to 表示的旅行方向后，搜索结果指向了正确的目的地。到 2020 年，谷歌称几乎所有英语搜索都已用到 BERT。",
+      "In 2019 Google illustrated the change with a query about a Brazilian traveler needing a visa for the US. The older system had returned information for Americans visiting Brazil. BERT used the preposition “to” to interpret the direction of travel and return information about the right destination. By 2020 Google said BERT assisted nearly all English searches."
     ],
     "sources": [
       {
@@ -1410,12 +1410,12 @@
       "GPT-2 is released in stages"
     ],
     "what": [
-      "OpenAI 公布文本生成模型 GPT-2，因担心滥用，起初只公开了最小版本。",
-      "OpenAI announced its GPT-2 text generator and initially made only the smallest version public because of concerns about misuse."
+      "给出几句开头，GPT-2 能照着语气和话题继续写下去。OpenAI 担心生成的文字被用来冒充他人或编造新闻，决定分批公开模型。2019 年 2 月，团队先提供最小的版本，保留几个较大版本，让研究者有时间评估风险。",
+      "Given a few opening lines, GPT-2 could continue writing in a similar style and on the same subject. OpenAI raised concerns about impersonation and fabricated news and decided to release the model in stages. In February 2019 it offered the smallest version and held back larger ones to allow time for risk assessment."
     ],
     "now": [
-      "在等待更大版本公开的几个月里，外部合作者研究了合成新闻的可信度和识别难度。11 月，OpenAI 公开了拥有 15 亿个参数的完整模型。",
-      "During the delay, external collaborators studied how credible machine-written news seemed and how difficult it was to detect. In November OpenAI released the full model with 1.5 billion parameters."
+      "康奈尔大学研究者用《纽约时报》文章的开头让模型续写。研究者从 3.55 亿参数版生成的 20 篇续文中挑出最易读的三四篇，约 66% 的评价认为这些样本可信。这个比例只适用于精挑后的样本。OpenAI 在 5 月和 8 月陆续公开更大版本，11 月公布完整模型。",
+      "Cornell researchers prompted GPT-2 with the opening of a New York Times article. Of 20 continuations from the 355-million-parameter model they selected the three or four most readable. These handpicked samples were judged credible about 66% of the time. OpenAI released larger versions in May and August, then the full model in November."
     ],
     "sources": [
       {
@@ -1440,12 +1440,12 @@
       "The OECD adopts its AI Principles"
     ],
     "what": [
-      "经济合作与发展组织通过政府间人工智能原则，把人权、透明度、安全和问责写入各国可共同采用的政策框架。",
-      "The OECD adopted intergovernmental AI principles covering human rights, transparency, safety and accountability."
+      "同一套软件可以在多国使用，各国却未必同意哪些系统算 AI、谁该为它的决定负责。经济合作与发展组织通过政府间人工智能原则，把尊重人权、透明度、安全和问责写进一套共同的政策建议，供各国制定本地规则时参考。",
+      "Software can operate across borders even when governments disagree about what counts as AI or who is responsible for a decision. The Organisation for Economic Co-operation and Development adopted intergovernmental principles on human rights, transparency, safety and accountability to guide national policy."
     ],
     "now": [
-      "成员国在 2023 年修订了人工智能系统的共同定义，2024 年又更新原则。各国监管者由此有了可用于比较不同制度适用范围的共同术语。",
-      "Members revised their shared definition of an AI system in 2023 and updated the principles in 2024. Regulators gained common terms for comparing which systems different national rules cover."
+      "2023 年，经合组织修订了 AI 系统的共同定义，在预测、推荐和决定等输出之外，明确写入“内容”，让生成文字或图片的系统也能对号入座。2024 年原则再次更新。各国有了可供比较的术语，具体法律义务仍由各地制度规定。",
+      "In 2023 the OECD revised its shared definition of an AI system. It explicitly included “content” alongside predictions, recommendations and decisions, clarifying the position of systems that generate text or images. The principles were updated in 2024. Governments gained a common vocabulary, while legal obligations continued to depend on local rules."
     ],
     "sources": [
       {
@@ -1477,12 +1477,12 @@
       "Using medical spending as a proxy for illness reveals racial bias"
     ],
     "what": [
-      "奥伯迈耶等人在《科学》报告，美国一款广泛使用的医疗算法用预计医疗费用判断谁需要额外照护。",
-      "Ziad Obermeyer and colleagues reported in Science that a widely used US health algorithm predicted medical costs to decide who needed extra care."
+      "医疗机构给哪些慢性病患者提供额外照护？奥伯迈耶等人在《科学》报告，美国一款广泛使用的算法用预计医疗开支给患者排序。设计者把花钱多当成病情重的信号，却忽略了病情相近的人获得的医疗服务也可能相差很大。",
+      "Which patients with chronic conditions should receive extra care? Ziad Obermeyer and colleagues reported in Science that a widely used US algorithm ranked patients by predicted medical spending. The design treated higher spending as a sign of greater illness, overlooking differences in access to care among people with similar needs."
     ],
     "now": [
-      "病情相近时，黑人患者的医疗开支较低。研究者估计，用开支判断病情让入选额外照护的黑人患者人数减少了一半以上。测试中改用健康需求后，这项差异消失。",
-      "Less was spent on Black patients with comparable illness. Researchers estimated that using cost as a proxy for need cut the number of Black patients flagged for extra care by more than half. Predicting health needs removed that disparity in their test."
+      "病情相近时，黑人患者的医疗开支较低。结果在风险评分相同的一组人中，黑人患者实际病情更重。研究者估计，这种计分方式使入选额外照护的黑人患者人数减少了一半以上。他们改用健康需求作为预测目标后，测试中的这项差异消失了。",
+      "Less was spent on Black patients at similar levels of illness. As a result, among patients with the same risk score, Black patients were sicker. The researchers estimated that using spending as a proxy cut the number of Black patients flagged for extra care by more than half. Predicting health needs directly removed that disparity in their test."
     ],
     "sources": [
       {

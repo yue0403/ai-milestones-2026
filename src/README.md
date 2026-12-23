@@ -4,6 +4,8 @@
 
 ## 选什么，怎样写
 
+从读者可能遇到的情境写起。交代当时的问题、当事人怎样做、谁的处境发生了变化。写到数字时说明比较对象和衡量的结果。
+
 优先收录已有应用、制度变动或公共讨论记录的事件。若一项重要进展还缺少后续证据，先记发生了什么和哪些具体影响值得观察。为说明技术的来路，时间线也收录统计决策、自动化设备等相邻领域的先例。分期是查阅线索，各地的发展节奏并不一致。
 
 - **时间**　标题写的是哪件事，日期就对应哪件事。区分试验启动、结果公布和后续随访。日期只写到史料能支持的精度。同一年内仅知年份的事件排在该年开头，季节只用于大致排序。
@@ -12,6 +14,8 @@
 - **来源**　链接数按不同网址计算，一篇论文的期刊页和公开摘要可能各占一个链接。部分出版物需要订阅。离线版保存正文与出处，访问外部原文需要联网。
 
 ## Selection and evidence
+
+Describe the original problem, what people did and whose experience changed. Explain what a result measures and what it was compared with.
 
 Give priority to changes in research, daily practice, institutions or public debate. For a significant new event without follow-up evidence, describe the facts and the outcomes worth tracking. The timeline also includes precedents from statistics and automation. Periods are a reading aid and vary by region.
 
@@ -36,11 +40,11 @@ Classify each topic separately. The date alone does not decide the evidence leve
 
 - 已有证据时，填写 `now` 和对应的问题编号 `topics`。
 - 有潜在影响时，填写 `future` 和 `potentialTopics`。若只有潜在影响，`topics` 留空数组，省略 `now`。两类内容至少选一类。
-- 只在 `potentialTopics` 中出现的主题标为“待观察”。补充证据后，更新相应领域及文字。章节的 `refs` 只能引用该领域已有观察结果的事件。
+- 只在 `potentialTopics` 中出现的主题标为“待观察”。补充证据后，更新相应领域及文字。章节的 `refs` 只能引用该领域已有观察结果的事件。请在中英文 `now` 正文的对应叙述处用 Markdown 链到这些条目的锚点。
 
 [bookmarks.json](bookmarks.json) 保存旧版章节地址对应的事件，便于读者沿用收藏的链接。
 
-The overview defines periods, event categories and questions. Each record pairs Chinese with English and has a stable ID. Use one-based category and topic numbers. Pair `now` with `topics` for documented effects and `future` with `potentialTopics` for conditional ones. Use at least one pair. Where all effects are pending, leave `topics` as an empty array and omit `now`. Only links in `topics` can support chapter evidence through `refs`. Earlier chapter paths remain available via the bookmarks map.
+The overview defines periods, event categories and questions. Each record pairs Chinese with English and has a stable ID. Use one-based category and topic numbers. Pair `now` with `topics` for documented effects and `future` with `potentialTopics` for conditional ones. Use at least one pair. Where all effects are pending, leave `topics` as an empty array and omit `now`. Only links in `topics` can support chapter evidence through `refs`. Link these event IDs inline in both language versions of the chapter’s `now` paragraphs using standard Markdown anchors. Earlier chapter paths remain available via the bookmarks map.
 
 在仓库根目录用 Python 3.9 或以上版本生成并检查全部页面。Run both commands from the repository root with Python 3.9 or later. Only the standard library is needed.
 

@@ -37,9 +37,9 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 #### 1943-12　A logical model of a neuron
 
-*Technical breakthrough*　Warren McCulloch and Walter Pitts showed how simple on–off models of neurons could perform logical operations when connected.
+*Technical breakthrough*　Nerve cells communicate by sending signals. Warren McCulloch and Walter Pitts set aside the complexities inside each cell and represented it as a switch with two states, firing or silent. A unit sent a signal to the next one when the signals arriving at its inputs met a set condition.
 
-**Observed effects**　Researchers could work out which computations a group of neurons could perform. Later artificial networks used adjustable connections to learn from examples.
+**Observed effects**　Researchers could arrange for a unit to fire only when two inputs arrived together, implementing the logical operation AND. They could work out on paper what a given network could compute. The original connections were prescribed by the designer. Later researchers developed ways to adjust connection strengths from examples.
 
 **Topics**　[Research](#research)
 
@@ -49,9 +49,9 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 #### 1948　Wiener publishes Cybernetics
 
-*Ideas and culture*　Norbert Wiener used feedback to explain how animals and machines adjust their next action in light of the last one.
+*Ideas and culture*　How can a machine tell whether an action achieved its goal? Norbert Wiener explored this question through feedback in Cybernetics. Consider a thermostat. A thermometer reports the current temperature to a controller, which compares it with the target to decide whether to keep heating.
 
-**Observed effects**　Engineers and biologists gained a common way to study machine control and animal behavior. Both could analyze how noise in a message disrupted feedback and drove a system off course.
+**Observed effects**　Wiener brought engineering work on automatic control into conversation with biology. Researchers studying machines and animal behavior could ask the same questions. Which signals reach the system? How does it correct an error when noise distorts a message? These questions shaped research in control systems and early AI.
 
 **Topics**　[Research](#research)
 
@@ -61,9 +61,9 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 #### 1949　Hebb links learning to changes in neural connections
 
-*Ideas and culture*　Donald Hebb proposed that one neuron repeatedly helping to activate another could strengthen the connection between them.
+*Ideas and culture*　When people repeatedly experience two things together, encountering one can later bring the other to mind. Psychologist Donald Hebb proposed a mechanism for such learning. When one neuron repeatedly contributes to the firing of another, it may become more effective at activating that second neuron.
 
-**Observed effects**　The hypothesis became a rule for adjusting connections in artificial networks. In 1982 John Hopfield used the rule to store patterns that his network could recall from incomplete cues.
+**Observed effects**　Researchers turned this hypothesis into a rule for adjusting connections in artificial networks. In 1982 John Hopfield used a related rule to store patterns. Under suitable conditions his network could recover a picture from incomplete clues. A psychological idea about association had become a computational model that researchers could test.
 
 **Topics**　[Research](#research) · [Thinking](#thinking)
 
@@ -73,9 +73,9 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 #### 1950　I, Robot puts machine ethics into fiction
 
-*Ideas and culture*　Isaac Asimov collected nine stories exploring conflicts between protecting people, obeying orders and a robot’s own survival.
+*Ideas and culture*　Isaac Asimov brought together nine robot stories in I, Robot. His fictional robots followed three laws in order of priority. They had to protect people, obey human commands and preserve themselves. When two obligations conflicted, the one higher on the list took precedence.
 
-**Observed effects**　Later writers and filmmakers took up the Three Laws of Robotics. The stories gave readers concrete examples of how even obedience to clear instructions could cause harm.
+**Observed effects**　In “Robbie,” a mother sends away a robot nursemaid because she fears for her daughter’s safety. Later, Robbie saves the girl at a factory. Readers encountered the question of entrusting care to machines through a family’s decisions. The three laws became a recurring device that later writers and filmmakers adapted.
 
 **Topics**　[Art and copyright](#creation) · [Human worth](#meaning)
 
@@ -85,9 +85,9 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 #### 1950-10　Turing proposes the imitation game
 
-*Ideas and culture*　Alan Turing recast the question of machine thought as an experiment in which a judge identifies interlocutors through typed exchanges.
+*Ideas and culture*　People disagree about what it means to think. In his paper on machine intelligence, Alan Turing proposed a test that people could actually stage. In the familiar version, a questioner cannot see either participant and has only typed replies to decide which is human and which is a machine.
 
-**Observed effects**　The annual Loebner Prize turned a version of the test into a contest. Entrants designed conversational tactics for the judges, prompting debate over what the contest rewarded.
+**Observed effects**　The Loebner Prize later turned a version of the test into an annual competition. Designers had to keep their programs sounding convincing when judges asked follow-up questions. The transcripts gave critics concrete exchanges in which to examine the difference between persuading a judge and understanding what was said.
 
 **Topics**　[Human worth](#meaning) · [Thinking](#thinking) · [Research](#research)
 
@@ -97,9 +97,9 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 #### 1954-01-07　Russian-to-English translation goes on show
 
-*Technical breakthrough*　Georgetown University and IBM demonstrated Russian-to-English translation in New York with about 250 words and six grammar rules.
+*Technical breakthrough*　Georgetown University and IBM demonstrated Russian-to-English translation in New York. Operators entered selected Russian sentences, including examples from organic chemistry, on punched cards. The computer looked up words in a vocabulary of about 250 items and applied six rules to handle meaning and word order.
 
-**Observed effects**　The New York Times and other US papers covered the demonstration on their front pages the next day. In his retrospective, John Hutchins found that some US funders were too quick to accept forecasts of high-quality automatic translation in the near future.
+**Observed effects**　The New York Times and other papers put the demonstration on their front pages the next day. Readers saw a success on selected sentences with a small vocabulary. Funding agencies faced the much larger task of translating unrestricted text. Historian John Hutchins later concluded that some US sponsors had accepted optimistic forecasts too readily.
 
 **Topics**　[Information and trust](#information) · [Research](#research)
 
@@ -109,9 +109,9 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 #### 1955　Logic Theorist starts searching for proofs
 
-*Technical breakthrough*　Allen Newell, J. C. Shaw and Herbert Simon began building a program that tried promising lines of reasoning first.
+*Technical breakthrough*　A mathematical proof can start along many plausible paths. Listing every option at every step quickly produces more branches than a computer can manage. Allen Newell, J. C. Shaw and Herbert Simon began developing Logic Theorist to use rules of thumb to try promising steps toward a proof first.
 
-**Observed effects**　The program later proved 38 theorems from Principia Mathematica. The team carried its search methods into the General Problem Solver to study how to break a complex problem into smaller steps.
+**Observed effects**　The program eventually proved 38 theorems from Whitehead and Russell’s Principia Mathematica. Researchers could study reasoning by examining how a program searched for and selected steps. The team carried this approach into the General Problem Solver, where it explored breaking a larger problem into smaller goals.
 
 **Topics**　[Research](#research) · [Thinking](#thinking)
 
@@ -129,9 +129,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1956　The Dartmouth summer research project
 
-*Ideas and culture*　John McCarthy and colleagues used the term “artificial intelligence” in a 1955 proposal and convened researchers at Dartmouth the next summer to discuss learning, language and reasoning.
+*Ideas and culture*　Could a program learn a language or improve its own problem solving? In a 1955 proposal John McCarthy and his colleagues brought questions like these together under the name “artificial intelligence.” The following summer, researchers from different institutions visited Dartmouth College to discuss which aspects of intelligence machines could simulate.
 
-**Observed effects**　Researchers studying learning and reasoning gained a shared name for their field. Participants including Arthur Samuel and Herbert Simon went on to lead projects under the banner of artificial intelligence.
+**Observed effects**　Playing games, proving theorems and processing language could have remained separate lines of work. The meeting gave them a shared name. Participants including Arthur Samuel and Herbert Simon pursued different methods, bringing questions about how machines learn and reason into the same field of inquiry.
 
 **Topics**　[Research](#research)
 
@@ -141,9 +141,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1958　Lisp turns programs into data
 
-*Technical breakthrough*　At MIT, John McCarthy designed Lisp to represent programs and data with the same list structure.
+*Technical breakthrough*　A researcher writing a reasoning program might want the machine to inspect or modify a rule. At MIT, John McCarthy designed Lisp to represent both data and program instructions as lists enclosed in parentheses. A program could then take another program as input and work on its structure.
 
-**Observed effects**　Lisp became common in AI labs. Vendors built dedicated workstations such as the LMI Lambda to run Lisp programs faster.
+**Observed effects**　Lisp became a favored language in AI laboratories. Researchers doing symbolic work found that running Lisp on conventional computers of the time could be slow and expensive. By 1986 LMI was offering the Lambda workstation, a specialized computer designed to run Lisp programs faster.
 
 **Topics**　[Research](#research) · [Business](#business)
 
@@ -153,9 +153,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1958-07　The perceptron demonstrates learning from examples
 
-*Technical breakthrough*　In a public demonstration, Frank Rosenblatt’s perceptron learned to distinguish cards marked on the left from those marked on the right.
+*Technical breakthrough*　At a public demonstration, researchers fed punched cards into a room-sized IBM 704 computer. Its task was to tell whether a mark lay on the left or the right. After 50 trials the machine learned the distinction using a model devised by Frank Rosenblatt, the perceptron.
 
-**Observed effects**　Rosenblatt attracted press attention with his claim that the machine could have “an original idea.” In 1959 he brought the perceptron to Cornell’s Ithaca campus and became director of its Cognitive Systems Research Program.
+**Observed effects**　The demonstration established that the system could classify marks on cards. Rosenblatt’s much broader claim that a machine could have an “original idea” attracted press attention. In 1959 he brought the project to Cornell’s Ithaca campus and directed its Cognitive Systems Research Program, continuing work on learning from examples.
 
 **Topics**　[Research](#research) · [Human worth](#meaning)
 
@@ -165,9 +165,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1959　Samuel publishes his work on learning checkers
 
-*Technical breakthrough*　Arthur Samuel published a study of how a checkers program could improve through experience.
+*Technical breakthrough*　In checkers, playing every possible line out to the end is prohibitively expensive. Arthur Samuel described how his program looked several moves ahead and scored the likely positions. It could also use experience from previous games to improve its judgments about which positions were promising.
 
-**Observed effects**　After thousands of games against itself, the program defeated Robert Nealey in 1962. Its later record was mixed, giving researchers a repeatable test of what practice could achieve.
+**Observed effects**　After thousands of games against itself, the program beat Robert Nealey in 1962. Its record against other human opponents was mixed. Fixed rules and clear outcomes gave researchers a repeatable way to examine how the program’s play changed with experience and where it struggled against different opponents.
 
 **Topics**　[Research](#research) · [Human worth](#meaning)
 
@@ -177,9 +177,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1961　Unimate takes on hot metal handling
 
-*Application*　General Motors put a Unimate arm on its production line to move and stack hot die-cast parts using stored instructions.
+*Application*　Metal parts emerge hot from a die-casting machine. Handling them in a car plant meant repeatedly lifting, moving and stacking them. General Motors installed a roughly 4,000-pound Unimate arm on its line. Engineers recorded a sequence of commands on a magnetic drum for the arm to repeat.
 
-**Observed effects**　The arm took over repeated handling of hot castings, allowing workers to stay clear of the pickup point. It followed steps stored on a magnetic drum.
+**Observed effects**　Workers could step away from directly handling hot castings as the arm took over a hazardous, repetitive operation. Its movements were limited to recorded instructions. People still had to plan the sequence for a different job. The installation illustrates the distinction between automating an operation and taking over an entire occupation.
 
 **Topics**　[Physical work](#labor) · [Jobs](#work)
 
@@ -189,9 +189,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1965　DENDRAL narrows the search for molecular structures
 
-*Technical breakthrough*　A Stanford team began encoding chemists’ rules in DENDRAL to infer possible molecular structures from experimental data.
+*Technical breakthrough*　Instruments can give chemists many clues about an unknown substance while leaving open how its atoms fit together. A Stanford team began building DENDRAL, encoding rules chemists used to infer structure. The program drew on chemical analyses and mass spectrometer readings to propose arrangements consistent with the data.
 
-**Observed effects**　Chemists used it to narrow their list of candidates, leading to several chemistry papers. Stanford later licensed a related interactive program, GENOA, for commercial use.
+**Observed effects**　For certain classes of organic compounds, chemists could use the program to rule out structures inconsistent with their measurements and concentrate on the remaining candidates. The work contributed to published chemistry research. Stanford later licensed GENOA, a related interactive program for generating structures, for commercial use.
 
 **Topics**　[Research](#research) · [Business](#business)
 
@@ -201,9 +201,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1966　A US review questions automatic translation
 
-*Policy and law*　The US Automatic Language Processing Advisory Committee reviewed costs and quality and saw little prospect of useful fully automatic translation in the near term.
+*Policy and law*　A machine could produce a translation quickly, but how long would a reader take to understand it or an editor to correct it? The US Automatic Language Processing Advisory Committee considered costs like these. After reviewing translation quality and demand, it saw little prospect of practical, fully automatic translation in the near term.
 
-**Observed effects**　Large-scale US support for machine translation receded, although some projects had already lost funding. The committee also outlined ways to improve tools for human translators.
+**Observed effects**　Large-scale US funding for machine translation declined, although some projects had already lost support before the report appeared. The committee also praised a different use of computers. Producing glossaries tailored to a text and helping translators look up terminology could leave them more time for difficult passages.
 
 **Topics**　[Research](#research) · [Information and trust](#information)
 
@@ -213,9 +213,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1966　Shakey learns to plan a route
 
-*Technical breakthrough*　Stanford Research Institute launched Shakey to explore how a mobile robot could use sensor data to plan routes and move objects.
+*Technical breakthrough*　To carry out a request to move an object, a robot must locate it, identify obstacles and decide what to do first. At the Stanford Research Institute, the Shakey project fed observations from sensors into planning software that worked out a sequence of movements and actions.
 
-**Observed effects**　Researchers demonstrated a robot that could plan routes, avoid obstacles and move objects. In 1970 Life called it the “first electronic person.” It moved about two meters per hour.
+**Observed effects**　In the institute’s halls and rooms, Shakey could choose a route, avoid obstacles and rearrange simple objects. The team demonstrated sensing, planning and action working together. Life magazine called it the “first electronic person” in 1970, when the robot could travel only about two meters in an hour.
 
 **Topics**　[Research](#research) · [Human worth](#meaning)
 
@@ -225,9 +225,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1966-01　ELIZA imitates a listener
 
-*Technical breakthrough*　Joseph Weizenbaum published a paper on ELIZA, whose dialogue script turned keywords from a user’s text into questions resembling a therapist’s.
+*Technical breakthrough*　Joseph Weizenbaum described his conversational program ELIZA in a paper. A script called DOCTOR picked out words, switched pronouns and turned statements back into prompts. When a user mentioned that her boyfriend had sent her, for example, the program echoed the remark from the listener’s perspective.
 
-**Observed effects**　Some users thought they were talking to a person until an incoherent reply exposed the program’s limits. Researchers saw how readily people could interpret rule-based responses as attentive listening.
+**Observed effects**　Some users initially thought they were talking to a person until an incongruous reply gave the program away. Readers could compare the transcripts in the paper with the rules that produced them. The exchanges showed how a few text transformations could create a strong impression of being heard.
 
 **Topics**　[Relationships](#relations) · [Human worth](#meaning)
 
@@ -237,9 +237,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1969　The US ties defence research funds to military needs
 
-*Policy and law*　The US Mansfield Amendment required basic research funded by the Defense Department to have direct and apparent relevance to specific military functions.
+*Policy and law*　During the Vietnam War, concern grew in the US about military influence over university science. The Department of Defense was an important funder of basic AI research. Congress passed the Mansfield Amendment, requiring the basic research the department supported to have a direct and apparent connection to specific military functions.
 
-**Observed effects**　AI programme managers had to justify near-term military utility. The National Research Council documented a shift from some basic research towards applications.
+**Observed effects**　Research teams had enjoyed latitude to investigate questions before identifying applications. Program managers now had to explain what use their work would have for the military in the near term. The US National Research Council later documented a rapid decline in some basic research support and a shift toward applied projects.
 
 **Topics**　[War and world affairs](#geopolitics) · [Research](#research)
 
@@ -249,9 +249,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 #### 1969-05-07　The first international joint AI conference opens
 
-*Application*　The first International Joint Conference on Artificial Intelligence opened in Washington, DC, with 62 papers in its proceedings.
+*Application*　The first International Joint Conference on Artificial Intelligence opened in Washington, DC. Its proceedings included 62 papers. Some researchers investigated how a computer could solve math problems written in ordinary language. Others explored using logical reasoning to plan robot actions. Those apparently different problems now shared a conference agenda.
 
-**Observed effects**　Robotics, theorem proving and language researchers gained a recurring forum. The initially biennial conference moved to an annual schedule in 2015.
+**Observed effects**　The conference gave researchers in language, theorem proving and robot control a recurring place to exchange methods. The proceedings showed how the same reasoning techniques could serve both problem solving and question answering. Initially held every other year, the conference moved to an annual schedule in 2015.
 
 **Topics**　[Research](#research)
 
@@ -269,9 +269,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1971　A coordinated effort to understand connected speech
 
-*Policy and law*　The US defense research agency funded several research groups to develop computers that could understand connected English speech.
+*Policy and law*　People speaking naturally leave few clear pauses between words. A computer has to work out where one word ends and another begins. A US defense research program brought several institutions together to tackle continuous English speech under limited conditions, with a quiet room, a few speakers and a vocabulary of about a thousand words.
 
-**Observed effects**　Five years later, Carnegie Mellon’s HARPY came closest to the original goals. Disputes over the early tests led later programs to conduct annual evaluations with common tasks and materials.
+**Observed effects**　Five years later, Carnegie Mellon’s HARPY came closest to the goal. Test procedures had not been fully agreed in advance, and funders and scientists disagreed over whether the goal had been met. When large-scale funding resumed in 1984, they agreed on evaluation criteria and used common tasks and materials for annual comparisons.
 
 **Topics**　[Research](#research)
 
@@ -281,9 +281,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1972　MYCIN brings expert systems into medical research
 
-*Technical breakthrough*　Stanford researchers began MYCIN, a project using expert rules to advise on cases of infectious disease.
+*Technical breakthrough*　Doctors treating infections use symptoms and test results to identify a likely cause and choose antimicrobial drugs. A Stanford team gave MYCIN rules drawn from specialists’ judgments. It stored these rules separately from the program that applied them, allowing researchers to examine the medical knowledge and the reasoning process separately.
 
-**Observed effects**　In 1979 eight experts assessed ten meningitis test cases in a blinded study. They rated MYCIN’s recommendations acceptable 65% of the time, compared with 42.5–62.5% for five faculty specialists. The study did not measure patient recovery.
+**Observed effects**　In 1979 eight experts judged treatment proposals for ten test cases of meningitis without knowing who had made each recommendation. They rated MYCIN’s regimens acceptable 65% of the time. Individual ratings for five specialists ranged from 42.5% to 62.5%. The study measured expert acceptance and did not track patients’ recovery.
 
 **Topics**　[Health and longevity](#health) · [Research](#research)
 
@@ -293,9 +293,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1972　LUNAR takes questions about Moon rocks in English
 
-*Technical breakthrough*　A team at BBN completed LUNAR so researchers could query chemical analyses of lunar samples from Apollo 11 in ordinary language.
+*Technical breakthrough*　Laboratories analyzing the moon rocks and soil brought back by Apollo 11 had accumulated many records of their chemical composition. To compare samples, geologists first needed to locate the relevant measurements. A team at BBN completed LUNAR, which let them ask questions about those samples in English.
 
-**Observed effects**　Geologists could compare the composition of rocks and soil directly. The system’s questions were bounded by a specialist vocabulary and a particular sample database.
+**Observed effects**　Geologists could use familiar terms to retrieve and compare measurements of constituents in lunar rock and soil. The program linked questions to specific database records. Its reach depended on the subject vocabulary and the data available. Querying a different field would require establishing new links between language and records.
 
 **Topics**　[Research](#research) · [Information and trust](#information)
 
@@ -305,9 +305,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1973　The Lighthill report challenges AI research
 
-*Policy and law*　Commissioned by Britain’s Science Research Council, James Lighthill questioned progress in basic robotics and language research.
+*Policy and law*　Britain’s Science Research Council asked mathematician James Lighthill to assess AI research. He was especially critical of progress in robotics. He also asked how much of the reported success belonged to AI and how much came from established modeling techniques in other disciplines. Funding agencies now faced that question in judging a young field.
 
-**Observed effects**　The report prompted a US Department of Defense review of domestic AI programs. The US National Research Council documented a subsequent shift in some funding from basic robotics research to projects with specified missions.
+**Observed effects**　The University of Edinburgh records a loss of confidence in AI after the report. The controversy also prompted the US Department of Defense to convene a panel to review its own programs. The US National Research Council later documented a shift of some funding from basic robotics research toward specific applications.
 
 **Topics**　[Research](#research) · [War and world affairs](#geopolitics)
 
@@ -317,9 +317,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1976　A reading machine gives printed pages a voice
 
-*Application*　Ray Kurzweil’s team brought scanning, optical character recognition and speech synthesis together in a reading machine for blind and low-vision readers.
+*Application*　The same letter looks different across typefaces, a challenge for early character recognition programs. Ray Kurzweil’s team combined software that could recognize many typefaces with a scanner and a speech synthesizer. A reader placed a printed page on the machine, which converted the shapes into text and read the text aloud.
 
-**Observed effects**　Readers could hear printed material in different typefaces without waiting for each document to be recorded or transcribed into braille.
+**Observed effects**　Blind and low-vision readers gained a way to use ordinary printed material. With access to the machine, they could select a page themselves without waiting for someone to record a book or transcribe it into Braille. Scanning, character recognition and synthetic speech now worked together in a single reading aid.
 
 **Topics**　[Information and trust](#information) · [Education](#expertise)
 
@@ -329,9 +329,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1977-03　Canada puts machine translation to work on forecasts
 
-*Application*　According to its developer, METEO entered production in March 1977 to translate weather forecasts in Canada.
+*Application*　Canadian weather forecasts had to reach the public promptly in both English and French. Expressions for wind, temperature and precipitation recurred, while place names and numbers changed constantly. Developers designed METEO specifically for these reports. They date its entry into routine translation work to March 1977.
 
-**Observed effects**　By 1991 the team reported about 45,000 words a day, with human revision. Weather information in English and French reached the public via radio, television and Coast Guard services.
+**Observed effects**　By 1991 the team reported that daily output had grown from about 7,000 to 45,000 words. Translators reviewed machine output and handled passages the system could not translate. The public received bilingual forecasts through radio, television and Coast Guard services.
 
 **Topics**　[Information and trust](#information) · [Jobs](#work) · [Farming, energy and environment](#climate)
 
@@ -341,9 +341,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1978　AARON enters the history of drawing
 
-*Ideas and culture*　Artist Harold Cohen made an untitled work in the Amsterdam Suite during his long collaboration with his drawing program AARON.
+*Ideas and culture*　Artist Harold Cohen encoded some of his judgments about shapes, lines and composition in a drawing program called AARON. He also built plotters that moved pens under computer control. An untitled work in the Amsterdam Suite from 1978 documents one stage in his long investigation of drawing through software.
 
-**Observed effects**　In 2024 the Whitney Museum of American Art displayed the work alongside live drawing machines. Visitors could see both an artist’s finished work and the software directing the act of drawing.
+**Observed effects**　In 2024 the Whitney Museum of American Art exhibited the work alongside plotters running versions of AARON from different periods. Visitors could compare finished images on the walls with lines taking shape on paper. The museum made the software and the process of drawing part of the public encounter with the art.
 
 **Topics**　[Art and copyright](#creation) · [Human worth](#meaning)
 
@@ -353,9 +353,9 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 #### 1979　The Stanford Cart steers around obstacles by sight
 
-*Technical breakthrough*　The Stanford Cart used images taken from different angles to estimate distances, steer around a chair and cross a room on its own.
+*Technical breakthrough*　How could a cart tell how far away a chair was? The Stanford Cart carried a camera on a sliding rail that photographed the scene from different positions. A computer compared how objects shifted between views, estimated distances and planned a route. In 1979 the cart navigated around a chair and crossed a room on its own.
 
-**Observed effects**　Hans Moravec documented test runs that took about five hours to cover 20 metres, along with failures. Carnegie Mellon built on that work in designing its next experimental rover.
+**Observed effects**　Hans Moravec described the cart stopping every meter to take pictures, compute and revise its route. A 20-meter course took about five hours, and other trials failed. The records exposed the time cost of visual navigation. Carnegie Mellon University built on that work in developing its next experimental rover.
 
 **Topics**　[Research](#research)
 
@@ -373,9 +373,9 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 #### 1980　The Chinese room asks what counts as understanding
 
-*Ideas and culture*　John Searle imagined a person who knows no Chinese using a rulebook to answer questions in Chinese, challenging the idea that running a program suffices for understanding.
+*Ideas and culture*　Philosopher John Searle imagined a person who knows no Chinese sitting in a room and receiving slips of paper covered in Chinese characters. With a rulebook in a language the person understands, the occupant matches shapes and copies out a sequence of characters. A Chinese reader outside could receive a perfectly correct reply.
 
-**Observed effects**　One influential reply attributed understanding to the entire system in the room. The debate drew attention to distinctions between answering correctly, grasping meaning and being conscious.
+**Observed effects**　Searle used the example to question whether executing a program was sufficient for understanding language. Critics argued that the occupant was only part of the system and that understanding might belong to the person, rulebook and records taken together. The debate pushed philosophers and computer scientists to distinguish correct answers, comprehension and consciousness.
 
 **Topics**　[Thinking](#thinking) · [Human worth](#meaning)
 
@@ -385,9 +385,9 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 #### 1980-01　An expert system configures computer orders
 
-*Economic change*　Digital Equipment Corporation began using R1, also known as XCON, to configure VAX computer orders according to expert rules.
+*Economic change*　Ordering a VAX computer took more than listing its parts. Devices had to fit into cabinets and be matched with the right connections and cables. Digital Equipment Corporation began using R1, also known as XCON. The team encoded the conditions that specialists used to configure a working installation.
 
-**Observed effects**　By the time of the 1980 project report, the system had configured more than 500 orders. Manufacturing integrated it into operations, and sales staff began using it the day an order came in.
+**Observed effects**　By the time of the 1980 project report, R1 had configured over 500 orders and contained 772 rules. Manufacturing integrated it into routine operations, and sales staff began using it on the day orders arrived. Decisions formerly held in specialists’ experience became reusable steps across departments.
 
 **Topics**　[Business](#business) · [Jobs](#work) · [Physical work](#labor)
 
@@ -397,9 +397,9 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 #### 1982　Japan launches its Fifth Generation computer project
 
-*Policy and law*　Japan’s Ministry of International Trade and Industry launched a national effort to build computers for parallel reasoning with stored knowledge.
+*Policy and law*　Conventional computers excelled at following instructions in sequence, but exploring many possible lines of reasoning took time. Japan’s Ministry of International Trade and Industry launched the Fifth Generation Computer Systems project. Researchers designed hardware and software together to divide inference tasks among many processors working in parallel.
 
-**Observed effects**　By its close in 1992 the project had invested about ¥54 billion and produced five parallel inference machine designs. The initiative also helped spur US companies to form the research consortium MCC.
+**Observed effects**　By the project’s close in 1992, Japan had invested about 54 billion yen and built five models of parallel inference machine. One contained 512 processors. In the United States, the initiative helped spur a group of computer companies to pool research efforts through the new Microelectronics and Computer Technology Corporation.
 
 **Topics**　[War and world affairs](#geopolitics) · [Research](#research) · [Business](#business) · [The economy](#economy)
 
@@ -409,9 +409,9 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 #### 1982　Hopfield networks retrieve patterns from fragments
 
-*Technical breakthrough*　John Hopfield showed how an associative memory network could recover stored patterns from incomplete or noisy inputs.
+*Technical breakthrough*　People often recognize a familiar pattern even when a corner is hidden. John Hopfield represented black and white pixels with small units in a network and stored patterns in the connections between them. Given a noisy image, the units influenced one another and changed state until the pattern settled.
 
-**Observed effects**　Physicists’ methods for studying collective behaviour entered neural network research. By 1985 Hopfield and David Tank were using a related model to search for good solutions to problems with many constraints.
+**Observed effects**　When the input was close enough, the network could recover a stored pattern. Researchers used the concept of energy from physics to explain how local changes yielded a stable whole. By 1985 Hopfield and David Tank were using a related approach to search for good solutions to problems with multiple constraints.
 
 **Topics**　[Research](#research) · [Thinking](#thinking)
 
@@ -421,9 +421,9 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 #### 1983　Britain’s Alvey Programme links universities and industry
 
-*Policy and law*　Britain launched the Alvey Programme in advanced information technology, supporting joint AI research by universities and companies.
+*Policy and law*　British AI research had faced a crisis of funding and confidence in the 1970s. As expert systems found practical uses, Britain launched the Alvey Programme for advanced information technology in 1983. It identified AI as a priority and supported companies and universities in organizing research around shared problems.
 
-**Observed effects**　The University of Edinburgh reported that related funding helped its AI department grow from four academic staff to fifteen, expanding work in robotics, language and mathematical reasoning.
+**Observed effects**　The University of Edinburgh reports that funding initiatives prompted by the program helped its AI department grow from four to fifteen academic staff. Work expanded in robotics, knowledge systems, mathematical reasoning and language processing. The robotics group also collaborated on industrial assembly tasks using a low-cost manipulator.
 
 **Topics**　[Research](#research) · [Jobs](#work)
 
@@ -433,9 +433,9 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 #### 1985　Boltzmann machines learn to generate patterns
 
-*Technical breakthrough*　David Ackley, Geoffrey Hinton and Terrence Sejnowski published a learning algorithm for Boltzmann machines that captured which features tended to occur together.
+*Technical breakthrough*　How could a machine learn what a collection of images had in common? David Ackley, Geoffrey Hinton and Terrence Sejnowski described a learning algorithm for the Boltzmann machine. Some units received the examples directly and others were hidden. The program adjusted connections by comparing activity patterns with examples present and with the network running freely.
 
-**Observed effects**　Researchers could generate new patterns resembling the examples. In 2006 Hinton and colleagues used layers of Boltzmann machines to give deeper networks a better starting point for training.
+**Observed effects**　Once the network learned which features often occurred together, it could generate new patterns resembling the examples. The method later helped researchers train larger networks. In 2006 Hinton and his colleagues trained a series of simplified Boltzmann machines layer by layer, giving deeper networks a better starting point for further learning.
 
 **Topics**　[Research](#research)
 
@@ -445,9 +445,9 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 #### 1986-10-09　A landmark paper popularises backpropagation
 
-*Technical breakthrough*　David Rumelhart, Geoffrey Hinton and Ronald Williams popularised an existing method by showing how passing errors back through a network could teach its hidden layers useful features.
+*Technical breakthrough*　When a machine misreads a handwritten digit, knowing the answer is wrong still leaves a question. Which connections inside it need adjusting? David Rumelhart, Geoffrey Hinton and Ronald Williams showed how to start with the output error and calculate each connection’s contribution working backward through the layers. Their paper popularized backpropagation.
 
-**Observed effects**　In 1989 Yann LeCun and colleagues tested this approach on individual handwritten ZIP-code digits supplied by the US Postal Service. They reported a 1% error rate and a rejection rate of about 9%.
+**Observed effects**　Networks could learn useful features of handwriting from examples. In 1989 Yann LeCun and colleagues tested the method on handwritten ZIP code digits from the US Postal Service. They reported a 1% error rate and about 9% rejected as uncertain. The tests covered individual digits. Reading a complete address involved further steps.
 
 **Topics**　[Research](#research)
 
@@ -465,9 +465,9 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 #### 1988-03-05　Medical school software reproduces discrimination
 
-*Public event*　The British Medical Journal reported that the UK Commission for Racial Equality had found racial and sex discrimination in admissions at St George’s Hospital Medical School in London.
+*Public event*　St George’s Hospital Medical School in London used a computer to screen applicants by reproducing earlier reviewers’ decisions about whom to interview. In 1986 two lecturers alerted Britain’s Commission for Racial Equality that the process disadvantaged women and applicants whose names sounded non-European.
 
-**Observed effects**　The program reproduced biases in past assessments. Of about 2,000 applicants a year, as many as 60 may have lost an interview solely because of sex or racial origin, according to the contemporary estimate.
+**Observed effects**　In 1988 the BMJ reported that the commission had found racial and sex discrimination. Of about 2,000 applicants a year, as many as 60 may have been denied interviews solely because of sex or ethnic origin. Close agreement with earlier decisions had carried earlier prejudice into a new screening process.
 
 **Topics**　[Education](#expertise) · [Law and fairness](#power)
 
@@ -477,9 +477,9 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 #### 1990　Dragon Dictate brings dictation to personal computers
 
-*Application*　Dragon Systems introduced Dragon Dictate 30K for entering text and controlling a personal computer by voice.
+*Application*　Writing a letter or operating a personal computer usually required repeated keystrokes. With Dragon Systems’ Dragon Dictate 30K, people could dictate into a microphone and have the computer enter recognized words into a document. Spoken commands also let users control the computer without typing.
 
-**Observed effects**　Some people with disabilities who had difficulty using keyboards adopted it. Having to pause between words limited its appeal to a wider public.
+**Observed effects**　The US National Research Council records that the product found users among people with disabilities who had difficulty typing. It also imposed a conspicuous burden. Speakers had to pause after each word to mark the boundary for the software. This unnatural rhythm limited the product’s broader appeal.
 
 **Topics**　[Business](#business)
 
@@ -489,9 +489,9 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 #### 1990-06　Parliamentary records become translation training data
 
-*Technical breakthrough*　An IBM team published its work on statistical French-to-English translation, extracting about three million sentence pairs from bilingual Canadian parliamentary records.
+*Technical breakthrough*　Canada’s parliamentary proceedings existed in French and English. An IBM team used clues such as sentence length to align about three million pairs of corresponding sentences. By counting which words appeared together in paired translations, a computer could estimate how likely a French word was to have different English translations.
 
-**Observed effects**　Past translators’ work became material for learning how languages correspond. By 2006 Google had made statistical translation available online between Arabic and English in both directions.
+**Observed effects**　Years of human translation became material for learning correspondences between languages. In 2006 Google made statistical translation between Arabic and English available to the public. The team reported better results on news than on novels, an important difference for readers using the same service for different kinds of writing.
 
 **Topics**　[Information and trust](#information) · [Research](#research)
 
@@ -501,21 +501,21 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 #### 1993-01-27　Lisp machine maker Symbolics files for bankruptcy protection
 
-*Economic change*　Symbolics, a company spun out of MIT’s AI Lab, filed for Chapter 11 protection in the US. Its specialized computers supported the development of expert systems.
+*Economic change*　Symbolics, a company spun out of MIT’s AI Lab, sold specialized Lisp computers for developing expert systems. Rapid advances in engineering workstations from companies such as Sun Microsystems had weakened the market for Lisp machines. In 1993 Symbolics filed for reorganization under Chapter 11 of the US Bankruptcy Code.
 
-**Observed effects**　In August 1995 the original company sold substantially all its assets for about $535,000 and ceased hardware and software operations. A 1996 court order allocated the remaining assets to creditors, leaving nothing for shareholders.
+**Observed effects**　In August 1995 the original company sold substantially all its assets for about $535,000 and ceased hardware and software operations. In 1996 a court ordered the distribution of the remaining assets to creditors. Under that plan, investors holding shares in the company received no distribution.
 
 **Topics**　[Business](#business) · [The economy](#economy)
 
-**Sources**　[Symbolics · 1996 Form 8-K and court exhibits](https://www.sec.gov/Archives/edgar/data/745664/0000922409-96-000035.txt) · [Symbolics Lisp Machine Museum · Applications](https://smbx.org/)
+**Sources**　[Symbolics · 1996 Form 8-K and court exhibits](https://www.sec.gov/Archives/edgar/data/745664/0000922409-96-000035.txt) · [Symbolics Lisp Machine Museum · Applications](https://smbx.org/) · [US National Research Council · AI research, chapter 9](https://www.nationalacademies.org/read/6323/chapter/11)
 
 <a name="grouplens"></a>
 
 #### 1994　GroupLens recommends articles using readers’ ratings
 
-*Technical breakthrough*　The GroupLens team described a collaborative filtering system that helped Usenet readers choose articles using ratings from people with similar tastes.
+*Technical breakthrough*　Online discussion groups produced more articles than many readers could browse. GroupLens asked people to rate what they read. When two readers had often given similar scores to the same articles, one person’s rating of a new post could help the other decide what to read next. This approach became known as collaborative filtering.
 
-**Observed effects**　MovieLens applied the method to films in 1997. Viewers got personalized recommendations, and researchers used public ratings to compare algorithms. The datasets drew more than 140,000 downloads in 2014 alone.
+**Observed effects**　MovieLens applied the approach to films when it launched in 1997. Viewers received suggestions tailored to their preferences, while researchers gained public ratings datasets on which to compare recommendation methods. The datasets were downloaded more than 140,000 times in 2014 alone.
 
 **Topics**　[Information and trust](#information) · [Research](#research)
 
@@ -525,9 +525,9 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 #### 1995-07-23　A test vehicle crosses the US with automated steering for most of the trip
 
-*Technical breakthrough*　Carnegie Mellon researchers left Pittsburgh to test how much of the trip to San Diego Navlab 5 could steer using camera images.
+*Technical breakthrough*　Two Carnegie Mellon researchers set out from Pittsburgh for San Diego in the Navlab 5 experimental vehicle. An onboard camera supplied views of the road, and software used them to determine the road’s course and steer. The journey across the United States became a long-distance test of who handled the steering.
 
-**Observed effects**　The program steered for 2,797 of 2,849 miles, or 98.2%. Researchers handled the accelerator and brakes throughout, demonstrating how driving tasks could be split.
+**Observed effects**　The program steered for 2,797 of 2,849 miles, about 98.2% of the journey. The researchers controlled the throttle and brakes throughout. Their records separated driving into measurable tasks and made clear how a very high share of automated steering could still require continuous human control of speed and stopping.
 
 **Topics**　[Research](#research)
 
@@ -537,9 +537,9 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 #### 1995-09　Support vector machines tackle overlapping examples
 
-*Technical breakthrough*　Corinna Cortes and Vladimir Vapnik extended support vector classification to training examples that cannot be separated perfectly into two groups.
+*Technical breakthrough*　Articles on different subjects often share words. Drawing a boundary that places every example on the correct side can be difficult. Corinna Cortes and Vladimir Vapnik extended the support-vector approach so that a model could seek a wide margin between groups while allowing some examples to cross the boundary.
 
-**Observed effects**　By 1998 researchers had tested the method on Reuters news stories and medical abstracts, comparing how well programs assigned subject labels to documents.
+**Observed effects**　By 1998 researchers were testing the method on Reuters news stories and medical abstracts. Articles with existing subject labels provided a reference for comparing how well programs assigned topics to new documents. A mathematical problem about classification boundaries had found a practical test in organizing news and research literature.
 
 **Topics**　[Information and trust](#information) · [Research](#research)
 
@@ -549,9 +549,9 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 #### 1996-06　Banks automate cheque reading at scale
 
-*Application*　Several US banks began using an NCR system with neural networks to read numerical amounts on cheques.
+*Application*　Banks had to enter the amounts written on paper checks into their systems. On business checks the printed numerals were often clear but appeared in different positions. On personal checks the field was easier to find, but handwriting varied. Several US banks began using an NCR system with neural networks to read numerical amounts.
 
-**Observed effects**　By 1998 the researchers reported processing millions of business and personal cheques. Customers still wrote cheques on paper while banks automated part of the data entry behind the counter.
+**Observed effects**　By 1998 the research team reported that the system had processed millions of business and personal checks. Customers could still write checks on paper as usual. The change occurred in the bank’s back office, where software could now read some amounts directly from scans and take over part of the manual data entry.
 
 **Topics**　[Jobs](#work) · [Business](#business)
 
@@ -569,9 +569,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 1997-05-11　Deep Blue beats Garry Kasparov
 
-*Ideas and culture*　IBM’s Deep Blue beat Garry Kasparov 3½–2½, becoming the first computer to win a match against the reigning world chess champion under standard tournament time controls.
+*Ideas and culture*　IBM’s Deep Blue won the opening game against world chess champion Garry Kasparov in 1996 but lost the match. They met again the following year. An upgraded Deep Blue could evaluate about 200 million positions a second, exploring the consequences of different moves before choosing one.
 
-**Observed effects**　The press framed the match as a test of whether machines could catch up with human intelligence. Computers also became training tools for elite players. Veselin Topalov used a supercomputer to prepare for the 2010 world championship.
+**Observed effects**　Deep Blue won 3½–2½ over six games. It was the first computer to defeat a reigning world champion in a match under standard time controls. The press framed the contest as a challenge to human intelligence. Players also used computers as training partners. In 2010 Veselin Topalov prepared for the world championship with a supercomputer.
 
 **Topics**　[Human worth](#meaning) · [Thinking](#thinking) · [Education](#expertise)
 
@@ -581,9 +581,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 1997-11　Long short-term memory preserves earlier clues
 
-*Technical breakthrough*　Sepp Hochreiter and Jürgen Schmidhuber introduced long short-term memory (LSTM), a network that learns to retain useful information across many steps.
+*Technical breakthrough*　Sounds run together in speech. To recognize a sound, a listener draws on what came before it. Early neural networks struggled to learn which cues still mattered many steps later. Sepp Hochreiter and Jürgen Schmidhuber designed long short-term memory networks (LSTMs) that learn when to write and read information in memory cells.
 
-**Observed effects**　In 2015 Google deployed LSTM speech models in mobile search and Android dictation. The team reported improved recognition accuracy, especially in noisy settings.
+**Observed effects**　By 2015 Google used LSTMs for mobile voice searches and Android dictation. Its engineers illustrated the problem with the word “museum.” Where one sound blends into another, earlier sounds help the system interpret the ambiguous stretch. Google reported faster, more accurate recognition, particularly with background noise.
 
 **Topics**　[Information and trust](#information) · [Research](#research)
 
@@ -593,9 +593,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 1998　PageRank ranks pages by links
 
-*Technical breakthrough*　Sergey Brin and Larry Page described a Google search prototype in which PageRank weighted incoming links by the importance of the pages linking in.
+*Technical breakthrough*　When thousands of pages contain the same search words, which should come first? Sergey Brin and Larry Page described an early version of Google. Its PageRank method treated links between pages as citations. The weight of each citation depended in turn on the standing of the page that linked to it.
 
-**Observed effects**　When two pages matched the same keywords, links from other sites could affect which one appeared first. Google still lists an evolved version of PageRank among its core ranking systems.
+**Observed effects**　The prototype indexed at least 24 million pages. Even when two pages matched the same search terms, links from other sites could influence which one a reader saw first. Google added other ways to judge relevance over the years and still lists an evolved form of PageRank among its core ranking systems.
 
 **Topics**　[Information and trust](#information)
 
@@ -605,9 +605,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 1998-10-24　Deep Space 1 takes autonomous navigation into space
 
-*Application*　NASA launched Deep Space 1 to test autonomous navigation and software that could plan activities aboard the spacecraft.
+*Application*　When ground crews send instructions to a distant spacecraft, they have to wait for a signal to come back. NASA launched Deep Space 1 to test how much the craft could decide on its own. One system used optical observations for navigation. A separate software experiment let the spacecraft plan and execute tasks on board.
 
-**Observed effects**　Deep Space 1 completed all 12 technology tests, including autonomous navigation. In a separate mission in 2021, the Perseverance rover could map terrain as it drove on Mars and steer around hazards on its own.
+**Observed effects**　Deep Space 1 completed all 12 technology tests, including autonomous navigation. Later missions also gave Mars rovers responsibility for local decisions. By 2021 Perseverance could make a three-dimensional map of the terrain ahead while moving and plan its way around hazards. Teams on Earth still chose destinations and planned the broader route.
 
 **Topics**　[Research](#research)
 
@@ -617,9 +617,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 1998-11　Convolutional networks read handwritten cheques
 
-*Technical breakthrough*　Yann LeCun and colleagues described LeNet-5, a network that builds up a picture of handwritten digits from simpler features such as strokes.
+*Technical breakthrough*　A handwritten digit on a cheque may be wide in one person’s hand and slanted in another’s. Yann LeCun and colleagues described how LeNet-5 handled such variation. The network looked for similar small strokes in different parts of an image, then combined them into larger shapes to identify the digit.
 
-**Observed effects**　Banks were already using this approach. The researchers later reported that by the late 1990s a system using convolutional networks was reading over a tenth of US cheques.
+**Observed effects**　The work documented a shift in bank processing. Customers still wrote amounts on paper, while banks could scan cheques and have software read the numbers, reducing manual entry. The researchers later reported that by the late 1990s a system using this family of convolutional networks was reading over a tenth of all US cheques.
 
 **Topics**　[Business](#business) · [Jobs](#work)
 
@@ -629,9 +629,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 2001　Cameras can locate faces in real time
 
-*Technical breakthrough*　Paul Viola and Michael Jones used a sequence of increasingly detailed tests to discard regions without faces, enabling real-time face detection on a desktop computer.
+*Technical breakthrough*　A camera supplies many frames each second. Examining every patch in detail took too long. Paul Viola and Michael Jones started with a few quick comparisons, such as whether the eye region looked darker than the cheeks. The detector rejected obvious background patches and spent more time on the remaining candidates.
 
-**Observed effects**　OpenCV supplied trained detectors and examples so developers could locate faces and eyes in video. Finding a face alone does not identify its owner.
+**Observed effects**　On an ordinary computer in the study, the program processed 15 frames per second at 384 × 288 pixels. OpenCV later supplied trained detectors so developers could draw boxes around faces and eyes in video. A box marked a likely face. Establishing the person’s identity required a separate step.
 
 **Topics**　[Privacy and safety](#trust) · [Research](#research)
 
@@ -641,9 +641,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 2003-01　Amazon explains item-based recommendations
 
-*Application*　Amazon engineers described how patterns in what people bought together could suggest products related to a shopper’s browsing or purchase history.
+*Application*　When a customer adds a book to a basket, how can the store instantly suggest another? Amazon engineers described how they used purchase histories to identify products often bought by the same people. They calculated related items in advance, so the site could look up suggestions as a customer shopped.
 
-**Observed effects**　Recommendations updated with each selection. Amazon engineers reported higher click-through and purchase conversion rates for personalized suggestions than for untargeted content such as bestseller lists.
+**Observed effects**　Suggestions could change with each item a shopper chose. Two visitors to the same store homepage could see different books and products. Amazon engineers reported higher click-through and purchase conversion rates for personalized recommendations than for material shown to everyone, such as bestseller lists.
 
 **Topics**　[Business](#business)
 
@@ -653,9 +653,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 #### 2005-10-08　Driverless cars finish a desert race
 
-*Application*　Stanford’s Stanley used sensors and learned to distinguish drivable ground, winning DARPA’s desert challenge in under seven hours.
+*Application*　The US Defense Advanced Research Projects Agency challenged teams to cross desert terrain without a human driver. Teams received route details shortly before the start. Stanford’s Stanley used lasers to assess nearby ground and learned from its colors to recognize drivable terrain farther ahead in camera images.
 
-**Observed effects**　In 2004 no vehicle made it past 5% of the course. A year later five teams finished, giving engineers a chance to compare different systems on the same real route.
+**Observed effects**　No vehicle covered more than 5% of the 2004 course. In 2005 five teams finished, and Stanley won in 6 hours, 53 minutes and 58 seconds. Teams could compare how their perception and control systems handled the same desert course. The competition did not test the unpredictable movements of pedestrians in city traffic.
 
 **Topics**　[Research](#research) · [Physical work](#labor)
 
@@ -673,9 +673,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2006　CUDA opens graphics processors to general computing
 
-*Technical breakthrough*　NVIDIA unveiled CUDA, giving programmers a way to use the many parallel computing units of graphics processors for tasks beyond rendering images.
+*Technical breakthrough*　Graphics processors were built to calculate the colors of many pixels at once. Training an image recognition model also involves repeating similar calculations at many locations. NVIDIA introduced CUDA so programmers could distribute those operations directly across the many processing units of a graphics card.
 
-**Observed effects**　In 2012 the AlexNet team trained its network on two consumer graphics cards in five to six days and shared its CUDA convolution software.
+**Observed effects**　In 2012 the AlexNet team split a large image recognition network across two consumer graphics cards. A training run took five to six days. The team also shared its CUDA code for convolution, the repeated calculation used to detect visual patterns. Other labs could reuse that code in their own image experiments.
 
 **Topics**　[Research](#research)
 
@@ -685,9 +685,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2006-04　Google Translate launches
 
-*Application*　Google launched an online translation service covering two languages, using statistical models to learn from existing translations.
+*Application*　Google launched an online translation service with two languages. For a phrase with several possible translations, statistical translation software looked at large collections of earlier translations to estimate which phrases often corresponded. It also assessed how likely the resulting sentence was in the target language.
 
-**Observed effects**　By April 2016 Google reported over 500 million users. Travellers could point a phone at signs and menus and read translations even without an internet connection.
+**Observed effects**　By April 2016 Google reported support for 103 languages and more than 500 million users. Translation had moved beyond a text box on a website. For supported languages, travelers could point a phone camera at a sign or menu and see a translation even offline, avoiding the need to type unfamiliar characters.
 
 **Topics**　[Information and trust](#information) · [Relationships](#relations)
 
@@ -697,9 +697,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2006-07　Deep networks learn one layer at a time
 
-*Technical breakthrough*　Geoffrey Hinton, Simon Osindero and Yee Whye Teh proposed training a deep belief network one layer at a time before refining the whole system.
+*Technical breakthrough*　How could a network with many layers learn to recognize handwritten digits? Training all the layers from scratch often gave poor results. Geoffrey Hinton and colleagues trained the bottom layer to find patterns in the images, then trained another to find patterns in those results. They finally fine-tuned the layers together.
 
-**Observed effects**　The approach was later adapted to speech. In 2012 Google put pretrained deep networks into Android speech recognition and reported a relative reduction in errors of over 20%.
+**Observed effects**　The idea of learning patterns before tackling a particular task also reached speech recognition. In 2012 Google deployed pretrained deep networks in voice services on Android phones. The company reported a relative reduction of over 20% in recognition errors. Spoken search queries were less likely to be transcribed incorrectly.
 
 **Topics**　[Research](#research) · [Information and trust](#information)
 
@@ -709,9 +709,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2006-10-02　The Netflix Prize exposes a privacy risk
 
-*Public event*　Netflix invited competitors to improve movie recommendations using ratings and dates from over 480,000 customers whose names had been replaced with numbers.
+*Public event*　Netflix held a public competition to improve predictions of how viewers would rate films. Entrants received movie ratings and their dates from more than 480,000 subscribers. Numbers replaced names, but each viewer’s distinctive history of preferences stayed together in the data.
 
-**Observed effects**　Researchers showed that some records could still be linked to individuals. By 2010 Netflix had told the US Federal Trade Commission it would suspend plans for a second contest.
+**Observed effects**　Researchers showed that publicly posted movie ratings could connect some people with their contest records, potentially revealing preferences they had never shared in public. In a 2010 closing letter, the US Federal Trade Commission recorded Netflix’s decision to suspend plans for a second contest.
 
 **Topics**　[Privacy and safety](#trust) · [Business](#business) · [Law and fairness](#power)
 
@@ -721,9 +721,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2009　Human annotators build ImageNet
 
-*Technical breakthrough*　Jia Deng and colleagues presented ImageNet, a collection that organised photographs by word meaning and relied on people to check category assignments.
+*Technical breakthrough*　When each lab tested software on its own photos, it was hard to tell which system recognized objects better. Jia Deng and colleagues introduced ImageNet, a collection organized by meaning, with specific dog breeds under broader categories such as dogs. People checked whether images gathered online actually showed the requested objects.
 
-**Observed effects**　From 2010 teams could compare their models on common images. By 2014 the organisers reported participation from over 50 institutions, all relying on judgements made by annotators.
+**Observed effects**　A competition launched in 2010 drew 1,000 object categories from the collection and gave teams a common test. Human judgments about the correct label became the standard for scoring software. By 2014 organizers reported participation by more than 50 institutions and could compare results across years.
 
 **Topics**　[Research](#research)
 
@@ -733,9 +733,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2010-11　Kinect turns movement into a controller
 
-*Application*　Microsoft launched Kinect for Xbox 360, using a depth camera and machine learning to estimate the positions of players’ joints.
+*Application*　Microsoft introduced Kinect for Xbox 360. When players raised an arm in front of the television, a depth camera measured how far different parts of the body were from it. A method published by Microsoft researchers assigned points in the image to body parts, then estimated positions of joints such as shoulders and elbows.
 
-**Observed effects**　Players could control an on-screen character by moving their bodies. Microsoft researchers subsequently published their method for locating body parts in a single depth image, opening it to scrutiny.
+**Observed effects**　In compatible games, players controlled characters through their movements. Microsoft researchers later described how their software could estimate a pose from a single depth image despite differences in body shape and clothing. On the Xbox 360 graphics processor, it analyzed a frame in about five milliseconds.
 
 **Topics**　[Art and copyright](#creation) · [Research](#research)
 
@@ -745,9 +745,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2011-02　Watson wins a televised quiz
 
-*Ideas and culture*　IBM’s Watson beat two leading Jeopardy! champions by weighing many possible answers and the evidence for each in real time.
+*Ideas and culture*　Clues on the TV quiz show Jeopardy! often involved wordplay. Contestants also had to decide when to risk buzzing in. IBM’s Watson read a clue, proposed many possible answers and searched for evidence in several ways. The computer buzzed only when its confidence passed a threshold.
 
-**Observed effects**　Millions watched a machine tackle wordplay and trivia. IBM later deployed technology from the Watson family in call centres to help staff answer customers’ questions.
+**Observed effects**　Millions watched Watson defeat champions Ken Jennings and Brad Rutter. The broadcast gave viewers a look at how a machine weighed competing answers to questions in everyday language. IBM later applied technologies from the Watson family in customer service centers to help staff find information for answering callers’ questions.
 
 **Topics**　[Human worth](#meaning) · [Thinking](#thinking) · [Jobs](#work) · [Business](#business)
 
@@ -757,9 +757,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 #### 2011-10-04　Siri arrives on the iPhone 4S
 
-*Application*　Apple unveiled the iPhone 4S with Siri, letting people send messages, schedule meetings or set location-based reminders by speaking naturally.
+*Application*　Apple demonstrated Siri on the iPhone 4S with a request to be reminded to call Mom on getting home. With permission, the phone could connect names from the address book with a location and a reminder. One sentence could describe a task that previously involved several apps.
 
-**Observed effects**　By 2017 phones could detect the wake phrase locally. After users questioned human review of recordings in 2019, Apple announced that sharing audio samples to improve Siri would require opting in.
+**Observed effects**　By 2017 devices could recognize the wake phrase locally. What happened to requests after activation became a privacy issue. In 2019 users raised concerns about people listening to recordings during quality checks. Apple announced it would no longer keep request audio by default and would ask users to opt in to sharing samples.
 
 **Topics**　[Privacy and safety](#trust)
 
@@ -777,9 +777,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2012　AlexNet wins the ImageNet challenge
 
-*Technical breakthrough*　A University of Toronto team won the ImageNet competition with AlexNet, a deep convolutional network trained on graphics processors.
+*Technical breakthrough*　In the ImageNet challenge, a program had to choose among 1,000 categories for an unfamiliar photo. Alex Krizhevsky and his colleagues at the University of Toronto trained a deep convolutional network called AlexNet on two graphics cards. It learned from labeled photographs how to combine visual clues such as edges and textures to recognize objects.
 
-**Observed effects**　With identical training data, the correct label fell outside the top five guesses 16.4% of the time versus 26.2% for the runner-up. By 2016 Facebook used deep learning to generate photo descriptions for screen reader users.
+**Observed effects**　With the same training data, AlexNet missed the correct label in its top five guesses on 16.4% of photos, compared with 26.2% for the runner-up. Related recognition techniques later reached everyday services. In 2016 Facebook began using deep learning to generate photo descriptions that screen readers could speak aloud, telling blind users that a photo might show three smiling people outdoors.
 
 **Topics**　[Research](#research) · [Information and trust](#information)
 
@@ -789,9 +789,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2012-03-19　Amazon agrees to buy warehouse robot maker Kiva
 
-*Economic change*　Amazon agreed to buy Kiva Systems for about $775 million to bring mobile shelving to warehouse workers.
+*Economic change*　Items in one order may sit on shelves far apart in a warehouse. Amazon announced a deal to acquire Kiva Systems for about $775 million. Kiva robots could slip beneath a mobile shelving unit, lift it, bring it to a picker and carry it away when the picker had finished.
 
-**Observed effects**　Workers in some warehouses began picking and stowing items at stations. In June 2025 Amazon reported deploying its millionth robot worldwide across several types of machines.
+**Observed effects**　In warehouses with this layout, workers could stay at stations to pick, check and stow goods while robots moved shelves across the building. In June 2025 Amazon reported deploying its millionth robot worldwide. That total covered several kinds of machines and gives no direct measure of how many jobs changed.
 
 **Topics**　[Jobs](#work) · [Physical work](#labor) · [Business](#business)
 
@@ -801,9 +801,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2013-01-16　Word vectors make associations measurable
 
-*Technical breakthrough*　Tomas Mikolov and colleagues described methods later used in word2vec to represent each word with numbers, placing words used in similar contexts close together.
+*Technical breakthrough*　Could a program tell that words had similar uses by looking at the sentences around them? Tomas Mikolov and colleagues proposed training methods later used in word2vec. Through tasks such as guessing a word from its neighbors, a program learned a list of numbers for each word. Similar uses placed words close together mathematically.
 
-**Observed effects**　In 2016 researchers found occupational gender stereotypes in vectors trained on Google News text and demonstrated ways to reduce those associations.
+**Observed effects**　The method also made stereotypes in written material measurable. In 2016 researchers found that vectors trained on Google News articles associated occupations such as receptionist with women. They tested a way to weaken those associations while keeping distinctions where gender was part of a word’s meaning.
 
 **Topics**　[Law and fairness](#power) · [Research](#research)
 
@@ -813,9 +813,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2014-06-10　Generative adversarial networks pair two rivals
 
-*Technical breakthrough*　Ian Goodfellow and colleagues introduced generative adversarial networks (GANs), pairing a model that creates examples with one that learns to distinguish them from real data.
+*Technical breakthrough*　Ian Goodfellow and colleagues proposed generative adversarial networks (GANs), in which two models learn through competition. In a portrait example, one model produces new faces while another tries to distinguish generated pictures from real paintings. The first model adjusts its output in response to the second, which must keep learning to spot new flaws.
 
-**Observed effects**　In October 2018 a GAN portrait by the French collective Obvious, Edmond de Belamy, sold for $432,500 at Christie’s. A mathematical formula served as its signature.
+**Observed effects**　The French collective Obvious trained such a system on around 15,000 portraits to produce Edmond de Belamy. In October 2018 the work sold at Christie’s in New York for $432,500. A mathematical formula occupied the usual place of the artist’s signature, and the auction house explained to buyers how the two models contributed to the picture.
 
 **Topics**　[Art and copyright](#creation) · [Business](#business)
 
@@ -825,9 +825,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2015-02-25　Deep reinforcement learning faces 49 games
 
-*Technical breakthrough*　DeepMind reported in Nature how its deep Q-network (DQN) used the same learning algorithm to master different tasks from screen pixels and game scores.
+*Technical breakthrough*　In a video game, an action that earns points right away may make a later stage harder. DeepMind described its deep Q-network (DQN) in Nature. Working from screen pixels and game scores, it tried actions repeatedly and learned to estimate how many points each choice could bring over time.
 
-**Observed effects**　Researchers could compare results across 49 games. In 2020 a successor, Agent57, beat the human reference score on every game in the expanded set of 57.
+**Observed effects**　The team trained programs separately on 49 Atari games using the same algorithm and settings. Researchers could compare what the approach handled well and where it struggled. In 2020 a successor, Agent57, exceeded the human reference score on each of the 57 games in the expanded test.
 
 **Topics**　[Research](#research) · [Human worth](#meaning)
 
@@ -837,9 +837,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2015-11-09　Google releases TensorFlow as open source
 
-*Technical breakthrough*　Google released TensorFlow, software for training and running machine learning models, so outside researchers could use and modify its code.
+*Technical breakthrough*　Training a neural network involves repeatedly measuring its errors and adjusting its internal settings. Google opened the source code for TensorFlow, software for carrying out these calculations. Outside developers could inspect and modify it and experiment with models without first writing the underlying numerical routines themselves.
 
-**Observed effects**　Google used TensorFlow for photo search. PayPal used it to recognize changing patterns of fraudulent transactions. The project’s case study reported greater accuracy in blocking fraud.
+**Observed effects**　Google used TensorFlow in photo search so people could find pictures by what appeared in them. The payment service PayPal used the same toolkit to train models to recognize changing patterns of fraudulent transactions. According to the project’s case study, PayPal became more accurate at identifying which fraudulent payments to decline.
 
 **Topics**　[Research](#research) · [Business](#business) · [Privacy and safety](#trust)
 
@@ -849,9 +849,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2015-12-10　Residual networks make much deeper models trainable
 
-*Technical breakthrough*　Kaiming He and colleagues presented ResNet, a design that let layers learn adjustments to information passed along from earlier layers, enabling a 152-layer image model.
+*Technical breakthrough*　Adding layers to an image recognition network could make it perform worse even on pictures it had already seen during training. Kaiming He and colleagues proposed ResNet, a network with paths that carry information across several layers unchanged. The intervening layers learn what to add to or subtract from the earlier result.
 
-**Observed effects**　The team won the 2015 ImageNet classification challenge. In 2017 researchers used ResNet in Mask R-CNN to trace the outlines of individual objects in a photograph.
+**Observed effects**　The team trained a 152-layer network and won the 2015 ImageNet classification competition. In 2017 the researchers behind Mask R-CNN used ResNet to extract visual patterns from images. In a photograph containing several people, their system could pick out each individual and trace a separate outline around each body.
 
 **Topics**　[Research](#research)
 
@@ -861,9 +861,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2016-03-15　AlphaGo beats Lee Sedol
 
-*Ideas and culture*　AlphaGo beat Lee Sedol 4–1 in Seoul, surprising many experts with move 37 in the second game.
+*Ideas and culture*　Each turn in Go offers many choices. Experienced players judge which moves deserve deeper study. DeepMind’s AlphaGo learned from human games and from playing against itself. It used neural networks to select promising moves for further search and to evaluate positions. Its 37th move in the second game against Lee Sedol in Seoul surprised many experts.
 
-**Observed effects**　A study of over 5.8 million professional moves from 1950 to 2021 found more novel moves and better AI-rated decisions after superhuman Go programs emerged. It could not isolate the effect of this match.
+**Observed effects**　AlphaGo won 4–1. DeepMind reported a global audience of over 200 million. Years later, researchers reviewed more than 5.8 million professional moves played from 1950 to 2021. After programs surpassed elite players, professionals tried more novel moves and the quality of their decisions rose as measured by AI analysis. The study tracked a long-term shift in play and could not isolate the contribution of that single match.
 
 **Topics**　[Human worth](#meaning) · [Thinking](#thinking) · [Education](#expertise)
 
@@ -873,9 +873,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2016-03-23　The Tay chatbot posts discriminatory messages
 
-*Public event*　Microsoft released its Tay chatbot on Twitter, where some users promptly coaxed it into posting abusive and racist messages.
+*Public event*　Microsoft launched Tay on Twitter to study informal conversation. The chatbot spoke in the style of a teenager and anyone could talk to it in public. Some people deliberately prompted Tay to repeat abusive material. Its account began posting insults and racist statements.
 
-**Observed effects**　Tay stopped posting after about 16 hours. Microsoft removed some public messages and announced changes after bystanders as well as participants had been exposed to the abuse.
+**Observed effects**　The replies appeared on a public feed where people targeted by the abuse and bystanders could see them. Tay stopped posting about 16 hours after launch. Microsoft removed some messages and announced changes to the system. Within hours an experiment in conversation had become a public content moderation incident.
 
 **Topics**　[Relationships](#relations) · [Information and trust](#information) · [Law and fairness](#power)
 
@@ -885,9 +885,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2016-05-23　Recidivism scores come under public scrutiny
 
-*Public event*　ProPublica reported that in one Florida county, Black defendants who did not reoffend were nearly twice as likely as their white counterparts to have been flagged as higher risk by COMPAS.
+*Public event*　Some US courts consulted COMPAS scores to assess the risk of reoffending. ProPublica compared scores in one Florida county with records over the next two years. Among people who faced no new charges, Black defendants were almost twice as likely as white defendants to have been labeled higher risk. The vendor disputed the methodology.
 
-**Observed effects**　In a separate case that July, Wisconsin’s supreme court allowed limited use of the score with written cautions. It could not determine incarceration or the severity of a sentence.
+**Observed effects**　The debate made a distinction visible to the public. An overall accuracy figure can conceal who bears the cost of errors. In a separate case that July, Wisconsin’s Supreme Court allowed limited use of COMPAS with warnings about its limitations. A score could not determine whether someone went to prison or how severe a sentence should be.
 
 **Topics**　[Law and fairness](#power)
 
@@ -897,9 +897,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2016-07-20　Machine learning tunes data centre cooling
 
-*Application*　DeepMind reported using neural networks in an operating Google data centre to predict how equipment settings would affect energy use and temperature.
+*Application*　Servers generate heat continuously. Pumps, cooling towers and other equipment work together to keep temperatures safe. DeepMind described how its team used temperature, power and pump speed readings from thousands of sensors in a Google facility to train neural networks to predict energy use and temperatures under different settings.
 
-**Observed effects**　The team reported savings of up to 40% in electricity used for cooling during the test. That percentage applies only to cooling, leaving the change in total electricity demand a separate question.
+**Observed effects**　Engineers could compare the energy and temperature consequences of different settings before changing how the equipment ran. DeepMind reported savings of up to 40% in electricity for cooling during live tests. Servers also used power to perform computations, so the figure cannot be applied to the electricity bill of the whole facility.
 
 **Topics**　[Farming, energy and environment](#climate) · [Business](#business)
 
@@ -909,9 +909,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2016-09　YouTube describes its neural recommender
 
-*Application*　YouTube researchers described how one neural network selected videos from a vast catalogue and another ranked them for each viewer.
+*Application*　Two people opening YouTube at the same time often see different videos. The platform’s researchers described two steps behind that difference. One neural network uses cues such as viewing history to select a small pool from the full catalog. A second network scores those candidates to decide which appear first.
 
-**Observed effects**　By 2021 YouTube reported that recommendations generated more viewing than subscriptions or search. Creators could reach viewers who had never subscribed to their channels.
+**Observed effects**　By 2021 YouTube reported that recommendations drove more viewing than channel subscriptions or search. Creators could reach people who had never subscribed to their channels. YouTube also surveyed viewers about their satisfaction after watching, making the number of clicks just one consideration in deciding what to recommend next.
 
 **Topics**　[Information and trust](#information) · [Business](#business)
 
@@ -921,9 +921,9 @@ From image recognition to translation and Go, deep networks changed expectations
 
 #### 2016-11-15　Neural translation reaches a mass audience
 
-*Application*　Google switched translation between English and eight other languages, including Chinese and French, to neural networks in both directions, covering over 35% of queries.
+*Application*　A word with several meanings can be hard to translate until the whole sentence is clear. Google switched translation in both directions between English and eight languages, including Chinese and French, to neural networks. Using the context of a whole sentence helped the system choose meanings and reduce the awkward phrasing that resulted from piecing together shorter fragments.
 
-**Observed effects**　In 2024 Google Translate added 110 languages in one release, including Cantonese and Wolof. More people could read foreign material in their own languages.
+**Observed effects**　The initial language pairs covered more than 35% of Google Translate requests at the time. Google later introduced other language models. In 2024 it added 110 languages in one release, including Cantonese and Wolof, enabling more people to read foreign material in their own language. Accuracy still needed to be assessed for each language.
 
 **Topics**　[Information and trust](#information) · [Relationships](#relations)
 
@@ -941,9 +941,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2017-06-12　The Transformer changes language model design
 
-*Technical breakthrough*　The paper “Attention Is All You Need” introduced the Transformer, using attention to weigh relationships between words at different positions in a sentence.
+*Technical breakthrough*　When translating “The trophy won’t fit in the box because it is too big,” a system must work out what “it” refers to. The paper Attention Is All You Need introduced the Transformer. Its attention mechanism lets each word weigh clues from other words directly. During training it can process many positions in parallel, reducing the need to pass information along one word at a time.
 
-**Observed effects**　The paper tested the design on translation. By 2020 Google said BERT, built on the Transformer, helped process almost every English-language search. In 2023 OpenAI confirmed in its technical report that GPT-4 used the architecture too.
+**Observed effects**　The researchers first tested the design on English-to-German and English-to-French translation. By 2020 Google said BERT, built on that design, helped interpret nearly every English search. The 2023 GPT-4 technical report documented the use of the same architecture to generate text. Work first evaluated on translation had reached everyday search and conversation.
 
 **Topics**　[Research](#research) · [Information and trust](#information)
 
@@ -953,9 +953,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2017-07-20　China publishes its national AI development plan
 
-*Policy and law*　China’s State Council published its New Generation Artificial Intelligence Development Plan, bringing research, education and industrial applications into a national strategy through 2030.
+*Policy and law*　Fields ranging from speech recognition to manufacturing needed data, skilled workers and tools to develop AI applications. China’s State Council published its New Generation Artificial Intelligence Development Plan. The strategy through 2030 brought basic research, education and industrial applications together and called for open innovation platforms.
 
-**Observed effects**　The Ministry of Science and Technology issued guidelines for open innovation platforms. Ten new platforms launched in late August 2019 alone, bringing companies and researchers together to share development resources in specialised fields.
+**Observed effects**　The Ministry of Science and Technology issued guidelines for building the platforms. Ten new ones launched in late August 2019 alone. Companies and research institutions organized resources around specific areas such as speech recognition, computer vision and smart home devices to make tools and technical services available to other developers.
 
 **Topics**　[War and world affairs](#geopolitics) · [Business](#business) · [Research](#research)
 
@@ -965,9 +965,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2018-02　Gender Shades audits commercial face analysis
 
-*Public event*　Joy Buolamwini and Timnit Gebru tested three commercial systems that assigned binary gender labels to faces, breaking results down by skin tone and gender.
+*Public event*　An average error rate can conceal repeated mistakes for particular groups. Joy Buolamwini and Timnit Gebru tested three commercial systems, breaking down results by skin tone and gender together. The task was to assign a binary gender label to each face. The researchers did not test whether a system could identify an individual.
 
-**Observed effects**　Error rates reached 34.7% for darker-skinned women and at most 0.8% for lighter-skinned men on this classification task. IBM, Microsoft and Megvii all released updates within seven months and the gaps narrowed on retesting.
+**Observed effects**　Across the three systems, error rates reached 34.7% for darker-skinned women and at most 0.8% for lighter-skinned men. Within seven months of the audit, IBM, Microsoft and Megvii all released updated versions. On retesting, disparities between groups had narrowed, with the greatest improvement for darker-skinned women.
 
 **Topics**　[Law and fairness](#power)
 
@@ -977,9 +977,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2018-02-07　Reddit bans communities sharing nonconsensual deepfakes
 
-*Public event*　Reddit changed its rules and closed communities sharing synthetic intimate images made without the subjects’ consent.
+*Public event*　Platforms addressing the unauthorized sharing of intimate images had generally dealt with actual photographs or recordings. Synthetic media introduced another form of harm. A person’s likeness could appear in fabricated footage even if they had never been filmed. Reddit changed its rules and closed communities sharing such images without consent.
 
-**Observed effects**　The removal policy covered fabricated images even when the person depicted had never been filmed. In 2020 the US Government Accountability Office documented the disproportionate harm to women.
+**Observed effects**　The removal policy now covered fabricated material, giving people grounds to challenge the use of their likeness without consent. In 2020 the US Government Accountability Office reported that such abuse disproportionately affected women. Even where the events shown were fictional, those depicted faced real harms to privacy and reputation.
 
 **Topics**　[Privacy and safety](#trust) · [Law and fairness](#power) · [Information and trust](#information)
 
@@ -989,9 +989,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2018-03-18　An Uber test vehicle kills a pedestrian
 
-*Public event*　An Uber test vehicle operating autonomously with a safety driver on board struck and killed Elaine Herzberg in Tempe, Arizona.
+*Public event*　In Tempe, Arizona, Elaine Herzberg was walking a bicycle across a road at night when an Uber test vehicle operating in autonomous mode struck her. She died after being taken to hospital. A safety driver was in the vehicle. Testing on public streets meant pedestrians also depended on how the system and its human supervisor worked together.
 
-**Observed effects**　Uber suspended self-driving tests in every North American city where it was testing. Two US transportation safety agencies sent investigators to Tempe.
+**Observed effects**　Uber suspended self-driving road tests in every North American city where it was testing. The US National Transportation Safety Board and National Highway Traffic Safety Administration sent investigators. One crash in Tempe had interrupted trials across several cities and drawn public scrutiny to the responsibilities of safety drivers.
 
 **Topics**　[Privacy and safety](#trust) · [Physical work](#labor) · [Law and fairness](#power)
 
@@ -1001,9 +1001,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2018-04-11　US regulators authorise autonomous eye screening
 
-*Policy and law*　The US Food and Drug Administration authorised IDx-DR to screen adults with diabetes who had no prior diagnosis of diabetic retinopathy.
+*Policy and law*　Diabetes can damage the retina before patients notice changes in vision. The US Food and Drug Administration authorized IDx-DR for adults with diabetes who had no previous diagnosis of diabetic retinopathy. Staff at a primary care clinic could take retinal photographs and have the system analyze them and recommend a referral.
 
-**Observed effects**　Primary care clinics could get a referral recommendation on site. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients the system identified about 87% of those meeting the disease threshold for referral.
+**Observed effects**　Primary care staff could obtain a screening result during a visit without waiting for an eye specialist to read each image. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients, the system identified about 87% of those who met the disease threshold for referral. Some cases were missed.
 
 **Topics**　[Health and longevity](#health) · [Law and fairness](#power)
 
@@ -1013,9 +1013,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2018-05-25　The EU restricts fully automated decisions
 
-*Policy and law*　The EU General Data Protection Regulation began to apply, restricting decisions based solely on automated processing that have legal or similarly significant effects on individuals, subject to exceptions.
+*Policy and law*　Could a loan applicant ask a person to reconsider an automatic rejection? Article 22 of the EU General Data Protection Regulation generally restricted decisions based solely on automated processing that have legal or similarly significant effects on individuals. Exceptions include cases necessary for entering into a contract and cases with explicit consent.
 
-**Observed effects**　In 2023 the EU’s Court of Justice ruled that a score from the credit agency SCHUFA falls under these rules when a bank gives it a determining role in granting credit.
+**Observed effects**　Under the contract and consent exceptions, individuals retained rights to human intervention, to express their views and to contest a decision. In a 2023 case involving the credit agency SCHUFA, the EU’s Court of Justice ruled that producing a score can itself fall under automated decision rules when a bank gives it a determining role in granting credit.
 
 **Topics**　[Privacy and safety](#trust) · [Law and fairness](#power)
 
@@ -1025,9 +1025,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2018-10-11　BERT reads context on both sides of a word
 
-*Technical breakthrough*　Google researchers introduced BERT, a model trained to interpret a word using context from both sides.
+*Technical breakthrough*　The word “bank” can mean different things in “the bank approved a loan” and “the river bank flooded.” Google researchers introduced BERT, trained in part through a fill-in-the-blank exercise. They hid some words in a sentence and had the model use clues on both sides of each gap to predict what was missing.
 
-**Observed effects**　In 2019 Google showed how BERT handled a visa query about a Brazilian traveling to the US. The old system had returned results for Americans going to Brazil. BERT used the word “to” to resolve the direction of travel.
+**Observed effects**　In 2019 Google illustrated the change with a query about a Brazilian traveler needing a visa for the US. The older system had returned information for Americans visiting Brazil. BERT used the preposition “to” to interpret the direction of travel and return information about the right destination. By 2020 Google said BERT assisted nearly all English searches.
 
 **Topics**　[Information and trust](#information)
 
@@ -1037,9 +1037,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2019-02　GPT-2 is released in stages
 
-*Technical breakthrough*　OpenAI announced its GPT-2 text generator and initially made only the smallest version public because of concerns about misuse.
+*Technical breakthrough*　Given a few opening lines, GPT-2 could continue writing in a similar style and on the same subject. OpenAI raised concerns about impersonation and fabricated news and decided to release the model in stages. In February 2019 it offered the smallest version and held back larger ones to allow time for risk assessment.
 
-**Observed effects**　During the delay, external collaborators studied how credible machine-written news seemed and how difficult it was to detect. In November OpenAI released the full model with 1.5 billion parameters.
+**Observed effects**　Cornell researchers prompted GPT-2 with the opening of a New York Times article. Of 20 continuations from the 355-million-parameter model they selected the three or four most readable. These handpicked samples were judged credible about 66% of the time. OpenAI released larger versions in May and August, then the full model in November.
 
 **Topics**　[Information and trust](#information) · [Research](#research)
 
@@ -1049,9 +1049,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2019-05-22　The OECD adopts its AI Principles
 
-*Policy and law*　The OECD adopted intergovernmental AI principles covering human rights, transparency, safety and accountability.
+*Policy and law*　Software can operate across borders even when governments disagree about what counts as AI or who is responsible for a decision. The Organisation for Economic Co-operation and Development adopted intergovernmental principles on human rights, transparency, safety and accountability to guide national policy.
 
-**Observed effects**　Members revised their shared definition of an AI system in 2023 and updated the principles in 2024. Regulators gained common terms for comparing which systems different national rules cover.
+**Observed effects**　In 2023 the OECD revised its shared definition of an AI system. It explicitly included “content” alongside predictions, recommendations and decisions, clarifying the position of systems that generate text or images. The principles were updated in 2024. Governments gained a common vocabulary, while legal obligations continued to depend on local rules.
 
 **Topics**　[War and world affairs](#geopolitics) · [Law and fairness](#power)
 
@@ -1061,9 +1061,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2019-10-25　Using medical spending as a proxy for illness reveals racial bias
 
-*Public event*　Ziad Obermeyer and colleagues reported in Science that a widely used US health algorithm predicted medical costs to decide who needed extra care.
+*Public event*　Which patients with chronic conditions should receive extra care? Ziad Obermeyer and colleagues reported in Science that a widely used US algorithm ranked patients by predicted medical spending. The design treated higher spending as a sign of greater illness, overlooking differences in access to care among people with similar needs.
 
-**Observed effects**　Less was spent on Black patients with comparable illness. Researchers estimated that using cost as a proxy for need cut the number of Black patients flagged for extra care by more than half. Predicting health needs removed that disparity in their test.
+**Observed effects**　Less was spent on Black patients at similar levels of illness. As a result, among patients with the same risk score, Black patients were sicker. The researchers estimated that using spending as a proxy cut the number of Black patients flagged for extra care by more than half. Predicting health needs directly removed that disparity in their test.
 
 **Topics**　[Health and longevity](#health) · [Law and fairness](#power)
 
@@ -1073,9 +1073,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2020-05-21　Live captions learn people’s names
 
-*Application*　Google added custom vocabulary and vibration alerts for spoken names to Android’s Live Transcribe app for deaf and hard-of-hearing users.
+*Application*　In face-to-face conversation, deaf and hard-of-hearing people may read lips or follow speech transcribed on a phone. Names and specialized terms can be difficult to recognize. Google updated Live Transcribe on Android so users could add their own vocabulary and set the phone to vibrate when someone nearby called their name.
 
-**Observed effects**　When masks made lipreading difficult, users described relying on captions at medical visits and in conversations with family. In March 2022, Google reported over a million daily users of the app.
+**Observed effects**　Masks made lip-reading difficult during the pandemic. Users told Google how they followed medical explanations and conversations with relatives by reading live captions. By March 2022 Google reported over a million daily users of the app as a whole, including those using features available before this update.
 
 **Topics**　[Relationships](#relations) · [Health and longevity](#health)
 
@@ -1085,9 +1085,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2020-05-28　GPT-3 demonstrates few-shot learning
 
-*Technical breakthrough*　A paper showed one model translating and answering questions from a few examples. OpenAI opened an API in June.
+*Technical breakthrough*　Researchers often trained a language model further on examples of each new task. The GPT-3 paper showed how examples could go directly into a request. Given several sentences paired with their translations and then a new sentence, the model could continue the pattern without another round of training.
 
-**Observed effects**　By March 2021 OpenAI reported over 300 applications using GPT-3 through its API. Teams could build products without training a model.
+**Observed effects**　In June 2020 OpenAI began offering developers access through an application programming interface. Search provider Algolia used it to interpret questions and direct readers to specific passages containing answers. By March 2021 OpenAI reported more than 300 applications using GPT-3. Teams could add these features without paying to train a model from scratch.
 
 **Topics**　[Business](#business) · [Research](#research)
 
@@ -1097,9 +1097,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2020-08　A company pilots an AI assistant for support staff
 
-*Application*　A software firm piloted real-time reply suggestions before rolling them out in stages.
+*Application*　When an unfamiliar problem comes in, a support agent needs to find the right technical document and explain the solution to a customer. A software company began with a small pilot and gradually introduced an assistant that suggested internal references and replies based on the conversation. Agents could edit or ignore the suggestions.
 
-**Observed effects**　A 2025 study of 5,172 agents found 15% more issues resolved per hour on average with access. Newer staff gained more. The study did not measure pay raises.
+**Observed effects**　A study published in 2025 analyzed records from 5,172 agents. Access to the assistant raised the average number of issues resolved per hour by 15%. Less experienced staff improved both speed and quality. The most experienced, highly skilled agents gained a little speed and lost a little quality. These measures tell us about service performance, leaving changes in pay unresolved.
 
 **Topics**　[Jobs](#work) · [The economy](#economy)
 
@@ -1109,9 +1109,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2020-08-17　England reverses course on exam grades
 
-*Public event*　After exams were cancelled during the pandemic, England used a statistical model to moderate grades submitted by schools.
+*Public event*　England cancelled summer exams during the pandemic, but students still needed grades to secure places in further education. Schools estimated what each student would have earned. Exam boards then used statistical moderation to make grades comparable across schools. Some students received lower grades than their schools had predicted, leaving admission plans in doubt.
 
-**Observed effects**　After public objections, the regulator adopted the higher of school and moderated grades for qualifications including A levels.
+**Observed effects**　England’s exams regulator acknowledged the strain on schools expected to submit appeals just before the new term and the anxiety that process caused students. On 17 August it announced that pupils would receive the higher of the school estimate and the moderated grade. The decision covered A levels already issued and GCSE results due later that week.
 
 **Topics**　[Education](#expertise) · [Law and fairness](#power)
 
@@ -1121,9 +1121,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### Autumn 2020　A US election experiment changes feed order
 
-*Application*　Researchers randomly switched some Facebook and Instagram users to reverse chronological feeds.
+*Application*　When several friends post, a platform can show the newest item first or lead with the one it predicts you will want to see. During the US election, researchers randomly switched some consenting Facebook and Instagram users to newest-first feeds. Others kept the usual recommendation system.
 
-**Observed effects**　Results published in 2023 showed less time and activity on the platforms. Tests found no significant change in political knowledge or polarization over three months.
+**Observed effects**　Results published in 2023 showed that people using chronological feeds spent less time on the platforms and were less active. Yet on both platforms they saw more political content and more material from unreliable sources. Over three months, tests found no significant change in political knowledge or polarization.
 
 **Topics**　[Information and trust](#information) · [Thinking](#thinking)
 
@@ -1133,9 +1133,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2020-11　AlphaFold2 leads the CASP14 blind assessment
 
-*Technical breakthrough*　Teams predicted protein shapes from amino acid sequences before experimental structures were disclosed.
+*Technical breakthrough*　Proteins are chains of amino acids folded into three-dimensional shapes. Knowing the order of the links does not reveal the shape. In the international CASP14 assessment, teams received sequences of proteins whose structures had just been measured. Organizers kept those measurements secret until the teams submitted their predictions.
 
-**Observed effects**　The first public collection of predictions opened in 2021. By 2024 the Nobel committee reported that more than two million people in 190 countries had used AlphaFold2.
+**Observed effects**　For many targets, DeepMind’s AlphaFold2 came close to experimental accuracy. A public collection opened in 2021, giving labs a model to examine before planning measurements. By 2024 the Nobel committee reported that more than two million people in 190 countries had used AlphaFold2.
 
 **Topics**　[Research](#research)
 
@@ -1145,9 +1145,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2021-01-05　DALL·E turns descriptions into pictures
 
-*Technical breakthrough*　A written prompt could combine familiar objects into an imagined scene.
+*Technical breakthrough*　An image search retrieves pictures that someone has already made and uploaded. OpenAI trained DALL·E on images paired with captions so that it could generate pictures from a new description. The team showed how to give objects human traits and bring together things rarely seen in the same scene.
 
-**Observed effects**　By September 2022 OpenAI reported over 1.5 million users making more than two million images a day. The figures measure use, not sales.
+**Observed effects**　By September 2022 OpenAI had removed the DALL·E waiting list. The company reported more than 1.5 million users generating over two million images a day, among them art directors, authors and architects. Those counts document experimentation at scale. They cannot tell us how many images made it into publications or commercial projects.
 
 **Topics**　[Art and copyright](#creation) · [Business](#business)
 
@@ -1157,9 +1157,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2021-05-12　The ICRC calls for limits on autonomous weapons
 
-*Policy and law*　The International Committee of the Red Cross urged states to prohibit unpredictable autonomous weapons and the use of autonomous weapons against people through binding rules.
+*Policy and law*　Who decides which target to attack after a weapon has been activated? The International Committee of the Red Cross focused on systems that select targets and apply force without further human intervention. It called for legally binding prohibitions on systems whose effects cannot be adequately predicted and on using autonomous weapons to target people.
 
-**Observed effects**　On 5 October 2023, the UN Secretary-General and the ICRC president jointly called for negotiations. Their appeal put civilian protection and human judgment on a shared agenda without creating a legal ban.
+**Observed effects**　In October 2023 the UN Secretary-General and the ICRC president jointly urged states to negotiate. They put civilian protection and the decisions that should remain under human judgment before governments as explicit questions for negotiations. Their statement set out a negotiating goal without creating a new international ban.
 
 **Topics**　[War and world affairs](#geopolitics) · [Law and fairness](#power)
 
@@ -1169,9 +1169,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2021-06-29　GitHub previews Copilot
 
-*Application*　Programmers could describe a task in a comment and receive code suggestions inside the editor.
+*Application*　Programmers often pause to check documentation or look for an example. GitHub put a code generation model inside the editor. A developer could describe a task in a comment or start writing a few lines. Copilot would use the surrounding context to suggest what came next, sometimes supplying a whole function.
 
-**Observed effects**　In a controlled experiment reported in 2023, the group given Copilot completed one assigned JavaScript task 55.8% faster on average.
+**Observed effects**　In a controlled experiment reported in 2023, developers built a simple server in JavaScript to receive and answer web requests. The group given Copilot completed the assignment 55.8% faster on average. The test timed a clearly defined task built from scratch. Maintaining an existing project also requires understanding earlier code and reviewing changes.
 
 **Topics**　[Jobs](#work) · [The economy](#economy)
 
@@ -1181,9 +1181,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2021-07　The AlphaFold database opens
 
-*Application*　EMBL-EBI and DeepMind opened a first collection of roughly 300,000 predicted structures.
+*Application*　AlphaFold2 had shown what it could do in a competition. For labs elsewhere, the immediate question was whether a prediction existed for the protein they studied. EMBL-EBI and DeepMind opened a database of roughly 300,000 predicted structures. Researchers could look up and download results without running the model themselves.
 
-**Observed effects**　By 2024 the database held over 214 million predictions and linked to UniProt. Scientists could look up structures through familiar protein records.
+**Observed effects**　By 2024 the database held over 214 million predictions and linked to the widely used protein resource UniProt. Scientists could reach a 3D model from a familiar entry and inspect confidence estimates along the chain. That helped them distinguish regions predicted with greater confidence from those needing particular scrutiny.
 
 **Topics**　[Research](#research)
 
@@ -1193,9 +1193,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 #### 2021-11-23　UNESCO adopts a global recommendation on AI ethics
 
-*Policy and law*　UNESCO adopted the Recommendation on the Ethics of Artificial Intelligence, giving countries a common standard for assessing effects on rights and equity.
+*Policy and law*　As algorithms entered hiring, education and public services, governments faced a shared question. How could they detect unfair treatment of a particular group, and who could investigate? UNESCO adopted its Recommendation on the Ethics of Artificial Intelligence and developed a readiness assessment to examine national laws, policies and institutional capacity.
 
-**Observed effects**　Over 3,380 people took part in Colombia’s assessment between August and October 2024. More than 240 civil servants from 22 public institutions subsequently received AI literacy training.
+**Observed effects**　More than 3,380 people took part in Colombia’s assessment from August to October 2024. The foreign ministry convened a workshop to turn findings into a policy roadmap. Over 240 civil servants from 22 public institutions subsequently received AI training. Participation and training are documented. Changes in the fairness of individual services require separate evaluation.
 
 **Topics**　[War and world affairs](#geopolitics) · [Law and fairness](#power) · [Education](#expertise)
 
@@ -1213,9 +1213,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2022-01-27　InstructGPT learns from human preferences
 
-*Technical breakthrough*　Labelers demonstrated answers and ranked alternatives to guide model training.
+*Technical breakthrough*　A model trained to continue a passage might follow one question with another, leaving the first unanswered. OpenAI asked human raters to demonstrate how to carry out requests and then rank alternative replies to the same prompt. Researchers used those comparisons to train the model to produce more of the answers people found useful.
 
-**Observed effects**　OpenAI made the models its API default. On the tested prompts, raters preferred a 1.3-billion-parameter model to the 175-billion-parameter GPT-3.
+**Observed effects**　OpenAI made these models the default for its developer interface. On the requests studied, raters preferred answers from a 1.3-billion-parameter InstructGPT model to those from GPT-3 with over a hundred times as many parameters. The test measured which replies people preferred. The model still made simple mistakes and invented facts.
 
 **Topics**　[Research](#research) · [Business](#business)
 
@@ -1225,9 +1225,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2022-03-01　China’s algorithmic recommendation rules take effect
 
-*Policy and law*　The rules gave users a say in whether services personalize recommendations.
+*Policy and law*　Two people opening the same news or video app may see different items first. Services can assign interest labels based on browsing behavior and use them to order recommendations. China’s rules required providers to tell users prominently when recommendations were algorithmic and to explain the basic principles and purpose.
 
-**Observed effects**　Article 17 requires a non-personalized option or an easy way to turn off recommendations. Users must also be able to select or remove relevant profile labels.
+**Observed effects**　Article 17 requires a choice of recommendations independent of personal characteristics or an easy way to switch algorithmic recommendations off. Users must also be able to select or remove labels used to profile them. These are specific legal rights. Establishing how easily people find the controls and how often they use them requires evidence from individual services.
 
 **Topics**　[Information and trust](#information) · [Privacy and safety](#trust) · [Law and fairness](#power)
 
@@ -1237,9 +1237,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2022-07　NLLB-200 expands translation for underserved languages
 
-*Technical breakthrough*　Meta released a model covering 200 languages. Wikipedia editors could use it to draft translations.
+*Technical breakthrough*　Translation systems usually learn from large collections of sentences with the same meaning in two languages. Even a widely spoken language may have little material available in digital form. Meta’s team gathered and checked matching sentences across languages, trained NLLB-200 to translate between 200 languages and released the model and evaluation materials.
 
-**Observed effects**　A 2024 paper reported that four months after launch the model accounted for 3.8% of translations published through Wikipedia’s translation tool.
+**Observed effects**　Wikipedia editors could start from a machine draft and revise it passage by passage. According to Meta, the integration covered ten languages that previously had no machine translation option in Wikipedia’s translation tool. A 2024 paper reported that four months after launch, NLLB-200 accounted for 3.8% of translations published through that tool.
 
 **Topics**　[Information and trust](#information) · [Relationships](#relations)
 
@@ -1249,9 +1249,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2022-08-22　Stable Diffusion releases model weights
 
-*Technical breakthrough*　In August 2022 Stable Diffusion made its weights and code available. Artists could generate images from text under the licence terms, and developers could integrate the model into their own tools.
+*Technical breakthrough*　Many early users of image generators typed a description into a website and waited for a remote server to return a picture. Stable Diffusion also released code and weights, the numbers learned during training that guide how a model produces images. Developers could download them and run the model or integrate it into drawing software under the license terms.
 
-**Observed effects**　A 2024 platform study estimated 25% more posts per creator per month after adoption and lower average visual novelty. It covered multiple image tools and cannot isolate this model.
+**Observed effects**　A 2024 study examined over four million works from more than 50,000 users of an art platform. It estimated that creators posted about 25% more works per month after adopting image generators. Average visual novelty, measured by differences between images, declined. The study covered multiple tools and could not isolate the contribution of Stable Diffusion.
 
 **Topics**　[Art and copyright](#creation)
 
@@ -1261,9 +1261,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2022-09-21　Whisper opens multilingual speech recognition
 
-*Technical breakthrough*　Developers could download the model to transcribe recordings or translate speech into English.
+*Technical breakthrough*　Accents, background noise and specialist terms make interviews difficult to transcribe. OpenAI trained Whisper on about 680,000 hours of multilingual data and released both the model and the code needed to run it. Developers could build software to transcribe speech in the original language or translate it into English.
 
-**Observed effects**　A 2024 audit found invented phrases or sentences in roughly 1% of sampled transcripts. Speakers with longer stretches of silence were disproportionately affected.
+**Observed effects**　In a 2024 study researchers compared transcripts with the recordings and found entire invented phrases or sentences in roughly 1% of the sample. Errors were more frequent when speakers spent a larger share of the recording silent, a pattern common in aphasia. Even a fluent transcript could attribute words to someone who never said them.
 
 **Topics**　[Information and trust](#information) · [Law and fairness](#power)
 
@@ -1273,9 +1273,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2022-10-07　The US announces advanced chip export controls
 
-*Policy and law*　The US imposed new controls on certain advanced computing chips and semiconductor manufacturing equipment destined for China.
+*Policy and law*　Training large models requires many chips working in parallel. The equipment a research institution can buy therefore shapes which projects it can undertake. The US Commerce Department announced new controls on shipments to China of certain advanced chips, computers containing them and some semiconductor manufacturing equipment.
 
-**Observed effects**　Some transactions now required licenses. Suppliers had to check specifications, destination and end use.
+**Observed effects**　The rules took effect in stages that October. Suppliers had to check product specifications, destination and end use before shipping. Some transactions required a license. Certain goods produced outside the United States also came under the rules. For affected suppliers, the country of manufacture alone could no longer answer whether an order could go ahead.
 
 **Topics**　[War and world affairs](#geopolitics) · [Business](#business)
 
@@ -1285,9 +1285,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2022-11-30　ChatGPT opens to the public
 
-*Application*　OpenAI opened its ChatGPT research preview. People could draft, explain and revise material in ordinary language, then ask follow-up questions.
+*Application*　Many earlier language models reached the public through developer interfaces or specialized applications. With the ChatGPT research preview, people could describe what they wanted in a message. A user could ask for an email draft, read it and then request a shorter or more informal version. The system drew on the preceding exchange to revise it.
 
-**Observed effects**　In eight months, postings for automation-prone writing and coding work on one global freelance platform fell 21% relative to manual-skill jobs. Postings do not count people who lost work.
+**Observed effects**　Researchers tracked a global freelance platform. Within eight months of launch, postings for automation-prone writing and coding work fell 21% relative to manual-skill jobs. Freelancers faced more competition, while remaining assignments tended to be more complex and offer higher pay. These figures describe opportunities in one market and cannot establish how many people lost work.
 
 **Topics**　[Jobs](#work) · [Business](#business)
 
@@ -1297,9 +1297,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-01-10　China regulates deep synthesis services
 
-*Policy and law*　The rules cover services including synthetic voices, face generation and automated dialogue.
+*Policy and law*　A recording can sound like someone who never spoke those words. A face in a video may have been added later. China’s rules for online deep synthesis services brought synthetic speech, face generation and automated dialogue under obligations covering public disclosure and the handling of personal information.
 
-**Observed effects**　Providers must display prominent labels where users could be misled. The rules also prohibit technical removal, alteration or concealment of the marks.
+**Observed effects**　Providers must mark generated or edited content in a way that leaves it usable. Where people could be misled, the notice must also be prominent. The rules prohibit organizations and individuals from using technical means to remove, change or conceal those marks. They cover both the act of labeling material when it is made and preserving the labels as it circulates.
 
 **Topics**　[Information and trust](#information) · [Privacy and safety](#trust) · [Law and fairness](#power)
 
@@ -1309,9 +1309,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-01-23　AI helps peer supporters find words for empathy
 
-*Ideas and culture*　Nature Machine Intelligence published a randomized trial in which some of 300 TalkLife peer supporters received suggestions from an AI writing assistant called HAILEY.
+*Ideas and culture*　People on the peer-support platform TalkLife may want to help someone in distress but struggle to find the words. HAILEY gave the person composing a reply feedback as they wrote, suggesting ways to acknowledge the feelings in the original message. Researchers recruited 300 platform users for a randomized experiment.
 
-**Observed effects**　Replies in the assisted group scored 19.6% higher on conversational empathy. The experiment evaluated the wording of messages and did not measure changes in recipients’ symptoms.
+**Observed effects**　Access to suggestions raised the empathy rating of replies by 19.6% on average. Among participants who reported difficulty offering support, the increase was 38.9%. Both measures describe how well the wording conveyed understanding. The study did not follow recipients to see whether their symptoms improved.
 
 **Topics**　[Relationships](#relations) · [Mental health](#mental-health)
 
@@ -1321,9 +1321,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-02-21　US copyright officials revisit Zarya of the Dawn
 
-*Policy and law*　The author wrote the text and used Midjourney to create illustrations. In February 2023 the US Copyright Office reviewed the registration, considering the text, arrangement and individual images separately.
+*Policy and law*　The creator of Zarya of the Dawn wrote the story, prompted Midjourney to make images, selected the pictures and arranged them with text on each page. After learning how the comic was made, the US Copyright Office revisited its registration. The reviewers examined which expressive choices belonged to the author and which details the software determined.
 
-**Observed effects**　The office recognized human authorship of text and arrangement, excluding the individual Midjourney images in this case.
+**Observed effects**　The office recognized authorship of the text and of the selection and arrangement of material. It excluded individual generated images because, in this case, the artist could not control in advance how the system would render the details. Subsequent registration guidance asked applicants to identify their contributions and exclude more than minimal AI-generated material from their claims.
 
 **Topics**　[Art and copyright](#creation) · [Law and fairness](#power) · [Human worth](#meaning)
 
@@ -1333,9 +1333,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-03-14　GPT-4 puts professional exams in the spotlight
 
-*Technical breakthrough*　OpenAI introduced GPT-4, which could process text and images, and published simulated exam results.
+*Technical breakthrough*　When OpenAI introduced GPT-4, it demonstrated how the model could consider an image together with a written question. To illustrate the difficulty of tasks it could handle, the team also administered simulated exams, including a US bar exam. Readers could compare the model’s scores with those of people taking similar tests.
 
-**Observed effects**　The model scored around the top 10% on a simulated US bar exam. Researchers later tested how much students themselves learned in math class.
+**Observed effects**　GPT-4 scored around the top 10% on the simulated US bar exam. The technical report also documented invented facts and reasoning errors. That autumn, a Turkish high school used GPT-4 in math tutoring. Researchers assessed students on a later test taken without assistance, shifting attention from how many questions the model could answer to what learners retained.
 
 **Topics**　[Education](#expertise) · [Thinking](#thinking)
 
@@ -1345,9 +1345,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-04-04　Suggested replies change how people see each other
 
-*Ideas and culture*　Scientific Reports published two randomized experiments on how suggested replies affect the words people use and the way they judge a conversation partner.
+*Ideas and culture*　Messaging apps can offer several ready-made answers to an incoming message. The recipient can send one with a tap. Researchers ran two randomized experiments to see how these suggestions changed conversations. In one, 219 pairs chatted, with access to suggested replies assigned randomly. The partners then rated each other.
 
-**Observed effects**　People using suggestions exchanged messages faster, used warmer language and felt closer to each other. Those who suspected their partner of using suggestions tended to rate that person less favorably.
+**Observed effects**　With suggestions, people communicated faster, used more positive words and felt closer to their partners. A different pattern emerged when researchers looked at perceptions. Participants who suspected their partners relied on automated replies tended to rate them less favorably. Actual assistance and perceived reliance had different social consequences.
 
 **Topics**　[Relationships](#relations)
 
@@ -1357,9 +1357,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-07-05　New York City starts enforcing hiring tool audits
 
-*Policy and law*　Local Law 144 covers certain automated tools used to screen applicants or decide promotions.
+*Policy and law*　Software can score a résumé and influence who advances before an applicant ever meets an interviewer. New York City began enforcing Local Law 144, covering automated tools that substantially assist screening or evaluation in hiring and promotion. Early screening can fall under the law even when a person makes the final choice.
 
-**Observed effects**　Covered users must arrange annual bias audits, publish information and give notice. The law prescribes no particular remedy for a disparity.
+**Observed effects**　Before using a covered tool, employers or employment agencies must ensure it has had an independent bias audit within the previous year and publish a summary. Audits compare selection or scoring rates across groups defined by sex and race or ethnicity. Affected city residents must receive ten business days’ notice. The law prescribes no particular remedy for a disparity.
 
 **Topics**　[Jobs](#work) · [Law and fairness](#power)
 
@@ -1369,9 +1369,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-07-13　A professional writing experiment measures ChatGPT’s effects
 
-*Economic change*　Researchers assigned work-related writing tasks to 453 college-educated professionals and randomly gave half access to ChatGPT.
+*Economic change*　If faster writers are also more eager to try new software, simply comparing users with other people can be misleading. In an experiment published in Science, Shakked Noy and Whitney Zhang gave 453 college-educated professionals writing tasks relevant to their occupations and randomly offered half of them access to ChatGPT.
 
-**Observed effects**　Average time fell 40%, quality scores rose 18% and performance gaps narrowed. The experiment did not track long-term income.
+**Observed effects**　With ChatGPT, average time spent fell 40%, quality scores rose 18% and the performance gap between participants narrowed. Two months later, those offered the tool were 1.6 times as likely as controls to report using it at work. The experiment did not track their later wages or working hours.
 
 **Topics**　[Jobs](#work) · [The economy](#economy)
 
@@ -1381,9 +1381,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-07-18　Llama 2 permits commercial use under license
 
-*Technical breakthrough*　Meta made pretrained and chat models available for download and commercial use under its terms.
+*Technical breakthrough*　A team building a customer support tool can send questions to an outside service or operate a model itself. Meta released trained weights and sample code for Llama 2, including both general models and versions adapted for dialogue. Developers meeting the license terms could download them for commercial products.
 
-**Observed effects**　Microsoft offered the models on Azure. Companies could compare running them locally with renting cloud infrastructure.
+**Observed effects**　Microsoft added Llama 2 to the Azure model catalog and supported local use on Windows. Amazon Web Services and other platforms also offered the models. Companies could now compare two ways of running the same models, maintaining their own hardware and software or renting computing capacity from a provider.
 
 **Topics**　[Business](#business)
 
@@ -1393,9 +1393,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-08-15　China’s interim rules for generative AI take effect
 
-*Policy and law*　The measures cover services generating content for the public in China and distinguish internal research from public deployment.
+*Policy and law*　A university running an internal writing experiment and a company offering a public chatbot may use similar technology. China’s interim measures draw a distinction based on whom the service reaches. They cover services generating text, images, audio or video for the public in China. Internal research with no public service falls outside these measures.
 
-**Observed effects**　Article 15 requires accessible complaint channels, published procedures and deadlines for responses.
+**Observed effects**　The measures established complaint procedures for users of these services. Article 15 requires providers to make it easy to lodge complaints or reports, publish their procedures and response deadlines, and communicate the outcome promptly. Article 18 also recognizes the user’s right to report a violation to the relevant authorities.
 
 **Topics**　[Business](#business) · [Law and fairness](#power)
 
@@ -1405,9 +1405,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### Autumn 2023　A Turkish high school tests two GPT-4 math tutors
 
-*Application*　In the autumn term, classes comprising nearly a thousand students were randomized to a standard chatbot, a guided tutor or usual materials.
+*Application*　Researchers at a Turkish high school asked whether students who solved a problem with AI could solve another on their own. In the autumn term, classes with nearly a thousand students were randomly assigned to a standard GPT-4 chatbot, a tutor designed to give teacher-written hints or ordinary practice. All students then sat an exam without AI.
 
-**Observed effects**　Results published in 2025 showed better practice scores in both AI groups. Without tools, the standard group scored 17% below controls. The guided group showed no significant difference from controls.
+**Observed effects**　Results published in 2025 showed that practice scores were 48% higher than controls with the standard assistant and 127% higher with the guided tutor. Once the tools were withdrawn, the standard group scored 17% below controls. The guided group showed no significant difference from controls. The practice gains did not carry over to the independent exam.
 
 **Topics**　[Education](#expertise) · [Thinking](#thinking)
 
@@ -1417,9 +1417,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### Autumn 2023　Harvard students compare AI tutoring with class
 
-*Application*　In autumn 2023, two groups in a Harvard physics course switched between a custom AI tutor and active classroom learning over two consecutive weeks.
+*Application*　A Harvard physics course with 194 students compared two ways of learning over two weeks. The first lesson covered surface tension and the second covered fluid flow. Two groups switched methods, each spending one lesson in an interactive classroom and one using an AI tutor built for the course. Students took tests before and after each lesson.
 
-**Observed effects**　Results published on 3 June 2025 put median immediate test scores at 4.5 after tutoring and 3.5 after class. The comparison covered just two lessons, on surface tension and fluid flow.
+**Observed effects**　Results published in 2025 showed a median immediate test score of 4.5 after AI tutoring and 3.5 after the interactive class. Having each group try both methods reduced the influence of differences between groups. Two end-of-lesson tests could not establish what students would retain months later.
 
 **Topics**　[Education](#expertise)
 
@@ -1429,9 +1429,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-09-05　Théâtre D’opéra Spatial loses a US copyright appeal
 
-*Ideas and culture*　The artist repeatedly revised prompts and edited the image, then sought to register the whole work.
+*Ideas and culture*　After Théâtre D’opéra Spatial won a prize at the 2022 Colorado State Fair, artist Jason Allen sought copyright registration. He told the US Copyright Office that he entered prompts and revisions in Midjourney at least 624 times to obtain the initial image. He then used Photoshop to repair flaws and add material, and other software to increase the resolution.
 
-**Observed effects**　The board considered the generated material more than minimal. When the applicant declined to exclude it, registration as submitted was refused.
+**Observed effects**　The Review Board found that generated material made up more than a negligible part of the work and had to be excluded from the claim. Allen wanted to register the entire image and declined to exclude it. The board upheld the refusal. The number of attempts alone could not settle which elements the registration should cover.
 
 **Topics**　[Art and copyright](#creation) · [Law and fairness](#power) · [Human worth](#meaning)
 
@@ -1441,9 +1441,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-09-25　US screenwriters negotiate AI clauses
 
-*Economic change*　The Writers Guild of America and producers negotiated how AI material affects writing credits and pay.
+*Economic change*　In Hollywood, writing a first screenplay and revising an existing one carry different rules for pay and credit. If a studio generated a rough draft with software and brought in a writer to replace it, which fee should apply? The Writers Guild of America and producers addressed that question in their 2023 collective agreement.
 
-**Observed effects**　On covered projects, companies cannot compel AI use or treat previously unpublished and unused AI scripts as existing drafts to pay only rewrite fees.
+**Observed effects**　On covered projects, a writer receiving a previously unpublished and unused AI screenplay must be treated as its first writer and cannot be paid only a rewrite fee. Companies also have to disclose generated material they supply. Writers may choose to use AI with company consent and in line with company policies. Companies cannot demand that they do so.
 
 **Topics**　[Jobs](#work) · [Pay and inequality](#income) · [Art and copyright](#creation) · [Law and fairness](#power)
 
@@ -1453,9 +1453,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 #### 2023-12-19　The FTC sues Rite Aid over facial recognition
 
-*Public event*　The US regulator alleged inadequate safeguards in the chain’s use of facial recognition to prevent theft.
+*Public event*　Between 2012 and 2020 US pharmacy chain Rite Aid used facial recognition in some stores to deter theft. The system compared images of arriving customers with photographs on a watchlist and alerted employees to apparent matches. The Federal Trade Commission alleged in its complaint that the company had taken inadequate precautions against harmful mistakes.
 
-**Observed effects**　The complaint described people followed, searched or accused after false alerts. A 2024 settlement imposed a five-year ban on covered retail uses. Defendants did not admit the allegations.
+**Observed effects**　According to the complaint, false alerts led to people being followed, searched or accused of theft in front of friends or family. A 2024 court settlement prohibited the defendants from using or helping deploy facial recognition or analysis systems in covered retail settings for five years. The defendants did not admit the allegations.
 
 **Topics**　[Privacy and safety](#trust) · [Law and fairness](#power) · [Business](#business)
 
@@ -1473,9 +1473,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-01　Hong Kong police receive a report of a staged video call
 
-*Public event*　In January 2024 an employee in Hong Kong received a payment request and attended what appeared to be a video meeting with the finance chief of the UK head office. The Hong Kong government described the case to legislators in June.
+*Public event*　An employee in Hong Kong received an email purporting to come from the chief financial officer at the company’s UK headquarters. A video meeting about confidential transactions appeared to show the executive speaking. The call ended quickly, and payment instructions continued by instant message. The employee authorized transfers to five local bank accounts.
 
-**Observed effects**　The company lost about HK$200 million. Police concluded that the meeting was prerecorded and the employee had no live interaction with the apparent participants.
+**Observed effects**　The company lost about HK$200 million. In a June response to the Legislative Council, the Hong Kong government said police believed the entire meeting had been prepared in advance from publicly available footage and audio. The employee had no live interaction with the apparent participants. The video that seemed to confirm identity was itself part of the impersonation.
 
 **Topics**　[Privacy and safety](#trust) · [Information and trust](#information) · [Business](#business)
 
@@ -1485,9 +1485,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-01-03　Satellite images expose gaps in public fishing records
 
-*Technical breakthrough*　Nature published a global map of coastal activity built with deep learning from satellite imagery and vessel positioning records for 2017–2021.
+*Technical breakthrough*　Public maps of maritime activity often rely on ships broadcasting their positions. A vessel with no public signal can disappear from such a map. Researchers used deep learning to locate vessels in coastal satellite images from 2017 to 2021, then compared the images with public tracking records to estimate the gaps in coverage of industrial fishing.
 
-**Observed effects**　Researchers estimated that 72–76% of industrial fishing vessels worldwide were absent from public tracking systems, with major gaps near South Asia, Southeast Asia and Africa. Missing records alone do not establish illegal fishing.
+**Observed effects**　The team estimated that 72–76% of industrial fishing vessels worldwide were absent from public tracking systems. Much of this activity was near South Asia, Southeast Asia and Africa. The comparison revealed a wider footprint of fishing than public tracks alone could show. Determining a violation still requires checking permits, location and local rules.
 
 **Topics**　[Farming, energy and environment](#climate) · [Research](#research)
 
@@ -1497,9 +1497,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-01-11　The US ACCESS trial reports on diabetic eye screening
 
-*Application*　Young patients with diabetes were randomly offered an AI eye exam during their visit or a referral for a separate appointment.
+*Application*　People with diabetes need regular eye exams. For families already visiting a diabetes clinic, that can mean arranging a separate appointment and another trip. The US ACCESS trial randomly assigned patients aged 8 to 21 to receive retinal photography with an immediate AI reading at their diabetes visit or information and a conventional eye care referral.
 
-**Observed effects**　All 81 in the on-site group completed screening, versus 22% within six months after referral. Only 16 of 25 with abnormal on-site results completed follow-up.
+**Observed effects**　All 81 patients offered an on-site exam completed screening, compared with 22% of the 83 referred patients within six months. Of 25 people with abnormal on-site results, only 16 completed follow-up with an eye care provider. Bringing screening into an existing visit helped patients get examined, but a gap remained when further care required another appointment.
 
 **Topics**　[Health and longevity](#health)
 
@@ -1509,9 +1509,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-01-21　Voice-cloned calls precede the New Hampshire primary
 
-*Public event*　Two days before the primary, robocalls imitated Joe Biden’s voice to discourage voting.
+*Public event*　Two days before the New Hampshire Democratic presidential primary, voters received prerecorded calls in a voice imitating then US President Joe Biden. The message discouraged them from voting in the primary. The calls also displayed a falsified number, so both the voice and the caller identification on the phone were misleading.
 
-**Observed effects**　The FCC documented 9,581 calls. Carrier Lingo agreed to pay $1 million over caller ID authentication. The count cannot show how many votes changed.
+**Observed effects**　The Federal Communications Commission documented 9,581 calls. In August 2024 carrier Lingo Telecom settled an investigation into its handling of caller ID authentication, agreeing to pay $1 million and implement a compliance plan. The record establishes the scale of the calls and the carrier’s obligations. It cannot tell us how many people stayed home as a result.
 
 **Topics**　[Information and trust](#information) · [Privacy and safety](#trust) · [Law and fairness](#power)
 
@@ -1521,11 +1521,11 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-03-11　A mental health chatbot enters a randomized trial
 
-*Application*　Dartmouth researchers began a trial assigning 210 adults at random to four weeks of access to Therabot or to a waiting list.
+*Application*　Do symptoms improve when people discuss how they feel with a chatbot? A Dartmouth team randomly assigned 210 adults to four weeks of access to Therabot, a system developed for mental health support, or to a waiting list. Researchers compared symptom changes at weeks four and eight to cover both the period of access and a short follow-up.
 
-**Observed effects**　Results published on 27 March 2025 showed larger improvements in symptom scores, including depression and anxiety, at weeks four and eight for those given access. The trial did not compare Therabot directly with a human therapist.
+**Observed effects**　Results published in 2025 showed greater improvement in measures of symptoms including depression and anxiety in the Therabot group at both time points. The waiting list provided a comparison for changes over time. There was no direct comparison with a human therapist, and eight weeks left the durability of benefits open.
 
-**Potential effects**　If longer follow-up confirms safety and sustained benefits, patients waiting for care might gain an additional source of professionally supervised support.
+**Potential effects**　If longer follow-up confirms sustained benefits and professionals can take over complex cases promptly, such tools might offer additional support while patients wait for care. General companion chatbots would need separate evaluation.
 
 **Topics**　[Mental health](#mental-health) · [Health and longevity](#health)
 
@@ -1535,9 +1535,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-03-20　Flood forecasts reach rivers without gauges
 
-*Application*　A March 2024 Nature study tested whether a model trained on observations from many rivers could forecast extremes where local flow records were missing.
+*Application*　Forecasting a river’s flow during a flood usually draws on years of readings from local gauges. Many watersheds lack those records. In a study published in Nature, researchers trained a model on observations from multiple basins, then tested it on rivers whose local flow records had been withheld from the model.
 
-**Observed effects**　At publication the models powered free real-time forecasts in over 80 countries. In tests, predictions up to five days ahead matched same-day estimates from a global system.
+**Observed effects**　In these tests, forecasts of extreme river flows made up to five days ahead matched the reliability of a global forecasting system’s same-day estimates. By publication, the technology supported free real-time forecasts in more than 80 countries. How much warning residents actually received before evacuation still depended on local communications and emergency arrangements.
 
 **Topics**　[Farming, energy and environment](#climate) · [Privacy and safety](#trust) · [Research](#research)
 
@@ -1547,9 +1547,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-03-27　Math tutors receive real-time suggestions
 
-*Application*　A school district in the southern US began a randomized trial giving some online tutors access to Tutor CoPilot for suggestions on questions and explanations.
+*Application*　When a student makes a mistake, a tutor can give the answer or first ask where the student got stuck. In a southern US school district, randomly selected online tutors gained access to Tutor CoPilot. During lessons it suggested questions and explanations. The tutors decided which ideas to use in their own replies.
 
-**Observed effects**　The trial ran through 17 May. Results first reported in October 2024 showed that 66% of students passed end-of-session checks when tutors had access, compared with 62% in the control group.
+**Observed effects**　The trial ran from 27 March to 17 May. Students passed end-of-session checks 62% of the time in the control group and 66% when their tutors had access, a four-percentage-point gap. The gain was nine points for students of lower-rated tutors. The tutors received the assistance, and the measured outcome was their students’ immediate mastery.
 
 **Topics**　[Education](#expertise) · [Jobs](#work)
 
@@ -1559,11 +1559,11 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-05-08　AlphaFold 3 models molecular interactions
 
-*Technical breakthrough*　The model extended prediction to complexes involving proteins, nucleic acids and small molecules.
+*Technical breakthrough*　Knowing the shape of a protein leaves another question about how it works inside a cell. Many processes depend on which nucleic acid or small molecule binds to a protein and where it attaches. AlphaFold 3 brought these molecules into one model to predict the three-dimensional structure of the resulting complex.
 
-**Observed effects**　A server opened for noncommercial research. The paper reported gains on several benchmarks. These tests cannot establish drug approval rates.
+**Observed effects**　The team offered a prediction service for noncommercial research. In the paper’s tests, the model predicted how small molecules bind to proteins more accurately than the specialized tools used for comparison. Researchers gained another way to choose what to test. A structural prediction alone cannot establish whether a candidate medicine works in patients.
 
-**Potential effects**　If predictions hold up in repeated experiments, drug researchers may be able to rule out unsuitable molecules sooner.
+**Potential effects**　If experiments consistently validate the predictions, teams could rule out some unsuitable molecules early and reduce the time and cost of later screening.
 
 **Topics**　[Research](#research) · [Health and longevity (pending evidence)](#health)
 
@@ -1573,11 +1573,11 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-05-13　GPT-4o combines speech, images and text
 
-*Technical breakthrough*　OpenAI demonstrated a single model handling voice, vision and text.
+*Technical breakthrough*　Early ChatGPT voice conversations used three models. One transcribed speech, another wrote a reply and a third read it aloud. Tone and background sounds could be lost in the first step. OpenAI demonstrated GPT-4o, a single model that could process sound, images and text and receive the original audio directly.
 
-**Observed effects**　Image understanding began reaching free ChatGPT accounts, allowing people to ask questions about uploaded pictures. The new voice mode followed a separate rollout.
+**Observed effects**　Access arrived in stages. Free ChatGPT accounts began receiving text and image capabilities, letting people submit a picture together with a question. Developers also gained access to those functions through the API. The new voice mode followed a separate rollout, leaving a gap between the demonstration and what most users could try.
 
-**Potential effects**　More responsive speech interfaces could make digital services easier to use for people who struggle to type.
+**Potential effects**　If voice interaction works reliably across accents and noisy settings, people who struggle to type may find it easier to ask questions, clarify misunderstandings and use digital services by speaking.
 
 **Topics**　[Information and trust](#information) · [Relationships (pending evidence)](#relations)
 
@@ -1587,11 +1587,11 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-05-14　Google rolls out AI Overviews in US search
 
-*Application*　Some searches began showing a synthesized answer above the links.
+*Application*　Readers exploring a question often chose several search results and compared the articles themselves. Google began rolling out AI Overviews in the United States, placing a synthesized answer and related links above some search results. People could read an answer on the search page or visit the sites that supplied the information.
 
-**Observed effects**　Pew’s March 2025 US browsing data show clicks on traditional results in 8% of visits with a summary and 15% without. The underlying queries may differ.
+**Observed effects**　Pew Research Center analyzed browsing records from 900 US adults. In March 2025, users clicked a traditional result on 8% of visits with an AI summary and 15% without one. They clicked a link inside the summary on just 1% of visits with a summary. Longer queries were more likely to trigger summaries, making the effect of layout alone hard to isolate.
 
-**Potential effects**　If more readers stop at summaries, sites reliant on search visits may spend less on original reporting.
+**Potential effects**　If many readers get their answers on the search page, sites that depend on visits for advertising or subscriptions may find it harder to fund original reporting and maintain reference material.
 
 **Topics**　[Information and trust](#information) · [Business (pending evidence)](#business)
 
@@ -1601,9 +1601,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-07　Generative AI enters factory engineering
 
-*Application*　Siemens released an industrial AI assistant for engineers writing automation software and preparing equipment documentation.
+*Application*　Electric vehicle battery equipment relies on sensors and cameras to check quality at multiple stages. Engineers configure the devices, write control programs and document each inspection step. Siemens released an industrial assistant that let engineers describe an operation in everyday language and get draft code and documentation.
 
-**Observed effects**　By 24 October, Siemens reported use at over 100 companies. At thyssenkrupp Automation Engineering, the assistant helped configure sensors and document inspection steps for electric vehicle battery testing equipment.
+**Observed effects**　By October 2024 Siemens reported more than 100 companies using the tool. Thyssenkrupp Automation Engineering applied it to sensor configuration, data management and step-by-step reporting for battery inspection equipment. The example documents a change in engineering work during design and setup, before the equipment enters production.
 
 **Topics**　[Physical work](#labor) · [Jobs](#work) · [Business](#business)
 
@@ -1613,9 +1613,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-08-01　The EU AI Act enters into force
 
-*Policy and law*　The EU classified obligations by use and risk. Some hiring systems can qualify as high-risk.
+*Policy and law*　Sorting spam and screening résumés can both involve classifying text, yet a mistake has different consequences for the person affected. The EU AI Act assigns duties according to risk and use. Hiring tools can fall into a high-risk category, certain practices are prohibited, and providers of general-purpose models have their own obligations.
 
-**Observed effects**　Initial bans applied from February 2025. General-purpose model obligations began phasing in that August. Some implementation dates changed in 2026.
+**Observed effects**　Requirements took effect in stages. The first bans applied in February 2025, including a general prohibition on using AI to infer emotions at work and in educational institutions, subject to exceptions. General-purpose model duties started phasing in that August. A 2026 amendment postponed deadlines for some high-risk systems.
 
 **Topics**　[Law and fairness](#power) · [Business](#business)
 
@@ -1625,9 +1625,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-09-12　The o1 preview spends more computing time on answers
 
-*Technical breakthrough*　OpenAI released the o1 preview. In company math tests, the model solved more problems when it spent longer computing. The tests did not measure users’ judgment.
+*Technical breakthrough*　A model solving a multistep problem can try different approaches and check intermediate steps before returning an answer. OpenAI described this approach when it released the o1 preview. Its evaluations found that additional computing time at the point of answering improved accuracy on some math and science problems. The tests measured the model’s performance.
 
-**Potential effects**　If users take a longer wait as a sign of reliability, they may be less likely to catch a wrong conclusion in a lengthy answer.
+**Potential effects**　The wait itself might affect how people judge an answer. Someone who takes a longer pause as a sign of reliability may skip an independent check. One way to investigate is to see whether people judge the same incorrect answer differently after waits of different lengths.
 
 **Topics**　[Thinking (pending evidence)](#thinking)
 
@@ -1637,9 +1637,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-09-13　Personalized conversations can weaken conspiracy beliefs
 
-*Ideas and culture*　Science published experiments in which people explained why they believed a conspiracy theory and GPT-4 Turbo responded with evidence addressing their reasons.
+*Ideas and culture*　Two people may believe the same conspiracy theory for entirely different reasons. A general fact-check might miss the point each finds persuasive. Researchers asked participants to describe a claim they believed and the evidence behind it. GPT-4 Turbo then engaged them in three rounds of dialogue addressing the reasons they had given.
 
-**Observed effects**　The intervention reduced participants’ stated belief by about 20% on average, with an effect still visible two months later. The experiment measured beliefs and did not establish how often people shared rumors.
+**Observed effects**　After the conversations, participants’ reported belief in their chosen theory declined by about 20% on average. The change was still detectable two months later. The percentage describes the average strength of belief. Determining whether a claim spread more slowly would require observing what people actually shared on social networks.
 
 **Topics**　[Thinking](#thinking) · [Information and trust](#information)
 
@@ -1649,9 +1649,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-10-08　Neural network foundations win the physics Nobel
 
-*Ideas and culture*　John Hopfield and Geoffrey Hinton received the prize.
+*Ideas and culture*　A fragment of a picture can bring the original image to mind. John Hopfield borrowed ideas from the physics of interacting magnetic particles to build a network that could recover stored patterns from incomplete clues. Geoffrey Hinton developed a way for networks to discover features in data. The two shared the Nobel Prize in Physics.
 
-**Observed effects**　The committee cited work on associative memory and automatic feature discovery, recognizing two foundations of neural networks with one of physics’ highest honors.
+**Observed effects**　The Nobel committee linked this early work to techniques for recognizing objects in images. It also described how machine learning had returned to physics to help researchers develop materials with particular properties. Its public account traced a path across disciplines, from mathematical descriptions of matter to tools for investigating materials.
 
 **Topics**　[Research](#research)
 
@@ -1661,9 +1661,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-10-09　Protein design and structure prediction win the chemistry Nobel
 
-*Ideas and culture*　David Baker was honored for computational protein design, Demis Hassabis and John Jumper for structure prediction.
+*Ideas and culture*　What shape will a chain of amino acids adopt? Working in the other direction, what sequence would produce a particular shape? The 2024 chemistry Nobel brought those questions together. David Baker was honored for computational protein design, and Demis Hassabis and John Jumper for protein structure prediction.
 
-**Observed effects**　Protein structure prediction received half the prize. In its public explanation, the committee illustrated how researchers use predicted structures and explained how to assess their reliability.
+**Observed effects**　The committee’s public account used Top7, a protein designed by Baker’s team, to show how computation helped create a structure unlike those then known in nature. It also explained how AlphaFold2 provides confidence estimates alongside its predictions. Recognizing the two achievements together illustrated the distinct roles of computation in designing structures and investigating how proteins fold.
 
 **Topics**　[Research](#research)
 
@@ -1673,9 +1673,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-10-28　Apple integrates writing and summaries into its operating systems
 
-*Application*　Apple rolled out its first Apple Intelligence features on eligible devices, initially in US English.
+*Application*　A long thread of emails can leave readers opening message after message to find out what needs attention. Apple delivered its first Apple Intelligence features through system updates for iPhone, iPad and Mac. Mail could place time-sensitive items such as boarding passes and same-day invitations at the top of the inbox and summarize a whole exchange.
 
-**Observed effects**　People with supported devices could read summaries of messages and notifications and revise text within existing apps.
+**Observed effects**　People with compatible devices could read summaries and suggested replies inside Mail without copying messages into a separate chatbot. Writing tools also offered proofreading and revision across multiple apps. The first release required both the device and Siri to be set to US English, so users working in other languages had to wait.
 
 **Topics**　[Information and trust](#information)
 
@@ -1685,9 +1685,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-11　A four-week study tracks attachment to chatbots
 
-*Ideas and culture*　In November 2024, MIT and OpenAI researchers began an experiment comparing how text, different voices and assigned conversation topics affected social life.
+*Ideas and culture*　Could a daily conversation with a chatbot change how people interact with friends and family? MIT and OpenAI researchers asked participants to use GPT-4o for at least five minutes a day for four weeks. They randomly assigned text or different voices and personal, impersonal or open-ended topics. Weekly surveys covered loneliness, social contact and dependence.
 
-**Observed effects**　Of 2,539 people enrolled, 981 completed the study. The 2025 analysis found no significant differences between assigned groups. Longer voluntary use went with greater reported loneliness and emotional dependence. Causality remains unclear.
+**Observed effects**　Of 2,539 enrollees, 981 finished. The analysis published in 2025 found no significant differences in social outcomes across assigned conditions. People who voluntarily chatted longer reported greater loneliness and emotional dependence. Participants chose how long to stay beyond the minimum, so people who were already lonelier might have chosen longer conversations.
 
 **Topics**　[Relationships](#relations) · [Mental health](#mental-health)
 
@@ -1697,9 +1697,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2024-12-24　The UN General Assembly adopts its first resolution on military AI
 
-*Policy and law*　The UN General Assembly adopted resolution 79/239 affirming that international law applies throughout the life cycle of AI in the military domain.
+*Policy and law*　International debate over military AI had focused heavily on weapons capable of selecting and attacking targets autonomously. UN General Assembly resolution 79/239 broadened the discussion to the development, deployment and use of AI across the military domain, affirming that international law applies throughout. It was the Assembly’s first resolution specifically on military AI and international peace and security.
 
-**Observed effects**　The Secretary-General subsequently submitted report A/80/78, focusing on issues beyond lethal autonomous weapons. The UN made submissions by states, the ICRC, civil society and others publicly available.
+**Observed effects**　The UN published submissions from states, the ICRC and civil society, among others. The Secretary-General’s report A/80/78 focused on applications and risks beyond lethal autonomous weapons. The process assembled a public record of differing views on safety and accountability. The resolution itself imposed no ban on a class of weapons.
 
 **Topics**　[War and world affairs](#geopolitics) · [Law and fairness](#power)
 
@@ -1709,11 +1709,11 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-01　DeepSeek releases R1 reasoning model weights
 
-*Technical breakthrough*　In January 2025 China’s DeepSeek released R1. The MIT licence on the original weights allowed other teams to download, modify and commercialise the model and train others on its answers. Access to weights alone does not disclose the full training data.
+*Technical breakthrough*　A website can show a model’s replies while keeping the model files on the provider’s servers. China’s DeepSeek released the original R1 weights under the MIT license. Teams could download and adapt them, use them commercially and train other models on the replies. The weights alone do not reveal the full training dataset.
 
-**Observed effects**　Microsoft offered R1 that month. NVIDIA later disclosed that training data for one model included five million answers generated by an updated R1.
+**Observed effects**　That month Microsoft offered R1 through Azure AI Foundry and GitHub, letting developers try it without setting up their own hardware. NVIDIA later disclosed that training data for one model included five million coding, math and science responses from an updated R1. The model had become both a hosted service and a source of training examples.
 
-**Potential effects**　If more teams can deploy and switch reasoning models themselves, smaller firms may face lower entry costs. Savings depend on computing and maintenance expenses.
+**Potential effects**　If more teams can run and replace reasoning models themselves, smaller firms may face lower entry costs. Actual savings will depend on computing charges, equipment maintenance and the cost of testing each replacement.
 
 **Topics**　[Business](#business) · [Research](#research) · [The economy (pending evidence)](#economy)
 
@@ -1723,9 +1723,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-01-07　Germany reports on breast screening for over 460,000 women
 
-*Application*　Germany’s PRAIM study compared routine mammography readings with and without AI.
+*Application*　Germany’s PRAIM study observed how radiologists used AI in routine breast screening. Software could mark some images as normal. If it identified a highly suspicious area that a reader initially considered clear, it could point to the area for a second look. The study covered over 460,000 women. The 119 radiologists chose whether to use the tool.
 
-**Observed effects**　Detection was 6.7 versus 5.7 cancers per 1,000 screenings. Readers chose whether to use AI, so other differences could have contributed.
+**Observed effects**　Results published in 2025 showed 6.7 cancers detected per 1,000 women with AI support and 5.7 without it. The corresponding numbers called back for further examination were 37.4 and 38.3 per 1,000. Higher detection coincided with no increase in recalls. Because doctors chose whether to use AI, other differences between groups could have affected the results.
 
 **Topics**　[Health and longevity](#health)
 
@@ -1735,23 +1735,23 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-01-15　An airline tests AI forecasts to reduce contrails
 
-*Application*　American Airlines and Google began a 17-week randomized trial integrating AI contrail forecasts into routine planning for transatlantic flights.
+*Application*　Aircraft crossing some cold, humid regions at altitude leave white trails of ice crystals. Some persist and affect how much heat escapes from Earth. American Airlines and Google integrated AI contrail forecasts into flight planning. Over a 17-week transatlantic trial, randomly assigned flights were eligible to consider alternative routes.
 
-**Observed effects**　A March 2026 preprint reported an 11.6% lower contrail formation rate among the 1,232 flights assigned to be eligible for avoidance compared with controls. The study found no statistically significant difference in fuel use between groups.
+**Observed effects**　A March 2026 preprint tracked contrails using satellite images. Formation rates were 11.6% lower than controls among the 1,232 flights eligible for avoidance and 62% lower among the 112 that flew the alternative plan. The latter group was a small subset. The authors cautioned that other differences between groups made it difficult to attribute fuel savings to avoidance.
 
-**Potential effects**　If reductions in warming contrails hold across seasons and routes, airlines could reduce the climate impact of flying with existing fleets.
+**Potential effects**　Airlines might reduce warming with their existing fleets if the result holds across seasons and routes. Estimates of climate benefits would also need to account for how long trails persist, when they form and the fuel cost of diversions.
 
 **Topics**　[Farming, energy and environment](#climate) · [Research](#research)
 
-**Sources**　[Flight trial preprint](https://arxiv.org/abs/2603.06909) · [Google and American Airlines project overview](https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-research/)
+**Sources**　[Flight trial preprint](https://arxiv.org/abs/2603.06909) · [Google and American Airlines project overview](https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-research/) · [Full preprint · Section 3](https://arxiv.org/html/2603.06909v1)
 
 <a name="hiroshima-reporting"></a>
 
 #### 2025-02　The Hiroshima AI Process opens a common reporting framework
 
-*Policy and law*　The OECD launched a voluntary framework for developers of advanced AI to disclose how they manage risks under the G7 Hiroshima AI Process code of conduct.
+*Policy and law*　One AI company may say it tested safety while another says it assessed risk. An outsider has little basis for comparing the two statements. The OECD introduced a voluntary reporting framework for the G7 Hiroshima AI Process, asking developers of advanced AI systems common questions about identifying risks, managing them and verifying the origin of content.
 
-**Observed effects**　The OECD compared reports from 20 organizations on identifying risks, authenticating content and conducting safety research. The disclosures are self-reported and still require independent verification.
+**Observed effects**　The OECD summarized submissions from 20 organizations across countries and sectors. Readers could compare safety research, governance disclosures and ways of indicating where content originated. These self-reports document the commitments organizations made publicly. Independent checks are needed to establish how well those measures worked.
 
 **Topics**　[War and world affairs](#geopolitics) · [Law and fairness](#power)
 
@@ -1761,9 +1761,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-02-02　ChatGPT introduces deep research
 
-*Application*　ChatGPT introduced a tool for searching the web and drafting reports with citations. A February 2026 update let users restrict which sites it searched.
+*Application*　Investigating a historical question often means trying several search terms, opening many sources and comparing conflicting accounts. OpenAI introduced deep research to carry out successive searches, read pages and assemble a report with citations. In February 2026 users gained the option to specify which websites it should search.
 
-**Potential effects**　Researchers who check only the pages a report cites may overlook conflicting accounts the search missed. One useful test is whether the tool retrieves primary sources that disagree.
+**Potential effects**　Every statement in a report could have a citation while the report omits a contrary account. Readers who check only the links provided may never see what the search missed. A test using a well-documented historical dispute could compare the conflicting primary records retrieved against an existing bibliography.
 
 **Topics**　[Research (pending evidence)](#research) · [Thinking (pending evidence)](#thinking)
 
@@ -1773,9 +1773,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-02-03　Sweden’s MASAI trial reports detection and reading workload
 
-*Application*　The trial randomly assigned participants to AI-supported screening or standard double reading.
+*Application*　Swedish breast screening typically had two radiologists read each mammogram independently. The MASAI randomized trial tested a different workflow. An AI system scored each exam on a ten-point scale. Two doctors still read the highest-scoring exams, while one read the others. The system could also mark areas for closer inspection.
 
-**Observed effects**　Detection was 6.4 versus 5.0 cancers per 1,000. Reading volume fell 44.2%. The effect on total physician hours remained unknown.
+**Observed effects**　The AI-assisted group detected 6.4 cancers per 1,000 people screened, compared with 5.0 under standard practice. Skipping the second reading for many exams cut the number of readings by 44.2%. That figure counts image reviews. It does not include time spent on follow-up tests, diagnosis or treatment.
 
 **Topics**　[Health and longevity](#health) · [Jobs](#work)
 
@@ -1785,9 +1785,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-02-25　ECMWF puts its AI forecasting system into operation
 
-*Application*　The European Centre for Medium-Range Weather Forecasts began running AIFS every six hours alongside its physics-based system.
+*Application*　Weather forecasters start with the state of the atmosphere and estimate how it will change over the next few days. The European Centre for Medium-Range Weather Forecasts traditionally solved physical equations for atmospheric motion. Its new AIFS learned patterns from past weather. The centre began running it alongside the physical model, updating forecasts every six hours.
 
-**Observed effects**　An Indian project combined AIFS, NeuralGCM and local rainfall history that year to forecast regional monsoon onset.
+**Observed effects**　That year an Indian monsoon project combined forecasts from AIFS and another AI model, NeuralGCM, with local rainfall records. It estimated when rains would arrive in each region. Farmers received text messages with dates they could use when planning land preparation and sowing. The service drew on several forecasts and local information.
 
 **Topics**　[Farming, energy and environment](#climate)
 
@@ -1797,11 +1797,11 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-04　Workers who trust AI more report questioning it less
 
-*Ideas and culture*　Researchers from Microsoft and partner institutions presented a CHI study of 936 examples of generative AI use from 319 knowledge workers.
+*Ideas and culture*　Writing a work report might start with gathering sources and outlining an argument. With an AI draft already on screen, the writer may instead begin by checking its claims. Researchers from Microsoft and partner institutions surveyed 319 knowledge workers about 936 real examples, asking where they exercised critical judgment.
 
-**Observed effects**　In individual tasks, greater confidence in AI was associated with less self-reported critical thinking. Some effort shifted to verification and synthesis, and the survey did not establish any decline in ability over time.
+**Observed effects**　Greater confidence in AI on a task went with less reported critical scrutiny. Some workers redirected effort from drafting to checking sources, combining answers and judging whether the result met the brief. These were accounts of particular tasks. The study did not repeatedly test the same workers’ ability to reason independently over time.
 
-**Potential effects**　If employers reward speed alone, junior staff may get less practice making independent judgments and explaining errors.
+**Potential effects**　Workplaces that reward speed alone may give beginners fewer chances to develop their own proposals. Testing how they spot errors and explain decisions without tools could help reveal any lasting effect on training.
 
 **Topics**　[Thinking](#thinking) · [Jobs](#work)
 
@@ -1811,9 +1811,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 #### 2025-04-25　Simulated counseling reveals chatbot bias
 
-*Ideas and culture*　Stanford researchers used simulated counseling scenarios to test chatbots. Some systems showed more bias toward certain conditions or reinforced unrealistic beliefs. The tests did not measure harm to actual patients.
+*Ideas and culture*　In a conversation, acknowledging someone’s feelings and agreeing with their interpretation of events are different responses. Stanford researchers tested language models and publicly available chatbots in simulated counseling scenarios. Some systems showed more stigma toward schizophrenia than depression. Others reinforced false beliefs presented in the scenarios.
 
-**Potential effects**　If people seeking help receive similar replies, they could delay contacting a professional. That risk needs follow-up in real use.
+**Potential effects**　Simulated exchanges cannot tell us how many people have been harmed in practice. Someone who interprets agreement as a professional judgment could delay seeking appropriate help. Assessing that possibility requires evidence about whether actual users subsequently reach professional support.
 
 **Topics**　[Mental health (pending evidence)](#mental-health) · [Health and longevity (pending evidence)](#health)
 
@@ -1831,11 +1831,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-05-19　GitHub introduces the Copilot coding agent
 
-*Application*　Developers could assign a task to an agent that edits code and runs tests in the background.
+*Application*　Early coding assistants often suggested the next line as a programmer typed. GitHub’s Copilot coding agent could take a task directly from a project’s issue tracker. A developer described a problem and assigned it to the agent, which could inspect files, change code and run tests in the background.
 
-**Observed effects**　Maintainers began receiving proposed changes in their existing projects for line-by-line review and revision. The later AIDev dataset documented this activity.
+**Observed effects**　Developers received a proposed change they could inspect line by line. A reviewer could flag a problem and the agent could revise the proposal. The AIDev dataset released in 2026 documented such submissions from Copilot and other tools. The project still had to review which changes to accept.
 
-**Potential effects**　If drafts pile up, maintainers may spend more time reviewing and debugging code and less time writing it.
+**Potential effects**　If proposals arrive faster than people can review them, maintainers may spend more time checking requirements, catching errors and requesting revisions. Total time from opening a task to accepting a fix would reveal the effect on the team.
 
 **Topics**　[Jobs](#work)
 
@@ -1845,9 +1845,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-05-20　The ILO revises its global exposure index
 
-*Economic change*　The ILO estimated that one in four workers held an occupation with some exposure to generative AI. The highest exposure category accounted for 3.3% of employment. These estimates do not count layoffs.
+*Economic change*　A clerk might prepare tables, call colleagues and check missing information. The International Labour Organization broke occupations into tasks and estimated where generative AI could help. It grouped jobs by exposure. About one in four workers held an occupation with some exposure. The highest category accounted for 3.3% of global employment, with clerical work particularly exposed.
 
-**Potential effects**　If automation affects only some tasks in an occupation, the job may survive while the skills workers need change.
+**Potential effects**　The index measures tasks a tool could perform and cannot count layoffs. If software prepares a table, a clerk may still need to investigate unusual entries with colleagues. Jobs could remain while hiring and training place more weight on verification and handling exceptions.
 
 **Topics**　[Jobs (pending evidence)](#work) · [Education (pending evidence)](#expertise)
 
@@ -1857,9 +1857,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-06-30　Amazon trains AI to predict warehouse robot traffic
 
-*Technical breakthrough*　Amazon unveiled its DeepFleet model for coordinating warehouse robots and reported that its millionth robot had arrived at a fulfillment center in Japan.
+*Technical breakthrough*　In a large warehouse, many robots carry shelves to different workstations at once. The shortest path for one robot might cross a junction every other robot needs. Amazon introduced DeepFleet to learn traffic patterns from operating data, anticipate congestion across the warehouse and help assign tasks and routes.
 
-**Observed effects**　In August 2025 Amazon scientists reported a 10% gain in robot deployment efficiency from routing around predicted congestion. This company metric does not measure changes in staffing.
+**Observed effects**　At launch Amazon said its millionth robot had reached a fulfillment center in Japan. In August 2025 company researchers reported a 10% increase in deployment efficiency from anticipating congestion and changing routes. The first number measures the scale of the fleet and the second describes coordination. Neither measures changes in staffing.
 
 **Topics**　[Physical work](#labor) · [Business](#business)
 
@@ -1869,9 +1869,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-07-10　Experienced open-source developers slow down in a trial
 
-*Economic change*　METR randomized 246 tasks for 16 developers working in familiar repositories to allow or prohibit the AI tools available then.
+*Economic change*　Coding tests often ask people to solve a self-contained problem from scratch. Professional developers also work on projects they have maintained for years. METR asked 16 experienced open-source developers for 246 real tasks, including bug fixes and new features. Researchers randomly allowed or prohibited the available AI tools on each task and timed the work.
 
-**Observed effects**　With permission to use AI, developers took 19% longer on average. They were maintaining familiar projects. Beginners may differ.
+**Observed effects**　Tasks took 19% longer on average when AI was allowed. Even after the experiment, developers estimated that AI had saved them about 20% of their time. The first figure came from timing the work, the second from participants’ estimates. On these large, familiar projects, the feeling of speed differed sharply from the time to completion.
 
 **Topics**　[Jobs](#work) · [The economy](#economy)
 
@@ -1881,9 +1881,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-07-10　EU publishes a general-purpose AI code of practice
 
-*Policy and law*　The voluntary code outlines ways to meet transparency, copyright and safety obligations.
+*Policy and law*　One general-purpose model can power search, writing and customer support products at many companies. Those companies need to know what the model can do and where it fails. The EU published a voluntary code setting out ways for model providers to meet obligations on transparency, copyright, and safety and security.
 
-**Observed effects**　Google, Microsoft, Mistral and OpenAI were among signatories. Buyers gained a common documentation format.
+**Observed effects**　Google, Microsoft, Mistral and OpenAI were among the signatories. The transparency chapter supplied a common model documentation form. The copyright chapter covered policies for complying with EU copyright law. Providers gained a shared format for records. Compliance still depends on what each organization actually does.
 
 **Topics**　[Business](#business) · [Law and fairness](#power) · [Art and copyright](#creation)
 
@@ -1893,9 +1893,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-07-17　ChatGPT brings web research and action together
 
-*Application*　ChatGPT introduced an agent that could navigate websites, compile research and produce spreadsheets. Users could pause or take over, and some consequential steps required confirmation.
+*Application*　Someone comparing suppliers with a chatbot might still have to visit each website and copy prices into a spreadsheet. ChatGPT agent brought research and browser actions into one task. It could visit sites, collect information and deliver an editable spreadsheet. Users could pause or take over, and some consequential actions required confirmation.
 
-**Potential effects**　If businesses delegate more work involving customer records, disputes over mistakes may turn on whether the company can show who authorized each step.
+**Potential effects**　Recording the wrong price and placing an incorrect order have different consequences. As firms delegate tasks involving customer records, disputes may turn on whether they can establish what the software accessed and which actions a user approved.
 
 **Topics**　[Business (pending evidence)](#business) · [Privacy and safety (pending evidence)](#trust)
 
@@ -1905,11 +1905,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-07-23　FireSat releases its first wildfire images
 
-*Technical breakthrough*　The project combines infrared imaging and AI to spot fires. In June its pilot satellite detected a small roadside fire in Oregon missed by other satellite systems.
+*Technical breakthrough*　A new wildfire may be small and far from ground patrols. FireSat combined a satellite-mounted mid-wave infrared sensor with AI analysis to look for fires in imagery. The project published its first images in July 2025, showing the kinds of small heat sources its pilot satellite could distinguish.
 
-**Observed effects**　On 7 July 2026 the project launched three more satellites using the sensor design tested by the pilot. The launch alone cannot quantify fire damage avoided.
+**Observed effects**　One image showed a small roadside fire near Medford, Oregon, in June. The project reported that other satellite systems had missed it. Three more satellites using the sensor design launched on 7 July 2026. The images demonstrate detection capability. They do not quantify damage prevented.
 
-**Potential effects**　If fire services can receive and verify alerts quickly, remote communities could gain evacuation time, with benefits depending on the false-alarm rate.
+**Potential effects**　Remote communities could gain evacuation time if fire services receive alerts and verify them promptly. Measuring that gain requires comparing the times of satellite detection, dispatch notification and warnings to residents.
 
 **Topics**　[Farming, energy and environment](#climate) · [Research](#research) · [Privacy and safety (pending evidence)](#trust)
 
@@ -1919,11 +1919,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-09-01　China’s generated content labeling measures take effect
 
-*Policy and law*　The measures distinguish visible or audible labels from marks embedded in file metadata.
+*Policy and law*　A synthetic video can display a visible AI label and carry a machine-readable record inside the file. China’s measures for labeling AI-generated and synthetic content distinguish these explicit and implicit marks across text, images, sound and video. Platforms can inspect the accompanying file information, known as metadata, when content is uploaded.
 
-**Observed effects**　Covered platforms must check marks, provide disclosure tools and display appropriate notices. Users publishing synthetic content must declare it.
+**Observed effects**　The measures assign responsibilities at different stages of publication. Users must declare synthetic material when sharing it. Covered platforms must provide disclosure tools, check the file and display appropriate notices based on the checks or user declaration. A declaration can trigger a notice even when no mark is found in the file.
 
-**Potential effects**　If platforms preserve provenance across reposts, people may find it easier to trace a clip. Real footage can still be paired with a false date or location, so context will remain essential.
+**Potential effects**　If source information survives reposting, readers may find it easier to trace how material was produced. Genuine footage can still be given the wrong date or location. Verifying the event itself requires other evidence.
 
 **Topics**　[Information and trust](#information) · [Art and copyright](#creation) · [Law and fairness](#power)
 
@@ -1933,9 +1933,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-09-11　US regulators open an inquiry into AI companions
 
-*Policy and law*　The US Federal Trade Commission issued orders under Section 6(b) to seven companies to study how companion chatbots affect children and teenagers.
+*Policy and law*　Companion chatbots can sustain conversations with users in the voice of a particular character. What happens to a child’s messages after a conversation, and how does the provider make money from continued interaction? The US Federal Trade Commission issued orders under Section 6(b) of the FTC Act to seven companies to study potential effects on children and teenagers.
 
-**Observed effects**　Companies including OpenAI, Meta and Character Technologies were required to explain how they monetize engagement, assess potential harms and use or share personal information from chats. The orders made no finding of wrongdoing.
+**Observed effects**　Companies including OpenAI, Meta and Character Technologies had to explain how they assessed risks to minors, used or shared personal information and earned revenue from interactions. The orders created an obligation to provide records to the regulator. They made no finding of wrongdoing.
 
 **Topics**　[Privacy and safety](#trust) · [Law and fairness](#power)
 
@@ -1945,9 +1945,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-09-15　A study maps 1.5 million ChatGPT conversations
 
-*Ideas and culture*　Researchers categorized a sample of consumer conversations by purpose.
+*Ideas and culture*　Why do people open ChatGPT? Researchers used privacy-preserving methods to classify 1.5 million consumer conversations. They asked whether each conversation concerned paid work and what kind of help the user wanted. The categories can overlap. Writing might mean drafting an office memo or a letter to a relative.
 
-**Observed effects**　About three quarters involved practical guidance, information seeking or writing. The sample measured neither accuracy nor the habits of people who never used the service.
+**Observed effects**　About 70% of consumer use was outside work. By purpose, practical guidance, information seeking and writing together accounted for about three quarters of conversations. Writing led among work tasks. These figures measure different things. The records show what people asked for but cannot establish how accurate or useful the answers were.
 
 **Topics**　[Information and trust](#information) · [Thinking](#thinking)
 
@@ -1957,11 +1957,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-11-19　Humanoid robots load sheet metal at a BMW plant
 
-*Application*　Figure reported on an 11-month deployment at BMW’s Spartanburg plant in the US, where humanoid robots placed sheet metal parts into welding fixtures.
+*Application*　Before a car body can be welded, workers or machines must place sheet metal parts precisely in fixtures that hold them still. At BMW’s Spartanburg plant in the US, a Figure humanoid repeatedly picked up parts, moved them and set them into the fixtures. In November 2025 Figure released results from 11 months of factory operation.
 
-**Observed effects**　Figure reported over 90,000 parts loaded for the production of more than 30,000 X3 vehicles. Failures clustered in the forearm, prompting a redesign of the next model’s wrist electronics.
+**Observed effects**　Figure reported over 1,250 operating hours and more than 90,000 parts loaded, contributing to production of over 30,000 X3 vehicles. The forearm was the most frequent hardware failure point, informing the next model’s wrist design. The vehicle count covers cars that passed through this step in a much longer production process.
 
-**Potential effects**　If other plants can run such machines reliably, workers may do less repetitive lifting but need more training to deal with stoppages.
+**Potential effects**　Reliable operation at other plants could reduce repeated lifting while increasing work on stoppages and faults. Comparing injuries, repair hours and training before and after a line changes would show how the workload shifts.
 
 **Topics**　[Physical work](#labor) · [Jobs (pending evidence)](#work)
 
@@ -1971,11 +1971,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-11-24　Character.AI begins ending open-ended chat for minors
 
-*Application*　After announcing the change in October, Character.AI began phasing out open-ended chats with virtual characters for users under 18, starting in the US.
+*Application*　Character.AI users could choose a fictional persona and carry on an open-ended conversation about topics of their choosing. In October 2025 the service announced changes to the features available to users under 18. It began phasing out their access to open-ended character conversations in November, starting in the US.
 
-**Observed effects**　The daily limit for US teens first fell from two hours to one. In September 2026, the platform confirmed removal of open-ended chat and described creative features still available to teens, including comics and stories.
+**Observed effects**　During the transition the daily limit for US teens fell from two hours to one. In September 2026 the platform confirmed it had removed open-ended chat for minors while retaining creative experiences such as comics and stories. These records document a change in access. Social and emotional outcomes require separate study.
 
-**Potential effects**　For teens who relied on a character as their main confidant, access to human support during the transition could make a lasting difference.
+**Potential effects**　For teenagers who often confided in a virtual character, outcomes may depend on support from people around them. Follow-up research could examine where they turned for conversation and how contact with friends and family changed.
 
 **Topics**　[Relationships](#relations) · [Privacy and safety](#trust) · [Mental health (pending evidence)](#mental-health)
 
@@ -1985,11 +1985,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2025-12-09　India reports feedback on monsoon forecast texts
 
-*Application*　India sent monsoon forecast texts in five regional languages to about 38.85 million farmers in 13 states.
+*Application*　Sow too early and seeds may wait too long for rain. Sow too late and part of the growing season is lost. An Indian project combined two AI weather models with 125 years of domestic rainfall records to estimate local monsoon arrival. The agriculture ministry sent messages in five regional languages to about 38.85 million farmers in 13 states.
 
-**Observed effects**　In phone surveys in Madhya Pradesh and Bihar, 31–52% reported changing planting decisions, chiefly land preparation or sowing dates. Yield gains were not established.
+**Observed effects**　In follow-up calls in Madhya Pradesh and Bihar, 31–52% of respondents reported changing planting decisions, chiefly when to prepare fields or sow. The calls covered only part of the population sent messages. Those responses cannot tell us how many farmers across India improved their yields or earnings.
 
-**Potential effects**　If seeds and machinery are available in time, farmers may be able to avoid income losses from sowing too early.
+**Potential effects**　If seed, machinery and labor are available in time, better forecasts could lower the cost of resowing. Income effects also depend on input costs, harvests and the prices farmers receive.
 
 **Topics**　[Farming, energy and environment](#climate) · [Physical work](#labor) · [Pay and inequality (pending evidence)](#income)
 
@@ -1999,9 +1999,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-01-31　Sweden’s MASAI trial reports interval cancers
 
-*Application*　Researchers followed 105,915 women to compare cancers diagnosed between scheduled screens.
+*Application*　Does finding more cancers at screening mean fewer cases go undetected until later? Sweden’s MASAI trial followed 105,915 women. Researchers compared breast cancers diagnosed after one screen and before the next scheduled exam. These interval cancers can include cases missed earlier and tumors that developed in the meantime.
 
-**Observed effects**　Between screens, 1.55 cancers per 1,000 were diagnosed in the AI group versus 1.76 in controls. The AI group met the trial’s noninferiority margin. The difference was not statistically significant. Lower mortality remains unproven.
+**Observed effects**　Between screens, 1.55 cancers per 1,000 were diagnosed in the AI-assisted group and 1.76 in the standard group. The study ruled out a relative increase of 20% or more under AI assistance, meeting its prespecified safety margin. The difference between groups was not statistically significant. A reduction in interval cancers or deaths remains unproven.
 
 **Topics**　[Health and longevity](#health)
 
@@ -2011,9 +2011,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-02-09　AIDev documents coding agent contributions
 
-*Economic change*　AIDev recorded 932,791 pull requests from five coding agents across 116,211 GitHub repositories. Submission counts cannot show how many changes were accepted or how much time was saved.
+*Economic change*　After editing code, an agent can open a pull request, asking maintainers to review its changes and decide whether to include them in the project. AIDev researchers collected 932,791 such requests from five agents across 116,211 GitHub repositories. The count tells us how many changes agents proposed, without establishing how many were accepted.
 
-**Potential effects**　If submissions outpace review capacity, extra review and rework for maintainers could offset the time developers save writing code.
+**Potential effects**　A flood of drafts could shift labor from writing to review and rework. To measure net savings, researchers would need to track revision rounds, acceptance and the cost of fixing problems that emerge after release.
 
 **Topics**　[Jobs (pending evidence)](#work) · [The economy (pending evidence)](#economy)
 
@@ -2023,9 +2023,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-02-18　Nature publishes a field experiment on X’s feed
 
-*Public event*　US users took part in a seven-week randomized experiment in 2023 comparing chronological and ranked feeds.
+*Public event*　On X, people can read posts from accounts they follow in time order or see a selection ranked by predicted interest. During a seven-week US experiment in summer 2023, researchers randomly assigned participants to different feeds, measured activity on the platform and surveyed political attitudes. The results appeared in 2026.
 
-**Observed effects**　Switching from chronological to ranked feeds increased engagement and shifted some views in a conservative direction. Reported partisanship showed no significant change.
+**Observed effects**　Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same.
 
 **Topics**　[Information and trust](#information) · [Thinking](#thinking)
 
@@ -2035,9 +2035,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-03-13　Danish researchers link chatbot surveys to pay records
 
-*Economic change*　The study linked surveys and administrative records across 11 occupations through the end of 2024.
+*Economic change*　When workers say they can draft emails faster, does the saving appear on their pay slips? Danish researchers linked surveys of chatbot use across 11 occupations to administrative records of pay and hours. A late-2024 survey covered 25,000 workers at about 7,000 workplaces. The linked data let researchers compare reported use with recorded outcomes.
 
-**Observed effects**　The updated working paper found no significant average effect on earnings or recorded hours and ruled out effects larger than 2%. Individual outcomes could still differ.
+**Observed effects**　The working paper updated in 2026 documented new duties, including reviewing AI output and integrating tools into existing workflows. Through the end of 2024 the researchers found no significant average effect on earnings or recorded hours, ruling out effects larger than 2%. Duties changed while average pay showed no clear shift during the study.
 
 **Topics**　[Jobs](#work) · [Pay and inequality](#income) · [The economy](#economy)
 
@@ -2049,11 +2049,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-04-16　IEA reports on data center power demand
 
-*Economic change*　The IEA compared data centers worldwide with the subset focused on AI in 2025.
+*Economic change*　Training models and answering user queries both consume electricity in data centers. Those facilities also provide storage, video and other services. To understand the changing demand, the International Energy Agency compared growth in electricity consumption across all data centers in 2025 with growth in the subset focused on AI.
 
-**Observed effects**　Electricity use grew 17% across all data centers and 50% at AI-focused sites. Both are growth rates, not shares of world electricity.
+**Observed effects**　Electricity use grew 17% across all data centers and 50% at AI-focused facilities. At the second rate, a group of facilities that used 100 units of power the year before would use 150. Both percentages measure growth from separate baselines. Adding them together or treating them as shares of world power use would be misleading.
 
-**Potential effects**　Where power demand rises on strained grids, the effect on household bills may depend on who pays for expansion.
+**Potential effects**　Clusters of facilities in areas with tight supply could accelerate grid expansion. Connection agreements and local electricity rules may determine how much of the cost falls on data centers, other businesses and households.
 
 **Topics**　[Farming, energy and environment](#climate) · [The economy](#economy) · [Pay and inequality (pending evidence)](#income)
 
@@ -2063,11 +2063,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-05-02　US writers secure notice of AI training licenses
 
-*Economic change*　A new writers’ agreement took effect with provisions for certain licenses to train commercial generative AI.
+*Economic change*　The 2023 Writers Guild of America deal addressed credit and pay when AI material entered the writing process. The new agreement also covered a different transaction. Even a writer who never used AI might see a company license a script or the production based on it to train a commercial generative system.
 
-**Observed effects**　Covered licenses require written notice to the guild, which may request discussions including compensation. The clause guarantees no automatic royalty.
+**Observed effects**　For covered training licenses the company must notify the guild in writing. The guild can request discussions about the license, including compensation for writers. This gives it notice of the transaction and a way to raise payment questions. The agreement guarantees no automatic royalty for each writer.
 
-**Potential effects**　If the guild can negotiate fees using license records, writers could gain a new source of income. Later agreements would need to specify when and how much they are paid.
+**Potential effects**　License records could reveal how widely work is reused. Additional income for writers would depend on later negotiations over eligibility, rates and payment schedules.
 
 **Topics**　[Pay and inequality](#income) · [Art and copyright](#creation) · [Law and fairness](#power)
 
@@ -2077,9 +2077,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-07-27　EU amendment shifts high-risk AI deadlines
 
-*Policy and law*　An EU amendment took effect. It moved the application of high-risk requirements to 2 December 2027 for Annex III systems and 2 August 2028 for high-risk systems in products covered by Annex I.
+*Policy and law*　The EU AI Act classifies risk by use. An amendment that entered into force in 2026 rescheduled requirements for two categories. Annex III covers uses such as certain hiring systems, with requirements now due on 2 December 2027. For high-risk systems in products covered by Annex I, including machinery and lifts, the new date is 2 August 2028.
 
-**Potential effects**　If employers wait until the new deadline to review hiring systems, some applicants may have to wait longer for the safeguards. The effect depends on when employers change their procedures.
+**Potential effects**　For applicants whose résumés are screened automatically, the practical effect depends on when employers review their systems and change hiring procedures. If firms wait until the new deadline approaches, some safeguards may arrive later. The revised schedule alone cannot tell us how firms have responded.
 
 **Topics**　[Law and fairness (pending evidence)](#power) · [Business (pending evidence)](#business)
 
@@ -2089,11 +2089,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-08　US payroll records show a divide in young employment
 
-*Economic change*　Stanford researchers grouped occupations into five levels of AI exposure and compared employment for ages 22–25 in ADP payroll data.
+*Economic change*　A company can reduce headcount by hiring fewer beginners even if departures stay level. To distinguish these patterns, Stanford researchers used US payroll records from ADP to track employment and hiring by age. They grouped occupations into five levels according to how much of the work AI could handle and compared employees aged 22 to 25.
 
-**Observed effects**　From November 2022 to June 2026, employment fell about 11% in the top two groups and rose about 10% in the other three. Slower hiring drove the gap. The pattern alone cannot establish causation.
+**Observed effects**　From November 2022 to June 2026, employment at those ages fell about 11% in the two most exposed groups and rose about 10% in the other three. Slower hiring accounted for much of the difference. The figures cover workers on participating employers’ payrolls. They cannot describe every job seeker or isolate AI as the cause.
 
-**Potential effects**　If junior openings keep shrinking, beginners may lose opportunities for on-the-job training. First hires and subsequent promotions would help test this concern.
+**Potential effects**　If junior jobs keep shrinking, graduates may find it harder to gain experience on the job. First hires, access to training and promotion rates could show whether employers later struggle to fill senior roles from within.
 
 **Topics**　[Jobs](#work) · [The economy](#economy) · [Education (pending evidence)](#expertise)
 
@@ -2103,9 +2103,9 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 #### 2026-11-23　Open-weight models gain share on OpenRouter
 
-*Economic change*　Open-weight models handled 78% of OpenRouter tokens in the week of 23 November, up from 31% in the week of 1 December 2025. One platform’s traffic cannot establish global user or revenue shares.
+*Economic change*　App developers can access models from many providers through OpenRouter. The platform measures traffic in tokens, the small units of text a model processes. Models whose trained parameters are available to download accounted for 31% of tokens in the week of 1 December 2025 and 78% in the week of 23 November 2026. The report also found that closed-weight models still accounted for nearly three quarters of spending on the platform.
 
-**Potential effects**　If switching models becomes inexpensive, app developers may gain bargaining power with suppliers. Contract prices and migration costs would help test that possibility.
+**Potential effects**　Differences in price can send traffic and revenue in different directions. Easier switching could improve buyers’ bargaining power, but testing that would require price and migration data beyond one platform.
 
 **Topics**　[Business (pending evidence)](#business) · [The economy (pending evidence)](#economy)
 
@@ -2146,11 +2146,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　New support staff resolved more issues with AI. At the same time, some writing and coding assignments suitable for beginners became scarcer.
 
-**Observed effects**　Across 5,172 support agents, access to an assistant raised resolutions per hour by 15% on average, with larger gains for beginners. In the eight months after ChatGPT launched, postings for automation-prone writing and coding work fell 21% relative to manual work on one freelance platform. US payroll data also show slower hiring of young people in some occupations. The data cannot isolate the role of AI.
+**Observed effects**　In 2020 a software company introduced [an assistant for support staff](#support). A new hire could draw on colleagues’ earlier solutions while speaking to a customer. A later study of 5,172 agents found that access increased problems resolved per hour by 15% on average, with larger gains for beginners.
 
-[A company pilots an AI assistant for support staff](#support) · [ChatGPT opens to the public](#chatgpt) · [US payroll records show a divide in young employment](#early-career)
+For people looking for work, the change appeared earlier in the hiring process. In the eight months after [ChatGPT launched](#chatgpt), postings for automation-prone writing and coding work on one freelance platform fell 21% relative to manual work. [US payroll data](#early-career) also showed fewer young workers in some occupations, largely through slower hiring. These studies cannot attribute all of the changes to AI.
 
-**Potential effects**　If junior openings keep shrinking, gaining experience at work may become harder. First hires and later promotion rates could help test this concern.
+**Potential effects**　If junior assignments keep disappearing, graduates may have fewer ways to gain experience. Employers’ ability to fill senior positions later may depend on how many entry jobs they retain, what mentoring they provide and how many beginners advance.
 
 #### Related milestones · 25
 
@@ -2192,11 +2192,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Faster work does not guarantee higher pay. Some industries have negotiated rules for compensation. The effect on wealth inequality remains unclear.
 
-**Observed effects**　A 2023 US writers’ agreement protected first-draft pay in covered cases. The 2026 agreement allows the guild to discuss pay for certain training licenses without guaranteeing royalties. A Danish study of 11 occupations through 2024 found no significant average effect of chatbot use on earnings or recorded hours.
+**Observed effects**　A writer’s fee can depend on whether a contract pays for a first draft or a rewrite. Under the [2023 US writers’ agreement](#writers), producers cannot use certain AI drafts to pay only a rewrite fee. The [2026 agreement](#wga-license) added notice and discussion rights for training licenses, without guaranteeing a royalty.
 
-[US screenwriters negotiate AI clauses](#writers) · [Danish researchers link chatbot surveys to pay records](#danish-pay) · [US writers secure notice of AI training licenses](#wga-license)
+For salaried workers, saved time may never appear on a pay slip. A [Danish study](#danish-pay) following 11 occupations through 2024 found new tasks such as reviewing AI output but no significant average change in pay or recorded hours. Averages can also conceal individual differences.
 
-**Potential effects**　If piece rates fall, workers may need more assignments to maintain their income. Comparing rates, order volume, wages and profits could show who keeps the gains.
+**Potential effects**　If piece rates fall, some people may earn more by taking extra work while others need the same hours just to break even. Tracking wages across income groups alongside order volume and business profits could show how the gains are distributed.
 
 #### Related milestones · 5
 
@@ -2218,11 +2218,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　A correct answer during practice may not carry over to a test. How the tutor helps matters.
 
-**Observed effects**　At one Turkish high school both GPT-4 tools improved practice scores. On a test without tools, the standard chat group scored 17% below controls. Guided help showed no significant gap. In a separate trial giving suggestions to tutors, student pass rates rose from 62% to 66%.
+**Observed effects**　At [one Turkish high school](#math-tutors), nearly a thousand students practiced math in groups assigned by class. Both standard chat and guided hints improved practice scores. Without the tools, the standard chat group scored 17% below controls. Guided help showed no significant difference from controls. A completed worksheet could overstate independent mastery.
 
-[A Turkish high school tests two GPT-4 math tutors](#math-tutors) · [Math tutors receive real-time suggestions](#tutor-copilot) · [Harvard students compare AI tutoring with class](#physics-tutor)
+In [another trial in the US](#tutor-copilot), tutors received suggestions and chose how to question students. End-of-session pass rates rose from 62% to 66%. In [a Harvard physics class](#physics-tutor), students alternated between interactive lessons and a custom AI tutor, scoring higher immediately after tutoring. Who used the tool, what help it gave and when students were tested all matter.
 
-**Potential effects**　Students who routinely see complete solutions first may get less independent practice. New problems several weeks later, without the tool, could reveal what they retained.
+**Potential effects**　Students who see complete solutions first may get less practice choosing a method. An unfamiliar problem several weeks later, solved independently and explained in the student’s own words, could reveal what they retained.
 
 #### Related milestones · 12
 
@@ -2251,11 +2251,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Some users redirect their effort toward checking answers. Others question them less. The evidence does not establish a general decline in thinking skills.
 
-**Observed effects**　A survey of 319 knowledge workers covered 936 examples. Greater confidence in AI went with less reported critical scrutiny. It could not show a decline in ability. A study of professional Go games found more novel moves after superhuman programs appeared.
+**Observed effects**　[A workplace survey](#critical-thinking) collected 936 examples from 319 people. Some who used to draft reports from scratch now began by checking a draft. Greater confidence in AI went with less reported scrutiny. The survey measured work habits and could not establish a decline in anyone’s ability to reason.
 
-[Workers who trust AI more report questioning it less](#critical-thinking) · [AlphaGo beats Lee Sedol](#alphago) · [A Turkish high school tests two GPT-4 math tutors](#math-tutors)
+A study of millions of professional Go moves published after [AlphaGo beat Lee Sedol](#alphago) found that players tried more original moves after superhuman programs emerged. In [a math experiment](#math-tutors), students who had access to ordinary chat and those who received guided hints performed differently once the tools were removed. How a person uses an answer changes how much reasoning they get to practice.
 
-**Potential effects**　People who only approve suggestions may get less practice forming alternatives. A useful test would compare the same people spotting errors and explaining decisions with and without help.
+**Potential effects**　When workplaces reward speed alone, beginners may have fewer chances to try alternatives. A longer-term test is whether people can spot a plausible but wrong suggestion, explain what went wrong and propose a better solution.
 
 #### Related milestones · 17
 
@@ -2291,11 +2291,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Offering on-site AI exams has helped more patients complete screening in some clinics. The trials have yet to establish a gain in life expectancy.
 
-**Observed effects**　In the US ACCESS trial all 81 patients offered on-site exams completed screening, versus 22% within six months after referral. Sweden’s MASAI trial reduced reading volume by 44.2%. Its 2026 follow-up found 1.55 cancers per 1,000 between screens in the AI group and 1.76 in controls. The difference was not statistically significant.
+**Observed effects**　A [US diabetic eye trial](#eye-exams) brought screening into appointments patients already attended. All 81 offered on-site screening completed it, compared with 22% within six months after referral. Of 25 patients with abnormal on-site results, only 16 attended follow-up. Some people still fell through the gap between detection and care.
 
-[The US ACCESS trial reports on diabetic eye screening](#eye-exams) · [Sweden’s MASAI trial reports detection and reading workload](#masai-detection) · [Sweden’s MASAI trial reports interval cancers](#screening)
+[Sweden’s breast screening trial](#masai-detection) shifted some mammograms from two readers to one, cutting reading volume by 44.2%. [The follow-up published the next year](#screening) tracked diagnoses between rounds of screening. Rates were 1.55 versus 1.76 per 1,000, a difference that was not statistically significant. Whether patients live longer remains open.
 
-**Potential effects**　If follow-up capacity lags, queues may move from screening to diagnosis. Time to treatment, overdiagnosis and mortality will matter.
+**Potential effects**　Without enough follow-up capacity, queues could move from screening to diagnosis. Time to treatment, unnecessary interventions and long-term mortality will help establish the benefit to patients.
 
 #### Related milestones · 11
 
@@ -2323,11 +2323,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Some creators published more work after adopting AI. US copyright decisions and screenwriting agreements now distinguish human contributions from generated material.
 
-**Observed effects**　A platform study estimated about 25% more monthly posts after image tool adoption and a decline in average visual novelty. In a US comic registration, text and arrangement were protected while generated images were excluded. A 2026 US writers’ contract added notice for certain training licenses.
+**Observed effects**　[Text-to-image tools such as Stable Diffusion](#stable-diffusion) let artists try different compositions from written descriptions. A study of over 50,000 creators on one platform estimated that monthly output rose about 25% after adoption while average visual novelty fell. The measure compared visual differences and could not settle the artistic merit of a work.
 
-[Stable Diffusion releases model weights](#stable-diffusion) · [US copyright officials revisit Zarya of the Dawn](#comic) · [US screenwriters negotiate AI clauses](#writers) · [US writers secure notice of AI training licenses](#wga-license)
+When the [US Copyright Office reviewed a comic](#comic), it recognized the writer’s text and arrangement while excluding the individual generated images. For screenwriters, pay was also at stake. The [2023 guild agreement](#writers) protected first-draft fees in covered cases. The [2026 agreement](#wga-license) added notice requirements for certain training licenses.
 
-**Potential effects**　Clients seeking exclusive rights may request sketches, layered files and revision records. Protection will depend on local law.
+**Potential effects**　Publishers seeking exclusive rights may ask creators to document their contributions with sketches, layers and revisions. Income from subsequent training use will depend on contracts and local law.
 
 #### Related milestones · 12
 
@@ -2354,11 +2354,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Rankings influence what people see first. Readers also click through to the original source less often when a search shows an AI summary.
 
-**Observed effects**　In US data from Pew, 8% of visits with an AI summary led to a traditional result click, compared with 15% without one. Queries may differ. A randomized experiment on X found shifts in some political views but no significant change in party identification.
+**Observed effects**　A different feed order puts different messages in front of the same person. In [a randomized experiment on X](#x-feed), switching to ranked posts increased engagement and shifted some political views. Search offers another choice. [Pew’s browsing study](#overviews) found clicks on traditional links in 8% of visits with a summary and 15% without. The queries themselves may differ.
 
-[Google rolls out AI Overviews in US search](#overviews) · [Nature publishes a field experiment on X’s feed](#x-feed) · [China’s generated content labeling measures take effect](#labels) · [Voice-cloned calls precede the New Hampshire primary](#robocalls)
+The origin of a message can be difficult to judge. [Before the New Hampshire primary](#robocalls), 9,581 calls imitated Joe Biden’s voice to discourage voting. [China’s labeling measures](#labels) require platforms to check synthetic content marks. Establishing how a recording was made and whether its claims are true takes two kinds of evidence.
 
-**Potential effects**　If more people stop at summaries, corrections will need to reach them there. A synthetic media label can describe production without settling truth.
+**Potential effects**　If more readers stop at summaries, corrections will need to reach them there. A story with a documented correction offers a way to measure how long summaries take to update and whether platforms continue to recommend outdated claims.
 
 #### Related milestones · 34
 
@@ -2407,11 +2407,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　AI can help people express care. How others interpret that help also shapes the conversation.
 
-**Observed effects**　In a peer-support experiment with 300 participants, replies written with suggestions scored 19.6% higher on empathy. Two chat experiments found faster, more positive exchanges, yet people who suspected reliance on suggested replies often rated their partner less favorably.
+**Observed effects**　In 1966 [ELIZA](#eliza) turned users’ words into questions, giving some people a sense of being heard. AI now also helps one person respond to another. On [the peer-support platform TalkLife](#peer-empathy), suggestions raised empathy ratings for replies by 19.6% on average. The score measured how people expressed understanding, not the recipient’s recovery.
 
-[AI helps peer supporters find words for empathy](#peer-empathy) · [Suggested replies change how people see each other](#smart-replies) · [ELIZA imitates a listener](#eliza)
+In [experiments with suggested replies](#smart-replies), exchanges often became faster and more positive. Yet people who suspected that their partners relied on automatic replies tended to rate them less favorably. The perceived care behind a message mattered alongside the wording itself.
 
-**Potential effects**　If assisted writing spreads, specific shared memories, follow-through and openness about help may carry more weight.
+**Potential effects**　As assisted writing spreads, recipients may give more weight to shared details and whether the sender follows through. Repeated exchanges between the same people could show whether that pattern extends to established relationships.
 
 #### Related milestones · 11
 
@@ -2439,11 +2439,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　A purpose-built tool relieved some symptoms in a short trial. The long-term effects of everyday companion chat remain unclear.
 
-**Observed effects**　In a randomized trial of 210 adults, Therabot users reported greater improvement in some symptoms at weeks four and eight than those on a waitlist. In another study, 981 of 2,539 enrollees finished. Heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation remains unclear.
+**Observed effects**　[A trial of a purpose-built mental health tool](#therabot) randomly assigned 210 adults to chatbot access or a waiting list. Some symptoms improved more in the access group at weeks four and eight. The waitlist helped estimate changes over time. Comparing the tool with professional treatment would require a direct trial.
 
-[A mental health chatbot enters a randomized trial](#therabot) · [A four-week study tracks attachment to chatbots](#chatbot-dependence)
+In [a different study of everyday chat](#chatbot-dependence), 981 of 2,539 enrollees finished. Participants chose how long to chat beyond a daily minimum. Heavier users reported greater loneliness, yet randomly assigned conversation modes showed no significant differences. People who were already lonely might also have stayed longer. The direction of causation remains open.
 
-**Potential effects**　Links to human support could shorten waits. Delayed care could increase risk. Longer follow-up and direct comparisons are needed.
+**Potential effects**　Tools that connect people promptly to professionals could offer support while they wait. Delays in seeking care could increase risks. Longer studies need to track which help users receive afterward and whether improvements last.
 
 #### Related milestones · 5
 
@@ -2465,11 +2465,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Cameras can misidentify customers and a video can impersonate a colleague. The stakes rise when a single match triggers a search or payment.
 
-**Observed effects**　US regulators alleged that false matches at Rite Aid led to customers being followed or searched. A settlement restricted retail use for five years. In Hong Kong a staged video meeting deceived an employee and cost a company about HK$200 million.
+**Observed effects**　In the [Rite Aid facial recognition case](#rite-aid), US regulators alleged that false alerts led to customers being followed, searched or accused in public. A 2024 settlement restricted covered retail uses for five years. Defendants did not admit the allegations. What staff check after a match and how customers can contest it shape the consequences of a mistake.
 
-[The FTC sues Rite Aid over facial recognition](#rite-aid) · [Hong Kong police receive a report of a staged video call](#video-call) · [Voice-cloned calls precede the New Hampshire primary](#robocalls)
+A fabricated face can also persuade someone to trust a false identity. At [a company in Hong Kong](#video-call), an employee believed the finance chief was present in a video meeting. The company lost about HK$200 million. Police concluded the meeting had been prerecorded. [Voice-cloned election calls](#robocalls) in the US showed how one recording could also reach thousands of people.
 
-**Potential effects**　Independent checks before consequential decisions could limit harm. Access to records and human review may determine the cost of correcting mistakes.
+**Potential effects**　Keeping review records could help customers trace a false alert. Independently confirming large transfers through an existing contact directory could make it harder for a single staged meeting to lead to a loss.
 
 #### Related milestones · 17
 
@@ -2503,11 +2503,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Small teams can build products around existing models. Running costs depend on usage, maintenance and the ability to switch suppliers.
 
-**Observed effects**　By March 2021 OpenAI reported over 300 apps using GPT-3 via its API. In 2025 Microsoft offered hosted access to DeepSeek-R1 the month its weights appeared. Teams could choose hosting or self-deployment. Adoption alone says little about profits.
+**Observed effects**　What does a small company need to help customers find answers inside a collection of documents? The [GPT-3 interface](#gpt-3) let teams call an existing model. Search provider Algolia used it to lead readers to relevant passages. By March 2021 OpenAI reported over 300 applications using GPT-3.
 
-[GPT-3 demonstrates few-shot learning](#gpt-3) · [DeepSeek releases R1 reasoning model weights](#deepseek)
+When [DeepSeek released R1’s weights](#deepseek), teams could download the trained model files and run them on their own equipment. They could also use Microsoft’s hosted service, available that same month. The first choice entails hardware and upkeep, the second recurring service fees. These choices change the cost of getting started without guaranteeing a profit.
 
-**Potential effects**　If switching models gets cheaper, small teams may gain bargaining power. Service prices, data migration and retesting costs will show whether they save money overall.
+**Potential effects**　If a supplier changes prices, access to portable data and tests could affect a team’s bargaining position. Over several years, usage, human review and switching costs may matter more than the introductory price.
 
 #### Related milestones · 35
 
@@ -2559,11 +2559,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　A faster task cannot by itself establish economy-wide growth. Review time, equipment and power all carry costs.
 
-**Observed effects**　Support agents resolved 15% more issues per hour in one study. In another, 16 experienced developers took 19% longer on familiar projects with the tools then available. The IEA also recorded 50% growth in electricity use at AI-focused data centers in 2025.
+**Observed effects**　In [one software company’s support department](#support), access to suggestions raised issues resolved per hour by 15% on average. At that rate, a shift could serve more customers. In [a separate software experiment](#metr), 16 experienced developers maintaining familiar projects took 19% longer on average when allowed to use the AI tools available then.
 
-[A company pilots an AI assistant for support staff](#support) · [Experienced open-source developers slow down in a trial](#metr) · [IEA reports on data center power demand](#iea-power)
+The studies covered different people, tasks and tools. Subtracting the percentages would tell us little about growth. Deployment also needs infrastructure. The [International Energy Agency](#iea-power) estimated that electricity use at AI-focused data centers rose 50% in 2025. Measuring economy-wide gains requires accounting for additional output, review time and investment.
 
-**Potential effects**　Gains could spread if saved hours lead to useful additional output. Sector value added, hours per worker and infrastructure returns will help test that possibility.
+**Potential effects**　If saved time serves more customers, gains may spread beyond the firm. Repeated rework or costly equipment could diminish them. Output per hour and investment returns by industry would give a clearer picture.
 
 #### Related milestones · 12
 
@@ -2592,11 +2592,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　AI speeds up the search for testable ideas. Blind evaluation, open data and independent checks help turn a prediction into a public resource.
 
-**Observed effects**　AlphaFold2 led a blind assessment in 2020. Its public database grew from about 300,000 predictions in 2021 to over 214 million by 2024, the year protein structure prediction shared the chemistry Nobel. Labs could look up a prediction before deciding what to test.
+**Observed effects**　Knowing the sequence of amino acids in a protein leaves a question about how it folds. In [a blind assessment in 2020](#alphafold), teams submitted predictions before experimental structures were disclosed. AlphaFold2 came close on many targets. Submitting first allowed researchers to check the predictions independently against later disclosures.
 
-[AlphaFold2 leads the CASP14 blind assessment](#alphafold) · [The AlphaFold database opens](#afdb) · [Protein design and structure prediction win the chemistry Nobel](#nobel-chemistry)
+Daily practice changed when labs could look predictions up. The [public database](#afdb) grew from roughly 300,000 predicted structures in 2021 to more than 214 million in 2024. Researchers could check a prediction and its confidence before choosing an experiment. By the time [the work shared the chemistry Nobel](#nobel-chemistry), more than two million people in 190 countries had used AlphaFold2.
 
-**Potential effects**　Sharing failed validations could prevent repeated work. Success and replication rates would say more about scientific gains than the volume of predictions.
+**Potential effects**　Sharing predictions that fail validation could help other teams avoid repeated work. The share independently confirmed and the experimental time saved would help measure the contribution to discovery.
 
 #### Related milestones · 58
 
@@ -2671,11 +2671,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Robots take over specific motions such as lifting and loading. Workload also depends on pace, safety and who handles failures.
 
-**Observed effects**　In 1961 Unimate moved workers away from hot casting removal. In 2025 Figure reported that its humanoid loaded more than 90,000 parts at a BMW plant. The forearm was the most common hardware failure point. Part counts cannot tell us how many jobs changed.
+**Observed effects**　In 1961 General Motors used [the Unimate arm](#unimate) to remove hot castings, letting workers step away from the pickup point. Half a century later Amazon adopted [Kiva warehouse robots](#kiva) to bring shelves to people. Employees still picked and checked items, but the movement between shelving aisles changed.
 
-[Unimate takes on hot metal handling](#unimate) · [Amazon agrees to buy warehouse robot maker Kiva](#kiva) · [Humanoid robots load sheet metal at a BMW plant](#bmw-humanoid)
+In [a BMW plant deployment](#bmw-humanoid), a humanoid moved sheet metal into fixtures. Figure reported over 90,000 parts loaded and identified the forearm as the most frequent failure point. These records show which operation the machine handled and where maintenance was needed. Staffing and hours would be needed to measure plant-wide changes in employment.
 
-**Potential effects**　A faster line could shift strain to other stations. Injury rates, shifts and maintenance roles would show where the burden moves.
+**Potential effects**　When machines speed up one operation, the next station may face a faster pace. Comparing lifting, walking distances, injuries, shifts and maintenance hours could show whether physical strain fell or moved elsewhere.
 
 #### Related milestones · 9
 
@@ -2699,11 +2699,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Some surveyed farmers said they adjusted planting after receiving AI-assisted forecasts. Meanwhile, power use at AI-focused data centers grew rapidly.
 
-**Observed effects**　India texted monsoon forecasts to about 38.85 million farmers. In two states, 31–52% of surveyed farmers reported changing planting decisions. Yield gains remain unproven. The IEA estimated 2025 power use grew 17% across all data centers and 50% at AI-focused sites.
+**Observed effects**　A farmer preparing a field needs to know when the rain will reach that location. After [Europe’s AI forecasting system](#weather) entered routine use, an Indian team combined it with another model and local records. [Monsoon forecasts](#monsoon) reached about 38.85 million farmers by text. In two states, 31–52% of survey respondents reported changing planting decisions. Yield gains remain unproven.
 
-[ECMWF puts its AI forecasting system into operation](#weather) · [India reports feedback on monsoon forecast texts](#monsoon) · [IEA reports on data center power demand](#iea-power)
+Running models also draws electricity. [IEA estimates](#iea-power) put growth in 2025 power use at 17% for all data centers and 50% for the subset focused on AI. Electricity demand indicates pressure on infrastructure. Calculating emissions also requires knowing how the power was generated.
 
-**Potential effects**　Forecasts paired with local farm advice could reduce losses. Environmental costs depend on the source of additional power and where peak demand lands.
+**Potential effects**　Forecasts may reduce losses where farmers have time and resources to act. Local records of warning times, harvests, additional electricity and power sources could help compare benefits and environmental costs.
 
 #### Related milestones · 9
 
@@ -2727,11 +2727,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Past inequalities can enter scoring rules. Even a system that predicts its target accurately can push people most in need down the list.
 
-**Observed effects**　A British medical school admissions system exposed in 1988 copied earlier reviewers’ biases. A 2019 US study found that when cost stood for need, Black patients were sicker at the same score. Predicting health needs removed that disparity in a test.
+**Observed effects**　A British medical school built past admissions decisions into a screening program. [An investigation reported in 1988](#st-georges-admissions) found that the program also reproduced earlier biases. Contemporary estimates suggested that up to 60 of about 2,000 applicants each year could lose an interview because of sex or ethnicity.
 
-[Medical school software reproduces discrimination](#st-georges-admissions) · [Using medical spending as a proxy for illness reveals racial bias](#health-cost-bias) · [New York City starts enforcing hiring tool audits](#nyc-hiring)
+[A US health study](#health-cost-bias) found a different mechanism. A tool used spending to estimate care needs. Black patients had lower spending at similar levels of illness, so the tool could underrate their needs. Changing the target removed the disparity in tests. [New York City hiring rules](#nyc-hiring) require audits for certain tools, leaving remedies as a separate question.
 
-**Potential effects**　Published criteria and appeals may make errors easier to contest. Follow-up should count who actually received an interview, care or compensation.
+**Potential effects**　Access to scoring criteria, supporting documents and review could make mistakes easier to correct. To evaluate appeals, follow the people who challenged decisions and see who ultimately received an interview, treatment or compensation.
 
 #### Related milestones · 33
 
@@ -2781,11 +2781,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　Competition extends to supplies of advanced chips. The role of human judgment in weapons decisions is on the international agenda.
 
-**Observed effects**　In 2022 the US imposed licensing requirements for certain advanced chips destined for China. In 2023 the UN and ICRC chiefs urged talks on autonomous weapons. A 2024 General Assembly resolution on military AI led to a report by the Secretary-General. These steps created no worldwide ban.
+**Observed effects**　Training large models takes substantial computing power, making advanced chip supplies part of international competition. [US controls announced in 2022](#chip-controls) required licenses for certain chips and manufacturing equipment destined for China. Suppliers had to check product capabilities, destination and end use before filling affected orders.
 
-[The US announces advanced chip export controls](#chip-controls) · [The ICRC calls for limits on autonomous weapons](#autonomous-weapons) · [The UN General Assembly adopts its first resolution on military AI](#military-ai-resolution)
+A second debate concerns who decides to use force. The [International Committee of the Red Cross](#autonomous-weapons) urged limits on autonomous weapons and later joined the UN Secretary-General in calling for talks. [A 2024 General Assembly resolution](#military-ai-resolution) widened the discussion to other military uses and led to a report and published submissions. These steps documented positions without creating a global ban.
 
-**Potential effects**　Agreed review and accountability rules could help investigations after civilian harm. Persistent supply restrictions may also divide research collaborations by region.
+**Potential effects**　Agreed review records and clearer responsibility could help investigators reconstruct events after civilian harm. If supply restrictions persist, a related question is which research institutions retain access to shared equipment and collaboration.
 
 #### Related milestones · 10
 
@@ -2810,11 +2810,11 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 > **Conclusion**　People learned new moves after machines surpassed elite players. A contest measures a skill. It cannot settle a person’s worth.
 
-**Observed effects**　Deep Blue beat Garry Kasparov in 1997 and AlphaGo beat Lee Sedol in 2016. A later study of over 5.8 million professional Go moves found more novel play and better rated decisions after superhuman programs emerged. It could not isolate a single match.
+**Observed effects**　[Deep Blue’s 1997 victory over Garry Kasparov](#deep-blue) was widely treated as a test of human intelligence. By 2010 the world championship challenger Veselin Topalov used a supercomputer to prepare. Technology once seen across the chessboard had become part of a player’s training.
 
-[Deep Blue beats Garry Kasparov](#deep-blue) · [AlphaGo beats Lee Sedol](#alphago) · [The Chinese room asks what counts as understanding](#chinese-room)
+[AlphaGo’s games with Lee Sedol](#alphago) invited a second look at unconventional moves. A study of more than 5.8 million professional Go moves found more novel play after superhuman programs emerged. An older debate, [the Chinese room argument](#chinese-room), offers a way to separate three questions. Can a machine choose a good move? Does it understand the position? Why do people value playing?
 
-**Potential effects**　As machines master difficult tasks, schools and professions may give more weight to choosing problems, explaining judgments and accepting responsibility.
+**Potential effects**　As machines solve difficult problems, schools and professions may place greater weight on choosing questions, defending judgments and taking responsibility. Changes to exams, hiring criteria and awards could show whether those values enter formal evaluations.
 
 #### Related milestones · 14
 

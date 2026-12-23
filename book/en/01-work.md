@@ -6,11 +6,11 @@
 
 > **Conclusion**　New support staff resolved more issues with AI. At the same time, some writing and coding assignments suitable for beginners became scarcer.
 
-**Observed effects**　Across 5,172 support agents, access to an assistant raised resolutions per hour by 15% on average, with larger gains for beginners. In the eight months after ChatGPT launched, postings for automation-prone writing and coding work fell 21% relative to manual work on one freelance platform. US payroll data also show slower hiring of young people in some occupations. The data cannot isolate the role of AI.
+**Observed effects**　In 2020 a software company introduced [an assistant for support staff](../../en.md#support). A new hire could draw on colleagues’ earlier solutions while speaking to a customer. A later study of 5,172 agents found that access increased problems resolved per hour by 15% on average, with larger gains for beginners.
 
-[A company pilots an AI assistant for support staff](../../en.md#support) · [ChatGPT opens to the public](../../en.md#chatgpt) · [US payroll records show a divide in young employment](../../en.md#early-career)
+For people looking for work, the change appeared earlier in the hiring process. In the eight months after [ChatGPT launched](../../en.md#chatgpt), postings for automation-prone writing and coding work on one freelance platform fell 21% relative to manual work. [US payroll data](../../en.md#early-career) also showed fewer young workers in some occupations, largely through slower hiring. These studies cannot attribute all of the changes to AI.
 
-**Potential effects**　If junior openings keep shrinking, gaining experience at work may become harder. First hires and later promotion rates could help test this concern.
+**Potential effects**　If junior assignments keep disappearing, graduates may have fewer ways to gain experience. Employers’ ability to fill senior positions later may depend on how many entry jobs they retain, what mentoring they provide and how many beginners advance.
 
 ## Related milestones · 25
 

@@ -6,11 +6,11 @@
 
 > **Conclusion**　A purpose-built tool relieved some symptoms in a short trial. The long-term effects of everyday companion chat remain unclear.
 
-**Observed effects**　In a randomized trial of 210 adults, Therabot users reported greater improvement in some symptoms at weeks four and eight than those on a waitlist. In another study, 981 of 2,539 enrollees finished. Heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation remains unclear.
+**Observed effects**　[A trial of a purpose-built mental health tool](../../en.md#therabot) randomly assigned 210 adults to chatbot access or a waiting list. Some symptoms improved more in the access group at weeks four and eight. The waitlist helped estimate changes over time. Comparing the tool with professional treatment would require a direct trial.
 
-[A mental health chatbot enters a randomized trial](../../en.md#therabot) · [A four-week study tracks attachment to chatbots](../../en.md#chatbot-dependence)
+In [a different study of everyday chat](../../en.md#chatbot-dependence), 981 of 2,539 enrollees finished. Participants chose how long to chat beyond a daily minimum. Heavier users reported greater loneliness, yet randomly assigned conversation modes showed no significant differences. People who were already lonely might also have stayed longer. The direction of causation remains open.
 
-**Potential effects**　Links to human support could shorten waits. Delayed care could increase risk. Longer follow-up and direct comparisons are needed.
+**Potential effects**　Tools that connect people promptly to professionals could offer support while they wait. Delays in seeking care could increase risks. Longer studies need to track which help users receive afterward and whether improvements last.
 
 ## Related milestones · 5
 

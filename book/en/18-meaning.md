@@ -6,11 +6,11 @@
 
 > **Conclusion**　People learned new moves after machines surpassed elite players. A contest measures a skill. It cannot settle a person’s worth.
 
-**Observed effects**　Deep Blue beat Garry Kasparov in 1997 and AlphaGo beat Lee Sedol in 2016. A later study of over 5.8 million professional Go moves found more novel play and better rated decisions after superhuman programs emerged. It could not isolate a single match.
+**Observed effects**　[Deep Blue’s 1997 victory over Garry Kasparov](../../en.md#deep-blue) was widely treated as a test of human intelligence. By 2010 the world championship challenger Veselin Topalov used a supercomputer to prepare. Technology once seen across the chessboard had become part of a player’s training.
 
-[Deep Blue beats Garry Kasparov](../../en.md#deep-blue) · [AlphaGo beats Lee Sedol](../../en.md#alphago) · [The Chinese room asks what counts as understanding](../../en.md#chinese-room)
+[AlphaGo’s games with Lee Sedol](../../en.md#alphago) invited a second look at unconventional moves. A study of more than 5.8 million professional Go moves found more novel play after superhuman programs emerged. An older debate, [the Chinese room argument](../../en.md#chinese-room), offers a way to separate three questions. Can a machine choose a good move? Does it understand the position? Why do people value playing?
 
-**Potential effects**　As machines master difficult tasks, schools and professions may give more weight to choosing problems, explaining judgments and accepting responsibility.
+**Potential effects**　As machines solve difficult problems, schools and professions may place greater weight on choosing questions, defending judgments and taking responsibility. Changes to exams, hiring criteria and awards could show whether those values enter formal evaluations.
 
 ## Related milestones · 14
 

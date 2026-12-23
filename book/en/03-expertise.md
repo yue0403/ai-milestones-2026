@@ -6,11 +6,11 @@
 
 > **Conclusion**　A correct answer during practice may not carry over to a test. How the tutor helps matters.
 
-**Observed effects**　At one Turkish high school both GPT-4 tools improved practice scores. On a test without tools, the standard chat group scored 17% below controls. Guided help showed no significant gap. In a separate trial giving suggestions to tutors, student pass rates rose from 62% to 66%.
+**Observed effects**　At [one Turkish high school](../../en.md#math-tutors), nearly a thousand students practiced math in groups assigned by class. Both standard chat and guided hints improved practice scores. Without the tools, the standard chat group scored 17% below controls. Guided help showed no significant difference from controls. A completed worksheet could overstate independent mastery.
 
-[A Turkish high school tests two GPT-4 math tutors](../../en.md#math-tutors) · [Math tutors receive real-time suggestions](../../en.md#tutor-copilot) · [Harvard students compare AI tutoring with class](../../en.md#physics-tutor)
+In [another trial in the US](../../en.md#tutor-copilot), tutors received suggestions and chose how to question students. End-of-session pass rates rose from 62% to 66%. In [a Harvard physics class](../../en.md#physics-tutor), students alternated between interactive lessons and a custom AI tutor, scoring higher immediately after tutoring. Who used the tool, what help it gave and when students were tested all matter.
 
-**Potential effects**　Students who routinely see complete solutions first may get less independent practice. New problems several weeks later, without the tool, could reveal what they retained.
+**Potential effects**　Students who see complete solutions first may get less practice choosing a method. An unfamiliar problem several weeks later, solved independently and explained in the student’s own words, could reveal what they retained.
 
 ## Related milestones · 12
 

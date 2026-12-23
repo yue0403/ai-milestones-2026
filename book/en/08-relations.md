@@ -6,11 +6,11 @@
 
 > **Conclusion**　AI can help people express care. How others interpret that help also shapes the conversation.
 
-**Observed effects**　In a peer-support experiment with 300 participants, replies written with suggestions scored 19.6% higher on empathy. Two chat experiments found faster, more positive exchanges, yet people who suspected reliance on suggested replies often rated their partner less favorably.
+**Observed effects**　In 1966 [ELIZA](../../en.md#eliza) turned users’ words into questions, giving some people a sense of being heard. AI now also helps one person respond to another. On [the peer-support platform TalkLife](../../en.md#peer-empathy), suggestions raised empathy ratings for replies by 19.6% on average. The score measured how people expressed understanding, not the recipient’s recovery.
 
-[AI helps peer supporters find words for empathy](../../en.md#peer-empathy) · [Suggested replies change how people see each other](../../en.md#smart-replies) · [ELIZA imitates a listener](../../en.md#eliza)
+In [experiments with suggested replies](../../en.md#smart-replies), exchanges often became faster and more positive. Yet people who suspected that their partners relied on automatic replies tended to rate them less favorably. The perceived care behind a message mattered alongside the wording itself.
 
-**Potential effects**　If assisted writing spreads, specific shared memories, follow-through and openness about help may carry more weight.
+**Potential effects**　As assisted writing spreads, recipients may give more weight to shared details and whether the sender follows through. Repeated exchanges between the same people could show whether that pattern extends to established relationships.
 
 ## Related milestones · 11
 

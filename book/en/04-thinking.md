@@ -6,11 +6,11 @@
 
 > **Conclusion**　Some users redirect their effort toward checking answers. Others question them less. The evidence does not establish a general decline in thinking skills.
 
-**Observed effects**　A survey of 319 knowledge workers covered 936 examples. Greater confidence in AI went with less reported critical scrutiny. It could not show a decline in ability. A study of professional Go games found more novel moves after superhuman programs appeared.
+**Observed effects**　[A workplace survey](../../en.md#critical-thinking) collected 936 examples from 319 people. Some who used to draft reports from scratch now began by checking a draft. Greater confidence in AI went with less reported scrutiny. The survey measured work habits and could not establish a decline in anyone’s ability to reason.
 
-[Workers who trust AI more report questioning it less](../../en.md#critical-thinking) · [AlphaGo beats Lee Sedol](../../en.md#alphago) · [A Turkish high school tests two GPT-4 math tutors](../../en.md#math-tutors)
+A study of millions of professional Go moves published after [AlphaGo beat Lee Sedol](../../en.md#alphago) found that players tried more original moves after superhuman programs emerged. In [a math experiment](../../en.md#math-tutors), students who had access to ordinary chat and those who received guided hints performed differently once the tools were removed. How a person uses an answer changes how much reasoning they get to practice.
 
-**Potential effects**　People who only approve suggestions may get less practice forming alternatives. A useful test would compare the same people spotting errors and explaining decisions with and without help.
+**Potential effects**　When workplaces reward speed alone, beginners may have fewer chances to try alternatives. A longer-term test is whether people can spot a plausible but wrong suggestion, explain what went wrong and propose a better solution.
 
 ## Related milestones · 17
 

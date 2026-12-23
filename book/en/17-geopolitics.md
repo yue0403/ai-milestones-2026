@@ -6,11 +6,11 @@
 
 > **Conclusion**　Competition extends to supplies of advanced chips. The role of human judgment in weapons decisions is on the international agenda.
 
-**Observed effects**　In 2022 the US imposed licensing requirements for certain advanced chips destined for China. In 2023 the UN and ICRC chiefs urged talks on autonomous weapons. A 2024 General Assembly resolution on military AI led to a report by the Secretary-General. These steps created no worldwide ban.
+**Observed effects**　Training large models takes substantial computing power, making advanced chip supplies part of international competition. [US controls announced in 2022](../../en.md#chip-controls) required licenses for certain chips and manufacturing equipment destined for China. Suppliers had to check product capabilities, destination and end use before filling affected orders.
 
-[The US announces advanced chip export controls](../../en.md#chip-controls) · [The ICRC calls for limits on autonomous weapons](../../en.md#autonomous-weapons) · [The UN General Assembly adopts its first resolution on military AI](../../en.md#military-ai-resolution)
+A second debate concerns who decides to use force. The [International Committee of the Red Cross](../../en.md#autonomous-weapons) urged limits on autonomous weapons and later joined the UN Secretary-General in calling for talks. [A 2024 General Assembly resolution](../../en.md#military-ai-resolution) widened the discussion to other military uses and led to a report and published submissions. These steps documented positions without creating a global ban.
 
-**Potential effects**　Agreed review and accountability rules could help investigations after civilian harm. Persistent supply restrictions may also divide research collaborations by region.
+**Potential effects**　Agreed review records and clearer responsibility could help investigators reconstruct events after civilian harm. If supply restrictions persist, a related question is which research institutions retain access to shared equipment and collaboration.
 
 ## Related milestones · 10
 

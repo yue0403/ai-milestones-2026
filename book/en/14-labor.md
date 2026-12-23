@@ -6,11 +6,11 @@
 
 > **Conclusion**　Robots take over specific motions such as lifting and loading. Workload also depends on pace, safety and who handles failures.
 
-**Observed effects**　In 1961 Unimate moved workers away from hot casting removal. In 2025 Figure reported that its humanoid loaded more than 90,000 parts at a BMW plant. The forearm was the most common hardware failure point. Part counts cannot tell us how many jobs changed.
+**Observed effects**　In 1961 General Motors used [the Unimate arm](../../en.md#unimate) to remove hot castings, letting workers step away from the pickup point. Half a century later Amazon adopted [Kiva warehouse robots](../../en.md#kiva) to bring shelves to people. Employees still picked and checked items, but the movement between shelving aisles changed.
 
-[Unimate takes on hot metal handling](../../en.md#unimate) · [Amazon agrees to buy warehouse robot maker Kiva](../../en.md#kiva) · [Humanoid robots load sheet metal at a BMW plant](../../en.md#bmw-humanoid)
+In [a BMW plant deployment](../../en.md#bmw-humanoid), a humanoid moved sheet metal into fixtures. Figure reported over 90,000 parts loaded and identified the forearm as the most frequent failure point. These records show which operation the machine handled and where maintenance was needed. Staffing and hours would be needed to measure plant-wide changes in employment.
 
-**Potential effects**　A faster line could shift strain to other stations. Injury rates, shifts and maintenance roles would show where the burden moves.
+**Potential effects**　When machines speed up one operation, the next station may face a faster pace. Comparing lifting, walking distances, injuries, shifts and maintenance hours could show whether physical strain fell or moved elsewhere.
 
 ## Related milestones · 9
 

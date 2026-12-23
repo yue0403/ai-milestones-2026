@@ -11,12 +11,12 @@
       "A logical model of a neuron"
     ],
     "what": [
-      "麦卡洛克和皮茨用简化的开关表示神经元，说明这些开关连在一起能执行逻辑运算。",
-      "Warren McCulloch and Walter Pitts showed how simple on–off models of neurons could perform logical operations when connected."
+      "神经细胞靠传递信号彼此联系。麦卡洛克和皮茨暂时略去细胞内部的复杂活动，把每个细胞想象成只有“发信号”和“不发信号”两种状态的开关。它收到的信号达到一定条件，就会把信号传给下一个开关。",
+      "Nerve cells communicate by sending signals. Warren McCulloch and Walter Pitts set aside the complexities inside each cell and represented it as a switch with two states, firing or silent. A unit sent a signal to the next one when the signals arriving at its inputs met a set condition."
     ],
     "now": [
-      "研究者可以用数学推演检验一组神经元能完成哪些计算。后来研究人工神经网络的团队把连接强度设成可调的量，让网络能从样本中学习。",
-      "Researchers could work out which computations a group of neurons could perform. Later artificial networks used adjustable connections to learn from examples."
+      "例如，研究者可以让一个开关只在两个输入同时出现时才启动，这就实现了逻辑中的“并且”。人们由此能在纸上检验一组连接可以完成什么计算。模型的连接由人预先安排，后来才有了根据样本调整连接强度的学习方法。",
+      "Researchers could arrange for a unit to fire only when two inputs arrived together, implementing the logical operation AND. They could work out on paper what a given network could compute. The original connections were prescribed by the designer. Later researchers developed ways to adjust connection strengths from examples."
     ],
     "sources": [
       {
@@ -61,12 +61,12 @@
       "Wiener publishes Cybernetics"
     ],
     "what": [
-      "诺伯特·维纳用反馈解释动物和机器如何根据上一次行动的结果调整下一步。",
-      "Norbert Wiener used feedback to explain how animals and machines adjust their next action in light of the last one."
+      "怎样让机器知道自己的动作有没有达到目的？诺伯特·维纳在《控制论》中讨论了“反馈”。以调节室温为例，温度计把当前读数送回控制装置，装置根据它与设定温度之间的差距，决定是否继续加热。",
+      "How can a machine tell whether an action achieved its goal? Norbert Wiener explored this question through feedback in Cybernetics. Consider a thermostat. A thermometer reports the current temperature to a controller, which compares it with the target to decide whether to keep heating."
     ],
     "now": [
-      "工程师和生物学家开始用同一种方法研究机器控制与动物行为，分析信息传递中的噪声怎样干扰反馈、使系统偏离目标。",
-      "Engineers and biologists gained a common way to study machine control and animal behavior. Both could analyze how noise in a message disrupted feedback and drove a system off course."
+      "维纳把工程师研究的自动控制与生物学家研究的动物行为放在一起讨论。研究者有了共同的提问方式。系统能接收到哪些信号？信号在传递途中受到干扰时，它会怎样纠正偏差？这些问题进入了早期人工智能和控制系统研究。",
+      "Wiener brought engineering work on automatic control into conversation with biology. Researchers studying machines and animal behavior could ask the same questions. Which signals reach the system? How does it correct an error when noise distorts a message? These questions shaped research in control systems and early AI."
     ],
     "sources": [
       {
@@ -98,12 +98,12 @@
       "Hebb links learning to changes in neural connections"
     ],
     "what": [
-      "唐纳德·赫布提出，若一个神经元反复参与激活另一个神经元，两者之间的连接可能增强。",
-      "Donald Hebb proposed that one neuron repeatedly helping to activate another could strengthen the connection between them."
+      "一个人反复经历两件相伴发生的事，后来只遇到其中一件，也会想起另一件。心理学家唐纳德·赫布提出一种解释。他认为，当一个神经元反复参与激活另一个神经元时，前者日后再激活后者就会更容易。",
+      "When people repeatedly experience two things together, encountering one can later bring the other to mind. Psychologist Donald Hebb proposed a mechanism for such learning. When one neuron repeatedly contributes to the firing of another, it may become more effective at activating that second neuron."
     ],
     "now": [
-      "这一假说后来成为调整人工神经网络连接的规则。1982 年，霍普菲尔德用这条规则把图案存进网络，让它从残缺的线索中找回原图。",
-      "The hypothesis became a rule for adjusting connections in artificial networks. In 1982 John Hopfield used the rule to store patterns that his network could recall from incomplete cues."
+      "研究者后来把这一假说写成了调节人工神经网络连接强度的规则。1982 年，霍普菲尔德用类似规则把图案存进网络。只要给出部分线索，网络就能在一定条件下恢复原图。心理学中关于联想的猜想由此有了可以检验的计算模型。",
+      "Researchers turned this hypothesis into a rule for adjusting connections in artificial networks. In 1982 John Hopfield used a related rule to store patterns. Under suitable conditions his network could recover a picture from incomplete clues. A psychological idea about association had become a computational model that researchers could test."
     ],
     "sources": [
       {
@@ -142,12 +142,12 @@
       "I, Robot puts machine ethics into fiction"
     ],
     "what": [
-      "阿西莫夫将九篇小说结集出版，写出机器人在保护人类、服从命令和自保之间的冲突。",
-      "Isaac Asimov collected nine stories exploring conflicts between protecting people, obeying orders and a robot’s own survival."
+      "艾萨克·阿西莫夫把九篇机器人小说结集出版。故事中的机器人要遵守三条有先后次序的法则。首先保护人，其次听从人的命令，最后保护自己。只要两条要求彼此冲突，排在前面的法则就有优先权。",
+      "Isaac Asimov brought together nine robot stories in I, Robot. His fictional robots followed three laws in order of priority. They had to protect people, obey human commands and preserve themselves. When two obligations conflicted, the one higher on the list took precedence."
     ],
     "now": [
-      "机器人三定律成为后来作家和电影人反复引用的设定。读者得以从具体情节中看到，即使规则明确，服从也可能造成伤害。",
-      "Later writers and filmmakers took up the Three Laws of Robotics. The stories gave readers concrete examples of how even obedience to clear instructions could cause harm."
+      "在《罗比》里，母亲担心机器人保姆危及孩子，便把它送走。后来在工厂里，恰恰是罗比救了孩子。这样的情节让读者从一个家庭的选择出发思考何时可以把照护交给机器。此后，科幻作家和电影人反复借用和改写这三条法则。",
+      "In “Robbie,” a mother sends away a robot nursemaid because she fears for her daughter’s safety. Later, Robbie saves the girl at a factory. Readers encountered the question of entrusting care to machines through a family’s decisions. The three laws became a recurring device that later writers and filmmakers adapted."
     ],
     "sources": [
       {
@@ -173,12 +173,12 @@
       "Turing proposes the imitation game"
     ],
     "what": [
-      "艾伦·图灵把“机器能思考吗”改写成一场实验，让判断者通过文字问答辨认交谈对象。",
-      "Alan Turing recast the question of machine thought as an experiment in which a judge identifies interlocutors through typed exchanges."
+      "“机器能思考吗？”不同的人对“思考”各有定义。艾伦·图灵在论文里提出一种可以实际安排的考验。在后来广为人知的版本里，提问者看不到交谈对象，只能阅读打出来的回答，再判断哪一方是人，哪一方是机器。",
+      "People disagree about what it means to think. In his paper on machine intelligence, Alan Turing proposed a test that people could actually stage. In the familiar version, a questioner cannot see either participant and has only typed replies to decide which is human and which is a machine."
     ],
     "now": [
-      "后来的勒布纳奖把类似测试搬进年度比赛。参赛者为赢得评委的判断设计对话技巧，评测目标本身也引发争议。",
-      "The annual Loebner Prize turned a version of the test into a contest. Entrants designed conversational tactics for the judges, prompting debate over what the contest rewarded."
+      "后来，勒布纳奖把类似的问答办成年度比赛。程序设计者要设法让对话在评委追问时仍然显得可信。比赛记录也给批评者留下了具体材料，让人们可以分开讨论两个问题。程序能让人信以为真吗？它理解自己说的话吗？",
+      "The Loebner Prize later turned a version of the test into an annual competition. Designers had to keep their programs sounding convincing when judges asked follow-up questions. The transcripts gave critics concrete exchanges in which to examine the difference between persuading a judge and understanding what was said."
     ],
     "sources": [
       {
@@ -210,12 +210,12 @@
       "Russian-to-English translation goes on show"
     ],
     "what": [
-      "乔治敦大学与 IBM 在纽约用约 250 个词和六条语法规则演示了俄英机器翻译。",
-      "Georgetown University and IBM demonstrated Russian-to-English translation in New York with about 250 words and six grammar rules."
+      "乔治敦大学与 IBM 在纽约公开演示俄英机器翻译。操作员把事先选好的俄语句子打在穿孔卡片上，输入计算机。机器从约 250 个词的词表中查找译词，再按六条规则处理词义和语序。演示材料包括有关有机化学的句子。",
+      "Georgetown University and IBM demonstrated Russian-to-English translation in New York. Operators entered selected Russian sentences, including examples from organic chemistry, on punched cards. The computer looked up words in a vocabulary of about 250 items and applied six rules to handle meaning and word order."
     ],
     "now": [
-      "次日，《纽约时报》等美国报纸在头版报道了演示。翻译史研究者约翰·哈钦斯回顾指出，美国部分资助机构过分相信了短期内就能实现高质量自动翻译的预测。",
-      "The New York Times and other US papers covered the demonstration on their front pages the next day. In his retrospective, John Hutchins found that some US funders were too quick to accept forecasts of high-quality automatic translation in the near future."
+      "次日，《纽约时报》等报纸在头版刊登了消息。读者看到的是有限词表和特选例句上的成功，资助机构面对的却是能否翻译任意文章的问题。翻译史研究者约翰·哈钦斯后来指出，美国部分机构过于轻信近期就能实现高质量自动翻译的预测。",
+      "The New York Times and other papers put the demonstration on their front pages the next day. Readers saw a success on selected sentences with a small vocabulary. Funding agencies faced the much larger task of translating unrestricted text. Historian John Hutchins later concluded that some US sponsors had accepted optimistic forecasts too readily."
     ],
     "sources": [
       {
@@ -240,12 +240,12 @@
       "Logic Theorist starts searching for proofs"
     ],
     "what": [
-      "纽厄尔、肖和西蒙开始开发程序，优先尝试看起来有希望的推理步骤。",
-      "Allen Newell, J. C. Shaw and Herbert Simon began building a program that tried promising lines of reasoning first."
+      "证明一道数学题，往往有许多条看似可行的路。每一步都把所有可能性列出来，分支很快就多得难以处理。纽厄尔、肖和西蒙开始编写“逻辑理论家”，让程序借助经验规则优先尝试那些看起来更接近目标的推理步骤。",
+      "A mathematical proof can start along many plausible paths. Listing every option at every step quickly produces more branches than a computer can manage. Allen Newell, J. C. Shaw and Herbert Simon began developing Logic Theorist to use rules of thumb to try promising steps toward a proof first."
     ],
     "now": [
-      "程序后来证明了《数学原理》中的 38 条定理。团队又把搜索方法用于“通用问题求解器”，研究如何把复杂问题分解成较小的步骤。",
-      "The program later proved 38 theorems from Principia Mathematica. The team carried its search methods into the General Problem Solver to study how to break a complex problem into smaller steps."
+      "程序后来证明了怀特海和罗素《数学原理》中的 38 条定理。这使研究者看到，推理过程可以拆成寻找和选择步骤的过程。团队随后在“通用问题求解器”中继续探索这种做法，把一道大题拆成若干较容易处理的小目标。",
+      "The program eventually proved 38 theorems from Whitehead and Russell’s Principia Mathematica. Researchers could study reasoning by examining how a program searched for and selected steps. The team carried this approach into the General Problem Solver, where it explored breaking a larger problem into smaller goals."
     ],
     "sources": [
       {
@@ -276,12 +276,12 @@
       "The Dartmouth summer research project"
     ],
     "what": [
-      "麦卡锡等人在 1955 年提案中使用“人工智能”一词，次年夏天邀请研究者到达特茅斯学院讨论机器学习、语言与推理。",
-      "John McCarthy and colleagues used the term “artificial intelligence” in a 1955 proposal and convened researchers at Dartmouth the next summer to discuss learning, language and reasoning."
+      "程序能学会一种语言、改进自己的解题方法吗？1955 年，麦卡锡等人在暑期研究计划书里把这类问题统称为“人工智能”。次年夏天，来自不同机构的研究者陆续来到美国达特茅斯学院，讨论哪些智力活动能用机器模拟。",
+      "Could a program learn a language or improve its own problem solving? In a 1955 proposal John McCarthy and his colleagues brought questions like these together under the name “artificial intelligence.” The following summer, researchers from different institutions visited Dartmouth College to discuss which aspects of intelligence machines could simulate."
     ],
     "now": [
-      "机器学习、推理等研究有了共同的学科名称。塞缪尔、西蒙等与会者随后在“人工智能”这一名义下分别开展研究。",
-      "Researchers studying learning and reasoning gained a shared name for their field. Participants including Arthur Samuel and Herbert Simon went on to lead projects under the banner of artificial intelligence."
+      "下棋、证明定理和处理语言原本可以分属不同研究方向。会议为这些工作提供了一个共同名称。塞缪尔、西蒙等与会者后来各自沿着不同路线开展研究，机器怎样学习、怎样推理成了同一学科内可以相互比较的问题。",
+      "Playing games, proving theorems and processing language could have remained separate lines of work. The meeting gave them a shared name. Participants including Arthur Samuel and Herbert Simon pursued different methods, bringing questions about how machines learn and reason into the same field of inquiry."
     ],
     "sources": [
       {
@@ -320,12 +320,12 @@
       "Lisp turns programs into data"
     ],
     "what": [
-      "麦卡锡在麻省理工学院设计 Lisp，用同一种列表结构表示程序和数据。",
-      "At MIT, John McCarthy designed Lisp to represent programs and data with the same list structure."
+      "编写推理程序时，研究者需要让机器处理符号，还要让它检查或改写一条规则。麦卡锡在麻省理工学院设计了 Lisp，把数据和程序指令都写成用括号组织的列表。这样，一段程序本身也可以成为另一段程序处理的材料。",
+      "A researcher writing a reasoning program might want the machine to inspect or modify a rule. At MIT, John McCarthy designed Lisp to represent both data and program instructions as lists enclosed in parentheses. A program could then take another program as input and work on its structure."
     ],
     "now": [
-      "Lisp 成了许多人工智能实验室的常用语言。为了加快 Lisp 程序运行，厂商还推出了 LMI Lambda 等专用工作站。",
-      "Lisp became common in AI labs. Vendors built dedicated workstations such as the LMI Lambda to run Lisp programs faster."
+      "Lisp 成了人工智能实验室常用的编程语言。研究者拿它做符号处理时，也遇到了当时通用计算机运行这类程序慢、费用高的问题。到 1986 年，LMI 已推出 Lambda 工作站，专门为加快 Lisp 程序的运行而设计。",
+      "Lisp became a favored language in AI laboratories. Researchers doing symbolic work found that running Lisp on conventional computers of the time could be slow and expensive. By 1986 LMI was offering the Lambda workstation, a specialized computer designed to run Lisp programs faster."
     ],
     "sources": [
       {
@@ -357,12 +357,12 @@
       "The perceptron demonstrates learning from examples"
     ],
     "what": [
-      "罗森布拉特的感知机在公开演示中通过练习学会辨别卡片上的标记偏左还是偏右。",
-      "In a public demonstration, Frank Rosenblatt’s perceptron learned to distinguish cards marked on the left from those marked on the right."
+      "在一次公开演示中，研究者给一台占满房间的 IBM 704 计算机输入一批穿孔卡片，要求它判断标记偏左还是偏右。经过 50 次练习，机器学会了这项分类。它运行的是弗兰克·罗森布拉特设计的感知机模型。",
+      "At a public demonstration, researchers fed punched cards into a room-sized IBM 704 computer. Its task was to tell whether a mark lay on the left or the right. After 50 trials the machine learned the distinction using a model devised by Frank Rosenblatt, the perceptron."
     ],
     "now": [
-      "罗森布拉特声称机器能有“独创的想法”，引起媒体关注。1959 年，他把感知机带到康奈尔大学伊萨卡校区，出任认知系统研究项目负责人。",
-      "Rosenblatt attracted press attention with his claim that the machine could have “an original idea.” In 1959 he brought the perceptron to Cornell’s Ithaca campus and became director of its Cognitive Systems Research Program."
+      "演示检验的是区分卡片标记的能力。罗森布拉特却把它描述成能产生“独创想法”的机器，吸引了媒体关注。1959 年，他把感知机研究带到康奈尔大学伊萨卡校区，主持认知系统研究项目，继续探索机器怎样从样本中学习。",
+      "The demonstration established that the system could classify marks on cards. Rosenblatt’s much broader claim that a machine could have an “original idea” attracted press attention. In 1959 he brought the project to Cornell’s Ithaca campus and directed its Cognitive Systems Research Program, continuing work on learning from examples."
     ],
     "sources": [
       {
@@ -387,12 +387,12 @@
       "Samuel publishes his work on learning checkers"
     ],
     "what": [
-      "阿瑟·塞缪尔发表论文，说明程序如何利用对局经验改进西洋跳棋下法。",
-      "Arthur Samuel published a study of how a checkers program could improve through experience."
+      "下西洋跳棋时，计算机很难把每种走法都推演到终局。阿瑟·塞缪尔发表论文，说明他的程序如何先向前看几步，再给可能出现的局面打分。程序还能利用过去下过的棋，逐步改进对局面好坏的判断。",
+      "In checkers, playing every possible line out to the end is prohibitively expensive. Arthur Samuel described how his program looked several moves ahead and scored the likely positions. It could also use experience from previous games to improve its judgments about which positions were promising."
     ],
     "now": [
-      "经过数千局自我对弈，程序在 1962 年击败了棋手罗伯特·尼利，后来与其他人的比赛则有胜有负。棋局给研究人员提供了可重复的学习测试。",
-      "After thousands of games against itself, the program defeated Robert Nealey in 1962. Its later record was mixed, giving researchers a repeatable test of what practice could achieve."
+      "经过数千局自我对弈，程序在 1962 年战胜了棋手罗伯特·尼利，后来与其他人交手则有胜有负。棋盘上的规则和输赢标准固定，研究人员得以反复观察一套程序积累经验后下法怎样改变，也能看到它遇到不同对手时的局限。",
+      "After thousands of games against itself, the program beat Robert Nealey in 1962. Its record against other human opponents was mixed. Fixed rules and clear outcomes gave researchers a repeatable way to examine how the program’s play changed with experience and where it struggled against different opponents."
     ],
     "sources": [
       {
@@ -424,12 +424,12 @@
       "Unimate takes on hot metal handling"
     ],
     "what": [
-      "通用汽车把 Unimate 机械臂放上生产线，按预先存储的指令搬运和堆放高温压铸件。",
-      "General Motors put a Unimate arm on its production line to move and stack hot die-cast parts using stored instructions."
+      "汽车厂压铸金属零件时，刚刚成形的铸件温度很高，工人需要反复取件、转移和码放。通用汽车在生产线上装了一台重约 1.8 吨的 Unimate 机械臂。工程师把每一步动作按顺序记录在磁鼓上，让机械臂反复执行。",
+      "Metal parts emerge hot from a die-casting machine. Handling them in a car plant meant repeatedly lifting, moving and stacking them. General Motors installed a roughly 4,000-pound Unimate arm on its line. Engineers recorded a sequence of commands on a magnetic drum for the arm to repeat."
     ],
     "now": [
-      "机械臂代替工人反复取出高温铸件，工人得以远离取件位置。它只能按预先存入磁鼓的步骤操作。",
-      "The arm took over repeated handling of hot castings, allowing workers to stay clear of the pickup point. It followed steps stored on a magnetic drum."
+      "工人可以离开直接取放高温金属的位置，机械臂接手了这道危险而重复的工序。它的灵活性受预先记录的指令限制，遇到新工序仍要由人安排动作。这段工厂自动化史也说明，机器代替一种操作，与接管整份工作有多大区别。",
+      "Workers could step away from directly handling hot castings as the arm took over a hazardous, repetitive operation. Its movements were limited to recorded instructions. People still had to plan the sequence for a different job. The installation illustrates the distinction between automating an operation and taking over an entire occupation."
     ],
     "sources": [
       {
@@ -454,12 +454,12 @@
       "DENDRAL narrows the search for molecular structures"
     ],
     "what": [
-      "斯坦福大学团队开始把化学家的判断规则写进 DENDRAL，从实验数据中推断可能的分子结构。",
-      "A Stanford team began encoding chemists’ rules in DENDRAL to infer possible molecular structures from experimental data."
+      "化学家分析未知物质时，仪器能给出许多线索，却未必直接告诉人原子怎样连接。斯坦福团队开始开发 DENDRAL，把专家判断化学结构的规则写进程序，让它根据化学分析和质谱仪测得的数据，列出符合条件的分子结构。",
+      "Instruments can give chemists many clues about an unknown substance while leaving open how its atoms fit together. A Stanford team began building DENDRAL, encoding rules chemists used to infer structure. The program drew on chemical analyses and mass spectrometer readings to propose arrangements consistent with the data."
     ],
     "now": [
-      "化学家用它筛选候选结构，研究成果进入多篇化学论文。斯坦福后来还授权企业使用相关的交互式程序 GENOA。",
-      "Chemists used it to narrow their list of candidates, leading to several chemistry papers. Stanford later licensed a related interactive program, GENOA, for commercial use."
+      "在某些有机化合物的研究中，化学家可以先让程序排除与数据不符的结构，再集中精力研究剩下的候选。相关成果进入了多篇化学论文。斯坦福后来还把交互式结构生成程序 GENOA 授权给企业使用。",
+      "For certain classes of organic compounds, chemists could use the program to rule out structures inconsistent with their measurements and concentrate on the remaining candidates. The work contributed to published chemistry research. Stanford later licensed GENOA, a related interactive program for generating structures, for commercial use."
     ],
     "sources": [
       {
@@ -491,12 +491,12 @@
       "A US review questions automatic translation"
     ],
     "what": [
-      "美国自动语言处理咨询委员会（ALPAC）评估翻译的成本和质量，对短期内实现实用的全自动翻译持悲观态度。",
-      "The US Automatic Language Processing Advisory Committee reviewed costs and quality and saw little prospect of useful fully automatic translation in the near term."
+      "机器几秒钟就能给出译文，可是读者要花多久才能读懂，译员又要改多久？美国自动语言处理咨询委员会（ALPAC）把这些成本纳入评估。审查了当时的译文质量和翻译需求后，委员会对短期内实现实用的全自动翻译持悲观态度。",
+      "A machine could produce a translation quickly, but how long would a reader take to understand it or an editor to correct it? The US Automatic Language Processing Advisory Committee considered costs like these. After reviewing translation quality and demand, it saw little prospect of practical, fully automatic translation in the near term."
     ],
     "now": [
-      "此后美国大规模资助机器翻译研究的势头减弱，一些项目在报告发表前已失去经费。委员会也提出了改进译员辅助工具的方向。",
-      "Large-scale US support for machine translation receded, although some projects had already lost funding. The committee also outlined ways to improve tools for human translators."
+      "美国大规模资助机器翻译的势头随后减弱，部分项目在报告发表前就已失去经费。委员会同时肯定了另一种用途。让电脑从待译文章中找出专业词语，或帮人查对术语，译员就可以把时间留给更难处理的句子。",
+      "Large-scale US funding for machine translation declined, although some projects had already lost support before the report appeared. The committee also praised a different use of computers. Producing glossaries tailored to a text and helping translators look up terminology could leave them more time for difficult passages."
     ],
     "sources": [
       {
@@ -528,12 +528,12 @@
       "Shakey learns to plan a route"
     ],
     "what": [
-      "斯坦福研究所启动 Shakey 项目，尝试让移动机器人根据传感器信息决定如何绕路和移动物体。",
-      "Stanford Research Institute launched Shakey to explore how a mobile robot could use sensor data to plan routes and move objects."
+      "给机器人一道“把物体移到别处”的指令，它还要弄清物体在哪里、路上有什么障碍、应该先做什么。斯坦福研究所启动 Shakey 项目，把传感器获取的环境信息交给规划程序，再由程序安排移动和操作的次序。",
+      "To carry out a request to move an object, a robot must locate it, identify obstacles and decide what to do first. At the Stanford Research Institute, the Shakey project fed observations from sensors into planning software that worked out a sequence of movements and actions."
     ],
     "now": [
-      "研究人员让机器人自行选路、绕开障碍、移动物体。1970 年《生活》杂志称它为“第一个电子人”，当时它每小时只能移动约两米。",
-      "Researchers demonstrated a robot that could plan routes, avoid obstacles and move objects. In 1970 Life called it the “first electronic person.” It moved about two meters per hour."
+      "在研究所的走廊和房间里，Shakey 能自己选路、绕开障碍和挪动简单物体。研究者把感知、计划和行动接在了一起。1970 年《生活》杂志称它为“第一个电子人”，但当时这台机器每小时只能移动约两米。",
+      "In the institute’s halls and rooms, Shakey could choose a route, avoid obstacles and rearrange simple objects. The team demonstrated sensing, planning and action working together. Life magazine called it the “first electronic person” in 1970, when the robot could travel only about two meters in an hour."
     ],
     "sources": [
       {
@@ -565,12 +565,12 @@
       "ELIZA imitates a listener"
     ],
     "what": [
-      "约瑟夫·魏岑鲍姆发表 ELIZA 论文，其中的对话脚本能把用户输入的关键词改写为心理咨询式的追问。",
-      "Joseph Weizenbaum published a paper on ELIZA, whose dialogue script turned keywords from a user’s text into questions resembling a therapist’s."
+      "约瑟夫·魏岑鲍姆发表论文介绍对话程序 ELIZA。其中一套叫作 DOCTOR 的脚本会寻找关键词、调换人称，再把用户的话变成追问。比如有人提到男朋友让自己来谈谈，程序就会顺着“你男朋友让你来”这句话接下去。",
+      "Joseph Weizenbaum described his conversational program ELIZA in a paper. A script called DOCTOR picked out words, switched pronouns and turned statements back into prompts. When a user mentioned that her boyfriend had sent her, for example, the program echoed the remark from the listener’s perspective."
     ],
     "now": [
-      "一些用户最初以为自己在和真人交谈，直到程序答非所问。这个案例让研究者看到，人会把程序按规则生成的回应理解为倾听。",
-      "Some users thought they were talking to a person until an incoherent reply exposed the program’s limits. Researchers saw how readily people could interpret rule-based responses as attentive listening."
+      "一些使用者最初以为自己正和真人交谈，直到程序答非所问才发现破绽。论文里的对话记录让读者可以对照程序的规则和自己的阅读感受，看到几条简单的文字处理规则怎样让人产生“对方正在认真听我说话”的印象。",
+      "Some users initially thought they were talking to a person until an incongruous reply gave the program away. Readers could compare the transcripts in the paper with the rules that produced them. The exchanges showed how a few text transformations could create a strong impression of being heard."
     ],
     "sources": [
       {
@@ -602,12 +602,12 @@
       "The US ties defence research funds to military needs"
     ],
     "what": [
-      "美国通过曼斯菲尔德修正案，要求国防部资助的基础研究与具体军事任务有直接、明显的关系。",
-      "The US Mansfield Amendment required basic research funded by the Defense Department to have direct and apparent relevance to specific military functions."
+      "越南战争期间，美国公众对军方在大学科研中的影响产生了疑虑。当时国防部是人工智能基础研究的重要资助者。国会通过曼斯菲尔德修正案，要求国防部支持的基础研究必须与具体军事任务有直接、明显的联系。",
+      "During the Vietnam War, concern grew in the US about military influence over university science. The Department of Defense was an important funder of basic AI research. Congress passed the Mansfield Amendment, requiring the basic research the department supported to have a direct and apparent connection to specific military functions."
     ],
     "now": [
-      "人工智能项目主管开始需要向军方说明近期用途。国家研究委员会的回顾记载，一些基础研究因此转向应用研究。",
-      "AI programme managers had to justify near-term military utility. The National Research Council documented a shift from some basic research towards applications."
+      "以往，研究团队可以用一笔经费探索多个问题，具体用途留待以后再找。修正案通过后，项目主管必须向军方解释研究近期能派上什么用场。美国国家研究委员会回顾发现，部分基础研究的经费很快减少，工作转向了应用项目。",
+      "Research teams had enjoyed latitude to investigate questions before identifying applications. Program managers now had to explain what use their work would have for the military in the near term. The US National Research Council later documented a rapid decline in some basic research support and a shift toward applied projects."
     ],
     "sources": [
       {
@@ -631,12 +631,12 @@
       "The first international joint AI conference opens"
     ],
     "what": [
-      "首届国际人工智能联合会议（IJCAI）在华盛顿开幕，论文集收录了 62 篇论文。",
-      "The first International Joint Conference on Artificial Intelligence opened in Washington, DC, with 62 papers in its proceedings."
+      "首届国际人工智能联合会议（IJCAI）在美国华盛顿开幕，论文集收录了 62 篇论文。有人研究如何让计算机解答用文字叙述的数学题，有人研究怎样用逻辑推理安排机器人的动作。这些看似不同的难题出现在同一份议程上。",
+      "The first International Joint Conference on Artificial Intelligence opened in Washington, DC. Its proceedings included 62 papers. Some researchers investigated how a computer could solve math problems written in ordinary language. Others explored using logical reasoning to plan robot actions. Those apparently different problems now shared a conference agenda."
     ],
     "now": [
-      "机器人控制、定理证明和语言理解的研究者有了定期交流的场合。会议起初隔年举办，2015 年起改为每年举办。",
-      "Robotics, theorem proving and language researchers gained a recurring forum. The initially biennial conference moved to an annual schedule in 2015."
+      "会议给研究语言、数学证明和机器人控制的学者提供了定期交流的场合。读者从论文集里可以看到，同一套推理方法既有人用于解题，也有人用于回答问题。会议起初隔年举行，从 2015 年起改为每年举行。",
+      "The conference gave researchers in language, theorem proving and robot control a recurring place to exchange methods. The proceedings showed how the same reasoning techniques could serve both problem solving and question answering. Initially held every other year, the conference moved to an annual schedule in 2015."
     ],
     "sources": [
       {
@@ -667,12 +667,12 @@
       "A coordinated effort to understand connected speech"
     ],
     "what": [
-      "美国国防高级研究计划机构资助多所研究机构，尝试让计算机听懂连续说出的英语。",
-      "The US defense research agency funded several research groups to develop computers that could understand connected English speech."
+      "人平常说话时，两个词之间未必有清楚的停顿，机器很难确定一个词在哪里结束。美国国防高级研究计划机构资助多家机构联合攻关，把目标限定在安静房间、少数说话者和约一千个词的范围内，让机器处理连续说出的英语。",
+      "People speaking naturally leave few clear pauses between words. A computer has to work out where one word ends and another begins. A US defense research program brought several institutions together to tackle continuous English speech under limited conditions, with a quiet room, a few speakers and a vocabulary of about a thousand words."
     ],
     "now": [
-      "五年后，卡内基梅隆大学的 HARPY 系统最接近原定目标。早期测试的公平性引发争论，后续项目改用统一任务和材料开展年度评估。",
-      "Five years later, Carnegie Mellon’s HARPY came closest to the original goals. Disputes over the early tests led later programs to conduct annual evaluations with common tasks and materials."
+      "五年后，卡内基梅隆大学的 HARPY 系统最接近原定目标。由于事先没有商定全部测试细节，资助方和研究者对是否达标意见不一。1984 年大规模资助恢复后，双方先约定评测标准，再用统一的任务和材料进行年度比较。",
+      "Five years later, Carnegie Mellon’s HARPY came closest to the goal. Test procedures had not been fully agreed in advance, and funders and scientists disagreed over whether the goal had been met. When large-scale funding resumed in 1984, they agreed on evaluation criteria and used common tasks and materials for annual comparisons."
     ],
     "sources": [
       {
@@ -697,12 +697,12 @@
       "MYCIN brings expert systems into medical research"
     ],
     "what": [
-      "斯坦福团队启动 MYCIN 项目，用专家规则为感染病例提供诊疗建议。",
-      "Stanford researchers began MYCIN, a project using expert rules to advise on cases of infectious disease."
+      "面对感染病例，医生需要根据症状和检验结果判断病因，再选择合适的抗菌药物。斯坦福团队把专家判断写成一条条规则，交给 MYCIN 逐步推理。规则与执行规则的程序分开存放，研究者可以分别检查医学知识和推理过程。",
+      "Doctors treating infections use symptoms and test results to identify a likely cause and choose antimicrobial drugs. A Stanford team gave MYCIN rules drawn from specialists’ judgments. It stored these rules separately from the program that applied them, allowing researchers to examine the medical knowledge and the reasoning process separately."
     ],
     "now": [
-      "1979 年，八名专家盲评十份脑膜炎测试病例。MYCIN 的方案获 65% 的认可率，五位专科医生的方案为 42.5% 至 62.5%。研究没有测量患者的康复情况。",
-      "In 1979 eight experts assessed ten meningitis test cases in a blinded study. They rated MYCIN’s recommendations acceptable 65% of the time, compared with 42.5–62.5% for five faculty specialists. The study did not measure patient recovery."
+      "1979 年，八名专家在不知道建议来自谁的情况下，评阅了十份脑膜炎测试病例的用药方案。MYCIN 的方案获 65% 的认可率，五名专科医生各为 42.5% 至 62.5%。这个比较测的是专家是否接受方案，患者的康复情况并未纳入研究。",
+      "In 1979 eight experts judged treatment proposals for ten test cases of meningitis without knowing who had made each recommendation. They rated MYCIN’s regimens acceptable 65% of the time. Individual ratings for five specialists ranged from 42.5% to 62.5%. The study measured expert acceptance and did not track patients’ recovery."
     ],
     "sources": [
       {
@@ -741,12 +741,12 @@
       "LUNAR takes questions about Moon rocks in English"
     ],
     "what": [
-      "BBN 团队完成 LUNAR，允许研究人员用自然语言查询阿波罗 11 号带回的月球样本分析数据。",
-      "A team at BBN completed LUNAR so researchers could query chemical analyses of lunar samples from Apollo 11 in ordinary language."
+      "阿波罗 11 号带回月岩和月壤后，实验室积累了大量样本成分分析记录。要比较两类样本，地质学家得先从记录里找出相应数据。美国 BBN 团队完成了 LUNAR，让研究者可以直接用英语提出和样本有关的问题。",
+      "Laboratories analyzing the moon rocks and soil brought back by Apollo 11 had accumulated many records of their chemical composition. To compare samples, geologists first needed to locate the relevant measurements. A team at BBN completed LUNAR, which let them ask questions about those samples in English."
     ],
     "now": [
-      "地质学家可以直接比较月岩与月壤的成分。系统依靠特定样本数据库和专业词汇，能回答的问题仍然有限。",
-      "Geologists could compare the composition of rocks and soil directly. The system’s questions were bounded by a specialist vocabulary and a particular sample database."
+      "地质学家可以用自己熟悉的专业词语，查询和比较月岩与月壤中不同成分的测量结果。程序把这些问句对应到特定的数据记录上。它能处理的问题因而受词汇和数据库限制，换到另一个研究领域，还得重新建立这种对应关系。",
+      "Geologists could use familiar terms to retrieve and compare measurements of constituents in lunar rock and soil. The program linked questions to specific database records. Its reach depended on the subject vocabulary and the data available. Querying a different field would require establishing new links between language and records."
     ],
     "sources": [
       {
@@ -771,12 +771,12 @@
       "The Lighthill report challenges AI research"
     ],
     "what": [
-      "詹姆斯·莱特希尔受英国科学研究委员会委托评估人工智能，批评机器人和语言处理等基础研究的进展。",
-      "Commissioned by Britain’s Science Research Council, James Lighthill questioned progress in basic robotics and language research."
+      "英国科学研究委员会委托数学家詹姆斯·莱特希尔评估人工智能研究。他特别质疑机器人研究的进展，还追问已有成果中有多少来自人工智能本身，多少来自其他学科原有的建模方法。这直接关系到资助机构如何评价一个新学科。",
+      "Britain’s Science Research Council asked mathematician James Lighthill to assess AI research. He was especially critical of progress in robotics. He also asked how much of the reported success belonged to AI and how much came from established modeling techniques in other disciplines. Funding agencies now faced that question in judging a young field."
     ],
     "now": [
-      "报告引发了美国国防部对本国 AI 项目的审查。据美国国家研究委员会回顾，一部分经费随后从机器人基础研究转向有明确任务的项目。",
-      "The report prompted a US Department of Defense review of domestic AI programs. The US National Research Council documented a subsequent shift in some funding from basic robotics research to projects with specified missions."
+      "爱丁堡大学的校史记录了报告后学界对人工智能信心下降的经历。争议还越过大西洋，促使美国国防部成立小组评审本国项目。据美国国家研究委员会回顾，部分经费后来从机器人基础研究转向有具体用途的项目。",
+      "The University of Edinburgh records a loss of confidence in AI after the report. The controversy also prompted the US Department of Defense to convene a panel to review its own programs. The US National Research Council later documented a shift of some funding from basic robotics research toward specific applications."
     ],
     "sources": [
       {
@@ -808,12 +808,12 @@
       "A reading machine gives printed pages a voice"
     ],
     "what": [
-      "库兹韦尔团队把扫描、光学字符识别和语音合成组合成面向盲人和低视力读者的阅读机。",
-      "Ray Kurzweil’s team brought scanning, optical character recognition and speech synthesis together in a reading machine for blind and low-vision readers."
+      "同一个字母在不同书刊里有不同的字体，早期识字软件很难通用。雷·库兹韦尔团队把能识别多种字体的软件、扫描仪和语音合成装置组合成阅读机。读者把印刷页放上去，机器先把字形转成文字，再把文字念出来。",
+      "The same letter looks different across typefaces, a challenge for early character recognition programs. Ray Kurzweil’s team combined software that could recognize many typefaces with a scanner and a speech synthesizer. A reader placed a printed page on the machine, which converted the shapes into text and read the text aloud."
     ],
     "now": [
-      "读者可以让机器朗读多种字体的印刷材料，不必等别人先把每篇文章录音或转成盲文。",
-      "Readers could hear printed material in different typefaces without waiting for each document to be recorded or transcribed into braille."
+      "盲人和低视力读者有了另一种接触普通印刷品的办法。只要手边有这台设备，就可以自己选择要听的页面，不必等别人先把整本书录音或转成盲文。原本分别发展的扫描、识字和语音技术，在这里接成了一套完整的阅读工具。",
+      "Blind and low-vision readers gained a way to use ordinary printed material. With access to the machine, they could select a page themselves without waiting for someone to record a book or transcribe it into Braille. Scanning, character recognition and synthetic speech now worked together in a single reading aid."
     ],
     "sources": [
       {
@@ -839,12 +839,12 @@
       "Canada puts machine translation to work on forecasts"
     ],
     "what": [
-      "据开发者回顾，专门处理天气预报的 METEO 系统于 1977 年 3 月进入生产流程。",
-      "According to its developer, METEO entered production in March 1977 to translate weather forecasts in Canada."
+      "加拿大的天气预报要及时提供英语和法语两种版本。风向、温度、降水等说法经常重复，地名和数值却不断变化。开发者针对这种文体设计了 METEO 翻译系统。据他们回顾，系统从 1977 年 3 月开始承担日常翻译工作。",
+      "Canadian weather forecasts had to reach the public promptly in both English and French. Expressions for wind, temperature and precipitation recurred, while place names and numbers changed constantly. Developers designed METEO specifically for these reports. They date its entry into routine translation work to March 1977."
     ],
     "now": [
-      "到 1991 年，团队报告系统每天处理约 4.5 万词，译员负责复核。公众通过广播、电视和海岸警卫队服务接收英法双语天气信息。",
-      "By 1991 the team reported about 45,000 words a day, with human revision. Weather information in English and French reached the public via radio, television and Coast Guard services."
+      "据团队 1991 年的报告，系统的日处理量从最初约 7,000 词增至约 4.5 万词。译员转而复核机器输出，并处理机器未能翻译的内容。听众和观众通过广播、电视以及海岸警卫队的服务接收双语天气信息。",
+      "By 1991 the team reported that daily output had grown from about 7,000 to 45,000 words. Translators reviewed machine output and handled passages the system could not translate. The public received bilingual forecasts through radio, television and Coast Guard services."
     ],
     "sources": [
       {
@@ -876,12 +876,12 @@
       "AARON enters the history of drawing"
     ],
     "what": [
-      "艺术家哈罗德·科恩在与绘画程序 AARON 的长期合作中创作了《阿姆斯特丹组画》中的无题作品。",
-      "Artist Harold Cohen made an untitled work in the Amsterdam Suite during his long collaboration with his drawing program AARON."
+      "艺术家哈罗德·科恩把自己关于形状、线条和构图的部分判断写进绘画程序 AARON，并制作了能照着程序指令运笔的绘图机。1978 年《阿姆斯特丹组画》中的一件无题作品，记录了他长期探索用程序作画的一个阶段。",
+      "Artist Harold Cohen encoded some of his judgments about shapes, lines and composition in a drawing program called AARON. He also built plotters that moved pens under computer control. An untitled work in the Amsterdam Suite from 1978 documents one stage in his long investigation of drawing through software."
     ],
     "now": [
-      "2024 年，惠特尼美国艺术博物馆展出了这件作品，还让绘图机现场作画。观众可以同时看到艺术家的作品和软件执行绘画的过程。",
-      "In 2024 the Whitney Museum of American Art displayed the work alongside live drawing machines. Visitors could see both an artist’s finished work and the software directing the act of drawing."
+      "2024 年，惠特尼美国艺术博物馆展出这件作品，并让绘图机执行不同时期的 AARON 程序。参观者可以一边看墙上的成品，一边看机械装置如何落笔。博物馆把软件和作画过程也作为理解这批作品的一部分呈现给公众。",
+      "In 2024 the Whitney Museum of American Art exhibited the work alongside plotters running versions of AARON from different periods. Visitors could compare finished images on the walls with lines taking shape on paper. The museum made the software and the process of drawing part of the public encounter with the art."
     ],
     "sources": [
       {
@@ -905,12 +905,12 @@
       "The Stanford Cart steers around obstacles by sight"
     ],
     "what": [
-      "斯坦福小车借助从不同角度拍摄的图像估计距离，绕过椅子，独自穿过房间。",
-      "The Stanford Cart used images taken from different angles to estimate distances, steer around a chair and cross a room on its own."
+      "一辆小车怎样知道前面那把椅子离自己多远？斯坦福小车把摄像机装在滑轨上，从不同位置拍摄同一场景。计算机比较物体在各张图中的位置，估计距离并规划绕行路线。1979 年，小车成功绕过椅子，独自穿过房间。",
+      "How could a cart tell how far away a chair was? The Stanford Cart carried a camera on a sliding rail that photographed the scene from different positions. A computer compared how objects shifted between views, estimated distances and planned a route. In 1979 the cart navigated around a chair and crossed a room on its own."
     ],
     "now": [
-      "汉斯·莫拉维克记录了完成 20 米路线要花约五小时的测试，也公开了失败的案例。卡内基梅隆大学随后以此为基础研制新一代实验车。",
-      "Hans Moravec documented test runs that took about five hours to cover 20 metres, along with failures. Carnegie Mellon built on that work in designing its next experimental rover."
+      "汉斯·莫拉维克记录了小车每走一米就停下拍照、计算、重新规划的过程。一条 20 米的路线走完约需五小时，另一些测试则以失败告终。这些记录把视觉导航的速度瓶颈具体呈现出来，卡内基梅隆大学随后以此为基础研制新一代实验车。",
+      "Hans Moravec described the cart stopping every meter to take pictures, compute and revise its route. A 20-meter course took about five hours, and other trials failed. The records exposed the time cost of visual navigation. Carnegie Mellon University built on that work in developing its next experimental rover."
     ],
     "sources": [
       {
@@ -942,12 +942,12 @@
       "The Chinese room asks what counts as understanding"
     ],
     "what": [
-      "约翰·塞尔设想一个不懂中文的人靠规则手册回答中文问题，以此质疑执行程序是否足以产生理解。",
-      "John Searle imagined a person who knows no Chinese using a rulebook to answer questions in Chinese, challenging the idea that running a program suffices for understanding."
+      "哲学家约翰·塞尔设想，一个不懂中文的人坐在房间里，从门缝接收写着汉字的纸条。他依照一本能读懂的规则手册，比对符号的形状，照样写出一串汉字递出去。门外的中文读者看到的，可能是一份完全正确的答复。",
+      "Philosopher John Searle imagined a person who knows no Chinese sitting in a room and receiving slips of paper covered in Chinese characters. With a rulebook in a language the person understands, the occupant matches shapes and copies out a sequence of characters. A Chinese reader outside could receive a perfectly correct reply."
     ],
     "now": [
-      "哲学家和计算机科学家提出多种反驳，其中一种把理解归给房间里的整个系统。争论让人们区分了回答正确、理解含义和拥有意识三个问题。",
-      "One influential reply attributed understanding to the entire system in the room. The debate drew attention to distinctions between answering correctly, grasping meaning and being conscious."
+      "塞尔用这个例子质疑，仅仅执行一套程序是否就能理解语言。反驳者提出，房间里的人只是系统的一部分，应当考察人、手册和记录组成的整体。争论促使哲学家和计算机科学家分别考察答对问题、理解含义和拥有意识的关系。",
+      "Searle used the example to question whether executing a program was sufficient for understanding language. Critics argued that the occupant was only part of the system and that understanding might belong to the person, rulebook and records taken together. The debate pushed philosophers and computer scientists to distinguish correct answers, comprehension and consciousness."
     ],
     "sources": [
       {
@@ -973,12 +973,12 @@
       "An expert system configures computer orders"
     ],
     "what": [
-      "数字设备公司（DEC）开始使用 R1，又称 XCON，依据专家规则为客户的 VAX 计算机订单选配部件。",
-      "Digital Equipment Corporation began using R1, also known as XCON, to configure VAX computer orders according to expert rules."
+      "客户订购一台 VAX 计算机，光有一张部件清单还不够。设备要装进合适的机柜，配好接口和电缆。数字设备公司（DEC）开始使用 R1，又称 XCON。项目团队把专家熟悉的搭配条件写成规则，让程序逐项安排。",
+      "Ordering a VAX computer took more than listing its parts. Devices had to fit into cabinets and be matched with the right connections and cables. Digital Equipment Corporation began using R1, also known as XCON. The team encoded the conditions that specialists used to configure a working installation."
     ],
     "now": [
-      "到 1980 年项目报告发表时，系统已配置 500 多份订单。制造部门将它纳入流程，销售人员也开始在接单当天用它选配部件。",
-      "By the time of the 1980 project report, the system had configured more than 500 orders. Manufacturing integrated it into operations, and sales staff began using it the day an order came in."
+      "到 1980 年项目报告发表时，程序已配置了 500 多份订单，规则库里有 772 条规则。制造部门把它接入日常流程，销售人员也开始在接单当天用它选配部件。原先分散在专家经验里的判断，变成了不同部门能够反复调用的工作步骤。",
+      "By the time of the 1980 project report, R1 had configured over 500 orders and contained 772 rules. Manufacturing integrated it into routine operations, and sales staff began using it on the day orders arrived. Decisions formerly held in specialists’ experience became reusable steps across departments."
     ],
     "sources": [
       {
@@ -1012,12 +1012,12 @@
       "Japan launches its Fifth Generation computer project"
     ],
     "what": [
-      "日本通商产业省启动国家计划，资助能并行处理知识和逻辑推理的计算机。",
-      "Japan’s Ministry of International Trade and Industry launched a national effort to build computers for parallel reasoning with stored knowledge."
+      "传统计算机擅长按顺序执行指令，面对大量可能的推理路线时却很费时。日本通商产业省启动第五代计算机计划，组织研究者同时设计硬件和软件，试验把推理任务分给许多处理器，让它们一起工作。",
+      "Conventional computers excelled at following instructions in sequence, but exploring many possible lines of reasoning took time. Japan’s Ministry of International Trade and Industry launched the Fifth Generation Computer Systems project. Researchers designed hardware and software together to divide inference tasks among many processors working in parallel."
     ],
     "now": [
-      "项目到 1992 年结束时投入约 540 亿日元，研制出五种并行推理机。日本的计划也促使美国多家企业联合成立微电子与计算机技术公司（MCC）。",
-      "By its close in 1992 the project had invested about ¥54 billion and produced five parallel inference machine designs. The initiative also helped spur US companies to form the research consortium MCC."
+      "到 1992 年项目结束时，日本共投入约 540 亿日元，研制出五种并行推理机，其中一款配有 512 个处理器。美国计算机企业也作出了组织上的回应，多家公司合办微电子与计算机技术公司（MCC），共同开展研究。",
+      "By the project’s close in 1992, Japan had invested about 54 billion yen and built five models of parallel inference machine. One contained 512 processors. In the United States, the initiative helped spur a group of computer companies to pool research efforts through the new Microelectronics and Computer Technology Corporation."
     ],
     "sources": [
       {
@@ -1049,12 +1049,12 @@
       "Hopfield networks retrieve patterns from fragments"
     ],
     "what": [
-      "约翰·霍普菲尔德展示了一种联想记忆网络，可以从不完整或受干扰的输入中找回存储过的图案。",
-      "John Hopfield showed how an associative memory network could recover stored patterns from incomplete or noisy inputs."
+      "看见一张被遮住一角的熟悉图案，人往往还能认出来。约翰·霍普菲尔德让网络中的小单元分别代表黑白像素，用它们之间的连接保存图案。给出一张受干扰的图，单元就在彼此影响下逐步改变状态，直到整张图稳定下来。",
+      "People often recognize a familiar pattern even when a corner is hidden. John Hopfield represented black and white pixels with small units in a network and stored patterns in the connections between them. Given a noisy image, the units influenced one another and changed state until the pattern settled."
     ],
     "now": [
-      "物理学研究集体现象的方法进入了神经网络研究。到 1985 年，霍普菲尔德和戴维·坦克已把相关模型用于研究如何在约束条件下寻找较优方案。",
-      "Physicists’ methods for studying collective behaviour entered neural network research. By 1985 Hopfield and David Tank were using a related model to search for good solutions to problems with many constraints."
+      "输入和原图足够接近时，网络能找回存过的图案。研究者借用物理学中的能量概念，解释为何许多单元的局部变化会产生稳定的整体。到 1985 年，霍普菲尔德和戴维·坦克又把这种方法用来研究如何在多项限制下寻找较优方案。",
+      "When the input was close enough, the network could recover a stored pattern. Researchers used the concept of energy from physics to explain how local changes yielded a stable whole. By 1985 Hopfield and David Tank were using a related approach to search for good solutions to problems with multiple constraints."
     ],
     "sources": [
       {
@@ -1086,12 +1086,12 @@
       "Britain’s Alvey Programme links universities and industry"
     ],
     "what": [
-      "英国启动阿尔维先进信息技术计划，支持企业和大学联合开展人工智能等领域的研究。",
-      "Britain launched the Alvey Programme in advanced information technology, supporting joint AI research by universities and companies."
+      "英国人工智能研究曾在 1970 年代遭遇经费和信心的危机。随着专家系统开始用于实际工作，政府在 1983 年启动阿尔维先进信息技术计划，把人工智能列为重点方向，支持企业和大学围绕共同的问题组织研究。",
+      "British AI research had faced a crisis of funding and confidence in the 1970s. As expert systems found practical uses, Britain launched the Alvey Programme for advanced information technology in 1983. It identified AI as a priority and supported companies and universities in organizing research around shared problems."
     ],
     "now": [
-      "爱丁堡大学记录，在相关资助带动下，人工智能系的学术人员从 4 人增至 15 人，机器人、语言处理和数学推理等方向得以扩展。",
-      "The University of Edinburgh reported that related funding helped its AI department grow from four academic staff to fifteen, expanding work in robotics, language and mathematical reasoning."
+      "爱丁堡大学记录，借助计划带动的各项资助，人工智能系的学术人员从 4 人增至 15 人。研究扩展到机器人、知识系统、数学推理和语言处理。机器人小组还与外部伙伴合作，用低成本机械臂试验工业装配。",
+      "The University of Edinburgh reports that funding initiatives prompted by the program helped its AI department grow from four to fifteen academic staff. Work expanded in robotics, knowledge systems, mathematical reasoning and language processing. The robotics group also collaborated on industrial assembly tasks using a low-cost manipulator."
     ],
     "sources": [
       {
@@ -1115,12 +1115,12 @@
       "Boltzmann machines learn to generate patterns"
     ],
     "what": [
-      "阿克利、辛顿和谢诺夫斯基发表玻尔兹曼机学习算法，让网络从样本中学习哪些特征经常一起出现。",
-      "David Ackley, Geoffrey Hinton and Terrence Sejnowski published a learning algorithm for Boltzmann machines that captured which features tended to occur together."
+      "怎样让机器学会一批图像有哪些共同特点？阿克利、辛顿和谢诺夫斯基提出玻尔兹曼机的学习算法。网络有些单元直接接收样本，另一些单元藏在内部。训练时，程序比较有无样本输入时各单元的关联，逐渐调整连接。",
+      "How could a machine learn what a collection of images had in common? David Ackley, Geoffrey Hinton and Terrence Sejnowski described a learning algorithm for the Boltzmann machine. Some units received the examples directly and others were hidden. The program adjusted connections by comparing activity patterns with examples present and with the network running freely."
     ],
     "now": [
-      "研究者能让网络生成与训练样本相似的新模式。2006 年，辛顿等人又利用分层训练的玻尔兹曼机，为更深的网络找到较好的训练起点。",
-      "Researchers could generate new patterns resembling the examples. In 2006 Hinton and colleagues used layers of Boltzmann machines to give deeper networks a better starting point for training."
+      "学到哪些特征经常一起出现后，网络能生成与训练样本相似的新图案。这种方法后来还帮助研究者训练更复杂的网络。2006 年，辛顿等人把一系列简化的玻尔兹曼机逐层训练，给深层网络的后续学习提供了较好的起点。",
+      "Once the network learned which features often occurred together, it could generate new patterns resembling the examples. The method later helped researchers train larger networks. In 2006 Hinton and his colleagues trained a series of simplified Boltzmann machines layer by layer, giving deeper networks a better starting point for further learning."
     ],
     "sources": [
       {
@@ -1151,12 +1151,12 @@
       "A landmark paper popularises backpropagation"
     ],
     "what": [
-      "鲁梅尔哈特、辛顿和威廉斯展示了如何把输出误差逐层传回网络，让中间层学到有用的特征，推动了这一已有方法的普及。",
-      "David Rumelhart, Geoffrey Hinton and Ronald Williams popularised an existing method by showing how passing errors back through a network could teach its hidden layers useful features."
+      "教机器认手写数字时，知道最后认错了，还得弄清内部哪些连接需要调整。鲁梅尔哈特、辛顿和威廉斯展示了怎样从输出的误差开始，逐层往回计算每个连接对误差的影响。这篇论文推动了反向传播方法的普及。",
+      "When a machine misreads a handwritten digit, knowing the answer is wrong still leaves a question. Which connections inside it need adjusting? David Rumelhart, Geoffrey Hinton and Ronald Williams showed how to start with the output error and calculate each connection’s contribution working backward through the layers. Their paper popularized backpropagation."
     ],
     "now": [
-      "1989 年，杨立昆等人用美国邮政提供的手写邮编单个数字测试这一方法。研究报告的误读率为 1%，另有约 9% 的数字被系统拒绝判读。",
-      "In 1989 Yann LeCun and colleagues tested this approach on individual handwritten ZIP-code digits supplied by the US Postal Service. They reported a 1% error rate and a rejection rate of about 9%."
+      "研究者可以让网络从样本中学出区分笔画的特征。1989 年，杨立昆（Yann LeCun）等人用美国邮政提供的手写邮编数字测试这套方法，报告误读率为 1%，另有约 9% 被系统拒绝判读。测试对象是单个数字，读完整封信上的地址还有更多步骤。",
+      "Networks could learn useful features of handwriting from examples. In 1989 Yann LeCun and colleagues tested the method on handwritten ZIP code digits from the US Postal Service. They reported a 1% error rate and about 9% rejected as uncertain. The tests covered individual digits. Reading a complete address involved further steps."
     ],
     "sources": [
       {
@@ -1195,12 +1195,12 @@
       "Medical school software reproduces discrimination"
     ],
     "what": [
-      "《英国医学杂志》报道，英国种族平等委员会认定伦敦圣乔治医院医学院的招生程序存在种族和性别歧视。",
-      "The British Medical Journal reported that the UK Commission for Racial Equality had found racial and sex discrimination in admissions at St George’s Hospital Medical School in London."
+      "伦敦圣乔治医院医学院用计算机初筛申请者，程序模仿过去评审人员决定谁能参加面试的做法。1986 年，两名教师向英国种族平等委员会反映，女性以及姓名听起来不像欧洲人的申请者在这道筛选中处于不利地位。",
+      "St George’s Hospital Medical School in London used a computer to screen applicants by reproducing earlier reviewers’ decisions about whom to interview. In 1986 two lecturers alerted Britain’s Commission for Racial Equality that the process disadvantaged women and applicants whose names sounded non-European."
     ],
     "now": [
-      "程序照搬了以往评审的偏见。据当时估计，每年约 2,000 名申请者中，可能有多达 60 人仅因性别或族裔失去面试机会。",
-      "The program reproduced biases in past assessments. Of about 2,000 applicants a year, as many as 60 may have lost an interview solely because of sex or racial origin, according to the contemporary estimate."
+      "1988 年，《英国医学杂志》报道，委员会认定校方存在种族和性别歧视。据当时估计，每年约 2,000 名申请者中，可能有多达 60 人仅因性别或族裔失去面试机会。程序越忠实地照搬旧判断，旧判断中的偏见也就越容易延续。",
+      "In 1988 the BMJ reported that the commission had found racial and sex discrimination. Of about 2,000 applicants a year, as many as 60 may have been denied interviews solely because of sex or ethnic origin. Close agreement with earlier decisions had carried earlier prejudice into a new screening process."
     ],
     "sources": [
       {
@@ -1224,12 +1224,12 @@
       "Dragon Dictate brings dictation to personal computers"
     ],
     "what": [
-      "Dragon Systems 推出 Dragon Dictate 30K，允许使用者通过语音输入文字和操控个人电脑。",
-      "Dragon Systems introduced Dragon Dictate 30K for entering text and controlling a personal computer by voice."
+      "写一封信或操作个人电脑，通常需要不断按键。Dragon Systems 推出的 Dragon Dictate 30K 让用户对着麦克风口述，由计算机把识别出的词写入文档。用户还能发出语音指令，在不敲键盘的情况下控制电脑。",
+      "Writing a letter or operating a personal computer usually required repeated keystrokes. With Dragon Systems’ Dragon Dictate 30K, people could dictate into a microphone and have the computer enter recognized words into a document. Spoken commands also let users control the computer without typing."
     ],
     "now": [
-      "一些难以使用键盘的残障人士采用了它。每个词之间都要停顿，限制了这款产品在更广泛人群中的使用。",
-      "Some people with disabilities who had difficulty using keyboards adopted it. Having to pause between words limited its appeal to a wider public."
+      "美国国家研究委员会的回顾指出，一些难以使用键盘的残障人士采用了这款产品。它也有明显的不便，使用者每说一个词都得停顿一下，好让机器分清词的界限。这种说话节奏限制了听写软件当时在更广泛人群中的使用。",
+      "The US National Research Council records that the product found users among people with disabilities who had difficulty typing. It also imposed a conspicuous burden. Speakers had to pause after each word to mark the boundary for the software. This unnatural rhythm limited the product’s broader appeal."
     ],
     "sources": [
       {
@@ -1254,12 +1254,12 @@
       "Parliamentary records become translation training data"
     ],
     "what": [
-      "IBM 团队发表法英统计翻译研究，从加拿大议会的双语记录中提取约三百万对句子。",
-      "An IBM team published its work on statistical French-to-English translation, extracting about three million sentence pairs from bilingual Canadian parliamentary records."
+      "加拿大议会的发言留下了法语和英语两套记录。IBM 团队借助句子长度等线索，把其中约三百万对意思相应的句子配在一起。通过统计哪些词经常出现在同一对译文中，计算机可以估计一个法语词译成不同英语词的可能性。",
+      "Canada’s parliamentary proceedings existed in French and English. An IBM team used clues such as sentence length to align about three million pairs of corresponding sentences. By counting which words appeared together in paired translations, a computer could estimate how likely a French word was to have different English translations."
     ],
     "now": [
-      "译员过去写下的文本成了机器学习语言对应关系的素材。到 2006 年，谷歌已把统计翻译服务开放给需要在阿拉伯语和英语之间互译的公众。",
-      "Past translators’ work became material for learning how languages correspond. By 2006 Google had made statistical translation available online between Arabic and English in both directions."
+      "译员多年积累的工作成果，由此成了机器学习语言对应关系的材料。2006 年，谷歌把统计翻译用于面向公众的阿拉伯语和英语互译。团队当时指出，系统处理新闻的表现好于小说，同一种方法用在不同文体上，读者得到的质量并不一样。",
+      "Years of human translation became material for learning correspondences between languages. In 2006 Google made statistical translation between Arabic and English available to the public. The team reported better results on news than on novels, an important difference for readers using the same service for different kinds of writing."
     ],
     "sources": [
       {
@@ -1291,12 +1291,12 @@
       "Lisp machine maker Symbolics files for bankruptcy protection"
     ],
     "what": [
-      "从麻省理工学院人工智能实验室衍生出来的 Symbolics 依据美国《破产法》第 11 章申请重整。它的专用计算机曾用于开发专家系统。",
-      "Symbolics, a company spun out of MIT’s AI Lab, filed for Chapter 11 protection in the US. Its specialized computers supported the development of expert systems."
+      "从麻省理工学院人工智能实验室衍生出的 Symbolics 曾向客户出售开发专家系统的 Lisp 专用计算机。随着 Sun 等公司的工程工作站迅速发展，专用机市场受到冲击。1993 年，Symbolics 依据美国《破产法》第 11 章申请重整。",
+      "Symbolics, a company spun out of MIT’s AI Lab, sold specialized Lisp computers for developing expert systems. Rapid advances in engineering workstations from companies such as Sun Microsystems had weakened the market for Lisp machines. In 1993 Symbolics filed for reorganization under Chapter 11 of the US Bankruptcy Code."
     ],
     "now": [
-      "1995 年 8 月，原公司以约 53.5 万美元出售了几乎全部资产，随后停止经营软硬件业务。1996 年的法院命令规定，剩余资产分配给债权人，股东没有可分配的资产。",
-      "In August 1995 the original company sold substantially all its assets for about $535,000 and ceased hardware and software operations. A 1996 court order allocated the remaining assets to creditors, leaving nothing for shareholders."
+      "1995 年 8 月，原公司以约 53.5 万美元出售了几乎全部资产，随后停止经营软硬件业务。1996 年，法院下令把剩余资产分配给债权人。按这份分配方案，持有公司股票的投资者没有可分得的资产。",
+      "In August 1995 the original company sold substantially all its assets for about $535,000 and ceased hardware and software operations. In 1996 a court ordered the distribution of the remaining assets to creditors. Under that plan, investors holding shares in the company received no distribution."
     ],
     "sources": [
       {
@@ -1312,6 +1312,13 @@
           "Symbolics Lisp Machine Museum · Applications"
         ],
         "url": "https://smbx.org/"
+      },
+      {
+        "label": [
+          "美国国家研究委员会 · 人工智能研究史，第九章",
+          "US National Research Council · AI research, chapter 9"
+        ],
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
       }
     ]
   },
@@ -1328,12 +1335,12 @@
       "GroupLens recommends articles using readers’ ratings"
     ],
     "what": [
-      "GroupLens 团队发表协同过滤系统，让网络新闻组的读者根据口味相近者的评分挑选文章。",
-      "The GroupLens team described a collaborative filtering system that helped Usenet readers choose articles using ratings from people with similar tastes."
+      "网络新闻组里每天有许多新文章，读者很难逐一浏览。GroupLens 让人读完文章后打分。假如两人过去经常给同一批文章相近的分数，系统就可以参考其中一人对新文章的评价，帮另一人决定先看哪篇。这种方法叫协同过滤。",
+      "Online discussion groups produced more articles than many readers could browse. GroupLens asked people to rate what they read. When two readers had often given similar scores to the same articles, one person’s rating of a new post could help the other decide what to read next. This approach became known as collaborative filtering."
     ],
     "now": [
-      "1997 年上线的 MovieLens 把这种方法用于选片。观众获得个性化推荐，研究者用公开评分数据比较算法。仅 2014 年，相关数据集就被下载超过 14 万次。",
-      "MovieLens applied the method to films in 1997. Viewers got personalized recommendations, and researchers used public ratings to compare algorithms. The datasets drew more than 140,000 downloads in 2014 alone."
+      "1997 年上线的 MovieLens 把这种办法用在电影上。观众得到按个人口味排列的影片推荐，研究者则能用公开的评分数据比较不同推荐方法。仅在 2014 年，这些数据集的下载量就超过了 14 万次。",
+      "MovieLens applied the approach to films when it launched in 1997. Viewers received suggestions tailored to their preferences, while researchers gained public ratings datasets on which to compare recommendation methods. The datasets were downloaded more than 140,000 times in 2014 alone."
     ],
     "sources": [
       {
@@ -1364,12 +1371,12 @@
       "A test vehicle crosses the US with automated steering for most of the trip"
     ],
     "what": [
-      "卡内基梅隆大学团队从匹兹堡出发，测试 Navlab 5 能在多大比例的行程中通过摄像头图像自动转向。",
-      "Carnegie Mellon researchers left Pittsburgh to test how much of the trip to San Diego Navlab 5 could steer using camera images."
+      "卡内基梅隆大学的两名研究人员驾驶 Navlab 5 实验车，从匹兹堡出发前往圣迭戈。车载摄像头拍摄前方路面，程序根据画面判断道路走向并控制方向盘。两人把横穿美国的旅程当成一次长距离测试，逐段记录谁在转向。",
+      "Two Carnegie Mellon researchers set out from Pittsburgh for San Diego in the Navlab 5 experimental vehicle. An onboard camera supplied views of the road, and software used them to determine the road’s course and steer. The journey across the United States became a long-distance test of who handled the steering."
     ],
     "now": [
-      "全程 2,849 英里中，程序负责转向 2,797 英里，约为 98.2%。油门和刹车一直由研究人员控制，这趟旅行展示了辅助驾驶的分工。",
-      "The program steered for 2,797 of 2,849 miles, or 98.2%. Researchers handled the accelerator and brakes throughout, demonstrating how driving tasks could be split."
+      "全程 2,849 英里，程序控制了其中 2,797 英里的转向，约占 98.2%。车速和停车则始终由研究人员用油门和刹车控制。这趟行程把驾驶拆成可以分别测量的任务，读者从记录中能看出，自动转向里程占比再高也不等于全程无人驾驶。",
+      "The program steered for 2,797 of 2,849 miles, about 98.2% of the journey. The researchers controlled the throttle and brakes throughout. Their records separated driving into measurable tasks and made clear how a very high share of automated steering could still require continuous human control of speed and stopping."
     ],
     "sources": [
       {
@@ -1401,12 +1408,12 @@
       "Support vector machines tackle overlapping examples"
     ],
     "what": [
-      "科尔特斯和瓦普尼克扩展了支持向量分类方法，让模型能处理无法完全分开的两类训练样本。",
-      "Corinna Cortes and Vladimir Vapnik extended support vector classification to training examples that cannot be separated perfectly into two groups."
+      "给文章分类时，两类文章里常会出现相同的词，很难画一条线让每个样本都落在正确的一侧。科尔特斯和瓦普尼克扩展了支持向量分类方法，让模型在寻找两类样本之间较宽的分界地带时，也能容许少量样本越界。",
+      "Articles on different subjects often share words. Drawing a boundary that places every example on the correct side can be difficult. Corinna Cortes and Vladimir Vapnik extended the support-vector approach so that a model could seek a wide margin between groups while allowing some examples to cross the boundary."
     ],
     "now": [
-      "到 1998 年，研究人员已用路透社新闻和医学文献摘要检验这套方法，比较程序自动给文章分配主题标签的表现。",
-      "By 1998 researchers had tested the method on Reuters news stories and medical abstracts, comparing how well programs assigned subject labels to documents."
+      "到 1998 年，研究者已用路透社新闻和医学文献摘要检验这种方法。拿编辑或专业人员标好的文章作参照，就能比较不同程序在新文章上分配主题标签的表现。原来关于分类边界的数学问题，由此进入新闻归档和文献整理的实验。",
+      "By 1998 researchers were testing the method on Reuters news stories and medical abstracts. Articles with existing subject labels provided a reference for comparing how well programs assigned topics to new documents. A mathematical problem about classification boundaries had found a practical test in organizing news and research literature."
     ],
     "sources": [
       {
@@ -1438,12 +1445,12 @@
       "Banks automate cheque reading at scale"
     ],
     "what": [
-      "多家美国银行开始使用 NCR 的支票识别系统，借助神经网络读取支票上的数字金额。",
-      "Several US banks began using an NCR system with neural networks to read numerical amounts on cheques."
+      "银行收到纸质支票后，需要把上面的金额录入系统。商业支票的数字往往印得清楚，位置却不统一。个人支票的金额栏容易找，手写数字却各不相同。多家美国银行开始使用 NCR 的识别系统，用神经网络读取数字金额。",
+      "Banks had to enter the amounts written on paper checks into their systems. On business checks the printed numerals were often clear but appeared in different positions. On personal checks the field was easier to find, but handwriting varied. Several US banks began using an NCR system with neural networks to read numerical amounts."
     ],
     "now": [
-      "到 1998 年，研究团队已报告系统处理了数百万张商业和个人支票。客户照常用纸笔开票，银行后台的一部分金额录入工作已经自动化。",
-      "By 1998 the researchers reported processing millions of business and personal cheques. Customers still wrote cheques on paper while banks automated part of the data entry behind the counter."
+      "到 1998 年，研究团队已经报告系统处理了数百万张商业和个人支票。客户仍然可以照常用纸笔开票，变化发生在银行后台。过去需要工作人员看着票面输入的一串数字，现在有一部分可以由机器从扫描图像中直接读出。",
+      "By 1998 the research team reported that the system had processed millions of business and personal checks. Customers could still write checks on paper as usual. The change occurred in the bank’s back office, where software could now read some amounts directly from scans and take over part of the manual data entry."
     ],
     "sources": [
       {

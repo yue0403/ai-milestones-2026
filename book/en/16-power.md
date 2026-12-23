@@ -6,11 +6,11 @@
 
 > **Conclusion**　Past inequalities can enter scoring rules. Even a system that predicts its target accurately can push people most in need down the list.
 
-**Observed effects**　A British medical school admissions system exposed in 1988 copied earlier reviewers’ biases. A 2019 US study found that when cost stood for need, Black patients were sicker at the same score. Predicting health needs removed that disparity in a test.
+**Observed effects**　A British medical school built past admissions decisions into a screening program. [An investigation reported in 1988](../../en.md#st-georges-admissions) found that the program also reproduced earlier biases. Contemporary estimates suggested that up to 60 of about 2,000 applicants each year could lose an interview because of sex or ethnicity.
 
-[Medical school software reproduces discrimination](../../en.md#st-georges-admissions) · [Using medical spending as a proxy for illness reveals racial bias](../../en.md#health-cost-bias) · [New York City starts enforcing hiring tool audits](../../en.md#nyc-hiring)
+[A US health study](../../en.md#health-cost-bias) found a different mechanism. A tool used spending to estimate care needs. Black patients had lower spending at similar levels of illness, so the tool could underrate their needs. Changing the target removed the disparity in tests. [New York City hiring rules](../../en.md#nyc-hiring) require audits for certain tools, leaving remedies as a separate question.
 
-**Potential effects**　Published criteria and appeals may make errors easier to contest. Follow-up should count who actually received an interview, care or compensation.
+**Potential effects**　Access to scoring criteria, supporting documents and review could make mistakes easier to correct. To evaluate appeals, follow the people who challenged decisions and see who ultimately received an interview, treatment or compensation.
 
 ## Related milestones · 33
 

@@ -47,6 +47,9 @@ for l, lang in enumerate(("zh-CN", "en")):
         related = [e for e in data["events"] if n in e["topics"] + e.get("potentialTopics", [])]
         assert anchors[f] == [k] + [e["id"] for e in related], f
         assert set(theme["refs"]) <= {e["id"] for e in related if n in e["topics"]}
+        for excerpt in theme["now"][l].split("\n\n"):
+            assert excerpt in pages[path]
+            assert excerpt.replace("](#", f"](../../{lang}.md#") in pages[f]
         for e in related:
             row = pages[f].split(f'<a name="{e["id"]}"></a>', 1)[1].splitlines()[0]
             assert (data["pending"][l] in row) == (n not in e["topics"]), (f, e["id"])

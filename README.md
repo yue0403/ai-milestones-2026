@@ -2,7 +2,7 @@
 
 **[中文全文](zh-CN.md) · [English edition](en.md) · [按时间读 · Timeline](#timeline) · [按问题读 · Questions](#questions) · [下载离线版 · Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)**
 
-1943–2026　｜　163 件大事 · 18 个问题 · 255 个来源链接　｜　截至 2026 年 12 月 23 日
+1943–2026　｜　163 件大事 · 18 个问题 · 256 个来源链接　｜　截至 2026 年 12 月 23 日
 
 AI 让第一份工作更难找了吗？做题时有了提示，关掉工具还会做吗？可以沿时间线读技术如何进入日常生活，也可以直接从一个问题读起。
 

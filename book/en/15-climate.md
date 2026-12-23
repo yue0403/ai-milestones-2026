@@ -6,11 +6,11 @@
 
 > **Conclusion**　Some surveyed farmers said they adjusted planting after receiving AI-assisted forecasts. Meanwhile, power use at AI-focused data centers grew rapidly.
 
-**Observed effects**　India texted monsoon forecasts to about 38.85 million farmers. In two states, 31–52% of surveyed farmers reported changing planting decisions. Yield gains remain unproven. The IEA estimated 2025 power use grew 17% across all data centers and 50% at AI-focused sites.
+**Observed effects**　A farmer preparing a field needs to know when the rain will reach that location. After [Europe’s AI forecasting system](../../en.md#weather) entered routine use, an Indian team combined it with another model and local records. [Monsoon forecasts](../../en.md#monsoon) reached about 38.85 million farmers by text. In two states, 31–52% of survey respondents reported changing planting decisions. Yield gains remain unproven.
 
-[ECMWF puts its AI forecasting system into operation](../../en.md#weather) · [India reports feedback on monsoon forecast texts](../../en.md#monsoon) · [IEA reports on data center power demand](../../en.md#iea-power)
+Running models also draws electricity. [IEA estimates](../../en.md#iea-power) put growth in 2025 power use at 17% for all data centers and 50% for the subset focused on AI. Electricity demand indicates pressure on infrastructure. Calculating emissions also requires knowing how the power was generated.
 
-**Potential effects**　Forecasts paired with local farm advice could reduce losses. Environmental costs depend on the source of additional power and where peak demand lands.
+**Potential effects**　Forecasts may reduce losses where farmers have time and resources to act. Local records of warning times, harvests, additional electricity and power sources could help compare benefits and environmental costs.
 
 ## Related milestones · 9
 

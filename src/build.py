@@ -84,6 +84,10 @@ def read_data():
             if u.scheme != "https" or not u.netloc or re.search(r'[\s<>]', r["url"]):
                 raise ValueError(f"Invalid source: {k} {r}")
     for n, t in enumerate(d["themes"], 1):
+        for paragraph in t["now"]:
+            cited = re.findall(r"\[[^\]\n]+\]\(#([a-z0-9-]+)\)", paragraph)
+            if sorted(cited) != sorted(t["refs"]):
+                raise ValueError(f"Check the inline citations in {t['id']}")
         relevant = {e["id"] for e in d["events"] if n in e["topics"]}
         if n != t["number"] or not t["refs"] or not set(t["refs"]) <= relevant:
             raise ValueError(f"Invalid citations in {t['id']}")
@@ -162,8 +166,8 @@ def chapter(l, t, separate=False):
         lines.append(a("science").rstrip())
     lines.extend([a(anchor) + f"{head} {t['number']:02} · {t['title'][l]}",
                   "> **" + ["核心结论", "Conclusion"][l] + "**　" + t["answer"][l],
-                  "**" + ["已经发生的影响", "Observed effects"][l] + "**　" + t["now"][l],
-                  join(md(by_id[k]["title"][l], base + "#" + k) for k in t["refs"]),
+                  "**" + ["已经发生的影响", "Observed effects"][l] + "**　"
+                  + t["now"][l].replace("](#", "](" + base + "#"),
                   "**" + ["未来可能的影响", "Potential effects"][l] + "**　" + t["future"][l]])
     related = [e for e in events if t["number"] in topic_ids(e)]
     lines.append(f"{head}# " + ["相关历史事件", "Related milestones"][l] + f" · {len(related)}")
