@@ -1,71 +1,50 @@
-[问题目录](../../README.md#questions) · [中文全文](../../zh-CN.md#work) · [English](../en/01-work.md#work)
+[问题目录](../../README.md#questions) · [中文全文](../../zh-CN.md#work) · [English](../en/01-work.md)
 
 <a name="work"></a>
 
 # 01 · AI 如何影响就业？
 
-> AI 让部分客服每小时能解决更多问题。一家外包平台上，部分写作和编程任务的需求却相对下降了。对刚入行的人来说，值得留意的是公司还招多少新人，以及哪些工作能让新人积累经验。
+> **核心结论**　AI 能让部分新人更快上手，也让一些入门任务更难接到。对刚毕业的人，最直接的变化可能是第一份工作的机会。
 
-本章收录 3 件大事　·　截至 2026 年 12 月 23 日
+**现实影响**　一项覆盖 5,172 名客服的研究发现，获得助手后，每小时解决的问题平均增加 15%，新手受益更大。另一项研究发现，ChatGPT 上线后八个月内，一家自由职业平台上易自动化的写作和编程任务发帖量相对手工技能类下降了 21%。两项研究都不能推算全社会失业人数。
 
-- [AI 帮人干得更快，为什么有人反而接不到单？](#chatgpt)
-- [AI 写完代码，程序员还要做什么？](#coding-agents)
-- [刚毕业的人更难找到第一份工作了吗？](#early-career)
+[客服人员开始试用生成式助手](../../zh-CN.md#support) · [ChatGPT 向公众开放](../../zh-CN.md#chatgpt) · [美国工资记录显示青年就业出现分化](../../zh-CN.md#early-career)
 
-<a name="chatgpt"></a>
+**未来可能**　若公司减少初级岗位，新人从哪里获得经验会成为问题。比起企业用了多少工具，更值得看的是新人招聘量和入职后的晋升率。
 
-## 01.1　AI 帮人干得更快，为什么有人反而接不到单？
+## 相关历史事件 · 30
 
-**同一类工具可以帮客服多处理几单，也可以让客户自己写初稿，少发一笔外包订单。**
+| 时间 | 事件与史料 |
+| :--- | :--- |
+| <a name="unimate"></a>1961 | [Unimate 接手高温铸件搬运](../../zh-CN.md#unimate) |
+| <a name="alpac"></a>1966 | [美国评审机构质疑自动翻译的前景](../../zh-CN.md#alpac) |
+| <a name="meteo"></a>1977-03 | [加拿大让机器协助翻译天气预报](../../zh-CN.md#meteo) |
+| <a name="xcon"></a>1980-01 | [专家系统开始配置商业电脑订单](../../zh-CN.md#xcon) |
+| <a name="alvey-programme"></a>1983 | [英国阿尔维计划推动大学与企业合作](../../zh-CN.md#alvey-programme) |
+| <a name="dragon-dictate"></a>1990 | [Dragon Dictate 把听写带到个人电脑](../../zh-CN.md#dragon-dictate) |
+| <a name="statistical-translation"></a>1990-06 | [双语议会记录成为机器翻译教材](../../zh-CN.md#statistical-translation) |
+| <a name="cheque-readers"></a>1996-06 | [银行开始大规模自动读取支票金额](../../zh-CN.md#cheque-readers) |
+| <a name="lenet"></a>1998-11 | [卷积网络读懂手写支票](../../zh-CN.md#lenet) |
+| <a name="imagenet-dataset"></a>2009 | [ImageNet 用人工标注建立图像库](../../zh-CN.md#imagenet-dataset) |
+| <a name="kiva"></a>2012-03-19 | [亚马逊宣布收购仓储机器人公司 Kiva](../../zh-CN.md#kiva) |
+| <a name="support"></a>2020-08 | [客服人员开始试用生成式助手](../../zh-CN.md#support) |
+| <a name="copilot"></a>2021-06-29 | [GitHub Copilot 开放技术预览](../../zh-CN.md#copilot) |
+| <a name="chatgpt"></a>2022-11-30 | [ChatGPT 向公众开放](../../zh-CN.md#chatgpt) |
+| <a name="nyc-hiring"></a>2023-07-05 | [纽约市开始执行自动招聘工具审计要求](../../zh-CN.md#nyc-hiring) |
+| <a name="writing"></a>2023-07-13 | [职业写作实验测量 ChatGPT 的作用](../../zh-CN.md#writing) |
+| <a name="writers"></a>2023-09-25 | [美国编剧工会把 AI 条款写入集体合同](../../zh-CN.md#writers) |
+| <a name="tutor-copilot"></a>2024-03-27 | [数学辅导老师开始收到实时提示](../../zh-CN.md#tutor-copilot) |
+| <a name="industrial-copilot"></a>2024-07 | [生成式 AI 进入工厂设备开发](../../zh-CN.md#industrial-copilot) |
+| <a name="masai-detection"></a>2025-02-03 | [瑞典 MASAI 试验公布检出率和阅片量](../../zh-CN.md#masai-detection) |
+| <a name="critical-thinking"></a>2025-04 | [职场调查发现，越信任 AI 的人越少主动质疑](../../zh-CN.md#critical-thinking) |
+| <a name="coding-agents"></a>2025-05-19 | [GitHub 发布 Copilot 编程智能体](../../zh-CN.md#coding-agents) |
+| <a name="ilo-exposure"></a>2025-05-20 | [国际劳工组织更新全球职业暴露指数](../../zh-CN.md#ilo-exposure) |
+| <a name="deepfleet"></a>2025-06-30 | [亚马逊让 AI 预测仓库机器人拥堵](../../zh-CN.md#deepfleet) |
+| <a name="metr"></a>2025-07-10 | [资深开源开发者使用 AI 后反而变慢](../../zh-CN.md#metr) |
+| <a name="chatgpt-agent"></a>2025-07-17 | [ChatGPT 把资料检索与网页操作合并](../../zh-CN.md#chatgpt-agent) |
+| <a name="bmw-humanoid"></a>2025-11-19 | [人形机器人在宝马工厂搬运车身钣金件](../../zh-CN.md#bmw-humanoid) |
+| <a name="aidev"></a>2026-02-09 | [AIDev 统计编程智能体提交的改动](../../zh-CN.md#aidev) |
+| <a name="danish-pay"></a>2026-03-13 | [丹麦研究把 AI 使用调查与工资记录相连](../../zh-CN.md#danish-pay) |
+| <a name="early-career"></a>2026-08 | [美国工资记录显示青年就业出现分化](../../zh-CN.md#early-career) |
 
-**2022 · ChatGPT 开放使用**　2022 年 11 月 30 日，OpenAI 开放 ChatGPT 研究预览。人们可以用日常语言要求系统起草、解释和修改内容，再用追问补充条件。2025 年一项对 150 万段消费者对话的研究发现，约四分之三涉及实用指导、信息查询和写作。
-
-**已经发生的影响**　ChatGPT 上线后八个月内，一个全球自由职业平台上，易被自动化的写作和编程任务的发帖量，相对于依赖手工技能的任务下降了 21%。留下的项目往往更复杂，开价更高。另一项对 5,172 名客服人员的研究发现，使用同类助手时，平均每小时解决的问题数提高 15%，新手受益更明显。两项研究分别衡量订单需求和工作效率，都不能直接推算失业人数。
-
-**潜在长期影响**　如果入门级写作、编程任务继续减少，雇主可能要为新人安排更多带反馈的实践机会。能判断成稿是否可靠的人，也可能在接单时更有优势。
-
-**证据** · 平台数据与企业研究　[OpenAI · 发布记录](https://openai.com/index/chatgpt/) · [OpenAI · 使用研究](https://openai.com/index/how-people-are-using-chatgpt/) · [Management Science · 自由职业平台](https://doi.org/10.1287/mnsc.2024.05420) · [QJE · 客服研究](https://doi.org/10.1093/qje/qjae044)
-
-**接着读**　[刚毕业的人更难找到第一份工作了吗？](#early-career) · [制片方拿来 AI 初稿，就能只付改稿费吗？](03-creation.md#writers)
-
-[English](../en/01-work.md#chatgpt) · [回到本章](#work) · [问题目录](../../README.md#questions)
-
-<a name="coding-agents"></a>
-
-## 01.2　AI 写完代码，程序员还要做什么？
-
-**有人仍需确认它解决了正确的问题、检查改动，并决定能否合并。**
-
-**2025–2026 · GitHub 发布 Copilot 编程智能体**　2025 年 5 月，GitHub 推出可接收任务的 Copilot 编程智能体。开发者将问题指派给它后，它能在后台修改项目、运行测试并提交合并请求草稿，供维护者审阅。
-
-**已经发生的影响**　2026 年公布的 AIDev 数据集在 116,211 个 GitHub 仓库中收集了五种智能体提交的 932,791 份合并请求。维护者已经需要审核整批机器提出的改动。提交数量本身无法说明多少改动被采纳，也无法衡量节省了多少工时。
-
-**潜在长期影响**　如果生成改动的速度超过审查能力，维护者的时间可能成为项目瓶颈。能清晰定义任务、设计验收测试并追溯改动责任的团队，更有可能从自动执行中获益。
-
-**证据** · 产品记录与公开数据集　[GitHub · 智能体发布记录](https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/) · [AIDev · 跨仓库数据集](https://arxiv.org/abs/2602.09185)
-
-**接着读**　[练习时有 AI 帮忙，考试就能考得更好吗？](02-expertise.md#math-tutors) · [刚毕业的人更难找到第一份工作了吗？](#early-career)
-
-[English](../en/01-work.md#coding-agents) · [回到本章](#work) · [问题目录](../../README.md#questions)
-
-<a name="early-career"></a>
-
-## 01.3　刚毕业的人更难找到第一份工作了吗？
-
-**美国部分职业的年轻员工人数确实下降了。要判断有多少变化由 AI 引起，还需要分清行业景气、招聘节奏和企业实际使用情况。**
-
-**2026 · 美国和丹麦的青年就业研究**　2026 年更新的两篇工作论文从不同角度研究新人的处境。美国研究按工作任务受 AI 影响的程度把职业分成五组，丹麦研究比较单位是否鼓励员工使用聊天机器人。
-
-**已经发生的影响**　在美国 ADP 工资记录样本里，2022 年 11 月至 2026 年 6 月，22 至 25 岁员工在受影响程度最高的两组职业中人数约降 11%，在其余三组约增 10%。差距主要来自少招人。丹麦研究追踪到 2024 年底，发现鼓励使用聊天机器人的单位与其他单位相比，这一年龄段的员工占比变化没有显著差异。两者衡量的指标不同，都不能单独证明 AI 导致了岗位变化。
-
-**潜在长期影响**　如果企业减少招聘新人，却继续依赖资深员工审查机器产出，几年后可能缺少有经验的接班人。可以继续跟踪入职人数和新人晋升率。
-
-**证据** · 两篇工作论文　[斯坦福大学 · 美国工资记录](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) · [Humlum 与 Vestergaard · 丹麦研究](https://www.andershumlum.com/s/chatbots_260313.pdf)
-
-**接着读**　[AI 帮人干得更快，为什么有人反而接不到单？](#chatgpt) · [AI 写完代码，程序员还要做什么？](#coding-agents)
-
-[English](../en/01-work.md#early-career) · [回到本章](#work) · [问题目录](../../README.md#questions)
-
----
-
-[下一章 · AI 如何影响学习和训练？](02-expertise.md)
+[返回目录](../../README.md#questions) · [收入与差距 →](02-income.md)　·　2026 年 12 月 23 日

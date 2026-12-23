@@ -1,0 +1,1696 @@
+[
+  {
+    "id": "deep-blue",
+    "date": "1997-05-11",
+    "kind": 6,
+    "topics": [
+      18,
+      4,
+      3
+    ],
+    "title": [
+      "深蓝击败卡斯帕罗夫",
+      "Deep Blue beats Garry Kasparov"
+    ],
+    "what": [
+      "IBM 的深蓝以 3.5 比 2.5 战胜卡斯帕罗夫，成为首台在标准比赛用时下赢下与在任国际象棋世界冠军多局对抗赛的计算机。",
+      "IBM’s Deep Blue beat Garry Kasparov 3½–2½, becoming the first computer to win a match against the reigning world chess champion under standard tournament time controls."
+    ],
+    "now": [
+      "比赛让世界各地的观众可以逐手评判机器的棋力。到 2010 年，挑战世界冠军的托帕洛夫已用超级计算机备战。",
+      "Viewers around the world could judge a machine move by move. By 2010, challenger Veselin Topalov was using a supercomputer to prepare for the world championship."
+    ],
+    "future": [
+      "如果强大的对弈工具随处可得，教练可能更重视让棋手在没有提示时解释自己的判断。",
+      "As strong chess engines become widely available, coaches may ask players to spend more time defending their moves without computer hints."
+    ],
+    "sources": [
+      {
+        "label": [
+          "IBM 史料 · 深蓝与棋手备战",
+          "IBM history · the match and later training"
+        ],
+        "url": "https://www.ibm.com/history/deep-blue"
+      }
+    ]
+  },
+  {
+    "id": "lstm",
+    "date": "1997-11",
+    "kind": 1,
+    "topics": [
+      4,
+      7,
+      13
+    ],
+    "title": [
+      "长短期记忆网络学会保留线索",
+      "Long short-term memory preserves earlier clues"
+    ],
+    "what": [
+      "霍赫赖特和施密德胡贝尔提出长短期记忆网络（LSTM），让模型学会保留相隔许多步仍有用的信息。",
+      "Sepp Hochreiter and Jürgen Schmidhuber introduced long short-term memory (LSTM), a network that learns to retain useful information across many steps."
+    ],
+    "now": [
+      "2015 年，谷歌将采用 LSTM 的语音模型用于手机搜索和安卓听写。模型能借助前后相邻的语音，辨别连读时模糊的音。",
+      "In 2015 Google deployed LSTM speech models in mobile search and Android dictation. Listening to surrounding sounds helped the system distinguish sounds that run together."
+    ],
+    "future": [
+      "如果口音多样的语音能进入测试，依靠听写输入的用户可能少花时间纠正误听。",
+      "Testing a wider range of accents could reduce the time people who rely on dictation spend correcting misheard words."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《神经计算》原论文",
+          "Neural Computation paper"
+        ],
+        "url": "https://doi.org/10.1162/neco.1997.9.8.1735"
+      },
+      {
+        "label": [
+          "谷歌语音团队的部署记录",
+          "Google speech team rollout"
+        ],
+        "url": "https://research.google/blog/google-voice-search-faster-and-more-accurate/"
+      }
+    ]
+  },
+  {
+    "id": "pagerank",
+    "date": "1998",
+    "kind": 1,
+    "topics": [
+      7,
+      11
+    ],
+    "title": [
+      "PageRank 用链接给网页排序",
+      "PageRank ranks pages by links"
+    ],
+    "what": [
+      "布林和佩奇介绍了谷歌的搜索原型，其中 PageRank 按哪些网页链接到某一页，以及这些来源自身的重要性，估计该页的分量。",
+      "Sergey Brin and Larry Page described a Google search prototype in which PageRank weighted incoming links by the importance of the pages linking in."
+    ],
+    "now": [
+      "同样包含关键词的网页有了区分先后的依据。谷歌至今仍把经过改造的 PageRank 列为核心排序系统之一。",
+      "Searchers saw pages ranked using evidence beyond matching words. Google still lists an evolved version of PageRank among its core ranking systems."
+    ],
+    "future": [
+      "如果搜索结果过分依赖已有链接，刚建立的网站即使提供一手资料，也可能很难被读者找到。",
+      "If links carry too much weight, readers may struggle to find original reporting on newly established sites."
+    ],
+    "sources": [
+      {
+        "label": [
+          "谷歌搜索原型论文",
+          "Google prototype paper"
+        ],
+        "url": "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/"
+      },
+      {
+        "label": [
+          "谷歌搜索排序指南",
+          "Google Search ranking guide"
+        ],
+        "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide"
+      }
+    ]
+  },
+  {
+    "id": "deep-space-one",
+    "date": "1998-10-24",
+    "kind": 2,
+    "topics": [
+      13,
+      14
+    ],
+    "title": [
+      "深空一号把自主导航带上太空",
+      "Deep Space 1 takes autonomous navigation into space"
+    ],
+    "what": [
+      "美国航天局发射深空一号，在飞行中测试自主导航和能自行安排任务的软件。",
+      "NASA launched Deep Space 1 to test autonomous navigation and software that could plan activities aboard the spacecraft."
+    ],
+    "now": [
+      "任务的 12 项技术试验全部成功。2021 年，毅力号火星车也能在前进中绘制地形图，绕开障碍，无须地球逐步指路。",
+      "All 12 technology tests succeeded. In 2021 the Perseverance rover on Mars could map terrain as it drove and steer around hazards without step-by-step instructions from Earth."
+    ],
+    "future": [
+      "如果探测器能识别值得追踪的短暂现象，科学家可能在无线电指令到达前就获得观测资料。",
+      "If spacecraft can recognise fleeting events worth tracking, scientists may get observations before a radio command could reach the craft."
+    ],
+    "sources": [
+      {
+        "label": [
+          "美国航天局任务档案",
+          "NASA mission archive"
+        ],
+        "url": "https://science.nasa.gov/mission/deep-space-1/"
+      },
+      {
+        "label": [
+          "喷气推进实验室的火星车记录",
+          "JPL rover operations"
+        ],
+        "url": "https://www.jpl.nasa.gov/news/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/"
+      }
+    ]
+  },
+  {
+    "id": "lenet",
+    "date": "1998-11",
+    "kind": 1,
+    "topics": [
+      11,
+      1,
+      14
+    ],
+    "title": [
+      "卷积网络读懂手写支票",
+      "Convolutional networks read handwritten cheques"
+    ],
+    "what": [
+      "勒昆等人发表文档识别研究，介绍了 LeNet-5 如何从笔画逐层识别手写数字。",
+      "Yann LeCun and colleagues described LeNet-5, a network that builds up a picture of handwritten digits from simpler features such as strokes."
+    ],
+    "now": [
+      "这类技术已进入银行后台。据团队后来回顾，到 20 世纪 90 年代末，采用卷积网络的系统已处理全美超过一成的支票。",
+      "Banks were already using this approach. The researchers later reported that by the late 1990s a system using convolutional networks was reading over a tenth of US cheques."
+    ],
+    "future": [
+      "如果机器接手大批常规单据，银行职员的时间可能更多地用于核对涂改和处理争议。",
+      "As machines take over routine forms, bank staff may spend more time resolving disputed amounts and checking alterations."
+    ],
+    "sources": [
+      {
+        "label": [
+          "IEEE 文档识别论文",
+          "IEEE paper on document recognition"
+        ],
+        "url": "https://doi.org/10.1109/5.726791"
+      },
+      {
+        "label": [
+          "《自然》深度学习综述",
+          "Nature review of deep learning"
+        ],
+        "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf"
+      }
+    ]
+  },
+  {
+    "id": "viola-jones",
+    "date": "2001",
+    "kind": 1,
+    "topics": [
+      10,
+      7
+    ],
+    "title": [
+      "摄像头能实时找到人脸",
+      "Cameras can locate faces in real time"
+    ],
+    "what": [
+      "保罗·维奥拉和迈克尔·琼斯让一系列由简到繁的判断快速排除没有人脸的区域，在普通计算机上实现实时人脸检测。",
+      "Paul Viola and Michael Jones used a sequence of increasingly detailed tests to discard regions without faces, enabling real-time face detection on a desktop computer."
+    ],
+    "now": [
+      "开源工具 OpenCV 提供了训练好的检测器和示例，开发者可以直接在视频中框出人脸和眼睛。定位人脸本身并不能确认身份。",
+      "OpenCV supplied trained detectors and examples so developers could locate faces and eyes in video. Finding a face alone does not identify its owner."
+    ],
+    "future": [
+      "如果发布视频前自动遮挡旁观者的脸，侧脸和光线不足时的漏检率将决定隐私保护有多可靠。",
+      "If publishers automatically blur bystanders, the privacy they offer will depend on how often detectors miss faces in profile or in poor light."
+    ],
+    "sources": [
+      {
+        "label": [
+          "2001 年计算机视觉会议论文",
+          "CVPR 2001 paper"
+        ],
+        "url": "https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf"
+      },
+      {
+        "label": [
+          "OpenCV 检测器文档",
+          "OpenCV detector documentation"
+        ],
+        "url": "https://docs.opencv.org/4.x/db/d28/tutorial_cascade_classifier.html"
+      }
+    ]
+  },
+  {
+    "id": "item-recommendations",
+    "date": "2003-01",
+    "kind": 2,
+    "topics": [
+      11,
+      10,
+      12
+    ],
+    "title": [
+      "亚马逊公开商品推荐方法",
+      "Amazon explains item-based recommendations"
+    ],
+    "what": [
+      "亚马逊工程师发表论文，介绍如何根据人们常一起购买的商品，向顾客推荐与浏览或购买记录相关的物品。",
+      "Amazon engineers described how patterns in what people bought together could suggest products related to a shopper’s browsing or purchase history."
+    ],
+    "now": [
+      "商店能提前算好商品间的关联，让顾客每选一件商品就看到更新的建议，无须临时搜索所有其他顾客的记录。",
+      "The store could compute relationships between products in advance. Shoppers saw suggestions change with each selection without waiting for a fresh search through every other customer’s history."
+    ],
+    "future": [
+      "如果推荐栏决定新品能否被看见，商家可能越来越依赖平台留出展示冷门商品的位置。",
+      "If recommendations determine which new products get noticed, sellers may increasingly depend on platforms reserving space for less familiar items."
+    ],
+    "sources": [
+      {
+        "label": [
+          "亚马逊工程师原文",
+          "Amazon engineers’ paper"
+        ],
+        "url": "https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf"
+      },
+      {
+        "label": [
+          "亚马逊科学团队回顾",
+          "Amazon Science retrospective"
+        ],
+        "url": "https://www.amazon.science/the-history-of-amazons-recommendation-algorithm"
+      }
+    ]
+  },
+  {
+    "id": "stanley",
+    "date": "2005-10-08",
+    "kind": 2,
+    "topics": [
+      14,
+      13,
+      17
+    ],
+    "title": [
+      "无人车跑完沙漠挑战赛",
+      "Driverless cars finish a desert race"
+    ],
+    "what": [
+      "斯坦福大学的无人车 Stanley 依靠传感器和学习算法辨别可行驶路面，用不到七小时赢得美国国防高级研究计划局的沙漠挑战赛。",
+      "Stanford’s Stanley used sensors and learned to distinguish drivable ground, winning DARPA’s desert challenge in under seven hours."
+    ],
+    "now": [
+      "2004 年没有车辆跑完赛程的 5%，次年已有五支队伍完赛。工程师得以比较不同系统在同一条真实路线上的表现。",
+      "In 2004 no vehicle made it past 5% of the course. A year later five teams finished, giving engineers a chance to compare different systems on the same real route."
+    ],
+    "future": [
+      "如果矿山或农场采用类似车辆，工人的安全将取决于车辆能否在尘土遮蔽视野时及时停下。",
+      "If mines or farms use similar vehicles, worker safety may hinge on whether they stop when dust obstructs their sensors."
+    ],
+    "sources": [
+      {
+        "label": [
+          "斯坦福团队的赛后报告",
+          "Stanford team’s race report"
+        ],
+        "url": "https://robots.stanford.edu/papers/thrun.stanley05.pdf"
+      }
+    ]
+  },
+  {
+    "id": "cuda",
+    "date": "2006",
+    "kind": 1,
+    "topics": [
+      13,
+      11,
+      12
+    ],
+    "title": [
+      "CUDA 让研究者用显卡做通用计算",
+      "CUDA opens graphics processors to general computing"
+    ],
+    "what": [
+      "英伟达公布 CUDA 架构，让程序员能把图形处理器上的大量计算单元用于图像渲染以外的任务。",
+      "NVIDIA unveiled CUDA, giving programmers a way to use the many parallel computing units of graphics processors for tasks beyond rendering images."
+    ],
+    "now": [
+      "2012 年，AlexNet 团队在两块消费级显卡上用五六天完成训练，并公开了用 CUDA 编写的卷积计算工具。",
+      "In 2012 the AlexNet team trained its network on two consumer graphics cards in five to six days and shared its CUDA convolution software."
+    ],
+    "future": [
+      "如果研究软件紧密依赖某一家的硬件，大学实验室换用更便宜的设备时可能要重写大量代码。",
+      "If research software depends heavily on one supplier’s hardware, university labs may face costly rewrites to switch to cheaper equipment."
+    ],
+    "sources": [
+      {
+        "label": [
+          "英伟达技术年表",
+          "NVIDIA timeline"
+        ],
+        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+      },
+      {
+        "label": [
+          "AlexNet 论文与硬件记录",
+          "AlexNet training details"
+        ],
+        "url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "google-translate",
+    "date": "2006-04",
+    "kind": 2,
+    "topics": [
+      8,
+      3,
+      7
+    ],
+    "title": [
+      "谷歌翻译上线",
+      "Google Translate launches"
+    ],
+    "what": [
+      "谷歌推出最初只支持两种语言的在线翻译服务，用统计模型从已有译文中学习表达方式。",
+      "Google launched an online translation service covering two languages, using statistical models to learn from existing translations."
+    ],
+    "now": [
+      "到 2016 年 4 月，谷歌公布的用户已超过五亿。手机用户在没有网络时也能用相机翻译路牌和菜单。",
+      "By April 2016 Google reported over 500 million users. Travellers could point a phone at signs and menus and read translations even without an internet connection."
+    ],
+    "future": [
+      "如果离线工具也能听懂当地方言，移居者在陌生城市问路或办事时可能更少依赖亲友。",
+      "Offline tools that understand local dialects could help new arrivals navigate unfamiliar cities with less reliance on friends and family."
+    ],
+    "sources": [
+      {
+        "label": [
+          "谷歌翻译十年回顾",
+          "Ten years of Google Translate"
+        ],
+        "url": "https://blog.google/products/translate/ten-years-of-google-translate/"
+      },
+      {
+        "label": [
+          "统计翻译的技术背景",
+          "Google on statistical translation"
+        ],
+        "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+      }
+    ]
+  },
+  {
+    "id": "deep-belief-nets",
+    "date": "2006-07",
+    "kind": 1,
+    "topics": [
+      13,
+      7
+    ],
+    "title": [
+      "深度网络可以逐层训练",
+      "Deep networks learn one layer at a time"
+    ],
+    "what": [
+      "辛顿、奥辛德罗和Yee Whye Teh提出先逐层学习数据中的规律，再整体调整深度信念网络的方法。",
+      "Geoffrey Hinton, Simon Osindero and Yee Whye Teh proposed training a deep belief network one layer at a time before refining the whole system."
+    ],
+    "now": [
+      "这一研究方向随后进入语音识别。2012 年谷歌将预训练的深度网络用于安卓语音服务，报告识别错误率相对下降超过两成。",
+      "The approach was later adapted to speech. In 2012 Google put pretrained deep networks into Android speech recognition and reported a relative reduction in errors of over 20%."
+    ],
+    "future": [
+      "如果预训练能充分利用没有人工转写的录音，缺少标注经费的语言社群也可能开发自己的听写工具。",
+      "If pretraining can make better use of untranscribed audio, language communities with little money for annotation could build their own dictation tools."
+    ],
+    "sources": [
+      {
+        "label": [
+          "深度信念网络原论文",
+          "Deep belief networks paper"
+        ],
+        "url": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf"
+      },
+      {
+        "label": [
+          "谷歌的安卓语音部署",
+          "Google on Android speech recognition"
+        ],
+        "url": "https://research.google/blog/speech-recognition-and-deep-learning/"
+      }
+    ]
+  },
+  {
+    "id": "netflix-prize",
+    "date": "2006-10-02",
+    "kind": 3,
+    "topics": [
+      10,
+      11,
+      16
+    ],
+    "title": [
+      "Netflix 推荐竞赛暴露隐私风险",
+      "The Netflix Prize exposes a privacy risk"
+    ],
+    "what": [
+      "Netflix 为改进电影推荐，向参赛者发布了超过 48 万名用户的评分和评分日期，用编号代替姓名。",
+      "Netflix invited competitors to improve movie recommendations using ratings and dates from over 480,000 customers whose names had been replaced with numbers."
+    ],
+    "now": [
+      "研究人员证明部分记录仍能与个人关联。到 2010 年，Netflix 已向美国联邦贸易委员会表示，将暂停第二轮竞赛计划。",
+      "Researchers showed that some records could still be linked to individuals. By 2010 Netflix had told the US Federal Trade Commission it would suspend plans for a second contest."
+    ],
+    "future": [
+      "如果更多数据只能在受控环境下查阅，独立研究者能否获得公平的访问机会将影响外部监督。",
+      "If more data can be studied only under controlled conditions, independent scrutiny will depend on who gets access."
+    ],
+    "sources": [
+      {
+        "label": [
+          "美国联邦贸易委员会结案函",
+          "FTC closing letter"
+        ],
+        "url": "https://www.ftc.gov/sites/default/files/documents/closing_letters/netflix-inc./100312netflixletter.pdf"
+      },
+      {
+        "label": [
+          "得州大学研究",
+          "University of Texas study"
+        ],
+        "url": "https://arxiv.org/abs/cs/0610105"
+      }
+    ]
+  },
+  {
+    "id": "imagenet-dataset",
+    "date": "2009",
+    "kind": 1,
+    "topics": [
+      13,
+      1,
+      7
+    ],
+    "title": [
+      "ImageNet 用人工标注建立图像库",
+      "Human annotators build ImageNet"
+    ],
+    "what": [
+      "邓嘉等人介绍了 ImageNet，按词义层级整理照片，并请人核对图片是否属于指定类别。",
+      "Jia Deng and colleagues presented ImageNet, a collection that organised photographs by word meaning and relied on people to check category assignments."
+    ],
+    "now": [
+      "2010 年起，参赛团队在同一批图像上比较识别能力。到 2014 年，赛事组织者已记录逾 50 家机构参与，标注人员的判断也成为评判模型的依据。",
+      "From 2010 teams could compare their models on common images. By 2014 the organisers reported participation from over 50 institutions, all relying on judgements made by annotators."
+    ],
+    "future": [
+      "如果数据集允许标注者保留不同意见，研究者可能更容易区分模型失误和类别本身的歧义。",
+      "Preserving disagreements between annotators could help researchers distinguish model errors from ambiguous categories."
+    ],
+    "sources": [
+      {
+        "label": [
+          "ImageNet 及竞赛组织者回顾",
+          "ImageNet organisers’ review"
+        ],
+        "url": "https://arxiv.org/pdf/1409.0575"
+      },
+      {
+        "label": [
+          "参赛机构统计",
+          "Challenge participation"
+        ],
+        "url": "https://arxiv.org/abs/1409.0575"
+      }
+    ]
+  },
+  {
+    "id": "kinect",
+    "date": "2010-11",
+    "kind": 2,
+    "topics": [
+      14,
+      6,
+      10
+    ],
+    "title": [
+      "Kinect 用动作控制游戏",
+      "Kinect turns movement into a controller"
+    ],
+    "what": [
+      "微软推出 Xbox 360 体感设备 Kinect，用深度摄像头和机器学习估计玩家身体各关节的位置。",
+      "Microsoft launched Kinect for Xbox 360, using a depth camera and machine learning to estimate the positions of players’ joints."
+    ],
+    "now": [
+      "玩家可以直接用身体动作控制屏幕角色。微软团队随后公开了从单帧深度图识别身体部位的方法，其他研究者得以检验这套设计。",
+      "Players could control an on-screen character by moving their bodies. Microsoft’s researchers subsequently published their method for locating body parts in a single depth image, opening it to scrutiny."
+    ],
+    "future": [
+      "如果康复师用动作跟踪评估居家练习，系统能否正确识别使用助行器的患者将影响反馈质量。",
+      "If therapists use motion tracking to assess home exercises, useful feedback will depend on how well systems track patients using mobility aids."
+    ],
+    "sources": [
+      {
+        "label": [
+          "微软 2011 年年报",
+          "Microsoft 2011 annual report"
+        ],
+        "url": "https://www.microsoft.com/investor/reports/ar11/shareholder_letter/index.html"
+      },
+      {
+        "label": [
+          "Kinect 姿态识别论文",
+          "Kinect pose estimation paper"
+        ],
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/BodyPartRecognition.pdf"
+      }
+    ]
+  },
+  {
+    "id": "watson",
+    "date": "2011-02",
+    "kind": 6,
+    "topics": [
+      4,
+      7,
+      18
+    ],
+    "title": [
+      "沃森赢得电视知识竞赛",
+      "Watson wins a televised quiz"
+    ],
+    "what": [
+      "IBM 的沃森在电视问答节目《危险边缘》中击败两位名将，实时比较众多候选答案及支持证据。",
+      "IBM’s Watson beat two leading Jeopardy! champions by weighing many possible answers and the evidence for each in real time."
+    ],
+    "now": [
+      "数百万观众看到了机器处理双关语和常识题的表现。IBM 后来把沃森系列技术用于客服中心，帮助员工回答顾客提问。",
+      "Millions watched a machine tackle wordplay and trivia. IBM later deployed technology from the Watson family in call centres to help staff answer customers’ questions."
+    ],
+    "future": [
+      "如果答题系统能同时展示相互矛盾的证据，客服人员可能更容易识别需要转交专家的问题。",
+      "Showing conflicting evidence alongside an answer could help support staff spot questions that need an expert."
+    ],
+    "sources": [
+      {
+        "label": [
+          "IBM 沃森项目史",
+          "IBM history of Watson"
+        ],
+        "url": "https://www.ibm.com/history/watson-jeopardy"
+      }
+    ]
+  },
+  {
+    "id": "siri",
+    "date": "2011-10-04",
+    "kind": 2,
+    "topics": [
+      8,
+      10
+    ],
+    "title": [
+      "Siri 随 iPhone 4S 亮相",
+      "Siri arrives on the iPhone 4S"
+    ],
+    "what": [
+      "苹果发布 iPhone 4S，用户可以用日常语言让 Siri 发短信、安排日程或根据地点设置提醒。",
+      "Apple unveiled the iPhone 4S with Siri, letting people send messages, schedule meetings or set location-based reminders by speaking naturally."
+    ],
+    "now": [
+      "到 2017 年，手机能在本地识别唤醒词。2019 年，用户对人工听取录音提出质疑后，苹果宣布改为由用户主动选择是否允许使用语音样本改进服务。",
+      "By 2017 phones could detect the wake phrase locally. After users questioned human review of recordings in 2019, Apple announced that sharing audio samples to improve Siri would require opting in."
+    ],
+    "future": [
+      "如果家庭共用的助手能识别不同说话人，儿童和访客也可能需要各自控制录音的保留期限。",
+      "If shared assistants distinguish speakers, children and visitors may need their own controls over how long recordings are kept."
+    ],
+    "sources": [
+      {
+        "label": [
+          "苹果发布记录",
+          "Apple launch announcement"
+        ],
+        "url": "https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/"
+      },
+      {
+        "label": [
+          "设备端唤醒词识别",
+          "On-device wake word detection"
+        ],
+        "url": "https://machinelearning.apple.com/research/hey-siri"
+      },
+      {
+        "label": [
+          "苹果隐私调整声明",
+          "Apple’s privacy changes"
+        ],
+        "url": "https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/"
+      }
+    ]
+  },
+  {
+    "id": "imagenet",
+    "date": "2012",
+    "kind": 1,
+    "topics": [
+      13,
+      7,
+      3
+    ],
+    "title": [
+      "AlexNet 在 ImageNet 图像识别赛中胜出",
+      "AlexNet wins the ImageNet challenge"
+    ],
+    "what": [
+      "多伦多大学团队用显卡训练的深层卷积网络 AlexNet 赢得 ImageNet 图像识别竞赛。",
+      "A University of Toronto team won the ImageNet competition with AlexNet, a deep convolutional network trained on graphics processors."
+    ],
+    "now": [
+      "在相同训练数据下，正确类别未进入前五个答案的比例为 16.4%，亚军为 26.2%。到 2016 年，Facebook 已用深度学习给照片生成替代文字，视障用户可通过屏幕阅读器听取描述。",
+      "With identical training data, the correct label fell outside the top five guesses 16.4% of the time versus 26.2% for the runner-up. By 2016 Facebook used deep learning to generate photo descriptions for screen reader users."
+    ],
+    "future": [
+      "如果手机能在认不清物体时明确提醒，视障人士在陌生环境中可能更容易判断何时需要他人协助。",
+      "If phones signal when they cannot reliably identify an object, blind travellers may find it easier to decide when to ask for help."
+    ],
+    "sources": [
+      {
+        "label": [
+          "AlexNet 论文",
+          "AlexNet paper"
+        ],
+        "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+      },
+      {
+        "label": [
+          "赛事回顾 · 表 5",
+          "Challenge review · table 5"
+        ],
+        "url": "https://arxiv.org/pdf/1409.0575"
+      },
+      {
+        "label": [
+          "Facebook · 照片替代文字",
+          "Facebook · automatic alt text"
+        ],
+        "url": "https://about.fb.com/news/2016/04/using-artificial-intelligence-to-help-blind-people-see-facebook/"
+      }
+    ]
+  },
+  {
+    "id": "kiva",
+    "date": "2012-03-19",
+    "kind": 4,
+    "topics": [
+      1,
+      14,
+      11
+    ],
+    "title": [
+      "亚马逊宣布收购仓储机器人公司 Kiva",
+      "Amazon agrees to buy warehouse robot maker Kiva"
+    ],
+    "what": [
+      "亚马逊宣布以约 7.75 亿美元收购 Kiva Systems，让机器人把货架送到拣货员身边。",
+      "Amazon agreed to buy Kiva Systems for about $775 million to bring mobile shelving to warehouse workers."
+    ],
+    "now": [
+      "部分仓库的工人开始在工位上拣货和上架。到 2025 年 6 月，亚马逊称已在全球部署第一百万台机器人，统计包括多种机型。",
+      "Workers in some warehouses began picking and stowing items at stations. In June 2025 Amazon reported deploying its millionth robot worldwide across several types of machines."
+    ],
+    "future": [
+      "如果少走的路换成更密集的重复动作，评估工人是否受益还得看受伤率和休息时间。",
+      "If less walking gives way to more repetitive reaching, injury rates and rest breaks will help show whether workers benefit."
+    ],
+    "sources": [
+      {
+        "label": [
+          "亚马逊收购公告",
+          "Amazon acquisition announcement"
+        ],
+        "url": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc"
+      },
+      {
+        "label": [
+          "仓库作业方式",
+          "Warehouse operations"
+        ],
+        "url": "https://www.aboutamazon.com/news/operations/10-years-of-amazon-robotics-how-robots-help-sort-packages-move-product-and-improve-safety"
+      },
+      {
+        "label": [
+          "2025 年机器人部署数量",
+          "Robot deployments in 2025"
+        ],
+        "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+      }
+    ]
+  },
+  {
+    "id": "word2vec",
+    "date": "2013-01-16",
+    "kind": 1,
+    "topics": [
+      7,
+      16,
+      4
+    ],
+    "title": [
+      "词向量让语言中的关联可以测量",
+      "Word vectors make associations measurable"
+    ],
+    "what": [
+      "米科洛夫等人公布了后来用于 word2vec 的方法，用一组数字表示每个词，让用法相近的词在数学空间里彼此靠近。",
+      "Tomas Mikolov and colleagues described methods later used in word2vec to represent each word with numbers, placing words used in similar contexts close together."
+    ],
+    "now": [
+      "2016 年，研究者发现从谷歌新闻语料学到的词向量把职业和性别刻板印象联系在一起，还提出了减轻这些偏差的方法。",
+      "In 2016 researchers found occupational gender stereotypes in vectors trained on Google News text and demonstrated ways to reduce those associations."
+    ],
+    "future": [
+      "如果招聘工具借助词义匹配简历，比较仅在人名上有差别的简历排名，可能揭示求职者面临的隐性障碍。",
+      "Where recruiters match résumés by meaning, testing identical qualifications under different names could reveal hidden barriers for applicants."
+    ],
+    "sources": [
+      {
+        "label": [
+          "词向量原论文",
+          "Word vector paper"
+        ],
+        "url": "https://arxiv.org/abs/1301.3781"
+      },
+      {
+        "label": [
+          "2016 年偏差研究",
+          "2016 study of bias"
+        ],
+        "url": "https://arxiv.org/abs/1607.06520"
+      }
+    ]
+  },
+  {
+    "id": "gan",
+    "date": "2014-06-10",
+    "kind": 1,
+    "topics": [
+      6,
+      7,
+      11
+    ],
+    "title": [
+      "生成对抗网络让两个模型相互训练",
+      "Generative adversarial networks pair two rivals"
+    ],
+    "what": [
+      "古德费洛等人提出生成对抗网络（GAN），让一个模型生成样本，另一个学习分辨生成样本与真实数据。",
+      "Ian Goodfellow and colleagues introduced generative adversarial networks (GANs), pairing a model that creates examples with one that learns to distinguish them from real data."
+    ],
+    "now": [
+      "2018 年 10 月，法国团体 Obvious 用 GAN 制作的肖像《埃德蒙·贝拉米》在佳士得以 43.25 万美元成交，画面上的签名是一段数学公式。",
+      "In October 2018 a GAN portrait by the French collective Obvious, Edmond de Belamy, sold for $432,500 at Christie’s. A mathematical formula served as its signature."
+    ],
+    "future": [
+      "如果这类作品进入更多馆藏，策展人可能需要分别记录训练素材、程序作者与最终选画者的贡献。",
+      "As more such works enter collections, curators may need to document the contributions of source artists, programmers and the people who chose the final image."
+    ],
+    "sources": [
+      {
+        "label": [
+          "生成对抗网络论文",
+          "GAN paper"
+        ],
+        "url": "https://arxiv.org/abs/1406.2661"
+      },
+      {
+        "label": [
+          "佳士得拍卖记录",
+          "Christie’s sale report"
+        ],
+        "url": "https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1"
+      }
+    ]
+  },
+  {
+    "id": "dqn",
+    "date": "2015-02-25",
+    "kind": 1,
+    "topics": [
+      4,
+      13,
+      18
+    ],
+    "title": [
+      "深度强化学习接受 49 款游戏检验",
+      "Deep reinforcement learning faces 49 games"
+    ],
+    "what": [
+      "DeepMind 在《自然》报告了深度 Q 网络（DQN）的测试结果，同一套算法能从屏幕像素和得分反馈中学会玩不同的游戏。",
+      "DeepMind reported in Nature how its deep Q-network (DQN) used the same learning algorithm to master different tasks from screen pixels and game scores."
+    ],
+    "now": [
+      "研究者有了横跨 49 款游戏的比较结果。到 2020 年，后续系统 Agent57 在扩充后的全部 57 款游戏中都超过了测试采用的人类基准分数。",
+      "Researchers could compare results across 49 games. In 2020 a successor, Agent57, beat the human reference score on every game in the expanded set of 57."
+    ],
+    "future": [
+      "如果这类系统用于机器人训练，工程师还得验证换到陌生场地后，靠试错学到的动作是否仍然安全。",
+      "Engineers training robots this way will need to test whether actions learned by trial and error remain safe in unfamiliar surroundings."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《自然》49 款游戏测试",
+          "Nature study of 49 games"
+        ],
+        "url": "https://www.nature.com/articles/nature14236"
+      },
+      {
+        "label": [
+          "DeepMind 后续评测",
+          "DeepMind follow-up benchmark"
+        ],
+        "url": "https://deepmind.google/blog/agent57-outperforming-the-human-atari-benchmark/"
+      }
+    ]
+  },
+  {
+    "id": "tensorflow",
+    "date": "2015-11-09",
+    "kind": 1,
+    "topics": [
+      13,
+      11
+    ],
+    "title": [
+      "谷歌开源 TensorFlow",
+      "Google releases TensorFlow as open source"
+    ],
+    "what": [
+      "谷歌公开了训练和运行机器学习模型的软件 TensorFlow，允许外部研究者使用和修改其代码。",
+      "Google released TensorFlow, software for training and running machine learning models, so outside researchers could use and modify its code."
+    ],
+    "now": [
+      "同一工具被用于不同专业。谷歌用它改进照片搜索，支付平台 PayPal 用它识别随时间变化的欺诈交易模式。",
+      "Google used it for photo search. PayPal used the same software to recognise patterns of fraudulent transactions that change over time."
+    ],
+    "future": [
+      "如果公开模型还附有可重现实验的软件版本，小型研究团队可能更有能力复核大型机构的结果。",
+      "If model releases specify the software versions needed to reproduce experiments, smaller labs may be better able to check results from larger institutions."
+    ],
+    "sources": [
+      {
+        "label": [
+          "谷歌开源公告",
+          "Google release announcement"
+        ],
+        "url": "https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/"
+      },
+      {
+        "label": [
+          "TensorFlow 应用案例",
+          "TensorFlow case studies"
+        ],
+        "url": "https://www.tensorflow.org/about/case-studies"
+      }
+    ]
+  },
+  {
+    "id": "resnet",
+    "date": "2015-12-10",
+    "kind": 1,
+    "topics": [
+      13,
+      14,
+      7
+    ],
+    "title": [
+      "残差网络让上百层的模型更容易训练",
+      "Residual networks make much deeper models trainable"
+    ],
+    "what": [
+      "何恺明等人公布残差网络 ResNet，让一些层只学习在原有信息上需要做的改动，成功训练了 152 层的图像模型。",
+      "Kaiming He and colleagues presented ResNet, a design that let layers learn adjustments to information passed along from earlier layers, enabling a 152-layer image model."
+    ],
+    "now": [
+      "团队拿下 2015 年 ImageNet 分类赛冠军。2017 年，Mask R-CNN 团队用 ResNet 区分照片中的不同物体，并逐个勾出轮廓。",
+      "The team won the 2015 ImageNet classification challenge. In 2017 researchers used ResNet in Mask R-CNN to trace the outlines of individual objects in a photograph."
+    ],
+    "future": [
+      "如果工厂用这类模型定位缺陷，质检员可能把更多时间花在辨别新型瑕疵和复核边界模糊的样本上。",
+      "If factories use such models to locate defects, inspectors may spend more time identifying unfamiliar flaws and reviewing ambiguous cases."
+    ],
+    "sources": [
+      {
+        "label": [
+          "ResNet 论文",
+          "ResNet paper"
+        ],
+        "url": "https://arxiv.org/abs/1512.03385"
+      },
+      {
+        "label": [
+          "Mask R-CNN 论文",
+          "Mask R-CNN paper"
+        ],
+        "url": "https://arxiv.org/pdf/1703.06870"
+      }
+    ]
+  },
+  {
+    "id": "alphago",
+    "date": "2016-03-15",
+    "kind": 6,
+    "topics": [
+      18,
+      4,
+      3
+    ],
+    "title": [
+      "AlphaGo 战胜李世石",
+      "AlphaGo beats Lee Sedol"
+    ],
+    "what": [
+      "AlphaGo 在首尔以 4 比 1 击败李世石，第二局第 37 手出乎许多围棋高手的意料。",
+      "AlphaGo beat Lee Sedol 4–1 in Seoul, surprising many experts with move 37 in the second game."
+    ],
+    "now": [
+      "一项涵盖 1950 至 2021 年间 580 多万手职业棋谱的研究发现，超强围棋程序出现后，棋手尝试的新招更多，AI 评估的决策质量也提高了。研究无法单独测出这场比赛的影响。",
+      "A study of over 5.8 million professional moves from 1950 to 2021 found more novel moves and better AI-rated decisions after superhuman Go programs emerged. It could not isolate the effect of this match."
+    ],
+    "future": [
+      "如果所有学员都用同一款程序评判新招，教练可能需要专门留出时间，检验机器最初不看好的构想。",
+      "If every student uses the same program to judge new moves, coaches may need to set aside time to explore ideas it initially dismisses."
+    ],
+    "sources": [
+      {
+        "label": [
+          "DeepMind · 对局记录",
+          "DeepMind · match record"
+        ],
+        "url": "https://deepmind.google/research/alphago/"
+      },
+      {
+        "label": [
+          "PNAS · 职业棋谱研究",
+          "PNAS · professional game records"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10041097/"
+      }
+    ]
+  },
+  {
+    "id": "tay",
+    "date": "2016-03-23",
+    "kind": 3,
+    "topics": [
+      8,
+      7,
+      16
+    ],
+    "title": [
+      "聊天机器人 Tay 发布歧视性言论",
+      "The Tay chatbot posts discriminatory messages"
+    ],
+    "what": [
+      "微软在推特推出聊天机器人 Tay，部分用户随即诱导它发布侮辱性和种族歧视言论。",
+      "Microsoft released its Tay chatbot on Twitter, where some users promptly coaxed it into posting abusive and racist messages."
+    ],
+    "now": [
+      "Tay 在约 16 小时后停止发帖，微软删除了部分言论并宣布调整系统。公开对话中的其他人也看到了这些攻击性内容。",
+      "Tay stopped posting after about 16 hours. Microsoft removed some public messages and announced changes after bystanders as well as participants had been exposed to the abuse."
+    ],
+    "future": [
+      "如果公开聊天系统在上线前接受多人协同挑衅测试，旁观者可能少受由此引发的骚扰。",
+      "Testing how public chatbots handle coordinated provocation before launch could reduce harassment faced by bystanders."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《卫报》事件时间线",
+          "The Guardian timeline"
+        ],
+        "url": "https://www.theguardian.com/technology/2016/mar/24/tay-microsofts-ai-chatbot-gets-a-crash-course-in-racism-from-twitter"
+      },
+      {
+        "label": [
+          "英国广播公司报道与微软回应",
+          "BBC reporting and Microsoft’s response"
+        ],
+        "url": "https://www.bbc.com/news/technology-35890188"
+      }
+    ]
+  },
+  {
+    "id": "compas",
+    "date": "2016-05-23",
+    "kind": 3,
+    "topics": [
+      16,
+      10
+    ],
+    "title": [
+      "再犯风险评分受到公开质疑",
+      "Recidivism scores come under public scrutiny"
+    ],
+    "what": [
+      "调查机构 ProPublica 报道，在佛罗里达州一个县的样本中，COMPAS 将未再犯的黑人被告误判为较高风险的比例接近白人被告的两倍。",
+      "ProPublica reported that in one Florida county, Black defendants who did not reoffend were nearly twice as likely as their white counterparts to have been flagged as higher risk by COMPAS."
+    ],
+    "now": [
+      "同年 7 月，威斯康星州最高法院在另一起案件中允许法官有限度地参考评分，并要求随报告说明局限，评分不得决定是否监禁或刑罚轻重。",
+      "In a separate case that July, Wisconsin’s supreme court allowed limited use of the score with written cautions. It could not determine incarceration or the severity of a sentence."
+    ],
+    "future": [
+      "如果被告能够核对评分所用的记录，辩护律师可能在量刑前发现身份混淆或资料过时等错误。",
+      "Giving defendants access to the records behind a score could help lawyers catch mistaken identities or stale information before sentencing."
+    ],
+    "sources": [
+      {
+        "label": [
+          "ProPublica 调查",
+          "ProPublica investigation"
+        ],
+        "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+      },
+      {
+        "label": [
+          "威斯康星州最高法院判决",
+          "Wisconsin Supreme Court ruling"
+        ],
+        "url": "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=171690"
+      }
+    ]
+  },
+  {
+    "id": "data-centre-cooling",
+    "date": "2016-07-20",
+    "kind": 2,
+    "topics": [
+      15,
+      11,
+      14
+    ],
+    "title": [
+      "机器学习为数据中心调节制冷",
+      "Machine learning tunes data centre cooling"
+    ],
+    "what": [
+      "DeepMind 披露，谷歌在运行中的数据中心用神经网络预测不同设备设置对能耗和温度的影响。",
+      "DeepMind reported using neural networks in an operating Google data centre to predict how equipment settings would affect energy use and temperature."
+    ],
+    "now": [
+      "团队报告测试期间制冷耗电量最多降低 40%。该比例只衡量制冷，不能据此推算整个机房或全球数据中心的节电量。",
+      "The team reported savings of up to 40% in electricity used for cooling during the test. That percentage applies only to cooling, leaving the change in total electricity demand a separate question."
+    ],
+    "future": [
+      "如果算力需求增长得更快，当地电网仍可能需要扩容，居民更关心的指标会是用电高峰时的总负荷。",
+      "If computing demand grows faster than efficiency improves, local grids may still need upgrades, making total peak load a key measure for residents."
+    ],
+    "sources": [
+      {
+        "label": [
+          "DeepMind 现场测试",
+          "DeepMind field test"
+        ],
+        "url": "https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/"
+      }
+    ]
+  },
+  {
+    "id": "feeds",
+    "date": "2016-09",
+    "kind": 2,
+    "topics": [
+      7,
+      8,
+      11
+    ],
+    "title": [
+      "YouTube 披露深度学习推荐系统",
+      "YouTube describes its neural recommender"
+    ],
+    "what": [
+      "YouTube 的研究团队介绍了平台如何用一个神经网络从海量视频中挑选候选内容，再用另一个网络决定每位观众先看到什么。",
+      "YouTube researchers described how one neural network selected videos from a vast catalogue and another ranked them for each viewer."
+    ],
+    "now": [
+      "到 2021 年，YouTube 称推荐带来的观看量已超过订阅或搜索。创作者可以接触到从未订阅自己频道的观众。",
+      "By 2021 YouTube reported that recommendations generated more viewing than subscriptions or search. Creators could reach viewers who had never subscribed to their channels."
+    ],
+    "future": [
+      "如果观众能自行选择排序目标，创作者可能更愿意为固定社群长期制作内容。",
+      "If viewers can choose what a feed prioritises, creators may have stronger incentives to make work for a lasting community."
+    ],
+    "sources": [
+      {
+        "label": [
+          "YouTube · 推荐系统论文",
+          "YouTube · system paper"
+        ],
+        "url": "https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/"
+      },
+      {
+        "label": [
+          "YouTube · 观看来源",
+          "YouTube · viewing sources"
+        ],
+        "url": "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/"
+      }
+    ]
+  },
+  {
+    "id": "translation",
+    "date": "2016-11-15",
+    "kind": 2,
+    "topics": [
+      7,
+      3,
+      8
+    ],
+    "title": [
+      "神经机器翻译进入大众服务",
+      "Neural translation reaches a mass audience"
+    ],
+    "what": [
+      "谷歌将英语与中文、法语等八种语言间的双向翻译切换到神经网络，覆盖当时超过 35% 的翻译请求。",
+      "Google switched translation between English and eight other languages, including Chinese and French, to neural networks in both directions, covering over 35% of queries."
+    ],
+    "now": [
+      "到 2024 年，谷歌翻译一次增加了包括粤语和沃洛夫语在内的 110 种语言，更多使用者可以用母语查阅外文资料。",
+      "In 2024 Google Translate added 110 languages in one release, including Cantonese and Wolof. More people could read foreign material in their own languages."
+    ],
+    "future": [
+      "如果当地社群参与选词和校对，小语种教材和公共服务信息的更新可能更快。",
+      "Local review of vocabulary and translations could speed up updates to school materials and public notices in underserved languages."
+    ],
+    "sources": [
+      {
+        "label": [
+          "谷歌 · 2016 年上线记录",
+          "Google · 2016 rollout"
+        ],
+        "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+      },
+      {
+        "label": [
+          "谷歌 · 2024 年语种扩展",
+          "Google · 2024 expansion"
+        ],
+        "url": "https://blog.google/products/translate/google-translate-new-languages-2024/"
+      }
+    ]
+  },
+  {
+    "id": "transformer",
+    "date": "2017-06-12",
+    "kind": 1,
+    "topics": [
+      13,
+      7,
+      4
+    ],
+    "title": [
+      "Transformer 改变语言模型的设计",
+      "The Transformer changes language model design"
+    ],
+    "what": [
+      "《Attention Is All You Need》提出 Transformer 架构，用注意力机制直接衡量一句话中不同位置的词之间有多大关联。",
+      "The paper “Attention Is All You Need” introduced the Transformer, using attention to weigh relationships between words at different positions in a sentence."
+    ],
+    "now": [
+      "团队最初用翻译展示这项设计。此后，谷歌用它构建理解搜索请求的 BERT，OpenAI 则在 2023 年公布的 GPT-4 技术报告中介绍了它在生成文本中的应用。",
+      "The authors demonstrated the design on translation. Google adapted it for BERT to interpret searches, and OpenAI described its use for generating text in the 2023 GPT-4 report."
+    ],
+    "future": [
+      "如果搜索工具越来越多地代读者综合答案，能否追溯到具体原文将影响人们发现来源之间分歧的机会。",
+      "As search tools synthesise answers for readers, links to specific passages could determine whether people notice disagreements between sources."
+    ],
+    "sources": [
+      {
+        "label": [
+          "Transformer 原始论文",
+          "Original Transformer paper"
+        ],
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+        "label": [
+          "谷歌 · 搜索实例",
+          "Google · search example"
+        ],
+        "url": "https://blog.google/products/search/search-language-understanding-bert/"
+      },
+      {
+        "label": [
+          "谷歌 · BERT 使用范围",
+          "Google · BERT deployment"
+        ],
+        "url": "https://blog.google/products/search/search-on/"
+      },
+      {
+        "label": [
+          "GPT-4 技术报告",
+          "GPT-4 technical report"
+        ],
+        "url": "https://arxiv.org/pdf/2303.08774"
+      }
+    ]
+  },
+  {
+    "id": "china-ai-plan",
+    "date": "2017-07-20",
+    "kind": 5,
+    "topics": [
+      17,
+      11,
+      13,
+      3
+    ],
+    "title": [
+      "中国公布新一代人工智能发展规划",
+      "China publishes its national AI development plan"
+    ],
+    "what": [
+      "中国国务院公布《新一代人工智能发展规划》，把基础研究、人才培养和产业应用纳入同一份面向 2030 年的国家规划。",
+      "China’s State Council published its New Generation Artificial Intelligence Development Plan, bringing research, education and industrial applications into a national strategy through 2030."
+    ],
+    "now": [
+      "科技部随后制定了开放创新平台的建设指引。仅 2019 年 8 月下旬就有十个新平台启动，企业和研究机构开始围绕专门领域共享开发资源。",
+      "The Ministry of Science and Technology issued guidelines for open innovation platforms. Ten new platforms launched in late August 2019 alone, bringing companies and researchers together to share development resources in specialised fields."
+    ],
+    "future": [
+      "如果中小企业能够以较低成本使用这些平台，更多地方团队可能有能力开发适合本地行业的工具。",
+      "If smaller firms can afford access to these platforms, more regional teams may be able to develop tools for local industries."
+    ],
+    "sources": [
+      {
+        "label": [
+          "中国国务院规划原文",
+          "State Council plan"
+        ],
+        "url": "https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm"
+      },
+      {
+        "label": [
+          "乔治敦大学科技部指引译文与背景",
+          "Georgetown translation and platform history"
+        ],
+        "url": "https://cset.georgetown.edu/publication/ministry-of-science-and-technology-notice-on-the-publication-of-the-guidance-on-national-new-generation-artificial-intelligence-open-innovation-platform-construction-work/"
+      }
+    ]
+  },
+  {
+    "id": "gender-shades",
+    "date": "2018-02",
+    "kind": 3,
+    "topics": [
+      16,
+      10
+    ],
+    "title": [
+      "Gender Shades 评估商业人脸分析系统",
+      "Gender Shades audits commercial face analysis"
+    ],
+    "what": [
+      "乔伊·布奥拉姆维尼和蒂姆尼特·格布鲁按肤色与性别交叉分组，测试三个商业系统对人脸图像进行二元性别分类的表现。",
+      "Joy Buolamwini and Timnit Gebru tested three commercial systems that assigned binary gender labels to faces, breaking results down by skin tone and gender."
+    ],
+    "now": [
+      "深色皮肤女性组的最高错误率为 34.7%，浅色皮肤男性组为 0.8%，这两个数字只衡量性别分类。IBM、微软和旷视都在七个月内更新了系统，复测时各组差距缩小。",
+      "Error rates reached 34.7% for darker-skinned women and at most 0.8% for lighter-skinned men on this classification task. IBM, Microsoft and Megvii all released updates within seven months and the gaps narrowed on retesting."
+    ],
+    "future": [
+      "如果采购方要求按人群披露表现，受影响者可能更容易质疑系统是否适合某种用途。",
+      "If purchasers require results by group, people affected by a system may find it easier to challenge its suitability for a particular use."
+    ],
+    "sources": [
+      {
+        "label": [
+          "原始审计 · PMLR",
+          "Original audit · PMLR"
+        ],
+        "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+      },
+      {
+        "label": [
+          "AIES · 厂商更新与复测",
+          "AIES · vendor updates and retesting"
+        ],
+        "url": "https://dam-prod.media.mit.edu/x/2019/01/24/AIES-19_paper_223.pdf"
+      }
+    ]
+  },
+  {
+    "id": "deepfakes",
+    "date": "2018-02-07",
+    "kind": 3,
+    "topics": [
+      10,
+      16,
+      7,
+      9
+    ],
+    "title": [
+      "Reddit 封禁传播非自愿换脸影像的社群",
+      "Reddit bans communities sharing nonconsensual deepfakes"
+    ],
+    "what": [
+      "Reddit 修改平台规则并关闭传播未经当事人同意合成的私密影像的社群。",
+      "Reddit changed its rules and closed communities sharing synthetic intimate images made without the subjects’ consent."
+    ],
+    "now": [
+      "即使当事人从未参加拍摄，伪造影像也纳入了平台的删除范围。美国政府问责局在 2020 年指出，此类滥用对女性的伤害尤其突出。",
+      "The removal policy covered fabricated images even when the person depicted had never been filmed. In 2020 the US Government Accountability Office documented the disproportionate harm to women."
+    ],
+    "future": [
+      "如果平台能够识别并阻止已举报影像的重复上传，受害者可能无须反复搜寻和举报同一份内容。",
+      "If platforms can block copies of reported images, victims may be spared repeatedly finding and reporting the same material."
+    ],
+    "sources": [
+      {
+        "label": [
+          "The Verge 平台规则报道",
+          "The Verge on the rule change"
+        ],
+        "url": "https://www.theverge.com/2018/2/7/16982046/reddit-deepfakes-ai-celebrity-face-swap-porn-community-ban"
+      },
+      {
+        "label": [
+          "美国政府问责局技术简报",
+          "US GAO technology brief"
+        ],
+        "url": "https://www.gao.gov/products/gao-20-379sp"
+      }
+    ]
+  },
+  {
+    "id": "tempe-crash",
+    "date": "2018-03-18",
+    "kind": 3,
+    "topics": [
+      14,
+      16,
+      10
+    ],
+    "title": [
+      "优步自动驾驶测试车撞死行人",
+      "An Uber test vehicle kills a pedestrian"
+    ],
+    "what": [
+      "美国亚利桑那州坦佩市，一辆处于自动驾驶模式、车内配有安全员的优步测试车撞上行人伊莱恩·赫茨伯格，致其死亡。",
+      "An Uber test vehicle operating autonomously with a safety driver on board struck and killed Elaine Herzberg in Tempe, Arizona."
+    ],
+    "now": [
+      "优步暂停了北美所有城市的自动驾驶道路测试。美国国家运输安全委员会和国家公路交通安全管理局派员调查。",
+      "Uber suspended self-driving tests in every North American city where it was testing. Two US transportation safety agencies sent investigators to Tempe."
+    ],
+    "future": [
+      "如果监管者要求公开车辆未能及时停车的险情，居民可能在下一起事故前就能判断测试路线的风险。",
+      "If regulators require disclosure of near misses, residents could assess risks along test routes before another fatal crash."
+    ],
+    "sources": [
+      {
+        "label": [
+          "英国广播公司事故与停测报道",
+          "BBC on the crash and suspension"
+        ],
+        "url": "https://www.bbc.com/news/business-43459156"
+      },
+      {
+        "label": [
+          "《卫报》现场调查报道",
+          "The Guardian on the crash"
+        ],
+        "url": "https://www.theguardian.com/technology/2018/mar/19/uber-self-driving-car-kills-woman-arizona-tempe"
+      }
+    ]
+  },
+  {
+    "id": "idx-dr",
+    "date": "2018-04-11",
+    "kind": 5,
+    "topics": [
+      5,
+      13,
+      16
+    ],
+    "title": [
+      "美国准许自主筛查糖尿病眼病",
+      "US regulators authorise autonomous eye screening"
+    ],
+    "what": [
+      "美国食品药品监督管理局准许医护人员使用 IDx-DR，为尚未确诊糖尿病视网膜病变的成年糖尿病患者自动筛查这类病变。",
+      "The US Food and Drug Administration authorised IDx-DR to screen adults with diabetes who had no prior diagnosis of diabetic retinopathy."
+    ],
+    "now": [
+      "基层诊所可以在现场拍摄眼底照片，取得是否需要转诊的建议，无须眼科医生逐张判读。该设备不能排除其他眼病。",
+      "Primary care clinics could photograph the retina and obtain a referral recommendation on site without an eye specialist reading each image. The device could not rule out other eye diseases."
+    ],
+    "future": [
+      "如果基层筛查覆盖更多人，能否及时约到专科医生将影响早期发现能否真正保护视力。",
+      "As screening expands, timely access to specialists may determine whether earlier detection actually preserves sight."
+    ],
+    "sources": [
+      {
+        "label": [
+          "美国药监局决定日期",
+          "FDA decision record"
+        ],
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN180001"
+      },
+      {
+        "label": [
+          "设备用途与限制",
+          "FDA indications and limitations"
+        ],
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf"
+      },
+      {
+        "label": [
+          "基层诊所关键试验",
+          "Pivotal primary care trial"
+        ],
+        "url": "https://www.nature.com/articles/s41746-018-0040-6"
+      }
+    ]
+  },
+  {
+    "id": "gdpr-decisions",
+    "date": "2018-05-25",
+    "kind": 5,
+    "topics": [
+      10,
+      16
+    ],
+    "title": [
+      "欧盟限制完全自动化的重大决定",
+      "The EU restricts fully automated decisions"
+    ],
+    "what": [
+      "欧盟《通用数据保护条例》开始适用，第 22 条原则上限制完全依靠自动处理作出具有法律效力或类似重大影响的个人决定，同时规定了例外。",
+      "The EU General Data Protection Regulation began to apply, restricting decisions based solely on automated processing that have legal or similarly significant effects on individuals, subject to exceptions."
+    ],
+    "now": [
+      "2023 年，欧盟法院裁定，如果银行在发放贷款时把征信机构 SCHUFA 的评分当作决定性依据，这种评分本身就可能受自动决策规则约束。",
+      "In 2023 the EU’s Court of Justice ruled that a score from the credit agency SCHUFA falls under these rules when a bank gives it a determining role in granting credit."
+    ],
+    "future": [
+      "如果人工复核人员有权改变结果，借款人可能更有机会纠正错误资料造成的拒贷。",
+      "If human reviewers have authority to change the outcome, borrowers may have a better chance of reversing refusals based on faulty records."
+    ],
+    "sources": [
+      {
+        "label": [
+          "欧盟委员会适用日期",
+          "European Commission timeline"
+        ],
+        "url": "https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en"
+      },
+      {
+        "label": [
+          "条例第 22 条",
+          "Article 22"
+        ],
+        "url": "https://gdpr-info.eu/art-22-gdpr/"
+      },
+      {
+        "label": [
+          "欧盟法院征信评分判决",
+          "EU court on credit scoring"
+        ],
+        "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230186en.pdf"
+      }
+    ]
+  },
+  {
+    "id": "bert",
+    "date": "2018-10-11",
+    "kind": 1,
+    "topics": [
+      7,
+      4,
+      11
+    ],
+    "title": [
+      "BERT 同时利用词语的上下文",
+      "BERT reads context on both sides of a word"
+    ],
+    "what": [
+      "谷歌研究者发表 BERT 论文，介绍如何在训练中结合一个词左右两侧的信息来判断词义。",
+      "Google researchers introduced BERT, a model trained to interpret a word using context from both sides."
+    ],
+    "now": [
+      "2019 年，谷歌用签证查询展示搜索引擎如何区分巴西人去美国和美国人去巴西。到 2020 年，谷歌称几乎每次英语查询都会用到 BERT。",
+      "In 2019 Google showed how a visa search could distinguish a Brazilian travelling to the US from an American going to Brazil. By 2020 it said BERT was used in almost every English-language query."
+    ],
+    "future": [
+      "如果同样的改进覆盖更多语言，旅客可能更少因为一个介词被误读而查到错误的入境要求。",
+      "If similar improvements reach more languages, travellers may be less likely to get the wrong entry rules because a preposition was misread."
+    ],
+    "sources": [
+      {
+        "label": [
+          "BERT 原始论文",
+          "BERT paper"
+        ],
+        "url": "https://arxiv.org/abs/1810.04805"
+      },
+      {
+        "label": [
+          "谷歌签证查询示例",
+          "Google visa query example"
+        ],
+        "url": "https://blog.google/products/search/search-language-understanding-bert/"
+      },
+      {
+        "label": [
+          "谷歌 2020 年使用范围",
+          "Google deployment in 2020"
+        ],
+        "url": "https://blog.google/products/search/search-on/"
+      }
+    ]
+  },
+  {
+    "id": "gpt-2",
+    "date": "2019-02",
+    "kind": 1,
+    "topics": [
+      7,
+      10,
+      13
+    ],
+    "title": [
+      "GPT-2 分阶段发布",
+      "GPT-2 is released in stages"
+    ],
+    "what": [
+      "OpenAI 公布文本生成模型 GPT-2，因担心滥用，起初只公开了最小版本。",
+      "OpenAI announced its GPT-2 text generator and initially made only the smallest version public because of concerns about misuse."
+    ],
+    "now": [
+      "在等待更大版本公开的几个月里，外部合作者研究了合成新闻的可信度和识别难度。11 月，OpenAI 公开了拥有 15 亿个参数的完整模型。",
+      "During the delay, external collaborators studied how credible machine-written news seemed and how difficult it was to detect. In November OpenAI released the full model with 1.5 billion parameters."
+    ],
+    "future": [
+      "如果开发者提前公开扩大访问的判断标准，独立研究者就更容易检验延后发布是否真正降低了风险。",
+      "Publishing criteria for wider access in advance could help independent researchers test whether delaying release actually reduces harm."
+    ],
+    "sources": [
+      {
+        "label": [
+          "分阶段发布报告及附录",
+          "Staged release report and appendices"
+        ],
+        "url": "https://arxiv.org/pdf/1908.09203"
+      }
+    ]
+  },
+  {
+    "id": "oecd-principles",
+    "date": "2019-05-22",
+    "kind": 5,
+    "topics": [
+      17,
+      16,
+      10
+    ],
+    "title": [
+      "经合组织通过人工智能原则",
+      "The OECD adopts its AI Principles"
+    ],
+    "what": [
+      "经济合作与发展组织通过政府间人工智能原则，把人权、透明度、安全和问责写入各国可共同采用的政策框架。",
+      "The OECD adopted intergovernmental AI principles covering human rights, transparency, safety and accountability."
+    ],
+    "now": [
+      "成员国在 2023 年修订了人工智能系统的共同定义，2024 年又更新原则。各国监管者由此有了可用于比较不同制度适用范围的共同术语。",
+      "Members revised their shared definition of an AI system in 2023 and updated the principles in 2024. Regulators gained common terms for comparing which systems different national rules cover."
+    ],
+    "future": [
+      "如果各国也采用相近的事故报告标准，跨境运营的系统造成的重复伤害可能更早被发现。",
+      "If countries also align incident reporting standards, recurring harms from systems operating across borders may become visible sooner."
+    ],
+    "sources": [
+      {
+        "label": [
+          "经合组织人工智能原则",
+          "OECD AI Principles"
+        ],
+        "url": "https://oecd.ai/en/ai-principles"
+      },
+      {
+        "label": [
+          "经合组织定义修订说明",
+          "OECD definition update"
+        ],
+        "url": "https://oecd.ai/en/wonk/ai-system-definition-update"
+      }
+    ]
+  },
+  {
+    "id": "health-cost-bias",
+    "date": "2019-10-25",
+    "kind": 3,
+    "topics": [
+      5,
+      2,
+      16
+    ],
+    "title": [
+      "用医疗开支估计病情暴露种族偏差",
+      "Using medical spending as a proxy for illness reveals racial bias"
+    ],
+    "what": [
+      "奥伯迈耶等人在《科学》报告，美国一款广泛使用的医疗算法用预计医疗费用判断谁需要额外照护。",
+      "Ziad Obermeyer and colleagues reported in Science that a widely used US health algorithm predicted medical costs to decide who needed extra care."
+    ],
+    "now": [
+      "同一风险分数下，黑人患者实际病情更重，因为同等病情下他们获得的医疗开支更少。研究者改用健康需求作为预测目标后，在测试中消除了这项差异。",
+      "At the same risk score, Black patients were sicker because spending on them was lower for comparable illness. Changing the prediction target to health needs eliminated this disparity in the researchers’ test."
+    ],
+    "future": [
+      "如果医院在采购前比较相似病情患者的入选率，照护资源可能更容易到达以往就医不足的人群。",
+      "If hospitals compare enrolment rates for equally ill patients before buying a system, extra care may reach more people who previously lacked access."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《科学》医疗算法研究",
+          "Science study of health risk prediction"
+        ],
+        "url": "https://doi.org/10.1126/science.aax2342"
+      },
+      {
+        "label": [
+          "PubMed · 论文摘要",
+          "PubMed · abstract"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/"
+      }
+    ]
+  }
+]

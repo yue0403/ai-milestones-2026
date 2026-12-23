@@ -1,0 +1,32 @@
+[Questions](../../README.md#questions) · [Full edition](../../en.md#creation) · [简体中文](../zh-CN/06-creation.md)
+
+<a name="creation"></a>
+
+# 06 · How does AI affect art and copyright?
+
+> **Conclusion**　Generative tools can raise output. Which parts of a work receive legal protection already matters for credit, contracts and pay.
+
+**Evidence**　A platform study estimated about 25% more monthly posts after image tool adoption and a decline in average visual novelty. In a US comic registration, text and arrangement were protected while generated images were excluded. A 2026 US writers’ contract added notice for certain training licenses.
+
+[Stable Diffusion releases model weights](../../en.md#stable-diffusion) · [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) · [US writers secure notice of AI training licenses](../../en.md#wga-license)
+
+**Outlook**　Clients seeking exclusive rights may request sketches, layered files and revision records. Protection will depend on local law.
+
+## Related milestones · 12
+
+| Date | Events and sources |
+| :--- | :--- |
+| <a name="i-robot"></a>1950 | [I, Robot puts machine ethics into fiction](../../en.md#i-robot) |
+| <a name="aaron-drawings"></a>1978 | [AARON enters the history of drawing](../../en.md#aaron-drawings) |
+| <a name="kinect"></a>2010-11 | [Kinect turns movement into a controller](../../en.md#kinect) |
+| <a name="gan"></a>2014-06-10 | [Generative adversarial networks pair two rivals](../../en.md#gan) |
+| <a name="dalle"></a>2021-01-05 | [DALL·E turns descriptions into pictures](../../en.md#dalle) |
+| <a name="stable-diffusion"></a>2022-08-22 | [Stable Diffusion releases model weights](../../en.md#stable-diffusion) |
+| <a name="comic"></a>2023-02-21 | [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) |
+| <a name="opera"></a>2023-09-05 | [Théâtre D’opéra Spatial loses a US copyright appeal](../../en.md#opera) |
+| <a name="writers"></a>2023-09-25 | [US screenwriters negotiate AI clauses](../../en.md#writers) |
+| <a name="gpai-code"></a>2025-07-10 | [EU publishes a general-purpose AI code of practice](../../en.md#gpai-code) |
+| <a name="labels"></a>2025-09-01 | [China’s generated content labeling measures take effect](../../en.md#labels) |
+| <a name="wga-license"></a>2026-05-02 | [US writers secure notice of AI training licenses](../../en.md#wga-license) |
+
+[← Health and longevity](05-health.md) · [Contents](../../README.md#questions) · [Information and trust →](07-information.md)　·　23 December 2026

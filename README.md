@@ -1,74 +1,63 @@
-# 人工智能大事记 · AI Milestones
+# 人工智能大事记 · AI & Human Society
 
-**[中文全文](zh-CN.md)　·　[English edition](en.md)　·　[年份索引 / Timeline](#timeline)　·　[下载离线检索版 / Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)**
+**[中文全文](zh-CN.md) · [English edition](en.md) · [按时间读 · Timeline](#timeline) · [按问题读 · Questions](#questions) · [下载离线版 · Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)**
 
-1956–2026　｜　10 个主题　·　27 件大事　·　67 份来源　｜　截至 2026 年 12 月 23 日
+1943–2026　｜　163 件大事 · 18 个问题 · 255 个来源链接　｜　截至 2026 年 12 月 23 日
 
-AI 会让第一份工作更难找吗？用 AI 做对了练习，关掉它还能做对吗？视频里的人看起来很熟，能相信吗？从你关心的问题读起，也可以按年份回看每一次变化。
+AI 让第一份工作更难找了吗？做题时有了提示，关掉工具还会做吗？可以沿时间线读技术如何进入日常生活，也可以直接从一个问题读起。
 
-Is AI making it harder to get a first job? Will a student who solves a problem with AI still be able to do it alone? Can you trust a familiar face on a video call? Start with a question or follow the changes by year.
-
-<a name="questions"></a>
-
-## AI 如何影响我们的生活？ · How does AI affect our lives?
-
-| 中文分章 | 从你关心的事读起 | English chapters |
-| :--- | :--- | :--- |
-| [01　AI 如何影响就业？](book/zh-CN/01-work.md) | 接单机会少了吗？刚毕业的人还容易入行吗？ | [How does AI affect jobs?](book/en/01-work.md) |
-| [02　AI 如何影响学习和训练？](book/zh-CN/02-expertise.md) | AI 帮我做对了题，我真的学会了吗？ | [How does AI affect learning and training?](book/en/02-expertise.md) |
-| [03　AI 如何影响创作与版权？](book/zh-CN/03-creation.md) | 图片由模型生成，谁有版权？制片方能只付改稿费吗？ | [How does AI affect creative work and copyright?](book/en/03-creation.md) |
-| [04　AI 如何影响我们看到的内容？](book/zh-CN/04-information.md) | 谁能读懂照片和外语文章？哪条内容会先出现在我面前？ | [How does AI shape access to information?](book/en/04-information.md) |
-| [05　AI 如何影响我们对音视频的信任？](book/zh-CN/05-trust.md) | 视频里出现了熟悉的脸，或画面上没有 AI 标识，就能相信吗？ | [How does AI affect trust in audio and video?](book/en/05-trust.md) |
-| [06　AI 如何影响就医和体检？](book/zh-CN/06-health.md) | 能少跑一次医院吗？查出更多病，是否就能延长寿命？ | [How does AI affect health care and screening?](book/en/06-health.md) |
-| [07　AI 如何影响公平与隐私？](book/zh-CN/07-power.md) | 机器认错人会有什么后果？谁有权要求企业纠正？ | [How does AI affect fairness and privacy?](book/en/07-power.md) |
-| [08　AI 如何影响防灾和农业？](book/zh-CN/08-climate.md) | 没有水文站能预报洪水吗？农户会根据短信改变播种时间吗？ | [How does AI affect disaster preparedness and farming?](book/en/08-climate.md) |
-| [09　AI 如何影响科学研究？](book/zh-CN/09-research.md) | 一篇论文如何走出实验室？没有昂贵设备也能研究蛋白质吗？ | [How does AI change scientific research?](book/en/09-research.md) |
-| [10　AI 如何影响企业竞争？](book/zh-CN/10-business.md) | 小团队一定要自己训练大模型吗？换一家供应商有多难？ | [How does AI affect competition between companies?](book/en/10-business.md) |
-
-**后记 · Afterword**　[AI 用电增长，谁承担成本？](zh-CN.md#afterword) · [Who pays for AI’s electricity use?](en.md#afterword)
-
-## 怎么读 · Reading the guide
-
-每条先给简短回答，再列出关键事件、已经发生的影响、潜在长期影响和证据来源。点击“接着读”可以顺着问题跨章阅读。下载离线版后，用浏览器打开即可同时检索中英文、按问题或年份浏览。
-
-Each entry gives a short answer, the milestone, documented effects, a conditional outlook and sources. Follow the related questions across chapters or download the reader to search both languages offline. The guide covers 27 milestones through 23 December 2026.
+Is a first job harder to find? Can students solve a problem after the hints disappear? Follow AI into everyday life through the timeline, or start with a question.
 
 <a name="timeline"></a>
 
-## 年份索引 · Timeline
+## 01　AI 发展大事记 · AI timeline
 
-| 年份 · Year | 事件 | Milestone | 章 · Ch. |
+| 时期 · Period | 中文版 | English | 条目 · Events |
 | :--- | :--- | :--- | :--- |
-| 1956 | [达特茅斯夏季研究项目](book/zh-CN/09-research.md#dartmouth) | [The Dartmouth summer research project](book/en/09-research.md#dartmouth) | 09 |
-| 1986 | [反向传播论文推动多层网络训练](book/zh-CN/09-research.md#backprop) | [A landmark paper popularises backpropagation](book/en/09-research.md#backprop) | 09 |
-| 1997 | [深蓝击败卡斯帕罗夫](book/zh-CN/02-expertise.md#deep-blue) | [Deep Blue beats Garry Kasparov](book/en/02-expertise.md#deep-blue) | 02 |
-| 2012 | [AlexNet 在 ImageNet 图像识别赛中胜出](book/zh-CN/04-information.md#imagenet) | [AlexNet wins the ImageNet challenge](book/en/04-information.md#imagenet) | 04 |
-| 2016 | [AlphaGo 战胜李世石](book/zh-CN/02-expertise.md#alphago) | [AlphaGo beats Lee Sedol](book/en/02-expertise.md#alphago) | 02 |
-| 2016 | [YouTube 披露深度学习推荐系统](book/zh-CN/04-information.md#feeds) | [YouTube describes its neural recommender](book/en/04-information.md#feeds) | 04 |
-| 2016 | [神经机器翻译进入大众服务](book/zh-CN/04-information.md#translation) | [Neural translation reaches a mass audience](book/en/04-information.md#translation) | 04 |
-| 2017 | [《Attention Is All You Need》提出 Transformer](book/zh-CN/04-information.md#transformer) | [Attention Is All You Need introduces the Transformer](book/en/04-information.md#transformer) | 04 |
-| 2018 | [Gender Shades 评估商业人脸分析系统](book/zh-CN/07-power.md#gender-shades) | [Gender Shades audits commercial face analysis](book/en/07-power.md#gender-shades) | 07 |
-| 2020 | [GPT-3 论文发表，OpenAI 推出模型接口](book/zh-CN/10-business.md#gpt-3) | [The GPT-3 paper and the OpenAI API](book/en/10-business.md#gpt-3) | 10 |
-| 2020–2021 | [AlphaFold2 与开放蛋白质结构数据库](book/zh-CN/09-research.md#alphafold) | [AlphaFold2 and the open protein structure database](book/en/09-research.md#alphafold) | 09 |
-| 2022 | [Stable Diffusion 公开发布](book/zh-CN/03-creation.md#stable-diffusion) | [Public release of Stable Diffusion](book/en/03-creation.md#stable-diffusion) | 03 |
-| 2022 | [ChatGPT 开放使用](book/zh-CN/01-work.md#chatgpt) | [ChatGPT opens to the public](book/en/01-work.md#chatgpt) | 01 |
-| 2023 | [美国版权局重新审查漫画《黎明的扎里娅》](book/zh-CN/03-creation.md#comic) | [US Copyright Office review of Zarya of the Dawn](book/en/03-creation.md#comic) | 03 |
-| 2023–2025 | [GPT-4 发布与土耳其数学课堂试验](book/zh-CN/02-expertise.md#math-tutors) | [GPT-4 and a classroom trial in Türkiye](book/en/02-expertise.md#math-tutors) | 02 |
-| 2023–2026 | [美国编剧工会把 AI 写入集体合同](book/zh-CN/03-creation.md#writers) | [Writers Guild of America agreements on AI](book/en/03-creation.md#writers) | 03 |
-| 2023–2024 | [美国 Rite Aid 零售人脸识别案](book/zh-CN/07-power.md#rite-aid) | [The Rite Aid facial recognition case in the US](book/en/07-power.md#rite-aid) | 07 |
-| 2024 | [美国 ACCESS 糖尿病眼底筛查随机试验](book/zh-CN/06-health.md#eye-exams) | [The US ACCESS trial of diabetic eye screening](book/en/06-health.md#eye-exams) | 06 |
-| 2024 | [香港警方接报预录视频会议诈骗案](book/zh-CN/05-trust.md#video-call) | [Hong Kong police receive a report of a fabricated video meeting](book/en/05-trust.md#video-call) | 05 |
-| 2024 | [缺少水文站的河流也有了实时洪水预报](book/zh-CN/08-climate.md#floods) | [Flood forecasting reaches rivers without local gauges](book/en/08-climate.md#floods) | 08 |
-| 2024–2026 | [欧盟《人工智能法》分阶段适用](book/zh-CN/07-power.md#ai-act) | [The EU AI Act takes effect in stages](book/en/07-power.md#ai-act) | 07 |
-| 2025 | [DeepSeek-R1 开放推理模型权重](book/zh-CN/10-business.md#deepseek) | [DeepSeek releases R1 reasoning model weights](book/en/10-business.md#deepseek) | 10 |
-| 2025 | [AI 气象预报投入日常运行，服务印度农户](book/zh-CN/08-climate.md#weather) | [Operational AI forecasts reach Indian farmers](book/en/08-climate.md#weather) | 08 |
-| 2025–2026 | [GitHub 发布 Copilot 编程智能体](book/zh-CN/01-work.md#coding-agents) | [GitHub launches the Copilot coding agent](book/en/01-work.md#coding-agents) | 01 |
-| 2025 | [中国《人工智能生成合成内容标识办法》施行](book/zh-CN/05-trust.md#labels) | [China’s AI content labelling measures take effect](book/en/05-trust.md#labels) | 05 |
-| 2026 | [瑞典 MASAI 试验公布随访结果](book/zh-CN/06-health.md#screening) | [Sweden reports follow-up from the MASAI trial](book/en/06-health.md#screening) | 06 |
-| 2026 | [美国和丹麦的青年就业研究](book/zh-CN/01-work.md#early-career) | [US and Danish studies of early-career employment](book/en/01-work.md#early-career) | 01 |
+| 1943–1955 | [人工智能的思想与理论起源](zh-CN.md#period-01) | [Intellectual roots of AI](en.md#period-01) | 7 |
+| 1956–1969 | [人工智能学科的诞生](zh-CN.md#period-02) | [A field takes shape](en.md#period-02) | 11 |
+| 1970–1979 | [第一次人工智能寒冬](zh-CN.md#period-03) | [The first AI winter](en.md#period-03) | 8 |
+| 1980–1987 | [专家系统与商业化探索](zh-CN.md#period-04) | [Expert systems enter business](en.md#period-04) | 7 |
+| 1988–1996 | [第二次人工智能寒冬与统计学习兴起](zh-CN.md#period-05) | [A second winter and the rise of statistical learning](en.md#period-05) | 8 |
+| 1997–2005 | [机器智能进入公众视野](zh-CN.md#period-06) | [Machine intelligence in public view](en.md#period-06) | 8 |
+| 2006–2011 | [大数据与算法时代](zh-CN.md#period-07) | [Large datasets and algorithms](en.md#period-07) | 8 |
+| 2012–2016 | [深度学习革命](zh-CN.md#period-08) | [The deep learning revolution](en.md#period-08) | 13 |
+| 2017–2021 | [大规模预训练模型时代](zh-CN.md#period-09) | [Large pretrained models](en.md#period-09) | 22 |
+| 2022–2023 | [生成式 AI 大众化](zh-CN.md#period-10) | [Generative AI goes mainstream](en.md#period-10) | 21 |
+| 2024–2025.05 | [多模态与推理模型发展](zh-CN.md#period-11) | [Multimodal and reasoning models](en.md#period-11) | 28 |
+| 2025.05–2026 | [AI 智能体与工作流程变革](zh-CN.md#period-12) | [AI agents and changing workflows](en.md#period-12) | 22 |
 
-[回到问题目录 · Back to questions](#questions)
+[客服助手](zh-CN.md#support)在 2020 年试用，覆盖 5,172 名员工的研究到 2025 年才发表。年表把后续证据补在原事件下。最后两个时期以 2025 年 5 月 19 日为阅读分界。
 
-问题目录和分章阅读方式参考了 [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter)。The question-led layout draws on [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter).
+A [support assistant](en.md#support) was piloted in 2020. The study of 5,172 agents appeared in 2025. Later evidence is recorded with the original event. The final period starts on 19 May 2025.
 
-[勘误与补充 · Corrections](https://github.com/yue0403/ai-milestones-2026/issues) · [维护说明 · Updating the guide](src/README.md)
+<a name="questions"></a>
+
+## 02　AI 如何影响人类社会？ · How does AI affect society?
+
+| 序号 | 从问题读起 | Start with a question |
+| :--- | :--- | :--- |
+| 01 | [AI 如何影响就业？](book/zh-CN/01-work.md) | [How does AI affect jobs?](book/en/01-work.md) |
+| 02 | [AI 如何影响个人收入和贫富差距？](book/zh-CN/02-income.md) | [How does AI affect income and inequality?](book/en/02-income.md) |
+| 03 | [AI 如何影响教育与学习？](book/zh-CN/03-expertise.md) | [How does AI affect education and learning?](book/en/03-expertise.md) |
+| 04 | [AI 如何影响人类的思考能力？](book/zh-CN/04-thinking.md) | [How does AI affect how we think?](book/en/04-thinking.md) |
+| 05 | [AI 如何影响医疗与人类寿命？](book/zh-CN/05-health.md) | [How does AI affect health care and life expectancy?](book/en/05-health.md) |
+| 06 | [AI 如何影响艺术创作与版权？](book/zh-CN/06-creation.md) | [How does AI affect art and copyright?](book/en/06-creation.md) |
+| 07 | [AI 如何影响信息传播与真实性？](book/zh-CN/07-information.md) | [How does AI affect information and its credibility?](book/en/07-information.md) |
+| 08 | [AI 如何影响人与人之间的关系？](book/zh-CN/08-relations.md) | [How does AI affect relationships?](book/en/08-relations.md) |
+| 09 | [AI 如何影响心理健康？](book/zh-CN/09-mental-health.md) | [How does AI affect mental health?](book/en/09-mental-health.md) |
+| 10 | [AI 如何影响隐私与公共安全？](book/zh-CN/10-trust.md) | [How does AI affect privacy and public safety?](book/en/10-trust.md) |
+| 11 | [AI 如何影响商业与创业？](book/zh-CN/11-business.md) | [How does AI affect business and entrepreneurship?](book/en/11-business.md) |
+| 12 | [AI 如何影响经济发展？](book/zh-CN/12-economy.md) | [How does AI affect the economy?](book/en/12-economy.md) |
+| 13 | [AI 如何影响科学研究？](book/zh-CN/13-research.md) | [How does AI affect scientific research?](book/en/13-research.md) |
+| 14 | [AI 如何影响制造业与体力劳动？](book/zh-CN/14-labor.md) | [How does AI affect manufacturing and physical labor?](book/en/14-labor.md) |
+| 15 | [AI 如何影响农业、能源与环境？](book/zh-CN/15-climate.md) | [How does AI affect agriculture, energy and the environment?](book/en/15-climate.md) |
+| 16 | [AI 如何影响法律与社会公平？](book/zh-CN/16-power.md) | [How does AI affect law and social fairness?](book/en/16-power.md) |
+| 17 | [AI 如何影响战争与国际格局？](book/zh-CN/17-geopolitics.md) | [How does AI affect war and international relations?](book/en/17-geopolitics.md) |
+| 18 | [AI 如何影响人类对自身价值的认识？](book/zh-CN/18-meaning.md) | [How does AI affect our sense of human worth?](book/en/18-meaning.md) |
+
+每章先给结论，再分别说明现实证据与未来可能，附相关事件年表。下载离线版后，用浏览器打开即可检索两种语言。
+
+Explore 163 milestones and 18 questions through 23 December 2026. Each chapter separates evidence from possibilities. Open the downloaded HTML in a browser to search both languages.
+
+[维护与来源说明 · Editorial notes](src/README.md)

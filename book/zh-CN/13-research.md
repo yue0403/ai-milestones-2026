@@ -1,0 +1,74 @@
+[问题目录](../../README.md#questions) · [中文全文](../../zh-CN.md#research) · [English](../en/13-research.md)
+
+<a name="research"></a>
+
+# 13 · AI 如何影响科学研究？
+
+> **核心结论**　AI 让研究者更快提出可检验的猜想。一个预测变成公共资源，往往还要经历盲测、开放数据和独立验证。
+
+**现实影响**　2020 年 AlphaFold2 在盲测中领先。2021 年开放数据库时约有 30 万个预测结构，到 2024 年超过 2.14 亿。实验室能先查已有预测，再选择值得验证的对象。数据库里的数字是预测数量。
+
+[AlphaFold2 在国际蛋白质结构盲测中领先](../../zh-CN.md#alphafold) · [蛋白质结构预测数据库上线](../../zh-CN.md#afdb) · [蛋白质设计和结构预测获诺贝尔化学奖](../../zh-CN.md#nobel-chemistry)
+
+**未来可能**　若实验室能共享验证失败的记录，其他团队可能少走弯路。成功率和复现率比预测总量更能说明科研收益。
+
+## 相关历史事件 · 54
+
+| 时间 | 事件与史料 |
+| :--- | :--- |
+| <a name="artificial-neuron"></a>1943-12 | [神经元被写成逻辑模型](../../zh-CN.md#artificial-neuron) |
+| <a name="cybernetics"></a>1948 | [维纳出版《控制论》](../../zh-CN.md#cybernetics) |
+| <a name="hebbian-learning"></a>1949 | [赫布提出学习如何改变神经连接](../../zh-CN.md#hebbian-learning) |
+| <a name="logic-theorist"></a>1955 | [“逻辑理论家”开始寻找数学证明](../../zh-CN.md#logic-theorist) |
+| <a name="dartmouth"></a>1956 | [达特茅斯夏季研究项目](../../zh-CN.md#dartmouth) |
+| <a name="lisp"></a>1958 | [Lisp 让程序也能成为数据](../../zh-CN.md#lisp) |
+| <a name="perceptron"></a>1958-07 | [感知机向公众展示从样本学习](../../zh-CN.md#perceptron) |
+| <a name="samuel-checkers"></a>1959 | [塞缪尔发表机器自学跳棋的研究](../../zh-CN.md#samuel-checkers) |
+| <a name="dendral"></a>1965 | [DENDRAL 帮化学家筛选分子结构](../../zh-CN.md#dendral) |
+| <a name="alpac"></a>1966 | [美国评审机构质疑自动翻译的前景](../../zh-CN.md#alpac) |
+| <a name="mansfield-amendment"></a>1969 | [美国限制国防科研资助的用途](../../zh-CN.md#mansfield-amendment) |
+| <a name="ijcai"></a>1969-05-07 | [首届国际人工智能联合会议开幕](../../zh-CN.md#ijcai) |
+| <a name="speech-understanding"></a>1971 | [连续语音识别迎来联合攻关](../../zh-CN.md#speech-understanding) |
+| <a name="mycin"></a>1972 | [MYCIN 进入医学决策研究](../../zh-CN.md#mycin) |
+| <a name="lunar"></a>1972 | [LUNAR 让地质学家用英语查询月岩数据](../../zh-CN.md#lunar) |
+| <a name="lighthill-report"></a>1973 | [莱特希尔报告质疑人工智能研究成效](../../zh-CN.md#lighthill-report) |
+| <a name="stanford-cart"></a>1979 | [斯坦福小车看图绕过障碍](../../zh-CN.md#stanford-cart) |
+| <a name="fifth-generation"></a>1982 | [日本启动第五代计算机计划](../../zh-CN.md#fifth-generation) |
+| <a name="hopfield"></a>1982 | [霍普菲尔德网络从残缺线索恢复图案](../../zh-CN.md#hopfield) |
+| <a name="alvey-programme"></a>1983 | [英国阿尔维计划推动大学与企业合作](../../zh-CN.md#alvey-programme) |
+| <a name="boltzmann-machine"></a>1985 | [玻尔兹曼机从样本中学习生成图案](../../zh-CN.md#boltzmann-machine) |
+| <a name="backprop"></a>1986-10-09 | [反向传播论文推动多层网络训练](../../zh-CN.md#backprop) |
+| <a name="statistical-translation"></a>1990-06 | [双语议会记录成为机器翻译教材](../../zh-CN.md#statistical-translation) |
+| <a name="symbolics-bankruptcy"></a>1993-01-27 | [Lisp 专用计算机厂商 Symbolics 申请破产重整](../../zh-CN.md#symbolics-bankruptcy) |
+| <a name="support-vector-networks"></a>1995-09 | [支持向量机处理难以分开的样本](../../zh-CN.md#support-vector-networks) |
+| <a name="lstm"></a>1997-11 | [长短期记忆网络学会保留线索](../../zh-CN.md#lstm) |
+| <a name="deep-space-one"></a>1998-10-24 | [深空一号把自主导航带上太空](../../zh-CN.md#deep-space-one) |
+| <a name="stanley"></a>2005-10-08 | [无人车跑完沙漠挑战赛](../../zh-CN.md#stanley) |
+| <a name="cuda"></a>2006 | [CUDA 让研究者用显卡做通用计算](../../zh-CN.md#cuda) |
+| <a name="deep-belief-nets"></a>2006-07 | [深度网络可以逐层训练](../../zh-CN.md#deep-belief-nets) |
+| <a name="imagenet-dataset"></a>2009 | [ImageNet 用人工标注建立图像库](../../zh-CN.md#imagenet-dataset) |
+| <a name="imagenet"></a>2012 | [AlexNet 在 ImageNet 图像识别赛中胜出](../../zh-CN.md#imagenet) |
+| <a name="dqn"></a>2015-02-25 | [深度强化学习接受 49 款游戏检验](../../zh-CN.md#dqn) |
+| <a name="tensorflow"></a>2015-11-09 | [谷歌开源 TensorFlow](../../zh-CN.md#tensorflow) |
+| <a name="resnet"></a>2015-12-10 | [残差网络让上百层的模型更容易训练](../../zh-CN.md#resnet) |
+| <a name="transformer"></a>2017-06-12 | [Transformer 改变语言模型的设计](../../zh-CN.md#transformer) |
+| <a name="china-ai-plan"></a>2017-07-20 | [中国公布新一代人工智能发展规划](../../zh-CN.md#china-ai-plan) |
+| <a name="idx-dr"></a>2018-04-11 | [美国准许自主筛查糖尿病眼病](../../zh-CN.md#idx-dr) |
+| <a name="gpt-2"></a>2019-02 | [GPT-2 分阶段发布](../../zh-CN.md#gpt-2) |
+| <a name="gpt-3"></a>2020-05-28 | [GPT-3 展示少样本学习](../../zh-CN.md#gpt-3) |
+| <a name="alphafold"></a>2020-11 | [AlphaFold2 在国际蛋白质结构盲测中领先](../../zh-CN.md#alphafold) |
+| <a name="afdb"></a>2021-07 | [蛋白质结构预测数据库上线](../../zh-CN.md#afdb) |
+| <a name="fishing-vessels"></a>2024-01-03 | [卫星图像揭示工业捕鱼的监测盲区](../../zh-CN.md#fishing-vessels) |
+| <a name="floods"></a>2024-03-20 | [缺少水文站的河流接入洪水预报](../../zh-CN.md#floods) |
+| <a name="alphafold-3"></a>2024-05-08 | [AlphaFold 3 扩展到分子间相互作用](../../zh-CN.md#alphafold-3) |
+| <a name="o1"></a>2024-09-12 | [o1 预览版增加答题时的计算量](../../zh-CN.md#o1) |
+| <a name="nobel-physics"></a>2024-10-08 | [神经网络基础研究获诺贝尔物理学奖](../../zh-CN.md#nobel-physics) |
+| <a name="nobel-chemistry"></a>2024-10-09 | [蛋白质设计和结构预测获诺贝尔化学奖](../../zh-CN.md#nobel-chemistry) |
+| <a name="deepseek"></a>2025-01 | [DeepSeek-R1 开放推理模型权重](../../zh-CN.md#deepseek) |
+| <a name="contrails"></a>2025-01-15 | [航空公司用 AI 预报避开易形成尾迹云的区域](../../zh-CN.md#contrails) |
+| <a name="deep-research"></a>2025-02-02 | [ChatGPT 推出深度研究功能](../../zh-CN.md#deep-research) |
+| <a name="weather"></a>2025-02-25 | [欧洲中期天气预报中心正式运行 AI 预报系统](../../zh-CN.md#weather) |
+| <a name="firesat"></a>2025-07-23 | [FireSat 公布首批山火监测影像](../../zh-CN.md#firesat) |
+| <a name="screening"></a>2026-01-31 | [瑞典 MASAI 试验公布两轮筛查间的随访结果](../../zh-CN.md#screening) |
+
+[← 经济发展](12-economy.md) · [返回目录](../../README.md#questions) · [制造与体力劳动 →](14-labor.md)　·　2026 年 12 月 23 日

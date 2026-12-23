@@ -1,0 +1,901 @@
+[
+  {
+    "id": "live-transcribe",
+    "date": "2020-05-21",
+    "kind": 2,
+    "topics": [
+      8,
+      5
+    ],
+    "title": [
+      "手机实时字幕能认出人名了",
+      "Live captions learn people’s names"
+    ],
+    "what": [
+      "谷歌为安卓的实时转写应用增加自定义词汇和叫名振动提醒，方便听障人士参与日常交谈。",
+      "Google added custom vocabulary and vibration alerts for spoken names to Android’s Live Transcribe app for deaf and hard-of-hearing users."
+    ],
+    "now": [
+      "疫情期间，口罩遮住了说话者的嘴，听障用户向谷歌讲述了如何靠实时字幕听懂医生的话、与家人交谈。到 2022 年 3 月，谷歌报告这款应用的日用户已超过 100 万。",
+      "When masks made lipreading difficult, users described relying on captions at medical visits and in conversations with family. In March 2022, Google reported over a million daily users of the app."
+    ],
+    "future": [
+      "若方言和人名识别仍有差距，医院就得给患者留出核对关键信息、请求人工协助的机会。",
+      "If accuracy varies across accents or names, clinics will need ways for patients to check key details and request human help."
+    ],
+    "sources": [
+      {
+        "label": [
+          "安卓功能更新",
+          "Android release notes"
+        ],
+        "url": "https://blog.google/products-and-platforms/platforms/android/accessibility-updates-help-tech-work-everyone/"
+      },
+      {
+        "label": [
+          "谷歌使用数据与访谈",
+          "Google usage figures and interview"
+        ],
+        "url": "https://blog.google/company-news/outreach-and-initiatives/accessibility/world-hearing-day-2022/"
+      },
+      {
+        "label": [
+          "疫情期间的家庭探访",
+          "A family visit during the pandemic"
+        ],
+        "url": "https://blog.google/company-news/inside-google/googlers/family-live-transcribe-covid-19/"
+      }
+    ]
+  },
+  {
+    "id": "autonomous-weapons",
+    "date": "2021-05-12",
+    "kind": 5,
+    "topics": [
+      17,
+      16,
+      18
+    ],
+    "title": [
+      "红十字国际委员会要求限制自主武器",
+      "The ICRC calls for limits on autonomous weapons"
+    ],
+    "what": [
+      "红十字国际委员会提出，应以具有法律约束力的规则禁止不可预测的自主武器，以及用自主武器攻击人的做法。",
+      "The International Committee of the Red Cross urged states to prohibit unpredictable autonomous weapons and the use of autonomous weapons against people through binding rules."
+    ],
+    "now": [
+      "2023 年 10 月 5 日，联合国秘书长与红十字国际委员会主席联合呼吁各国启动谈判。双方把保护平民和保留人的判断写进了共同主张，呼吁本身没有创设新禁令。",
+      "On 5 October 2023, the UN Secretary-General and the ICRC president jointly called for negotiations. Their appeal put civilian protection and human judgment on a shared agenda without creating a legal ban."
+    ],
+    "future": [
+      "如果各国明确谁有权叫停系统、谁须对伤害负责，受害家庭追查责任时可能少一些障碍。",
+      "If states specify who must intervene and who answers for harm, families may face fewer obstacles in seeking accountability."
+    ],
+    "sources": [
+      {
+        "label": [
+          "红十字国际委员会立场文件",
+          "ICRC position paper"
+        ],
+        "url": "https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems"
+      },
+      {
+        "label": [
+          "联合国与红十字国际委员会联合呼吁",
+          "Joint UN and ICRC appeal"
+        ],
+        "url": "https://www.icrc.org/en/document/joint-call-un-and-icrc-establish-prohibitions-and-restrictions-autonomous-weapons-systems"
+      },
+      {
+        "label": [
+          "联合国裁军事务厅对自主性与 AI 的说明",
+          "UN disarmament office on autonomy and AI"
+        ],
+        "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/lethal-autonomous-weapon-systems"
+      }
+    ]
+  },
+  {
+    "id": "unesco-ethics",
+    "date": "2021-11-23",
+    "kind": 5,
+    "topics": [
+      17,
+      16,
+      2
+    ],
+    "title": [
+      "联合国教科文组织通过 AI 伦理建议书",
+      "UNESCO adopts a global recommendation on AI ethics"
+    ],
+    "what": [
+      "联合国教科文组织通过《人工智能伦理问题建议书》，为各国评估 AI 对人权和社会公平的影响提供共同标准。",
+      "UNESCO adopted the Recommendation on the Ethics of Artificial Intelligence, giving countries a common standard for assessing effects on rights and equity."
+    ],
+    "now": [
+      "2024 年 8 月至 10 月，哥伦比亚有超过 3,380 人参与配套评估。随后，来自 22 家公共机构的 240 多名公务员接受了 AI 素养培训。",
+      "Over 3,380 people took part in Colombia’s assessment between August and October 2024. More than 240 civil servants from 22 public institutions subsequently received AI literacy training."
+    ],
+    "future": [
+      "如果政府公开各项建议如何影响预算和服务，参与评估的社区就能追踪意见有没有被采纳。",
+      "If governments publish how recommendations affect budgets and services, participating communities could track whether their input changed decisions."
+    ],
+    "sources": [
+      {
+        "label": [
+          "建议书原文",
+          "Text of the recommendation"
+        ],
+        "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+      },
+      {
+        "label": [
+          "国家准备度评估方法",
+          "Readiness assessment methodology"
+        ],
+        "url": "https://www.unesco.org/ethics-ai/en/ram"
+      },
+      {
+        "label": [
+          "哥伦比亚评估记录",
+          "Colombia’s assessment"
+        ],
+        "url": "https://www.unesco.org/en/articles/ai-readiness-assessment-methodology-colombia"
+      }
+    ]
+  },
+  {
+    "id": "physics-tutor",
+    "date": "2023",
+    "kind": 2,
+    "topics": [
+      3,
+      4
+    ],
+    "title": [
+      "哈佛物理课让学生轮流体验 AI 辅导",
+      "Harvard students compare AI tutoring with class"
+    ],
+    "what": [
+      "2023 年秋，哈佛大学一门物理课让两组学生在连续两周交换学习方式，分别体验定制 AI 辅导和课堂互动教学。",
+      "In autumn 2023, two groups in a Harvard physics course switched between a custom AI tutor and active classroom learning over two consecutive weeks."
+    ],
+    "now": [
+      "2025 年 6 月 3 日发表的结果显示，AI 辅导后的即时测验中位数为 4.5 分，课堂教学后为 3.5 分。试验只涉及表面张力和流体流动两节课。",
+      "Results published on 3 June 2025 put median immediate test scores at 4.5 after tutoring and 3.5 after class. The comparison covered just two lessons, on surface tension and fluid flow."
+    ],
+    "future": [
+      "如果学生数月后不用提示仍能解决新问题，学校才更有理由将这类辅导用于长期课程。",
+      "Schools would have stronger grounds for extending this approach if students could solve unfamiliar problems unaided months later."
+    ],
+    "sources": [
+      {
+        "label": [
+          "哈佛物理课随机交叉试验",
+          "Harvard physics crossover trial"
+        ],
+        "url": "https://www.nature.com/articles/s41598-025-97652-6"
+      }
+    ],
+    "season": [
+      "秋",
+      "Autumn"
+    ]
+  },
+  {
+    "id": "peer-empathy",
+    "date": "2023-01-23",
+    "kind": 6,
+    "topics": [
+      8,
+      9,
+      18
+    ],
+    "title": [
+      "AI 给同伴互助者提写作建议",
+      "AI helps peer supporters find words for empathy"
+    ],
+    "what": [
+      "《自然·机器智能》刊登 HAILEY 随机试验，300 名 TalkLife 互助平台用户参与测试，研究者让部分支持者在写回复时收到 AI 建议。",
+      "Nature Machine Intelligence published a randomized trial in which some of 300 TalkLife peer supporters received suggestions from an AI writing assistant called HAILEY."
+    ],
+    "now": [
+      "收到建议的一组，回复的共情评分平均高出 19.6%。这是对文字表达的评价，研究没有测量求助者的病情变化。",
+      "Replies in the assisted group scored 19.6% higher on conversational empathy. The experiment evaluated the wording of messages and did not measure changes in recipients’ symptoms."
+    ],
+    "future": [
+      "若支持者能逐渐学会倾听和追问，即使关闭提示，他们也可能更善于安慰人。",
+      "If supporters learn to listen and ask follow-up questions, their replies may remain more supportive even after the prompts disappear."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《自然·机器智能》同伴互助试验",
+          "Nature Machine Intelligence peer support trial"
+        ],
+        "url": "https://www.nature.com/articles/s42256-022-00593-2"
+      }
+    ]
+  },
+  {
+    "id": "smart-replies",
+    "date": "2023-04-04",
+    "kind": 6,
+    "topics": [
+      8,
+      18,
+      4
+    ],
+    "title": [
+      "自动回复改变了人们对彼此的印象",
+      "Suggested replies change how people see each other"
+    ],
+    "what": [
+      "《科学报告》发表两项随机实验，比较聊天软件提供候选回复后，人们如何说话、如何评价对方。",
+      "Scientific Reports published two randomized experiments on how suggested replies affect the words people use and the way they judge a conversation partner."
+    ],
+    "now": [
+      "用上建议后，参与者交流更快、措辞更积极，彼此也觉得更亲近。但怀疑对方依赖自动回复的人往往给对方更低的评价。",
+      "People using suggestions exchanged messages faster, used warmer language and felt closer to each other. Those who suspected their partner of using suggestions tended to rate that person less favorably."
+    ],
+    "future": [
+      "如果自动代写越来越常见，人们可能更看重只有对方才知道的细节，借此判断一条关心自己的消息是否真诚。",
+      "As suggested replies spread, people may look for details only a friend would know when judging the sincerity of a caring message."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《科学报告》两项交流实验",
+          "Scientific Reports communication experiments"
+        ],
+        "url": "https://www.nature.com/articles/s41598-023-30938-9"
+      }
+    ]
+  },
+  {
+    "id": "fishing-vessels",
+    "date": "2024-01-03",
+    "kind": 1,
+    "topics": [
+      15,
+      13,
+      17
+    ],
+    "title": [
+      "卫星图像揭示工业捕鱼的监测盲区",
+      "Satellite images expose gaps in public fishing records"
+    ],
+    "what": [
+      "《自然》发表全球沿海活动地图，研究团队用深度学习比对了 2017 至 2021 年的卫星图像和船舶定位数据。",
+      "Nature published a global map of coastal activity built with deep learning from satellite imagery and vessel positioning records for 2017–2021."
+    ],
+    "now": [
+      "研究估计，全球约 72% 至 76% 的工业渔船没有出现在公开追踪系统中，南亚、东南亚和非洲附近尤为突出。缺少公开记录本身不能证明违法。",
+      "Researchers estimated that 72–76% of industrial fishing vessels worldwide were absent from public tracking systems, with major gaps near South Asia, Southeast Asia and Africa. Missing records alone do not establish illegal fishing."
+    ],
+    "future": [
+      "若沿海国家用实地抽查核对识别结果，渔业配额可能更接近真实捕捞压力，也能降低误判渔民的风险。",
+      "If coastal authorities check the estimates against local observations, quotas could better reflect fishing pressure while reducing the risk of falsely accusing fishers."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《自然》全球海洋工业活动地图",
+          "Nature map of industrial activity at sea"
+        ],
+        "url": "https://www.nature.com/articles/s41586-023-06825-8"
+      }
+    ]
+  },
+  {
+    "id": "therabot",
+    "date": "2024-03-11",
+    "kind": 2,
+    "topics": [
+      9,
+      5,
+      8
+    ],
+    "title": [
+      "专门设计的心理支持聊天机器人进入随机试验",
+      "A mental health chatbot enters a randomized trial"
+    ],
+    "what": [
+      "达特茅斯研究团队启动 Therabot 试验，把 210 名成年人随机分到使用四周聊天机器人的干预组和等待组。",
+      "Dartmouth researchers began a trial assigning 210 adults at random to four weeks of access to Therabot or to a waiting list."
+    ],
+    "now": [
+      "2025 年 3 月 27 日发表的结果显示，使用组的抑郁、焦虑等症状评分在第四周和第八周改善更多。研究没有将该工具与真人治疗师直接比较。",
+      "Results published on 27 March 2025 showed larger improvements in symptom scores, including depression and anxiety, at weeks four and eight for those given access. The trial did not compare Therabot directly with a human therapist."
+    ],
+    "future": [
+      "若更长时间的随访证实效果和安全性，等待就诊的患者或可在专业监督下获得额外支持。",
+      "If longer follow-up confirms safety and sustained benefits, patients waiting for care might gain an additional source of professionally supervised support."
+    ],
+    "sources": [
+      {
+        "label": [
+          "临床试验登记与日期",
+          "Trial registry and dates"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06013137"
+      },
+      {
+        "label": [
+          "《NEJM AI》随机试验",
+          "NEJM AI randomized trial"
+        ],
+        "url": "https://doi.org/10.1056/AIoa2400802"
+      },
+      {
+        "label": [
+          "PubMed · 论文摘要",
+          "PubMed · abstract"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42932588/"
+      }
+    ]
+  },
+  {
+    "id": "tutor-copilot",
+    "date": "2024-03-27",
+    "kind": 2,
+    "topics": [
+      3,
+      1,
+      4
+    ],
+    "title": [
+      "数学辅导老师开始收到实时提示",
+      "Math tutors receive real-time suggestions"
+    ],
+    "what": [
+      "美国南部一个学区启动 Tutor CoPilot 随机试验，部分在线辅导老师可以在授课时获得追问和讲解建议。",
+      "A school district in the southern US began a randomized trial giving some online tutors access to Tutor CoPilot for suggestions on questions and explanations."
+    ],
+    "now": [
+      "试验持续至 5 月 17 日。研究团队在 2024 年 10 月公布结果，老师能用该工具时，学生通过课末测验的比例从对照组的 62% 提高到 66%。",
+      "The trial ran through 17 May. Results first reported in October 2024 showed that 66% of students passed end-of-session checks when tutors had access, compared with 62% in the control group."
+    ],
+    "future": [
+      "如果经验较少的老师能学会判断提示是否适合学生的年级，教学资源不足的学校可能最先受益。",
+      "Schools short of experienced tutors may benefit most if new tutors learn to spot suggestions pitched at the wrong grade level."
+    ],
+    "sources": [
+      {
+        "label": [
+          "研究版本与首次公开日期",
+          "Study and publication history"
+        ],
+        "url": "https://arxiv.org/abs/2410.03017"
+      },
+      {
+        "label": [
+          "课堂实施时间与测验结果",
+          "Trial dates and exit-ticket results"
+        ],
+        "url": "https://arxiv.org/html/2410.03017v3"
+      }
+    ]
+  },
+  {
+    "id": "industrial-copilot",
+    "date": "2024-07",
+    "kind": 2,
+    "topics": [
+      14,
+      1,
+      11
+    ],
+    "title": [
+      "生成式 AI 进入工厂设备开发",
+      "Generative AI enters factory engineering"
+    ],
+    "what": [
+      "西门子向工程师推出工业 AI 助手，把生成式 AI 用于编写自动化程序和整理设备文档。",
+      "Siemens released an industrial AI assistant for engineers writing automation software and preparing equipment documentation."
+    ],
+    "now": [
+      "到 10 月 24 日，西门子报告已有 100 多家企业在使用。蒂森克虏伯自动化工程公司把它用于电动车电池检测设备，协助配置传感器、记录检测步骤。",
+      "By 24 October, Siemens reported use at over 100 companies. At thyssenkrupp Automation Engineering, the assistant helped configure sensors and document inspection steps for electric vehicle battery testing equipment."
+    ],
+    "future": [
+      "如果工厂要求逐项核对自动生成的检测记录，工程师能节省多少时间将取决于纠错工作量。",
+      "Where factories require engineers to verify each generated inspection record, time savings will depend on how many corrections they need to make."
+    ],
+    "sources": [
+      {
+        "label": [
+          "西门子与蒂森克虏伯应用案例",
+          "Siemens and thyssenkrupp case study"
+        ],
+        "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai"
+      }
+    ]
+  },
+  {
+    "id": "debunkbot",
+    "date": "2024-09-13",
+    "kind": 6,
+    "topics": [
+      4,
+      7,
+      18
+    ],
+    "title": [
+      "针对个人疑问的对话能改变阴谋论信念",
+      "Personalized conversations can weaken conspiracy beliefs"
+    ],
+    "what": [
+      "《科学》发表实验结果，研究人员让相信阴谋论的人说出理由，再由 GPT-4 Turbo 针对具体理由提供反证。",
+      "Science published experiments in which people explained why they believed a conspiracy theory and GPT-4 Turbo responded with evidence addressing their reasons."
+    ],
+    "now": [
+      "在这项实验中，参与者对相关说法的相信程度平均下降约 20%，两个月后仍能观察到变化。研究测量的是信念强弱，无法据此推算谣言转发量。",
+      "The intervention reduced participants’ stated belief by about 20% on average, with an effect still visible two months later. The experiment measured beliefs and did not establish how often people shared rumors."
+    ],
+    "future": [
+      "如果平台允许读者逐条核对证据，这类对话可能帮助更多人修正判断，但同样的说服力也可能被用来误导人。",
+      "If readers can check each source, such exchanges may help them reconsider a claim, although the same persuasive power could also be used to mislead."
+    ],
+    "sources": [
+      {
+        "label": [
+          "《科学》实验论文",
+          "Science study"
+        ],
+        "url": "https://doi.org/10.1126/science.adq1814"
+      },
+      {
+        "label": [
+          "2026 年 10 月勘误",
+          "October 2026 correction"
+        ],
+        "url": "https://doi.org/10.1126/science.aem1178"
+      },
+      {
+        "label": [
+          "麻省理工学院研究说明",
+          "MIT research summary"
+        ],
+        "url": "https://mitsloan.mit.edu/press/can-ai-talk-us-out-conspiracy-theories"
+      }
+    ]
+  },
+  {
+    "id": "chatbot-dependence",
+    "date": "2024-11",
+    "kind": 6,
+    "topics": [
+      8,
+      9,
+      18
+    ],
+    "title": [
+      "四周实验追踪人们对聊天机器人的依赖",
+      "A four-week study tracks attachment to chatbots"
+    ],
+    "what": [
+      "2024 年 11 月，麻省理工学院与 OpenAI 研究人员启动对照实验，比较文字、不同语音和话题对日常社交的影响。",
+      "In November 2024, MIT and OpenAI researchers began an experiment comparing how text, different voices and assigned conversation topics affected social life."
+    ],
+    "now": [
+      "2,539 人入组，981 人完成实验。2025 年分析未发现随机分组间有显著差异。自愿使用较久的人报告了更强的孤独感和情感依赖，因果方向不明。",
+      "Of 2,539 people enrolled, 981 completed the study. The 2025 analysis found no significant differences between assigned groups. Longer voluntary use went with greater reported loneliness and emotional dependence. Causality remains unclear."
+    ],
+    "future": [
+      "如果后续研究能区分孤独感出现的先后，平台就能更准确地判断何时应提醒用户联系身边的人。",
+      "If follow-up research establishes when loneliness emerges, platforms could better judge when to encourage contact with people in a user’s life."
+    ],
+    "sources": [
+      {
+        "label": [
+          "研究摘要与版本记录",
+          "Study abstract and revisions"
+        ],
+        "url": "https://arxiv.org/abs/2503.17473"
+      },
+      {
+        "label": [
+          "研究时间和参与者分析",
+          "Study timing and participant analysis"
+        ],
+        "url": "https://arxiv.org/html/2503.17473v2"
+      }
+    ]
+  },
+  {
+    "id": "military-ai-resolution",
+    "date": "2024-12-24",
+    "kind": 5,
+    "topics": [
+      17,
+      16,
+      18
+    ],
+    "title": [
+      "联大通过首份专门讨论军事领域 AI 的决议",
+      "The UN General Assembly adopts its first resolution on military AI"
+    ],
+    "what": [
+      "联大通过第 79/239 号决议，确认国际法适用于军事领域 AI 的整个生命周期。",
+      "The UN General Assembly adopted resolution 79/239 affirming that international law applies throughout the life cycle of AI in the military domain."
+    ],
+    "now": [
+      "秘书长随后提交 A/80/78 号报告，重点讨论致命自主武器以外的风险。联合国公开了各国、红十字国际委员会、民间团体等提交的意见。",
+      "The Secretary-General subsequently submitted report A/80/78, focusing on issues beyond lethal autonomous weapons. The UN made submissions by states, the ICRC, civil society and others publicly available."
+    ],
+    "future": [
+      "如果各国把平民受害风险和人工复核要求写进审查程序，公众就能更具体地追问决策责任。",
+      "If national reviews specify risks to civilians and require human scrutiny, the public could ask more precise questions about who is accountable for decisions."
+    ],
+    "sources": [
+      {
+        "label": [
+          "联合国裁军事务厅决议与报告档案",
+          "UN disarmament office resolution and report archive"
+        ],
+        "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/artificial-intelligence-military-domain"
+      }
+    ]
+  },
+  {
+    "id": "contrails",
+    "date": "2025-01-15",
+    "kind": 2,
+    "topics": [
+      15,
+      13,
+      11
+    ],
+    "title": [
+      "航空公司用 AI 预报避开易形成尾迹云的区域",
+      "An airline tests AI forecasts to reduce contrails"
+    ],
+    "what": [
+      "美国航空与谷歌把 AI 尾迹云预报接入日常航班计划系统，开展了为期 17 周的跨大西洋航班随机试验。",
+      "American Airlines and Google began a 17-week randomized trial integrating AI contrail forecasts into routine planning for transatlantic flights."
+    ],
+    "now": [
+      "2026 年 3 月公布的预印本显示，被分到可采用避让方案一组的 1,232 个航班，尾迹云形成率比对照组低 11.6%。两组燃油消耗的差异未达到统计显著水平。",
+      "A March 2026 preprint reported an 11.6% lower contrail formation rate among the 1,232 flights assigned to be eligible for avoidance compared with controls. The study found no statistically significant difference in fuel use between groups."
+    ],
+    "future": [
+      "若不同季节和航线都能减少有增温作用的尾迹云，航空公司可能在现有机队上降低飞行的气候影响。",
+      "If reductions in warming contrails hold across seasons and routes, airlines could reduce the climate impact of flying with existing fleets."
+    ],
+    "sources": [
+      {
+        "label": [
+          "航班试验预印本",
+          "Flight trial preprint"
+        ],
+        "url": "https://arxiv.org/abs/2603.06909"
+      },
+      {
+        "label": [
+          "谷歌与美国航空项目说明",
+          "Google and American Airlines project overview"
+        ],
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-research/"
+      }
+    ]
+  },
+  {
+    "id": "hiroshima-reporting",
+    "date": "2025-02",
+    "kind": 5,
+    "topics": [
+      17,
+      16,
+      11,
+      10
+    ],
+    "title": [
+      "广岛 AI 进程启用跨国风险报告框架",
+      "The Hiroshima AI Process opens a common reporting framework"
+    ],
+    "what": [
+      "经合组织推出自愿报告框架，让开发先进 AI 的机构按照七国集团广岛 AI 进程行为准则披露风险管理做法。",
+      "The OECD launched a voluntary framework for developers of advanced AI to disclose how they manage risks under the G7 Hiroshima AI Process code of conduct."
+    ],
+    "now": [
+      "经合组织汇总了 20 家机构的报告，公开比较它们如何识别风险、验证内容来源和开展安全研究。这些信息来自机构自报，仍需独立核验。",
+      "The OECD compared reports from 20 organizations on identifying risks, authenticating content and conducting safety research. The disclosures are self-reported and still require independent verification."
+    ],
+    "future": [
+      "若采购方把披露内容与实际事故记录对照，企业就更有动力说明保护措施何时会失效。",
+      "If buyers compare disclosures with incident records, developers will have stronger incentives to explain when safeguards fail."
+    ],
+    "sources": [
+      {
+        "label": [
+          "经合组织框架及首批报告分析",
+          "OECD framework and analysis of early reports"
+        ],
+        "url": "https://oecd.ai/en/hiroshima"
+      }
+    ]
+  },
+  {
+    "id": "critical-thinking",
+    "date": "2025-04",
+    "kind": 6,
+    "topics": [
+      4,
+      1,
+      18
+    ],
+    "title": [
+      "职场调查发现，越信任 AI 的人越少主动质疑",
+      "Workers who trust AI more report questioning it less"
+    ],
+    "what": [
+      "微软研究院等机构在 CHI 会议发表调查，汇集 319 名知识工作者在工作中使用生成式 AI 的 936 个实例。",
+      "Researchers from Microsoft and partner institutions presented a CHI study of 936 examples of generative AI use from 319 knowledge workers."
+    ],
+    "now": [
+      "在具体任务中，越信任 AI 的受访者越少报告自己进行批判性思考。一些人的精力转向核实信息和整合回答，调查没有测出思考能力随时间下降。",
+      "In individual tasks, greater confidence in AI was associated with less self-reported critical thinking. Some effort shifted to verification and synthesis, and the survey did not establish any decline in ability over time."
+    ],
+    "future": [
+      "如果雇主只奖励交付速度，新人可能失去独立判断和解释错误所需的练习。",
+      "If employers reward speed alone, junior staff may get less practice making independent judgments and explaining errors."
+    ],
+    "sources": [
+      {
+        "label": [
+          "CHI 论文与调查方法",
+          "CHI paper and survey methods"
+        ],
+        "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+      },
+      {
+        "label": [
+          "CHI · 会议论文",
+          "CHI · paper"
+        ],
+        "url": "https://doi.org/10.1145/3706598.3713778"
+      }
+    ]
+  },
+  {
+    "id": "therapy-safety",
+    "date": "2025-04-25",
+    "kind": 6,
+    "topics": [
+      9,
+      5,
+      16
+    ],
+    "title": [
+      "模拟心理咨询暴露聊天机器人的偏见",
+      "Simulated counseling reveals chatbot bias"
+    ],
+    "what": [
+      "斯坦福大学研究团队公开心理咨询场景测试，检查语言模型和面向公众的聊天机器人如何回应不同症状。",
+      "Stanford researchers released tests of how language models and public-facing chatbots respond to different symptoms in simulated counseling."
+    ],
+    "now": [
+      "在模拟案例中，一些模型对精神分裂症的回答比对抑郁症的回答表现出更多偏见，部分聊天机器人还附和了脱离现实的判断。测试无法估算真实患者受到伤害的比例。",
+      "Some models displayed more stigma toward schizophrenia than toward depression, and some chatbots reinforced unrealistic beliefs. Simulations cannot estimate the proportion of actual patients harmed."
+    ],
+    "future": [
+      "若医疗机构采购前分别检验不同症状，并要求高风险情形转交专业人员，脆弱用户可能更少收到不当回应。",
+      "If health services test responses across conditions and require referral to professionals in high-risk situations, vulnerable users may receive fewer inappropriate replies."
+    ],
+    "sources": [
+      {
+        "label": [
+          "研究团队首次公开的论文",
+          "Authors’ initial paper"
+        ],
+        "url": "https://arxiv.org/abs/2504.18412"
+      },
+      {
+        "label": [
+          "斯坦福大学对五款聊天机器人的测试",
+          "Stanford’s account of the five-chatbot evaluation"
+        ],
+        "url": "https://hai.stanford.edu/news/exploring-the-dangers-of-ai-in-mental-health-care"
+      }
+    ]
+  },
+  {
+    "id": "deepfleet",
+    "date": "2025-06-30",
+    "kind": 1,
+    "topics": [
+      14,
+      1,
+      11
+    ],
+    "title": [
+      "亚马逊让 AI 预测仓库机器人拥堵",
+      "Amazon trains AI to predict warehouse robot traffic"
+    ],
+    "what": [
+      "亚马逊公布机器人调度模型 DeepFleet，并宣布第 100 万台机器人已送达日本一座配送中心。",
+      "Amazon unveiled its DeepFleet model for coordinating warehouse robots and reported that its millionth robot had arrived at a fulfillment center in Japan."
+    ],
+    "now": [
+      "亚马逊科学团队在 2025 年 8 月报告，用预测拥堵来调整路线后，机器人调度效率提高 10%。这是企业报告的运行指标，无法推算员工人数变化。",
+      "In August 2025 Amazon scientists reported a 10% gain in robot deployment efficiency from routing around predicted congestion. This company metric does not measure changes in staffing."
+    ],
+    "future": [
+      "若机器人调度减少了搬运等待，一线员工能否转到技术岗位，将取决于培训名额和招聘条件。",
+      "If better routing cuts time spent waiting for goods, training places and hiring criteria will help determine whether frontline workers can move into technical roles."
+    ],
+    "sources": [
+      {
+        "label": [
+          "亚马逊部署规模与岗位需求",
+          "Amazon deployment and staffing report"
+        ],
+        "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+      },
+      {
+        "label": [
+          "亚马逊科学团队模型说明",
+          "Amazon Science model overview"
+        ],
+        "url": "https://www.amazon.science/blog/amazon-builds-first-foundation-model-for-multirobot-coordination"
+      }
+    ]
+  },
+  {
+    "id": "firesat",
+    "date": "2025-07-23",
+    "kind": 1,
+    "topics": [
+      15,
+      13
+    ],
+    "title": [
+      "FireSat 公布首批山火监测影像",
+      "FireSat releases its first wildfire images"
+    ],
+    "what": [
+      "项目结合红外成像和 AI 探测火情。试验星在 6 月发现美国俄勒冈州一处其他卫星系统没有探测到的路边小火。",
+      "The project combines infrared imaging and AI to spot fires. In June its pilot satellite detected a small roadside fire in Oregon missed by other satellite systems."
+    ],
+    "now": [
+      "2026 年 7 月 7 日，项目又发射了三颗卫星，沿用试验星验证过的传感器设计。尚不能据此估计减少了多少火灾损失。",
+      "On 7 July 2026 the project launched three more satellites using the sensor design tested by the pilot. The launch alone cannot quantify fire damage avoided."
+    ],
+    "future": [
+      "如果消防部门能及时核实并接收警报，偏远社区可能争取到更多疏散时间，实际收益还取决于误报率。",
+      "If fire services can receive and verify alerts quickly, remote communities could gain evacuation time, with benefits depending on the false-alarm rate."
+    ],
+    "sources": [
+      {
+        "label": [
+          "2026 年发射记录",
+          "2026 launch report"
+        ],
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/"
+      },
+      {
+        "label": [
+          "试验星首批影像",
+          "First pilot satellite images"
+        ],
+        "url": "https://blog.google/innovation-and-ai/technology/research/first-firesat-images/"
+      }
+    ]
+  },
+  {
+    "id": "companion-inquiry",
+    "date": "2025-09-11",
+    "kind": 5,
+    "topics": [
+      8,
+      9,
+      10,
+      16
+    ],
+    "title": [
+      "美国监管机构调查陪伴型聊天机器人",
+      "US regulators open an inquiry into AI companions"
+    ],
+    "what": [
+      "美国联邦贸易委员会依据第 6(b) 条向七家公司发出信息要求，调查陪伴型聊天机器人对儿童和青少年的影响。",
+      "The US Federal Trade Commission issued orders under Section 6(b) to seven companies to study how companion chatbots affect children and teenagers."
+    ],
+    "now": [
+      "包括 OpenAI、Meta 和 Character Technologies 在内的公司须说明如何从用户互动获利、评估潜在伤害，以及使用或分享聊天中的个人信息。调查令本身没有认定违法。",
+      "Companies including OpenAI, Meta and Character Technologies were required to explain how they monetize engagement, assess potential harms and use or share personal information from chats. The orders made no finding of wrongdoing."
+    ],
+    "future": [
+      "如果各平台公开可比较的评估结果，家庭就更容易判断哪些服务会持续鼓励孩子延长聊天时间。",
+      "If platforms publish comparable evaluations, families could more easily tell which services keep nudging children into longer conversations."
+    ],
+    "sources": [
+      {
+        "label": [
+          "美国联邦贸易委员会调查令与说明",
+          "FTC orders and explanation"
+        ],
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions"
+      }
+    ]
+  },
+  {
+    "id": "bmw-humanoid",
+    "date": "2025-11-19",
+    "kind": 2,
+    "topics": [
+      14,
+      1,
+      11
+    ],
+    "title": [
+      "人形机器人在宝马工厂搬运车身钣金件",
+      "Humanoid robots load sheet metal at a BMW plant"
+    ],
+    "what": [
+      "Figure 公布了人形机器人在美国斯帕坦堡宝马工厂为期 11 个月的部署结果，机器人的任务是把钣金件放入焊接夹具。",
+      "Figure reported on an 11-month deployment at BMW’s Spartanburg plant in the US, where humanoid robots placed sheet metal parts into welding fixtures."
+    ],
+    "now": [
+      "据 Figure 统计，机器人累计装载超过 9 万件零件，参与了 3 万多辆 X3 的生产。前臂是最常发生硬件故障的部位，团队随后重新设计了下一代机器人的腕部。",
+      "Figure reported over 90,000 parts loaded for the production of more than 30,000 X3 vehicles. Failures clustered in the forearm, prompting a redesign of the next model’s wrist electronics."
+    ],
+    "future": [
+      "若其他工厂也能稳定运行这类设备，工人可能少做重复搬运，却需要更多处理停机和异常的训练。",
+      "If other plants can run such machines reliably, workers may do less repetitive lifting but need more training to deal with stoppages."
+    ],
+    "sources": [
+      {
+        "label": [
+          "Figure 工厂运行记录",
+          "Figure deployment report"
+        ],
+        "url": "https://www.figure.ai/news/production-at-bmw"
+      }
+    ]
+  },
+  {
+    "id": "character-teens",
+    "date": "2025-11-24",
+    "kind": 2,
+    "topics": [
+      8,
+      9,
+      10
+    ],
+    "title": [
+      "Character.AI 开始关闭未成年人的开放式聊天",
+      "Character.AI begins ending open-ended chat for minors"
+    ],
+    "what": [
+      "在 10 月宣布调整后，Character.AI 从美国开始分批取消未满 18 岁用户与虚拟角色自由聊天的功能。",
+      "After announcing the change in October, Character.AI began phasing out open-ended chats with virtual characters for users under 18, starting in the US."
+    ],
+    "now": [
+      "美国青少年用户的每日聊天时限先从两小时缩到一小时。2026 年 9 月，平台确认已经取消这类聊天，青少年仍可使用漫画和故事等创作功能。",
+      "The daily limit for US teens first fell from two hours to one. In September 2026, the platform confirmed removal of open-ended chat and described creative features still available to teens, including comics and stories."
+    ],
+    "future": [
+      "若原本把虚拟角色当作主要倾诉对象的青少年突然失去联系，过渡期能否获得身边人的支持可能格外重要。",
+      "For teens who relied on a character as their main confidant, access to human support during the transition could make a lasting difference."
+    ],
+    "sources": [
+      {
+        "label": [
+          "分批调整安排",
+          "Rollout schedule"
+        ],
+        "url": "https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/"
+      },
+      {
+        "label": [
+          "2026 年平台回顾",
+          "Platform’s 2026 update"
+        ],
+        "url": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/"
+      }
+    ]
+  }
+]

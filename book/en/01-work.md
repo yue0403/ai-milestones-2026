@@ -1,71 +1,50 @@
-[Contents](../../README.md#questions) · [Full edition](../../en.md#work) · [简体中文](../zh-CN/01-work.md#work)
+[Questions](../../README.md#questions) · [Full edition](../../en.md#work) · [简体中文](../zh-CN/01-work.md)
 
 <a name="work"></a>
 
 # 01 · How does AI affect jobs?
 
-> Some support staff resolve more cases with AI, while some writing and coding assignments have become scarcer. For newcomers, two things matter in particular. How many people are employers hiring, and which tasks still give beginners a chance to learn?
+> **Conclusion**　AI helps some beginners get up to speed, while some entry-level assignments have become harder to find. For graduates, the first change may be in who gets hired.
 
-3 milestones · Through 23 December 2026
+**Evidence**　Across 5,172 support agents, access to an assistant raised resolutions per hour by 15% on average, with larger gains for beginners. On a freelance platform, postings for automation-prone writing and coding fell 21% relative to manual work in the eight months after ChatGPT launched. Neither study counts economy-wide job losses.
 
-- [How can AI speed up work while making some assignments harder to find?](#chatgpt)
-- [What is left for programmers once AI writes the code?](#coding-agents)
-- [Has it become harder to land a first job?](#early-career)
+[A company pilots an AI assistant for support staff](../../en.md#support) · [ChatGPT opens to the public](../../en.md#chatgpt) · [US payroll records show a divide in young employment](../../en.md#early-career)
 
-<a name="chatgpt"></a>
+**Outlook**　If junior openings shrink, where will beginners gain experience? Hiring and promotion rates for new entrants will help answer that question.
 
-## 01.1　How can AI speed up work while making some assignments harder to find?
+## Related milestones · 30
 
-**An assistant can help a support agent handle more requests and let a client draft a document without hiring a freelancer.**
+| Date | Events and sources |
+| :--- | :--- |
+| <a name="unimate"></a>1961 | [Unimate takes on hot metal handling](../../en.md#unimate) |
+| <a name="alpac"></a>1966 | [A US review questions automatic translation](../../en.md#alpac) |
+| <a name="meteo"></a>1977-03 | [Canada puts machine translation to work on forecasts](../../en.md#meteo) |
+| <a name="xcon"></a>1980-01 | [An expert system configures computer orders](../../en.md#xcon) |
+| <a name="alvey-programme"></a>1983 | [Britain’s Alvey Programme links universities and industry](../../en.md#alvey-programme) |
+| <a name="dragon-dictate"></a>1990 | [Dragon Dictate brings dictation to personal computers](../../en.md#dragon-dictate) |
+| <a name="statistical-translation"></a>1990-06 | [Parliamentary records become translation training data](../../en.md#statistical-translation) |
+| <a name="cheque-readers"></a>1996-06 | [Banks automate cheque reading at scale](../../en.md#cheque-readers) |
+| <a name="lenet"></a>1998-11 | [Convolutional networks read handwritten cheques](../../en.md#lenet) |
+| <a name="imagenet-dataset"></a>2009 | [Human annotators build ImageNet](../../en.md#imagenet-dataset) |
+| <a name="kiva"></a>2012-03-19 | [Amazon agrees to buy warehouse robot maker Kiva](../../en.md#kiva) |
+| <a name="support"></a>2020-08 | [A company pilots an AI assistant for support staff](../../en.md#support) |
+| <a name="copilot"></a>2021-06-29 | [GitHub previews Copilot](../../en.md#copilot) |
+| <a name="chatgpt"></a>2022-11-30 | [ChatGPT opens to the public](../../en.md#chatgpt) |
+| <a name="nyc-hiring"></a>2023-07-05 | [New York City starts enforcing hiring tool audits](../../en.md#nyc-hiring) |
+| <a name="writing"></a>2023-07-13 | [A professional writing experiment measures ChatGPT’s effects](../../en.md#writing) |
+| <a name="writers"></a>2023-09-25 | [US screenwriters negotiate AI clauses](../../en.md#writers) |
+| <a name="tutor-copilot"></a>2024-03-27 | [Math tutors receive real-time suggestions](../../en.md#tutor-copilot) |
+| <a name="industrial-copilot"></a>2024-07 | [Generative AI enters factory engineering](../../en.md#industrial-copilot) |
+| <a name="masai-detection"></a>2025-02-03 | [Sweden’s MASAI trial reports detection and reading workload](../../en.md#masai-detection) |
+| <a name="critical-thinking"></a>2025-04 | [Workers who trust AI more report questioning it less](../../en.md#critical-thinking) |
+| <a name="coding-agents"></a>2025-05-19 | [GitHub introduces the Copilot coding agent](../../en.md#coding-agents) |
+| <a name="ilo-exposure"></a>2025-05-20 | [The ILO revises its global exposure index](../../en.md#ilo-exposure) |
+| <a name="deepfleet"></a>2025-06-30 | [Amazon trains AI to predict warehouse robot traffic](../../en.md#deepfleet) |
+| <a name="metr"></a>2025-07-10 | [Experienced open-source developers slow down in a trial](../../en.md#metr) |
+| <a name="chatgpt-agent"></a>2025-07-17 | [ChatGPT brings web research and action together](../../en.md#chatgpt-agent) |
+| <a name="bmw-humanoid"></a>2025-11-19 | [Humanoid robots load sheet metal at a BMW plant](../../en.md#bmw-humanoid) |
+| <a name="aidev"></a>2026-02-09 | [AIDev documents coding agent contributions](../../en.md#aidev) |
+| <a name="danish-pay"></a>2026-03-13 | [Danish researchers link chatbot surveys to pay records](../../en.md#danish-pay) |
+| <a name="early-career"></a>2026-08 | [US payroll records show a divide in young employment](../../en.md#early-career) |
 
-**2022 · ChatGPT opens to the public**　OpenAI released ChatGPT as a research preview on 30 November 2022. People could ask for drafts, explanations and revisions in everyday language and refine their requests in conversation. A 2025 study of 1.5 million consumer conversations found that practical guidance, information and writing accounted for about three quarters.
-
-**Observed impact** In the eight months after launch, postings for writing and coding tasks vulnerable to automation fell 21% relative to manual-skill postings on one global freelance platform. Remaining assignments tended to be more complex and pay more. In a separate study of 5,172 support agents, access to a similar assistant raised issues resolved per hour by 15% on average, with larger gains for novices. Neither measure gives a count of jobs lost.
-
-**Long-term outlook** If routine assignments keep shrinking, employers may need to offer beginners more supervised practice. People who can judge whether a draft is reliable may have an advantage when competing for contracts.
-
-**Evidence** · Platform and workplace studies　[OpenAI · launch](https://openai.com/index/chatgpt/) · [OpenAI · usage study](https://openai.com/index/how-people-are-using-chatgpt/) · [Management Science · freelance postings](https://doi.org/10.1287/mnsc.2024.05420) · [QJE · customer support](https://doi.org/10.1093/qje/qjae044)
-
-**Related questions** [Has it become harder to land a first job?](#early-career) · [Can a studio use an AI draft to pay only a rewrite fee?](03-creation.md#writers)
-
-[简体中文](../zh-CN/01-work.md#chatgpt) · [Chapter top](#work) · [Contents](../../README.md#questions)
-
-<a name="coding-agents"></a>
-
-## 01.2　What is left for programmers once AI writes the code?
-
-**Someone still has to check that the change solves the right problem, review it and decide whether to merge it.**
-
-**2025–2026 · GitHub launches the Copilot coding agent**　In May 2025 GitHub introduced a Copilot coding agent that could take an assigned issue, change a project in the background, run tests and open a draft pull request for a maintainer to review.
-
-**Observed impact** The AIDev dataset published in 2026 documented 932,791 pull requests from five agents across 116,211 GitHub repositories. Maintainers were receiving entire proposed changes for review. Those counts alone cannot tell us how many changes were accepted or how much time anyone saved.
-
-**Long-term outlook** If agents propose changes faster than maintainers can check them, review time could become the bottleneck. Teams that specify work clearly, test outcomes and keep responsibility traceable may gain the most from delegation.
-
-**Evidence** · Product record and dataset　[GitHub · agent launch](https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/) · [AIDev · cross-repository dataset](https://arxiv.org/abs/2602.09185)
-
-**Related questions** [Does AI-assisted practice lead to better exam results?](02-expertise.md#math-tutors) · [Has it become harder to land a first job?](#early-career)
-
-[简体中文](../zh-CN/01-work.md#coding-agents) · [Chapter top](#work) · [Contents](../../README.md#questions)
-
-<a name="early-career"></a>
-
-## 01.3　Has it become harder to land a first job?
-
-**Some US occupations employed fewer young people. Isolating AI’s role requires evidence on business conditions, hiring patterns and actual use at work.**
-
-**2026 · US and Danish studies of early-career employment**　Two working papers updated in 2026 examined early careers. The US study divided occupations into five groups based on how much of the work AI could affect. The Danish study compared workplaces that encouraged chatbot use with those that did not.
-
-**Observed impact** In US ADP payroll records from November 2022 to June 2026, employment of 22–25-year-olds fell about 11% in the two groups most exposed to AI and rose about 10% in the other three. Slower hiring accounted for much of the gap. Through the end of 2024 the Danish study found no significant difference in how this age group’s share of employment changed at workplaces encouraging chatbot use. The studies measure different outcomes and do not establish that AI caused the US divergence.
-
-**Long-term outlook** If companies cut junior hiring while relying on experienced staff for review, they could face a shortage of successors. Hiring numbers and promotion rates would help test that concern.
-
-**Evidence** · Two working papers　[Stanford · US payroll records](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) · [Humlum and Vestergaard · Denmark](https://www.andershumlum.com/s/chatbots_260313.pdf)
-
-**Related questions** [How can AI speed up work while making some assignments harder to find?](#chatgpt) · [What is left for programmers once AI writes the code?](#coding-agents)
-
-[简体中文](../zh-CN/01-work.md#early-career) · [Chapter top](#work) · [Contents](../../README.md#questions)
-
----
-
-[Next · How does AI affect learning and training?](02-expertise.md)
+[Contents](../../README.md#questions) · [Pay and inequality →](02-income.md)　·　23 December 2026

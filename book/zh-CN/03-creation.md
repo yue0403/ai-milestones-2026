@@ -1,71 +1,17 @@
-[问题目录](../../README.md#questions) · [中文全文](../../zh-CN.md#creation) · [English](../en/03-creation.md#creation)
-
 <a name="creation"></a>
 
-# 03 · AI 如何影响创作与版权？
+# [AI 如何影响艺术创作与版权？](06-creation.md)
 
-> 出图速度、作品的权利归属和创作者拿到的报酬是三个问题。美国漫画登记案看作者具体创作了什么，编剧报酬还要看适用的集体合同。
-
-本章收录 3 件大事　·　截至 2026 年 12 月 23 日
-
-- [画得更快，作品也更新颖吗？](#stable-diffusion)
-- [我写故事，AI 画插图，哪些部分有版权？](#comic)
-- [制片方拿来 AI 初稿，就能只付改稿费吗？](#writers)
+[打开新版章节](06-creation.md) · [全部问题](../../README.md#questions)
 
 <a name="stable-diffusion"></a>
 
-## 03.1　画得更快，作品也更新颖吗？
-
-**一个艺术平台上的创作者发图更多了，但平均视觉新颖度没有跟着上升。**
-
-**2022 · Stable Diffusion 公开发布**　2022 年 8 月，Stable Diffusion 公开了模型权重和代码。创作者可以在许可条件下使用文字生成图像，开发者也能把模型接入自己的工具。
-
-**已经发生的影响**　2024 年一项研究分析了一个艺术分享平台上逾 5 万名用户的 400 多万件作品。研究估计，采用文生图工具后，创作者每月发布量提高约 25%，作品的平均视觉新颖度却下降了。研究覆盖多种工具，平台指标无法直接衡量艺术价值或收入。
-
-**潜在长期影响**　如果草图越来越便宜，委托方可能要求更多方案。创作者花在筛选、修改和维持个人风格上的时间，可能决定一笔订单是否划算。
-
-**证据** · 平台观察研究　[Stability AI · 发布公告](https://stability.ai/news-updates/stable-diffusion-public-release) · [PNAS Nexus · 创作平台研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC10914360/)
-
-**接着读**　[我写故事，AI 画插图，哪些部分有版权？](#comic) · [制片方拿来 AI 初稿，就能只付改稿费吗？](#writers)
-
-[English](../en/03-creation.md#stable-diffusion) · [回到本章](#creation) · [问题目录](../../README.md#questions)
+[Stable Diffusion 开放模型权重](../../zh-CN.md#stable-diffusion)
 
 <a name="comic"></a>
 
-## 03.2　我写故事，AI 画插图，哪些部分有版权？
-
-**美国的一起漫画登记案分别看待文字、编排和图片，作者保留了自己写作和编排部分的权利。**
-
-**2023 · 美国版权局重新审查漫画《黎明的扎里娅》**　漫画作者写了文字，并用 Midjourney 生成画面。2023 年 2 月，美国版权局重新审查原登记，分别判断文字、编排和单幅图片的权利。
-
-**已经发生的影响**　版权局认可作者对文字及图文选择、协调与编排的著作权，把本案中由模型生成的单幅图像排除在登记保护之外。3 月发布的美国登记指南要求申请人说明人类贡献，并排除超过微量的 AI 生成部分。
-
-**潜在长期影响**　出版方可能更常要求保留分镜、草稿和修改记录，以便区分人的创作与工具的输出。其他国家的判断仍取决于当地法律和个案。
-
-**证据** · 美国登记决定　[美国版权局 · 个案决定](https://www.copyright.gov/docs/zarya-of-the-dawn.pdf) · [美国联邦公报 · 登记指南](https://www.govinfo.gov/content/pkg/FR-2023-03-16/html/2023-05321.htm)
-
-**接着读**　[画得更快，作品也更新颖吗？](#stable-diffusion) · [制片方拿来 AI 初稿，就能只付改稿费吗？](#writers)
-
-[English](../en/03-creation.md#comic) · [回到本章](#creation) · [问题目录](../../README.md#questions)
+[美国版权局重审漫画《黎明的扎里娅》](../../zh-CN.md#comic)
 
 <a name="writers"></a>
 
-## 03.3　制片方拿来 AI 初稿，就能只付改稿费吗？
-
-**在美国编剧工会协议覆盖的特定情形下，编剧仍按第一位写作者的标准获得报酬。**
-
-**2023–2026 · 美国编剧工会把 AI 写入集体合同**　2023 年，美国编剧工会与制片方达成协议，明确怎样计算 AI 材料涉及的稿酬和署名。2026 年的协议又涉及编剧作品被许可用于模型训练时的通知。
-
-**已经发生的影响**　对适用协议的项目，制片方不能拿从未发表或使用的 AI 剧本当成已有剧本，只付编剧改稿费，也不能强迫编剧使用 AI。2026 年协议规定，企业许可编剧作品用于训练商业生成式 AI 时须书面通知工会。工会可要求讨论报酬，协议没有自动分成的承诺。
-
-**潜在长期影响**　如果类似条款扩展到翻译、配音等行业，劳动者或许能在签约时就确定使用范围和报酬。没有集体谈判渠道的创作者可能仍需逐单争取。
-
-**证据** · 集体合同　[美国编剧工会 · 权利说明](https://www.wga.org/contracts/know-your-rights/artificial-intelligence) · [2026 年协议摘要](https://www.wga.org/contracts/contracts/mba/summary-of-the-2026-wga-mba)
-
-**接着读**　[AI 帮人干得更快，为什么有人反而接不到单？](01-work.md#chatgpt) · [我写故事，AI 画插图，哪些部分有版权？](#comic)
-
-[English](../en/03-creation.md#writers) · [回到本章](#creation) · [问题目录](../../README.md#questions)
-
----
-
-[上一章 · AI 如何影响学习和训练？](02-expertise.md)　|　[下一章 · AI 如何影响我们看到的内容？](04-information.md)
+[美国编剧工会把 AI 条款写入集体合同](../../zh-CN.md#writers)

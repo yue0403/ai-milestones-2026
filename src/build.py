@@ -1,193 +1,243 @@
-"""Rebuild the bilingual GitHub guide and the offline edition with Python 3.9+."""
+"""Build both editions and the offline reader using only Python's standard library."""
 import json
 import re
+from datetime import date
 from pathlib import Path
+from urllib.parse import urlsplit
 
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
-DATA = json.loads((SRC / "guide.json").read_text(encoding="utf-8"))
+OFFLINE = "https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html"
 LANGS = ("zh-CN", "en")
-LABELS = ("简体中文", "English")
-THEMES = DATA["themes"]
-EVENTS = DATA["events"]
-TOPICS = {t["id"]: t for t in THEMES}
-EVENT = {e["id"]: e for e in EVENTS}
-FILES = {t["id"]: f"{n:02}-{t['id']}.md" for n, t in enumerate(THEMES, 1)}
-NUMBER = {t["id"]: f"{n:02}" for n, t in enumerate(THEMES, 1)}
-GROUPS = {k: [e for e in EVENTS if e["theme"] == k] for k in TOPICS}
-READER = "https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html"
 
 
-def validate():
-    assert len(TOPICS) == len(THEMES) and len(EVENT) == len(EVENTS)
-    assert not set(TOPICS).intersection(EVENT)
-    assert all(GROUPS.values())
-    years = [int(e["date"][:4]) for e in EVENTS]
-    assert years == sorted(years)
-    for item in THEMES + EVENTS:
-        assert re.fullmatch(r"[a-z0-9-]+", item["id"])
-        for key in ("title", "question"):
-            assert all(item[key]) and len(item[key]) == 2
-        assert item["question"][0].endswith("？") and item["question"][1].endswith("?")
-    for e in EVENTS:
-        assert e["theme"] in TOPICS
-        assert e["sources"] and all(s["url"].startswith("https://") for s in e["sources"])
-        assert all(k in EVENT and k != e["id"] for k in e["related"])
-        for key in ("takeaway", "what", "now", "future", "kind"):
-            assert len(e[key]) == 2 and all(e[key])
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
-def anchor(key):
-    return f'<a name="{key}"></a>'
-
-
-def link(label, url):
-    return f"[{label}]({url})"
-
-
-def table(headers, rows):
-    def row(values):
-        return "| " + " | ".join(values) + " |"
-    return "\n".join([row(headers), row([":---"] * len(headers)), *map(row, rows)])
-
-
-def save(path, parts):
+def save(path, text):
     path = ROOT / path
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("\n\n".join(parts).strip() + "\n", encoding="utf-8")
+    path.write_text(text.rstrip() + "\n", encoding="utf-8")
 
 
-def citation(sources, i):
-    return " · ".join(link(s["label"][i], s["url"]) for s in sources)
+def pair(value):
+    if not (isinstance(value, list) and len(value) == 2 and
+            all(isinstance(x, str) and x.strip() for x in value)):
+        raise ValueError(f"Missing translation: {value!r}")
 
 
-def book_path(t, i):
-    return f"book/{LANGS[i]}/{FILES[t['id']]}"
+def chronological_key(e):
+    # Place northern autumn after summer without inventing an exact event date.
+    return e["date"] + ("-09" if e.get("season") else "")
 
 
-def summary(i):
-    n, m = len(THEMES), len(EVENTS)
-    return (f"**{n} 个主题 · {m} 件大事**　截至 {DATA['cutoff'][0]}",
-            f"**{n} chapters · {m} milestones** Through {DATA['cutoff'][1]}")[i]
+def stamp(e, l):
+    if e.get("season"):
+        return (e["date"] + " 年" + e["season"][0]) if not l else e["season"][1] + " " + e["date"]
+    return e["date"]
 
 
-def cover():
-    count = len({s["url"] for e in EVENTS for s in e["sources"]} | {DATA["noteSource"]["url"]})
-    cols = ["中文分章", "从你关心的事读起", "English chapters"]
-    rows = []
-    for t in THEMES:
-        num = NUMBER[t["id"]]
-        rows.append([link(f"{num}　{t['title'][0]}", book_path(t, 0)),
-                     t["question"][0], link(t["title"][1], book_path(t, 1))])
-    chronological = []
-    for e in EVENTS:
-        theme = TOPICS[e["theme"]]
-        pair = [link(e["title"][i], book_path(theme, i) + "#" + e["id"]) for i in range(2)]
-        chronological.append([e["date"], *pair, NUMBER[e["theme"]]])
-    parts = [
-        "# 人工智能大事记 · AI Milestones",
-        "**[中文全文](zh-CN.md)　·　[English edition](en.md)　·　[年份索引 / Timeline](#timeline)　·　"
-        + link("下载离线检索版 / Offline reader", READER) + "**",
-        f"1956–2026　｜　{len(THEMES)} 个主题　·　{len(EVENTS)} 件大事　·　{count} 份来源　｜　截至 {DATA['cutoff'][0]}",
-        DATA["intro"][0], DATA["intro"][1],
-        anchor("questions"), "## AI 如何影响我们的生活？ · How does AI affect our lives?",
-        table(cols, rows),
-        "**后记 · Afterword**　[AI 用电增长，谁承担成本？](zh-CN.md#afterword) · "
-        "[Who pays for AI’s electricity use?](en.md#afterword)",
-        "## 怎么读 · Reading the guide",
-        "每条先给简短回答，再列出关键事件、已经发生的影响、潜在长期影响和证据来源。点击“接着读”可以顺着问题跨章阅读。下载离线版后，用浏览器打开即可同时检索中英文、按问题或年份浏览。",
-        f"Each entry gives a short answer, the milestone, documented effects, a conditional outlook and sources. "
-        f"Follow the related questions across chapters or download the reader to search both languages offline. "
-        f"The guide covers {len(EVENTS)} milestones through {DATA['cutoff'][1]}.",
-        anchor("timeline"), "## 年份索引 · Timeline",
-        table(["年份 · Year", "事件", "Milestone", "章 · Ch."], chronological),
-        "[回到问题目录 · Back to questions](#questions)",
-        "问题目录和分章阅读方式参考了 [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter)。"
-        "The question-led layout draws on [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter).",
-        "[勘误与补充 · Corrections](https://github.com/yue0403/ai-milestones-2026/issues) · "
-        "[维护说明 · Updating the guide](src/README.md)"
-    ]
-    save("README.md", parts)
+def read_data():
+    d = load(SRC / "overview.json")
+    d["events"] = sorted((e for p in sorted((SRC / "records").glob("*.json"))
+                          for e in load(p)), key=chronological_key)
+    ids = set()
+    for item in d["themes"] + d["periods"] + d["events"]:
+        key = item["id"]
+        if key in ids or not re.fullmatch("[a-z][a-z0-9-]*", key):
+            raise ValueError(f"Invalid or duplicate id: {key}")
+        ids.add(key)
+        for field in ("title", "short", "answer", "intro", "season", "what", "now", "future"):
+            if field in item:
+                pair(item[field])
+    for item in d["kinds"] + [d[k] for k in ("title", "cutoff", "intro", "method")]:
+        pair(item)
+    if [p["start"] for p in d["periods"]] != sorted(set(p["start"] for p in d["periods"])):
+        raise ValueError("Period starts must increase")
+    for e in d["events"]:
+        k, day, topics = e["id"], e["date"], e["topics"]
+        if not re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", day):
+            raise ValueError(f"Bad date: {k}")
+        date.fromisoformat(day + {4: "-01-01", 7: "-01", 10: ""}[len(day)])
+        if day > d["asOf"] or day < d["periods"][0]["start"]:
+            raise ValueError(f"Outside edition: {k}")
+        e["period"] = [p["id"] for p in d["periods"] if p["start"] <= day][-1]
+        if not 1 <= e["kind"] <= len(d["kinds"]) or not e["sources"]:
+            raise ValueError(f"Missing sources or category: {k}")
+        if not topics or len(set(topics)) != len(topics) or not all(1 <= t <= len(d["themes"]) for t in topics):
+            raise ValueError(f"Invalid topics: {k}")
+        for r in e["sources"]:
+            pair(r["label"])
+            u = urlsplit(r["url"])
+            if u.scheme != "https" or not u.netloc or re.search(r'[\s<>]', r["url"]):
+                raise ValueError(f"Invalid source: {k} {r}")
+    for n, t in enumerate(d["themes"], 1):
+        relevant = {e["id"] for e in d["events"] if n in e["topics"]}
+        if n != t["number"] or not t["refs"] or not set(t["refs"]) <= relevant:
+            raise ValueError(f"Invalid citations in {t['id']}")
+    return d
 
 
-def chapter(th, i, single):
-    lang, other = LANGS[i], LANGS[1-i]
-    topic = th["id"]
-    number = NUMBER[topic]
-    alt = f"../{other}/{FILES[topic]}" if single else f"{other}.md"
-    home = "../../README.md#questions" if single else "#themes"
-    back = link(("问题目录", "Contents")[i], home)
-    language = link(LABELS[1-i], alt + "#" + topic)
-    parts = []
-    if single:
-        parts.append(" · ".join([back, link(("中文全文", "Full edition")[i], f"../../{lang}.md#{topic}"), language]))
-    parts += [anchor(topic), ("# " if single else "## ") + number + " · " + th["title"][i],
-              "> " + th["answer"][i]]
-    if single:
-        parts += [(f"本章收录 {len(GROUPS[topic])} 件大事　·　截至 {DATA['cutoff'][0]}", f"{len(GROUPS[topic])} milestones · Through {DATA['cutoff'][1]}")[i]]
-    group = GROUPS[topic]
-    parts.append("\n".join("- " + link(e["question"][i], "#" + e["id"]) for e in group))
-    for idx, e in enumerate(group, 1):
-        def related(key):
-            other_event = EVENT[key]
-            other_topic = other_event["theme"]
-            base = FILES[other_topic] if single and other_topic != topic else ""
-            return link(other_event["question"][i], base + "#" + key)
-        nav = " · ".join([link(LABELS[1-i], alt + "#" + e["id"]),
-                          link(("回到本章", "Chapter top")[i], "#" + topic), back])
-        parts += [
-            anchor(e["id"]),
-            ("## " if single else "### ") + f"{number}.{idx}　{e['question'][i]}",
-            "**" + e["takeaway"][i] + "**",
-            f"**{e['date']} · {e['title'][i]}**　{e['what'][i]}",
-            ("**已经发生的影响**　", "**Observed impact** ")[i] + e["now"][i],
-            ("**潜在长期影响**　", "**Long-term outlook** ")[i] + e["future"][i],
-            ("**证据** · ", "**Evidence** · ")[i] + e["kind"][i] + "　" + citation(e["sources"], i),
-            ("**接着读**　", "**Related questions** ")[i] + " · ".join(map(related, e["related"])),
-            nav
-        ]
-    if single:
-        j = THEMES.index(th)
-        nav = []
-        for offset, label in [(-1, ("上一章", "Previous")), (1, ("下一章", "Next"))]:
-            if 0 <= j + offset < len(THEMES):
-                t = THEMES[j + offset]
-                nav.append(link(label[i] + " · " + t["title"][i], FILES[t["id"]]))
-        if j == len(THEMES) - 1:
-            nav.append(link(("后记 · 人工智能与能源", "Afterword · AI and energy")[i], f"../../{lang}.md#afterword"))
-        parts += ["---", "　|　".join(nav)]
-    return parts
+bookmarks = load(SRC / "bookmarks.json")
+data = read_data()
+themes, periods, events = data["themes"], data["periods"], data["events"]
+sources = {r["url"] for e in events for r in e["sources"]}
+by_id = {e["id"]: e for e in events}
+groups = {p["id"]: [e for e in events if e["period"] == p["id"]] for p in periods}
+years = events[0]["date"][:4] + "–" + data["asOf"][:4]
+part1 = ["AI 发展大事记", "AI timeline"]
+part2 = ["AI 如何影响人类社会？", "How does AI affect society?"]
 
 
-def volume(i):
-    toc = [[link(NUMBER[t["id"]] + " · " + t["title"][i], "#" + t["id"]),
-            t["question"][i], link(("分章阅读", "Open chapter")[i], book_path(t, i))] for t in THEMES]
-    parts = ["# " + DATA["title"][i] + " · 1956–2026",
-             " · ".join([link(("按年份查阅", "Timeline")[i], "README.md#timeline"),
-                          link(LABELS[1-i], LANGS[1-i] + ".md"),
-                          link(("离线检索", "Offline reader")[i], READER)]),
-             summary(i), DATA["intro"][i],
-             anchor("themes"), ("## 从问题开始", "## Start with a question")[i],
-             table((["章节", "读者关心的问题", "单章"], ["Chapter", "What readers ask", "Read"])[i], toc),
-             link(("后记 · 人工智能与能源", "Afterword · AI and energy")[i], "#afterword"),
-             ("**选取标准**　", "**Selection criteria** ")[i] + DATA["method"][i]]
-    for th in THEMES:
-        if th["id"] == "health":
-            parts.append(anchor("science"))  # Retain the previous edition’s shared chapter bookmark.
-        parts += chapter(th, i, False)
-        save(book_path(th, i), chapter(th, i, True))
-    parts += [anchor("afterword"), ("## 后记 · AI 用电增长，谁承担成本？", "## Afterword · Who pays for AI’s electricity use?")[i],
-              DATA["note"][i], citation([DATA["noteSource"]], i),
-              link(LABELS[1-i], LANGS[1-i] + ".md#afterword") + " · " + link(("问题目录", "Contents")[i], "#themes")]
-    save(LANGS[i] + ".md", parts)
+def a(name):
+    return f'<a name="{name}"></a>\n\n'
+
+
+def md(title, url):
+    return f"[{title}]({url})"
+
+
+def join(links):
+    return " · ".join(links)
+
+
+def filename(t):
+    return f"{t['number']:02}-{t['id']}.md"
+
+
+def refs(e, l):
+    return join(md(r["label"][l], r["url"].replace("(", "%28").replace(")", "%29")) for r in e["sources"])
+
+
+def table(columns, rows):
+    def row(r):
+        return "| " + " | ".join(r) + " |"
+    return "\n".join([row(columns), row([":---"] * len(columns))] + [row(r) for r in rows])
+
+
+def home():
+    lines = ["# 人工智能大事记 · AI & Human Society",
+             "**" + join([md("中文全文", "zh-CN.md"), md("English edition", "en.md"),
+                            md("按时间读 · Timeline", "#timeline"), md("按问题读 · Questions", "#questions"),
+                            md("下载离线版 · Offline reader", OFFLINE)]) + "**",
+             f"{years}　｜　{len(events)} 件大事 · {len(themes)} 个问题 · {len(sources)} 个来源链接　｜　截至 {data['cutoff'][0]}",
+             *data["intro"], a("timeline") + "## 01　AI 发展大事记 · AI timeline",
+             table(["时期 · Period", "中文版", "English", "条目 · Events"],
+                   ([p["span"], md(p["title"][0], "zh-CN.md#" + p["id"]),
+                     md(p["title"][1], "en.md#" + p["id"]), str(len(groups[p["id"]]))] for p in periods)),
+             "[客服助手](zh-CN.md#support)在 2020 年试用，覆盖 5,172 名员工的研究到 2025 年才发表。年表把后续证据补在原事件下。最后两个时期以 2025 年 5 月 19 日为阅读分界。",
+             "A [support assistant](en.md#support) was piloted in 2020. The study of 5,172 agents appeared in 2025. Later evidence is recorded with the original event. The final period starts on 19 May 2025.",
+             a("questions") + "## 02　AI 如何影响人类社会？ · How does AI affect society?",
+             table(["序号", "从问题读起", "Start with a question"],
+                   ([f"{t['number']:02}"] + [md(t["title"][l], f"book/{LANGS[l]}/{filename(t)}") for l in (0, 1)] for t in themes)),
+             "每章先给结论，再分别说明现实证据与未来可能，附相关事件年表。下载离线版后，用浏览器打开即可检索两种语言。",
+             f"Explore {len(events)} milestones and {len(themes)} questions through {data['cutoff'][1]}. Each chapter separates evidence from possibilities. Open the downloaded HTML in a browser to search both languages.",
+             md("维护与来源说明 · Editorial notes", "src/README.md")]
+    save("README.md", "\n\n".join(lines))
+
+
+def chapter(l, t, separate=False):
+    lang = LANGS[l]
+    base = f"../../{lang}.md" if separate else ""
+    head = "#" if separate else "###"
+    anchor = t["id"]
+    lines = []
+    if separate:
+        lines.append(join([md(["问题目录", "Questions"][l], "../../README.md#questions"),
+                           md(["中文全文", "Full edition"][l], base + "#" + anchor),
+                           md(["English", "简体中文"][l], f"../{LANGS[1-l]}/{filename(t)}")]))
+    if not separate and anchor == "health":
+        lines.append(a("science").rstrip())
+    lines.extend([a(anchor) + f"{head} {t['number']:02} · {t['title'][l]}",
+                  "> **" + ["核心结论", "Conclusion"][l] + "**　" + t["answer"][l],
+                  "**" + ["现实影响", "Evidence"][l] + "**　" + t["now"][l],
+                  join(md(by_id[k]["title"][l], base + "#" + k) for k in t["refs"]),
+                  "**" + ["未来可能", "Outlook"][l] + "**　" + t["future"][l]])
+    related = [e for e in events if t["number"] in e["topics"]]
+    lines.append(f"{head}# " + ["相关历史事件", "Related milestones"][l] + f" · {len(related)}")
+    def row(e):
+        bookmark = a(e["id"]).strip() if separate else ""
+        return [bookmark + stamp(e, l), md(e["title"][l], base + "#" + e["id"])]
+    lines.append(table([["时间", "Date"][l], ["事件与史料", "Events and sources"][l]],
+                       (row(e) for e in related)))
+    if separate:
+        idx = t["number"]
+        links = [md(["返回目录", "Contents"][l], "../../README.md#questions")]
+        if idx > 1:
+            links.insert(0, md("← " + themes[idx-2]["short"][l], filename(themes[idx-2])))
+        if idx < len(themes):
+            links.append(md(themes[idx]["short"][l] + " →", filename(themes[idx])))
+        lines.append(join(links) + "　·　" + data["cutoff"][l])
+    else:
+        lines.append(md(["返回问题目录 ↑", "Back to questions ↑"][l], "#themes"))
+    return "\n\n".join(lines)
+
+
+def entry(l, e):
+    kind = data["kinds"][e["kind"]-1][l]
+    related = join(md(themes[i-1]["short"][l], "#" + themes[i-1]["id"]) for i in e["topics"])
+    prefix = a("afterword") if e["id"] == "iea-power" else ""
+    return "\n\n".join([prefix + a(e["id"]) + f"#### {stamp(e, l)}　{e['title'][l]}",
+                        f"*{kind}*　{e['what'][l]}",
+                        "**" + ["实际影响", "Observed effects"][l] + "**　" + e["now"][l],
+                        "**" + ["未来可能", "Outlook"][l] + "**　" + e["future"][l],
+                        "**" + ["影响领域", "Topics"][l] + "**　" + related,
+                        "**" + ["来源", "Sources"][l] + "**　" + refs(e, l)])
+
+
+def previous_links(l):
+    """Leave a compact route from the old chapter paths to their current editions."""
+    lang = LANGS[l]
+    current = {filename(t) for t in themes}
+    for n, old in enumerate(bookmarks, 1):
+        path = f"{n:02}-{old['id']}.md"
+        if path in current:
+            continue
+        t = next(t for t in themes if t["id"] == old["id"])
+        lines = [a(t["id"]) + "# " + md(t["title"][l], filename(t)),
+                 join([md(["打开新版章节", "Read the updated chapter"][l], filename(t)),
+                       md(["全部问题", "All questions"][l], "../../README.md#questions")])]
+        for k in old["events"]:
+            lines.append(a(k) + md(by_id[k]["title"][l], f"../../{lang}.md#{k}"))
+        save(f"book/{lang}/{path}", "\n\n".join(lines))
+
+
+def edition(l):
+    lang = LANGS[l]
+    nav = join([md(["项目首页", "Home"][l], "README.md"), md(part1[l], "#timeline"),
+                md(part2[l], "#themes"), md(["English", "简体中文"][l], LANGS[1-l] + ".md"),
+                md(["下载离线版", "Offline reader"][l], OFFLINE)])
+    lines = [f"# {data['title'][l]} · {years}", nav,
+             [f"**{len(events)} 件大事 · {len(themes)} 个问题**　截至 {data['cutoff'][0]}",
+              f"**{len(events)} milestones · {len(themes)} questions**　Through {data['cutoff'][1]}"][l],
+             data["intro"][l], data["method"][l], a("timeline") + "## 01　" + part1[l],
+             table([["时间", "Period"][l], ["历史阶段", "Chapter"][l]],
+                   ([p["span"], md(p["title"][l], "#" + p["id"])] for p in periods))]
+    for p in periods:
+        lines.extend([a(p["id"]) + f"### {p['span']}　{p['title'][l]}", p["intro"][l]])
+        for e in groups[p["id"]]:
+            lines.append(entry(l, e))
+        lines.append(nav)
+    lines.extend([a("themes") + a("questions") + "## 02　" + part2[l],
+                  table([["序号", "No."][l], ["问题", "Question"][l]],
+                        ([f"{t['number']:02}", md(t["title"][l], "#" + t["id"])] for t in themes))])
+    for t in themes:
+        lines.append(chapter(l, t))
+        save(f"book/{lang}/{filename(t)}", chapter(l, t, separate=True))
+    previous_links(l)
+    save(f"{lang}.md", "\n\n".join(lines))
+
+
+def build():
+    home()
+    for l in (0, 1):
+        edition(l)
+    html = (SRC / "reader.html").read_text(encoding="utf-8")
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    save("index.html", html.replace("__TIMELINE_DATA__", payload))
+    print(f"{len(events)} events, {len(periods)} periods, {len(themes)} topics, {len(sources)} source URLs")
 
 
 if __name__ == "__main__":
-    validate()
-    cover()
-    for lang_index in range(2):
-        volume(lang_index)
-    template = (SRC / "reader.html").read_text(encoding="utf-8")
-    assert template.count("__TIMELINE_DATA__") == 1
-    payload = json.dumps(DATA, ensure_ascii=False, indent=2).replace("</", "<\\/")
-    save("index.html", [template.replace("__TIMELINE_DATA__", payload)])
+    build()

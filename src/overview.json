@@ -1,0 +1,729 @@
+{
+  "title": [
+    "人工智能大事记",
+    "AI & Human Society"
+  ],
+  "cutoff": [
+    "2026 年 12 月 23 日",
+    "23 December 2026"
+  ],
+  "intro": [
+    "AI 让第一份工作更难找了吗？做题时有了提示，关掉工具还会做吗？可以沿时间线读技术如何进入日常生活，也可以直接从一个问题读起。",
+    "Is a first job harder to find? Can students solve a problem after the hints disappear? Follow AI into everyday life through the timeline, or start with a question."
+  ],
+  "method": [
+    "收录改变了后续研究、日常生活或制度的事件，也记录曾引发公共争议的失败。日期指标题所述事件，史料只支持到年或月时保留该精度。后来的证据写在实际影响里，未来影响是推测。分期只为方便阅读，各地进程不同。2025 年以 5 月 19 日 GitHub 发布编程智能体为分界。",
+    "Entries document shifts in research, daily life or institutions, including failures that sparked public debate. Dates refer to the named events and retain the precision of the evidence. Later findings appear under observed effects. Outlooks are conditional. Periods are editorial guides and vary by region. The final period begins with GitHub’s coding agent announcement on 19 May 2025."
+  ],
+  "kinds": [
+    [
+      "技术突破",
+      "Technical breakthrough"
+    ],
+    [
+      "社会应用",
+      "Application"
+    ],
+    [
+      "社会事件",
+      "Public event"
+    ],
+    [
+      "经济变化",
+      "Economic change"
+    ],
+    [
+      "政策法规",
+      "Policy and law"
+    ],
+    [
+      "思想文化",
+      "Ideas and culture"
+    ]
+  ],
+  "periods": [
+    {
+      "id": "period-01",
+      "start": "1943",
+      "span": "1943–1955",
+      "title": [
+        "人工智能的思想与理论起源",
+        "Intellectual roots of AI"
+      ],
+      "intro": [
+        "神经元能写成公式吗？机器能参加对话吗？这两个问题引出了不同的研究传统。",
+        "Can a formula describe a neuron? Can a machine hold a conversation? The questions opened different research paths."
+      ]
+    },
+    {
+      "id": "period-02",
+      "start": "1956",
+      "span": "1956–1969",
+      "title": [
+        "人工智能学科的诞生",
+        "A field takes shape"
+      ],
+      "intro": [
+        "达特茅斯会议为学科定名，研究者开始教机器下棋、推理和规划动作。",
+        "The Dartmouth project gave the field a name. Researchers taught machines to play games, reason and plan movements."
+      ]
+    },
+    {
+      "id": "period-03",
+      "start": "1970",
+      "span": "1970–1979",
+      "title": [
+        "第一次人工智能寒冬",
+        "The first AI winter"
+      ],
+      "intro": [
+        "英国等地的研究计划遭到质疑，天气预报翻译和盲人阅读机却找到了用户。",
+        "Research programs came under scrutiny in Britain and elsewhere. Forecast translation and reading machines found users."
+      ]
+    },
+    {
+      "id": "period-04",
+      "start": "1980",
+      "span": "1980–1987",
+      "title": [
+        "专家系统与商业化探索",
+        "Expert systems enter business"
+      ],
+      "intro": [
+        "专家的判断被写成规则，工厂开始让系统配置订单。各国也在投资不同的计算路线。",
+        "Engineers encoded expert judgment as rules for tasks such as configuring orders. Governments invested in competing designs."
+      ]
+    },
+    {
+      "id": "period-05",
+      "start": "1988",
+      "span": "1988–1996",
+      "title": [
+        "第二次人工智能寒冬与统计学习兴起",
+        "A second winter and the rise of statistical learning"
+      ],
+      "intro": [
+        "专用设备厂商遭遇困境。研究者开始从双语记录、读者评分和手写样本中学习规律。",
+        "Specialized hardware suppliers struggled. Researchers learned patterns from bilingual records, reader ratings and handwriting."
+      ]
+    },
+    {
+      "id": "period-06",
+      "start": "1997",
+      "span": "1997–2005",
+      "title": [
+        "机器智能进入公众视野",
+        "Machine intelligence in public view"
+      ],
+      "intro": [
+        "一场棋赛吸引公众关注，网页排名和商品推荐则悄悄改变人们的日常选择。",
+        "A chess match captured public attention while rankings and recommendations quietly reshaped daily choices."
+      ]
+    },
+    {
+      "id": "period-07",
+      "start": "2006",
+      "span": "2006–2011",
+      "title": [
+        "大数据与算法时代",
+        "Large datasets and algorithms"
+      ],
+      "intro": [
+        "显卡、标注数据和公开竞赛推动了识别技术，推荐竞赛也暴露了隐私风险。",
+        "Graphics chips, labeled data and competitions advanced recognition. A recommendation contest exposed new privacy risks."
+      ]
+    },
+    {
+      "id": "period-08",
+      "start": "2012",
+      "span": "2012–2016",
+      "title": [
+        "深度学习革命",
+        "The deep learning revolution"
+      ],
+      "intro": [
+        "从图像识别到翻译和围棋，深度网络开始改变人们对机器能力的判断。",
+        "From image recognition to translation and Go, deep networks changed expectations of what machines could do."
+      ]
+    },
+    {
+      "id": "period-09",
+      "start": "2017",
+      "span": "2017–2021",
+      "title": [
+        "大规模预训练模型时代",
+        "Large pretrained models"
+      ],
+      "intro": [
+        "同一个模型可以适配多种任务。搜索、客服和科学数据库陆续引入这些技术。",
+        "One model could adapt to many tasks. Search engines, help desks and scientific databases put the techniques to use."
+      ]
+    },
+    {
+      "id": "period-10",
+      "start": "2022",
+      "span": "2022–2023",
+      "title": [
+        "生成式 AI 大众化",
+        "Generative AI goes mainstream"
+      ],
+      "intro": [
+        "用日常语言生成图文进入大众生活，教师、编剧和版权机构开始调整做法。",
+        "People began producing text and images with everyday language. Teachers, writers and copyright offices responded."
+      ]
+    },
+    {
+      "id": "period-11",
+      "start": "2024",
+      "span": "2024–2025.05",
+      "title": [
+        "多模态与推理模型发展",
+        "Multimodal and reasoning models"
+      ],
+      "intro": [
+        "语音、图像与文字进入同一模型。医院、学校和搜索平台开始积累实际使用证据。",
+        "Speech, images and text converged in single models. Evidence from clinics, schools and search platforms grew."
+      ]
+    },
+    {
+      "id": "period-12",
+      "start": "2025-05-19",
+      "span": "2025.05–2026",
+      "title": [
+        "AI 智能体与工作流程变革",
+        "AI agents and changing workflows"
+      ],
+      "intro": [
+        "智能体开始接手多步任务。工作记录和随访研究让人们看见一些更早应用的后果。",
+        "Agents took on multistep work. Employment records and follow-up studies revealed delayed effects of earlier systems."
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "work",
+      "number": 1,
+      "short": [
+        "就业",
+        "Jobs"
+      ],
+      "title": [
+        "AI 如何影响就业？",
+        "How does AI affect jobs?"
+      ],
+      "answer": [
+        "AI 能让部分新人更快上手，也让一些入门任务更难接到。对刚毕业的人，最直接的变化可能是第一份工作的机会。",
+        "AI helps some beginners get up to speed, while some entry-level assignments have become harder to find. For graduates, the first change may be in who gets hired."
+      ],
+      "now": [
+        "一项覆盖 5,172 名客服的研究发现，获得助手后，每小时解决的问题平均增加 15%，新手受益更大。另一项研究发现，ChatGPT 上线后八个月内，一家自由职业平台上易自动化的写作和编程任务发帖量相对手工技能类下降了 21%。两项研究都不能推算全社会失业人数。",
+        "Across 5,172 support agents, access to an assistant raised resolutions per hour by 15% on average, with larger gains for beginners. On a freelance platform, postings for automation-prone writing and coding fell 21% relative to manual work in the eight months after ChatGPT launched. Neither study counts economy-wide job losses."
+      ],
+      "future": [
+        "若公司减少初级岗位，新人从哪里获得经验会成为问题。比起企业用了多少工具，更值得看的是新人招聘量和入职后的晋升率。",
+        "If junior openings shrink, where will beginners gain experience? Hiring and promotion rates for new entrants will help answer that question."
+      ],
+      "refs": [
+        "support",
+        "chatgpt",
+        "early-career"
+      ]
+    },
+    {
+      "id": "income",
+      "number": 2,
+      "short": [
+        "收入与差距",
+        "Pay and inequality"
+      ],
+      "title": [
+        "AI 如何影响个人收入和贫富差距？",
+        "How does AI affect income and inequality?"
+      ],
+      "answer": [
+        "做得更快，未必挣得更多。现有研究能看到部分任务的能力差距缩小，尚不能断言贫富差距随之缩小。",
+        "Working faster does not guarantee higher pay. Gaps in task performance have narrowed in some studies. The effect on wealth inequality remains open."
+      ],
+      "now": [
+        "453 人的职业写作实验中，用时平均缩短 40%，表现差距缩小。丹麦研究跟踪 11 类职业到 2024 年底，未测出聊天机器人对平均收入或登记工时的显著影响。两项研究分别测量工作表现和实际收入。",
+        "In a writing experiment with 453 professionals, average time fell 40% and performance gaps narrowed. A Danish study of 11 occupations through 2024 found no significant average effect on earnings or recorded hours. The studies measured different outcomes."
+      ],
+      "future": [
+        "按件计酬的人可能遇到单价下降，也可能靠多接单增加收入。要判断收益归谁，还要比较单价、订单量、工资和企业利润。",
+        "Piece rates could fall or workers could earn more by taking extra assignments. Tracking rates, volume, wages and profits would show who keeps the gains."
+      ],
+      "refs": [
+        "writing",
+        "danish-pay",
+        "writers",
+        "wga-license"
+      ]
+    },
+    {
+      "id": "expertise",
+      "number": 3,
+      "short": [
+        "教育与学习",
+        "Education"
+      ],
+      "title": [
+        "AI 如何影响教育与学习？",
+        "How does AI affect education and learning?"
+      ],
+      "answer": [
+        "练习时做对题，不代表离开工具还会做。辅导方式会改变学生能留下多少知识。",
+        "A correct answer during practice may not carry over to a test. How the tutor helps matters."
+      ],
+      "now": [
+        "土耳其一所高中的试验中，两种 GPT-4 助手都提高了练习成绩。撤掉工具后，普通聊天组考分比对照组低 17%，分步提示组与对照组没有显著差异。另一项把提示给老师的试验中，学生课末测验通过率从 62% 升到 66%。",
+        "At one Turkish high school both GPT-4 tools improved practice scores. On a test without tools, the standard chat group scored 17% below controls. Guided help showed no significant gap. In a separate trial giving suggestions to tutors, student pass rates rose from 62% to 66%."
+      ],
+      "future": [
+        "若课堂让学生先独立尝试、再看提示，数周后的独立测验能检验他们是否真的学会了。",
+        "If students attempt problems before seeing hints, independent tests weeks later could show what they retained."
+      ],
+      "refs": [
+        "math-tutors",
+        "tutor-copilot",
+        "physics-tutor"
+      ]
+    },
+    {
+      "id": "thinking",
+      "number": 4,
+      "short": [
+        "思考能力",
+        "Thinking"
+      ],
+      "title": [
+        "AI 如何影响人类的思考能力？",
+        "How does AI affect how we think?"
+      ],
+      "answer": [
+        "AI 会改变人把精力花在哪一步。有人把时间转向核查，有人更少质疑答案。",
+        "AI shifts where people put mental effort. Some spend more time verifying work, while others question answers less."
+      ],
+      "now": [
+        "319 名知识工作者的调查记录了 936 个实例。对 AI 越有信心，受访者越少报告主动质疑。调查无法证明能力退化。另一项棋谱研究发现，超强围棋程序出现后，职业棋手反而尝试了更多新招。",
+        "A survey of 319 knowledge workers covered 936 examples. Greater confidence in AI went with less reported critical scrutiny. It could not show a decline in ability. A study of professional Go games found more novel moves after superhuman programs appeared."
+      ],
+      "future": [
+        "若人们长期只负责接受建议，独立提出方案的练习可能减少。可以比较同一批人在有无工具时发现错误、解释理由的表现。",
+        "People who only approve suggestions may get less practice forming alternatives. A useful test would compare the same people spotting errors and explaining decisions with and without help."
+      ],
+      "refs": [
+        "critical-thinking",
+        "alphago",
+        "math-tutors"
+      ]
+    },
+    {
+      "id": "health",
+      "number": 5,
+      "short": [
+        "医疗与寿命",
+        "Health and longevity"
+      ],
+      "title": [
+        "AI 如何影响医疗与人类寿命？",
+        "How does AI affect health care and life expectancy?"
+      ],
+      "answer": [
+        "AI 已经让一些人更容易完成筛查。多查出病例能否延长寿命，还要看治疗与长期随访。",
+        "AI has made screening easier to complete in some settings. Any gain in life expectancy also depends on treatment and long-term outcomes."
+      ],
+      "now": [
+        "美国 ACCESS 试验中，门诊当场检查组 81 人全部完成筛查，另约专科的组半年内只有 22% 完成。瑞典 MASAI 试验减少了 44.2% 的阅片次数，后续比较了两轮间确诊的病例，尚未证明死亡率下降。",
+        "In the US ACCESS trial, all 81 patients offered on-site exams completed screening, versus 22% after referral within six months. Sweden’s MASAI trial reduced readings by 44.2% and later assessed cancers diagnosed between screens. A mortality benefit remains unproven."
+      ],
+      "future": [
+        "若专科复查和治疗没有跟上，等待可能从筛查转到确诊。要追踪异常者多久得到治疗，以及过度诊断和死亡率怎样变化。",
+        "If follow-up capacity lags, queues may move from screening to diagnosis. Time to treatment, overdiagnosis and mortality will matter."
+      ],
+      "refs": [
+        "eye-exams",
+        "masai-detection",
+        "screening"
+      ]
+    },
+    {
+      "id": "creation",
+      "number": 6,
+      "short": [
+        "艺术与版权",
+        "Art and copyright"
+      ],
+      "title": [
+        "AI 如何影响艺术创作与版权？",
+        "How does AI affect art and copyright?"
+      ],
+      "answer": [
+        "生成工具让一些创作者交出更多作品。作品中哪些部分受保护，已经直接影响创作者如何署名、签约和收费。",
+        "Generative tools can raise output. Which parts of a work receive legal protection already matters for credit, contracts and pay."
+      ],
+      "now": [
+        "一项平台研究估计，使用文生图后月发布量约增 25%，平均视觉新颖度下降。美国漫画登记案中，作者的文字和编排获认可，生成的单幅图像被排除。2026 年美国编剧新协议又加入特定训练授权的通知条款。",
+        "A platform study estimated about 25% more monthly posts after image tool adoption and a decline in average visual novelty. In a US comic registration, text and arrangement were protected while generated images were excluded. A 2026 US writers’ contract added notice for certain training licenses."
+      ],
+      "future": [
+        "若委托方更在意作品能否独家授权，创作者可能需要保留草图、分层文件和修改过程。各地权利范围仍取决于当地法律。",
+        "Clients seeking exclusive rights may request sketches, layered files and revision records. Protection will depend on local law."
+      ],
+      "refs": [
+        "stable-diffusion",
+        "comic",
+        "wga-license"
+      ]
+    },
+    {
+      "id": "information",
+      "number": 7,
+      "short": [
+        "信息与真实性",
+        "Information and trust"
+      ],
+      "title": [
+        "AI 如何影响信息传播与真实性？",
+        "How does AI affect information and its credibility?"
+      ],
+      "answer": [
+        "推荐算法影响哪些消息先被看到。搜索结果有了生成摘要，读者点开原文的比例也出现差异。",
+        "Rankings influence what people see first. Readers also click through to the original source less often when a search shows an AI summary."
+      ],
+      "now": [
+        "皮尤研究中心观察到，美国用户看到搜索摘要时，8% 的访问点开常规结果，没有摘要时为 15%。两类搜索可能不同。另一次实验中，X 的排序变化影响部分政治观点，却没有显著改变党派认同。",
+        "In US data from Pew, 8% of visits with an AI summary led to a traditional result click, compared with 15% without one. Queries may differ. A randomized experiment on X found shifts in some political views but no significant change in party identification."
+      ],
+      "future": [
+        "若越来越多人只看摘要，原文更正能否传回读者将更重要。合成标识可以说明制作方式，却不能保证内容属实。",
+        "If more people stop at summaries, corrections will need to reach them there. A synthetic media label can describe production without settling truth."
+      ],
+      "refs": [
+        "overviews",
+        "x-feed",
+        "labels",
+        "robocalls"
+      ]
+    },
+    {
+      "id": "relations",
+      "number": 8,
+      "short": [
+        "人际关系",
+        "Relationships"
+      ],
+      "title": [
+        "AI 如何影响人与人之间的关系？",
+        "How does AI affect relationships?"
+      ],
+      "answer": [
+        "AI 能帮人把关心说出口。对方是否相信这份关心来自你，也会影响沟通。",
+        "AI can help people express care. How others interpret that help also shapes the conversation."
+      ],
+      "now": [
+        "在 300 人参与的互助平台实验中，获得建议的一组回复的共情评分高出 19.6%。另两项聊天实验发现，自动建议让交流更快、更积极，但怀疑对方依赖自动回复的人往往给对方更低评价。",
+        "In a peer-support experiment with 300 participants, replies written with suggestions scored 19.6% higher on empathy. Two chat experiments found faster, more positive exchanges, yet people who suspected reliance on suggested replies often rated their partner less favorably."
+      ],
+      "future": [
+        "如果自动代写普及，具体的共同记忆、后续行动和坦诚说明可能更影响对方是否感到被重视。",
+        "If assisted writing spreads, specific shared memories, follow-through and openness about help may carry more weight."
+      ],
+      "refs": [
+        "peer-empathy",
+        "smart-replies",
+        "eliza"
+      ]
+    },
+    {
+      "id": "mental-health",
+      "number": 9,
+      "short": [
+        "心理健康",
+        "Mental health"
+      ],
+      "title": [
+        "AI 如何影响心理健康？",
+        "How does AI affect mental health?"
+      ],
+      "answer": [
+        "专门设计的工具在短期试验中缓解了部分症状。日常陪伴型聊天的长期影响仍不清楚。",
+        "A purpose-built tool relieved some symptoms in a short trial. The long-term effects of everyday companion chat remain unclear."
+      ],
+      "now": [
+        "210 名成人参加的 Therabot 试验以等待组作比较，第四周和第八周部分症状改善更多。另一项四周实验中，使用较久的人更孤独，但随机分组间没有显著差异，无法判断是孤独让人用得更久，还是反过来。",
+        "A Therabot trial with 210 adults found greater improvement on some symptoms at weeks four and eight versus a waitlist. In a separate four-week study, heavier users reported more loneliness, yet randomized groups showed no significant differences. The direction of causation is unclear."
+      ],
+      "future": [
+        "若聊天工具能及时接通真人支持，可能缩短求助等待。若人因此推迟就医，风险也可能增加。需要更长随访和直接对照。",
+        "Links to human support could shorten waits. Delayed care could increase risk. Longer follow-up and direct comparisons are needed."
+      ],
+      "refs": [
+        "therabot",
+        "chatbot-dependence",
+        "therapy-safety"
+      ]
+    },
+    {
+      "id": "trust",
+      "number": 10,
+      "short": [
+        "隐私与公共安全",
+        "Privacy and safety"
+      ],
+      "title": [
+        "AI 如何影响隐私与公共安全？",
+        "How does AI affect privacy and public safety?"
+      ],
+      "answer": [
+        "摄像头会认错顾客，视频会议也能冒充熟人。一次识别结果就触发搜查或付款时，普通人承担的代价尤其大。",
+        "Cameras can misidentify customers and a video can impersonate a colleague. The stakes rise when a single match triggers a search or payment."
+      ],
+      "now": [
+        "美国监管机构指控 Rite Aid 的人脸识别误报曾导致跟踪、搜查等后果。和解令限制其零售场景使用五年。香港一家企业的职员则因预录视频会议受骗，公司损失约 2 亿港元。",
+        "US regulators alleged that false matches at Rite Aid led to customers being followed or searched. A settlement restricted retail use for five years. In Hong Kong a staged video meeting deceived an employee and cost a company about HK$200 million."
+      ],
+      "future": [
+        "如果重要决定必须经过独立核实，错误造成的损害可能减少。能否查到记录并让真人复核，会影响受害者纠错的成本。",
+        "Independent checks before consequential decisions could limit harm. Access to records and human review may determine the cost of correcting mistakes."
+      ],
+      "refs": [
+        "rite-aid",
+        "video-call",
+        "robocalls"
+      ]
+    },
+    {
+      "id": "business",
+      "number": 11,
+      "short": [
+        "商业与创业",
+        "Business"
+      ],
+      "title": [
+        "AI 如何影响商业与创业？",
+        "How does AI affect business and entrepreneurship?"
+      ],
+      "answer": [
+        "小团队更容易把模型接进产品，长期成本却取决于用量、维护和能否换供应商。",
+        "Small teams can build products around existing models. Running costs depend on usage, maintenance and the ability to switch suppliers."
+      ],
+      "now": [
+        "到 2021 年 3 月，OpenAI 报告超过 300 个应用通过接口使用 GPT-3。2025 年 DeepSeek-R1 开放权重后，微软当月就提供托管服务。团队既可自己运行模型，也可购买服务。接入量说明不了利润。",
+        "By March 2021 OpenAI reported over 300 apps using GPT-3 via its API. In 2025 Microsoft offered hosted access to DeepSeek-R1 the month its weights appeared. Teams could choose hosting or self-deployment. Adoption alone says little about profits."
+      ],
+      "future": [
+        "若供应商调价或停用旧版本，迁移数据、重做测试和处理客户投诉的成本可能超过最初开发费。",
+        "If suppliers change prices or retire models, migration, testing and customer support could cost more than the initial build."
+      ],
+      "refs": [
+        "gpt-3",
+        "deepseek",
+        "open-traffic"
+      ]
+    },
+    {
+      "id": "economy",
+      "number": 12,
+      "short": [
+        "经济发展",
+        "The economy"
+      ],
+      "title": [
+        "AI 如何影响经济发展？",
+        "How does AI affect the economy?"
+      ],
+      "answer": [
+        "单项任务提速，无法直接折算为整个经济的增长。审核时间、设备和用电都要计入成本。",
+        "A faster task cannot by itself establish economy-wide growth. Review time, equipment and power all carry costs."
+      ],
+      "now": [
+        "客服研究发现每小时解决的问题平均多了 15%。另一项实验中，16 名资深开发者在熟悉的项目上使用当时的工具，平均多花 19% 时间。国际能源署还记录到，2025 年以 AI 为主的数据中心用电增长 50%。",
+        "Support agents resolved 15% more issues per hour in one study. In another, 16 experienced developers took 19% longer on familiar projects with the tools then available. The IEA also recorded 50% growth in electricity use at AI-focused data centers in 2025."
+      ],
+      "future": [
+        "如果节省的时间能用于更多有效产出，收益才可能扩大。还要看行业增加值、人均工时以及基础设施投资的回报。",
+        "Gains could spread if saved hours lead to useful additional output. Sector value added, hours per worker and infrastructure returns will help test that possibility."
+      ],
+      "refs": [
+        "support",
+        "metr",
+        "iea-power"
+      ]
+    },
+    {
+      "id": "research",
+      "number": 13,
+      "short": [
+        "科学研究",
+        "Research"
+      ],
+      "title": [
+        "AI 如何影响科学研究？",
+        "How does AI affect scientific research?"
+      ],
+      "answer": [
+        "AI 让研究者更快提出可检验的猜想。一个预测变成公共资源，往往还要经历盲测、开放数据和独立验证。",
+        "AI speeds up the search for testable ideas. Blind evaluation, open data and independent checks help turn a prediction into a public resource."
+      ],
+      "now": [
+        "2020 年 AlphaFold2 在盲测中领先。2021 年开放数据库时约有 30 万个预测结构，到 2024 年超过 2.14 亿。实验室能先查已有预测，再选择值得验证的对象。数据库里的数字是预测数量。",
+        "AlphaFold2 led a blind assessment in 2020. Its public database grew from roughly 300,000 predictions in 2021 to over 214 million by 2024. Labs could look up a prediction before deciding what to test. The count refers to predictions."
+      ],
+      "future": [
+        "若实验室能共享验证失败的记录，其他团队可能少走弯路。成功率和复现率比预测总量更能说明科研收益。",
+        "Sharing failed validations could prevent repeated work. Success and replication rates would say more about scientific gains than the volume of predictions."
+      ],
+      "refs": [
+        "alphafold",
+        "afdb",
+        "nobel-chemistry"
+      ]
+    },
+    {
+      "id": "labor",
+      "number": 14,
+      "short": [
+        "制造与体力劳动",
+        "Physical work"
+      ],
+      "title": [
+        "AI 如何影响制造业与体力劳动？",
+        "How does AI affect manufacturing and physical labor?"
+      ],
+      "answer": [
+        "机器人先接手搬运、取件等具体动作。工人是否更轻松，还取决于工位节奏、故障处置和安全安排。",
+        "Robots take over specific motions such as lifting and loading. Workload also depends on pace, safety and who handles failures."
+      ],
+      "now": [
+        "1961 年，Unimate 让工人远离高温取件位置。2025 年 Figure 报告，人形机器人在宝马工厂累计装载超过 9 万件钣金件，前臂也是最常出现硬件故障的部位。产量记录不能推算替代了多少工人。",
+        "In 1961 Unimate moved workers away from hot casting removal. In 2025 Figure reported that its humanoid loaded more than 90,000 parts at a BMW plant. The forearm was the most common hardware failure point. Part counts cannot tell us how many jobs changed."
+      ],
+      "future": [
+        "若工厂用节省的时间加快流水线，体力负担可能转移到别的工位。工伤率、轮班和维修岗位能显示变化落在谁身上。",
+        "A faster line could shift strain to other stations. Injury rates, shifts and maintenance roles would show where the burden moves."
+      ],
+      "refs": [
+        "unimate",
+        "kiva",
+        "bmw-humanoid"
+      ]
+    },
+    {
+      "id": "climate",
+      "number": 15,
+      "short": [
+        "农业、能源与环境",
+        "Farming, energy and environment"
+      ],
+      "title": [
+        "AI 如何影响农业、能源与环境？",
+        "How does AI affect agriculture, energy and the environment?"
+      ],
+      "answer": [
+        "AI 预报已经改变部分农户的播种决定。与此同时，运行模型的设施也在增加用电。",
+        "Forecasts have changed planting decisions for some farmers. Facilities running models are also drawing more power."
+      ],
+      "now": [
+        "印度向约 3,885 万名农民发送季风预报，两邦回访中 31% 至 52% 的受访者称调整了种植决策，尚未证实增产。国际能源署估计，2025 年全球数据中心用电增长 17%，其中以 AI 为主的中心增长 50%。",
+        "India texted monsoon forecasts to about 38.85 million farmers. In two states, 31–52% of surveyed farmers reported changing planting decisions. Yield gains remain unproven. The IEA estimated 2025 power use grew 17% across all data centers and 50% at AI-focused sites."
+      ],
+      "future": [
+        "若预报能配合地方农技服务，损失可能减少。评估环境代价还要看新增电力来自哪里、用电高峰落在哪个地区。",
+        "Forecasts paired with local farm advice could reduce losses. Environmental costs depend on the source of additional power and where peak demand lands."
+      ],
+      "refs": [
+        "weather",
+        "monsoon",
+        "iea-power"
+      ]
+    },
+    {
+      "id": "power",
+      "number": 16,
+      "short": [
+        "法律与公平",
+        "Law and fairness"
+      ],
+      "title": [
+        "AI 如何影响法律与社会公平？",
+        "How does AI affect law and social fairness?"
+      ],
+      "answer": [
+        "历史上的不平等会进入评分规则。即使程序执行得很准确，也可能把最需要帮助的人排在后面。",
+        "Past inequalities can enter scoring rules. Even a system that predicts its target accurately can push people most in need down the list."
+      ],
+      "now": [
+        "1988 年曝光的英国医学院招生程序复制了以往评审的偏见。2019 年美国医疗研究又发现，当系统用花费估计医疗需求时，同分的黑人患者实际病情更重。改用健康需求作为目标后，测试中的这项差异消失。",
+        "A British medical school admissions system exposed in 1988 copied earlier reviewers’ biases. A 2019 US study found that when cost stood for need, Black patients were sicker at the same score. Predicting health needs removed that disparity in a test."
+      ],
+      "future": [
+        "若机构公开评分依据并接受申诉，个人或许更容易纠正错误。还要查申诉后有多少人真正得到面试、治疗或补偿。",
+        "Published criteria and appeals may make errors easier to contest. Follow-up should count who actually received an interview, care or compensation."
+      ],
+      "refs": [
+        "st-georges-admissions",
+        "health-cost-bias",
+        "nyc-hiring"
+      ]
+    },
+    {
+      "id": "geopolitics",
+      "number": 17,
+      "short": [
+        "战争与国际格局",
+        "War and world affairs"
+      ],
+      "title": [
+        "AI 如何影响战争与国际格局？",
+        "How does AI affect war and international relations?"
+      ],
+      "answer": [
+        "竞争已延伸到先进芯片的供应。武器决策中应保留多少人的判断，也进入了国际议程。",
+        "Competition extends to supplies of advanced chips. The role of human judgment in weapons decisions is on the international agenda."
+      ],
+      "now": [
+        "2022 年美国对部分输往中国的先进芯片设置许可门槛。2023 年联合国秘书长和红十字国际委员会主席呼吁就自主武器启动谈判。2024 年联大通过军事 AI 决议，随后形成秘书长报告。呼吁和决议没有创设全球禁令。",
+        "In 2022 the US imposed licensing requirements for certain advanced chips destined for China. In 2023 the UN and ICRC chiefs urged talks on autonomous weapons. A 2024 General Assembly resolution on military AI led to a report by the Secretary-General. These steps created no worldwide ban."
+      ],
+      "future": [
+        "若各国能商定审查和问责要求，平民受害后的调查可能更有依据。若供应限制延续，科研合作也可能按地区分化。",
+        "Agreed review and accountability rules could help investigations after civilian harm. Persistent supply restrictions may also divide research collaborations by region."
+      ],
+      "refs": [
+        "chip-controls",
+        "autonomous-weapons",
+        "military-ai-resolution"
+      ]
+    },
+    {
+      "id": "meaning",
+      "number": 18,
+      "short": [
+        "人的价值",
+        "Human worth"
+      ],
+      "title": [
+        "AI 如何影响人类对自身价值的认识？",
+        "How does AI affect our sense of human worth?"
+      ],
+      "answer": [
+        "机器胜过顶尖棋手后，人仍能学到新下法。胜负衡量一项能力，无法决定一个人的价值。",
+        "People learned new moves after machines surpassed elite players. A contest measures a skill. It cannot settle a person’s worth."
+      ],
+      "now": [
+        "1997 年深蓝击败卡斯帕罗夫，2016 年 AlphaGo 战胜李世石。研究者后来分析 580 多万手职业围棋棋谱，发现超强程序出现后，新招更多，决策质量也提高了。研究无法把变化单独归因于一场比赛。",
+        "Deep Blue beat Garry Kasparov in 1997 and AlphaGo beat Lee Sedol in 2016. A later study of over 5.8 million professional Go moves found more novel play and better rated decisions after superhuman programs emerged. It could not isolate a single match."
+      ],
+      "future": [
+        "当机器也能完成高难度任务，学校和职业团体可能更重视一个人选择什么问题、如何解释判断，以及是否愿意承担后果。",
+        "As machines master difficult tasks, schools and professions may give more weight to choosing problems, explaining judgments and accepting responsibility."
+      ],
+      "refs": [
+        "deep-blue",
+        "alphago",
+        "chinese-room"
+      ]
+    }
+  ],
+  "asOf": "2026-12-23"
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "work",
+    "events": [
+      "chatgpt",
+      "coding-agents",
+      "early-career"
+    ]
+  },
+  {
+    "id": "expertise",
+    "events": [
+      "deep-blue",
+      "alphago",
+      "math-tutors"
+    ]
+  },
+  {
+    "id": "creation",
+    "events": [
+      "stable-diffusion",
+      "comic",
+      "writers"
+    ]
+  },
+  {
+    "id": "information",
+    "events": [
+      "imagenet",
+      "feeds",
+      "translation",
+      "transformer"
+    ]
+  },
+  {
+    "id": "trust",
+    "events": [
+      "video-call",
+      "labels"
+    ]
+  },
+  {
+    "id": "health",
+    "events": [
+      "eye-exams",
+      "screening"
+    ]
+  },
+  {
+    "id": "power",
+    "events": [
+      "gender-shades",
+      "rite-aid",
+      "ai-act"
+    ]
+  },
+  {
+    "id": "climate",
+    "events": [
+      "floods",
+      "weather"
+    ]
+  },
+  {
+    "id": "research",
+    "events": [
+      "dartmouth",
+      "backprop",
+      "alphafold"
+    ]
+  },
+  {
+    "id": "business",
+    "events": [
+      "gpt-3",
+      "deepseek"
+    ]
+  }
+]
