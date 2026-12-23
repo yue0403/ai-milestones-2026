@@ -1,20 +1,12 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#meaning) · [简体中文](../zh-CN/18-meaning.md)
-
 <a name="meaning"></a>
 
-# 18 · How does AI affect our sense of human worth?
+# How does AI affect our sense of human worth?
 
-> **Conclusion**　People learned new moves after machines surpassed elite players. A contest measures a skill. It cannot settle a person’s worth.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/18-meaning.md)
 
-**Observed effects**　[Deep Blue’s 1997 victory over Garry Kasparov](../../en.md#deep-blue) was widely treated as a test of human intelligence. By 2010 the world championship challenger Veselin Topalov used a supercomputer to prepare. Technology once seen across the chessboard had become part of a player’s training.
+14 milestones. Select an event to read what happened, its effects and the sources.
 
-[AlphaGo’s games with Lee Sedol](../../en.md#alphago) invited a second look at unconventional moves. A study of more than 5.8 million professional Go moves found more novel play after superhuman programs emerged. An older debate, [the Chinese room argument](../../en.md#chinese-room), offers a way to separate three questions. Can a machine choose a good move? Does it understand the position? Why do people value playing?
-
-**Potential effects**　As machines solve difficult problems, schools and professions may place greater weight on choosing questions, defending judgments and taking responsibility. Changes to exams, hiring criteria and awards could show whether those values enter formal evaluations.
-
-## Related milestones · 14
-
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="i-robot"></a>1950 | [I, Robot puts machine ethics into fiction](../../en.md#i-robot) |
 | <a name="imitation-game"></a>1950-10 | [Turing proposes the imitation game](../../en.md#imitation-game) |
@@ -31,4 +23,4 @@
 | <a name="comic"></a>2023-02-21 | [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) |
 | <a name="opera"></a>2023-09-05 | [Théâtre D’opéra Spatial loses a US copyright appeal](../../en.md#opera) |
 
-[← War and world affairs](17-geopolitics.md) · [Contents](../../README.md#questions)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

@@ -1,22 +1,14 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#thinking) · [简体中文](../zh-CN/04-thinking.md)
-
 <a name="thinking"></a>
 
-# 04 · How does AI affect how we think?
+# How does AI affect how we think?
 
-> **Conclusion**　Some users redirect their effort toward checking answers. Others question them less. The evidence does not establish a general decline in thinking skills.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/04-thinking.md)
 
-**Observed effects**　[A workplace survey](../../en.md#critical-thinking) collected 936 examples from 319 people. Some who used to draft reports from scratch now began by checking a draft. Greater confidence in AI went with less reported scrutiny. The survey measured work habits and could not establish a decline in anyone’s ability to reason.
-
-A study of millions of professional Go moves published after [AlphaGo beat Lee Sedol](../../en.md#alphago) found that players tried more original moves after superhuman programs emerged. In [a math experiment](../../en.md#math-tutors), students who had access to ordinary chat and those who received guided hints performed differently once the tools were removed. How a person uses an answer changes how much reasoning they get to practice.
-
-**Potential effects**　When workplaces reward speed alone, beginners may have fewer chances to try alternatives. A longer-term test is whether people can spot a plausible but wrong suggestion, explain what went wrong and propose a better solution.
-
-## Related milestones · 17
+17 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="hebbian-learning"></a>1949 | [Hebb links learning to changes in neural connections](../../en.md#hebbian-learning) |
 | <a name="imitation-game"></a>1950-10 | [Turing proposes the imitation game](../../en.md#imitation-game) |
@@ -36,4 +28,4 @@ A study of millions of professional Go moves published after [AlphaGo beat Lee S
 | <a name="chatgpt-use"></a>2025-09-15 | [A study maps 1.5 million ChatGPT conversations](../../en.md#chatgpt-use) |
 | <a name="x-feed"></a>2026-02-18 | [Nature publishes a field experiment on X’s feed](../../en.md#x-feed) |
 
-[← Education](03-expertise.md) · [Contents](../../README.md#questions) · [Health and longevity →](05-health.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

@@ -1,22 +1,14 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#trust) · [简体中文](../zh-CN/10-trust.md)
-
 <a name="trust"></a>
 
-# 10 · How does AI affect privacy and public safety?
+# How does AI affect privacy and public safety?
 
-> **Conclusion**　Cameras can misidentify customers and a video can impersonate a colleague. The stakes rise when a single match triggers a search or payment.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/10-trust.md)
 
-**Observed effects**　In the [Rite Aid facial recognition case](../../en.md#rite-aid), US regulators alleged that false alerts led to customers being followed, searched or accused in public. A 2024 settlement restricted covered retail uses for five years. Defendants did not admit the allegations. What staff check after a match and how customers can contest it shape the consequences of a mistake.
-
-A fabricated face can also persuade someone to trust a false identity. At [a company in Hong Kong](../../en.md#video-call), an employee believed the finance chief was present in a video meeting. The company lost about HK$200 million. Police concluded the meeting had been prerecorded. [Voice-cloned election calls](../../en.md#robocalls) in the US showed how one recording could also reach thousands of people.
-
-**Potential effects**　Keeping review records could help customers trace a false alert. Independently confirming large transfers through an existing contact directory could make it harder for a single staged meeting to lead to a loss.
-
-## Related milestones · 17
+17 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="viola-jones"></a>2001 | [Cameras can locate faces in real time](../../en.md#viola-jones) |
 | <a name="netflix-prize"></a>2006-10-02 | [The Netflix Prize exposes a privacy risk](../../en.md#netflix-prize) |
@@ -36,4 +28,4 @@ A fabricated face can also persuade someone to trust a false identity. At [a com
 | <a name="companion-inquiry"></a>2025-09-11 | [US regulators open an inquiry into AI companions](../../en.md#companion-inquiry) |
 | <a name="character-teens"></a>2025-11-24 | [Character.AI begins ending open-ended chat for minors](../../en.md#character-teens) |
 
-[← Mental health](09-mental-health.md) · [Contents](../../README.md#questions) · [Business →](11-business.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

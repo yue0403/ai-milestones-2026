@@ -2,7 +2,7 @@
 
 # [How does AI affect agriculture, energy and the environment?](15-climate.md)
 
-[Read the updated chapter](15-climate.md) · [All questions](../../README.md#questions)
+[View all events in this topic](15-climate.md) · [All topics](../../README.md#questions)
 
 <a name="floods"></a>
 

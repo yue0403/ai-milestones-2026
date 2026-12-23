@@ -1,20 +1,12 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#creation) · [简体中文](../zh-CN/06-creation.md)
-
 <a name="creation"></a>
 
-# 06 · How does AI affect art and copyright?
+# How does AI affect art and copyright?
 
-> **Conclusion**　Some creators published more work after adopting AI. US copyright decisions and screenwriting agreements now distinguish human contributions from generated material.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/06-creation.md)
 
-**Observed effects**　[Text-to-image tools such as Stable Diffusion](../../en.md#stable-diffusion) let artists try different compositions from written descriptions. A study of over 50,000 creators on one platform estimated that monthly output rose about 25% after adoption while average visual novelty fell. The measure compared visual differences and could not settle the artistic merit of a work.
+12 milestones. Select an event to read what happened, its effects and the sources.
 
-When the [US Copyright Office reviewed a comic](../../en.md#comic), it recognized the writer’s text and arrangement while excluding the individual generated images. For screenwriters, pay was also at stake. The [2023 guild agreement](../../en.md#writers) protected first-draft fees in covered cases. The [2026 agreement](../../en.md#wga-license) added notice requirements for certain training licenses.
-
-**Potential effects**　Publishers seeking exclusive rights may ask creators to document their contributions with sketches, layers and revisions. Income from subsequent training use will depend on contracts and local law.
-
-## Related milestones · 12
-
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="i-robot"></a>1950 | [I, Robot puts machine ethics into fiction](../../en.md#i-robot) |
 | <a name="aaron-drawings"></a>1978 | [AARON enters the history of drawing](../../en.md#aaron-drawings) |
@@ -29,4 +21,4 @@ When the [US Copyright Office reviewed a comic](../../en.md#comic), it recognize
 | <a name="labels"></a>2025-09-01 | [China’s generated content labeling measures take effect](../../en.md#labels) |
 | <a name="wga-license"></a>2026-05-02 | [US writers secure notice of AI training licenses](../../en.md#wga-license) |
 
-[← Health and longevity](05-health.md) · [Contents](../../README.md#questions) · [Information and trust →](07-information.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

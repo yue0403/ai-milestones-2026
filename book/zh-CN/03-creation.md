@@ -2,7 +2,7 @@
 
 # [AI 如何影响艺术创作与版权？](06-creation.md)
 
-[打开新版章节](06-creation.md) · [全部问题](../../README.md#questions)
+[查看本领域的全部事件](06-creation.md) · [所有影响领域](../../README.md#questions)
 
 <a name="stable-diffusion"></a>
 

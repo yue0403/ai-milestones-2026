@@ -2,7 +2,7 @@
 
 # [How does AI affect business and entrepreneurship?](11-business.md)
 
-[Read the updated chapter](11-business.md) · [All questions](../../README.md#questions)
+[View all events in this topic](11-business.md) · [All topics](../../README.md#questions)
 
 <a name="gpt-3"></a>
 

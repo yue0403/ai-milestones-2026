@@ -1,22 +1,14 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#research) · [简体中文](../zh-CN/13-research.md)
-
 <a name="research"></a>
 
-# 13 · How does AI affect scientific research?
+# How does AI affect scientific research?
 
-> **Conclusion**　AI speeds up the search for testable ideas. Blind evaluation, open data and independent checks help turn a prediction into a public resource.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/13-research.md)
 
-**Observed effects**　Knowing the sequence of amino acids in a protein leaves a question about how it folds. In [a blind assessment in 2020](../../en.md#alphafold), teams submitted predictions before experimental structures were disclosed. AlphaFold2 came close on many targets. Submitting first allowed researchers to check the predictions independently against later disclosures.
-
-Daily practice changed when labs could look predictions up. The [public database](../../en.md#afdb) grew from roughly 300,000 predicted structures in 2021 to more than 214 million in 2024. Researchers could check a prediction and its confidence before choosing an experiment. By the time [the work shared the chemistry Nobel](../../en.md#nobel-chemistry), more than two million people in 190 countries had used AlphaFold2.
-
-**Potential effects**　Sharing predictions that fail validation could help other teams avoid repeated work. The share independently confirmed and the experimental time saved would help measure the contribution to discovery.
-
-## Related milestones · 58
+58 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="artificial-neuron"></a>1943-12 | [A logical model of a neuron](../../en.md#artificial-neuron) |
 | <a name="cybernetics"></a>1948 | [Wiener publishes Cybernetics](../../en.md#cybernetics) |
@@ -77,4 +69,4 @@ Daily practice changed when labs could look predictions up. The [public database
 | <a name="deep-research"></a>2025-02-02 | [ChatGPT introduces deep research](../../en.md#deep-research) · *Pending evidence* |
 | <a name="firesat"></a>2025-07-23 | [FireSat releases its first wildfire images](../../en.md#firesat) |
 
-[← The economy](12-economy.md) · [Contents](../../README.md#questions) · [Physical work →](14-labor.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

@@ -2,7 +2,7 @@
 
 # [AI 如何影响法律与社会公平？](16-power.md)
 
-[打开新版章节](16-power.md) · [全部问题](../../README.md#questions)
+[查看本领域的全部事件](16-power.md) · [所有影响领域](../../README.md#questions)
 
 <a name="gender-shades"></a>
 

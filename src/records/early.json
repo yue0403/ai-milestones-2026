@@ -15,8 +15,8 @@
       "Nerve cells communicate by sending signals. Warren McCulloch and Walter Pitts set aside the complexities inside each cell and represented it as a switch with two states, firing or silent. A unit sent a signal to the next one when the signals arriving at its inputs met a set condition."
     ],
     "now": [
-      "例如，研究者可以让一个开关只在两个输入同时出现时才启动，这就实现了逻辑中的“并且”。人们由此能在纸上检验一组连接可以完成什么计算。模型的连接由人预先安排，后来才有了根据样本调整连接强度的学习方法。",
-      "Researchers could arrange for a unit to fire only when two inputs arrived together, implementing the logical operation AND. They could work out on paper what a given network could compute. The original connections were prescribed by the designer. Later researchers developed ways to adjust connection strengths from examples."
+      "例如，研究者可以让一个开关只在两个输入同时出现时才启动，这就实现了逻辑中的“并且”。人们由此能在纸上检验一组连接可以完成什么计算。模型的连接由人预先安排，后来才有了[根据样本调整连接强度的学习方法](#perceptron)。",
+      "Researchers could arrange for a unit to fire only when two inputs arrived together, implementing the logical operation AND. They could work out on paper what a given network could compute. The original connections were prescribed by the designer. Later researchers developed [ways to adjust connection strengths from examples](#perceptron)."
     ],
     "sources": [
       {
@@ -569,8 +569,8 @@
       "Joseph Weizenbaum described his conversational program ELIZA in a paper. A script called DOCTOR picked out words, switched pronouns and turned statements back into prompts. When a user mentioned that her boyfriend had sent her, for example, the program echoed the remark from the listener’s perspective."
     ],
     "now": [
-      "一些使用者最初以为自己正和真人交谈，直到程序答非所问才发现破绽。论文里的对话记录让读者可以对照程序的规则和自己的阅读感受，看到几条简单的文字处理规则怎样让人产生“对方正在认真听我说话”的印象。",
-      "Some users initially thought they were talking to a person until an incongruous reply gave the program away. Readers could compare the transcripts in the paper with the rules that produced them. The exchanges showed how a few text transformations could create a strong impression of being heard."
+      "一些使用者最初以为自己正和真人交谈，直到程序答非所问才发现破绽。论文里的对话记录让读者可以对照程序的规则和自己的阅读感受，看到几条简单的文字处理规则怎样让人产生“对方正在认真听我说话”的印象。\n\n近六十年后，研究者请受试者[连续四周每天和聊天机器人交谈](#chatbot-dependence)。最初的问题是，为什么一段对话会让人觉得自己被理解了？后来的研究多问了一步，这种交谈会怎样影响人与亲友的联系？",
+      "Some users initially thought they were talking to a person until an incongruous reply gave the program away. Readers could compare the transcripts in the paper with the rules that produced them. The exchanges showed how a few text transformations could create a strong impression of being heard.\n\nAlmost six decades later, researchers asked participants to [chat with a bot every day for four weeks](#chatbot-dependence). The early transcripts showed how a program could make someone feel heard. The later study asked what regular conversations with a bot might mean for contact with family and friends."
     ],
     "sources": [
       {
@@ -843,8 +843,8 @@
       "Canadian weather forecasts had to reach the public promptly in both English and French. Expressions for wind, temperature and precipitation recurred, while place names and numbers changed constantly. Developers designed METEO specifically for these reports. They date its entry into routine translation work to March 1977."
     ],
     "now": [
-      "据团队 1991 年的报告，系统的日处理量从最初约 7,000 词增至约 4.5 万词。译员转而复核机器输出，并处理机器未能翻译的内容。听众和观众通过广播、电视以及海岸警卫队的服务接收双语天气信息。",
-      "By 1991 the team reported that daily output had grown from about 7,000 to 45,000 words. Translators reviewed machine output and handled passages the system could not translate. The public received bilingual forecasts through radio, television and Coast Guard services."
+      "据团队 1991 年的报告，系统的日处理量从最初约 7,000 词增至约 4.5 万词。译员转而复核机器输出，并处理机器未能翻译的内容。听众和观众通过广播、电视以及海岸警卫队的服务接收双语天气信息。\n\n从[1954 年的公开演示](#georgetown-ibm)到[1966 年的美国评估报告](#alpac)，争论一直围绕机器能否译好任意文章。加拿大的天气预报把任务限定在一种文体里。对译员来说，最先改变的是每天要亲自翻译哪些句子。",
+      "By 1991 the team reported that daily output had grown from about 7,000 to 45,000 words. Translators reviewed machine output and handled passages the system could not translate. The public received bilingual forecasts through radio, television and Coast Guard services.\n\nFrom the [1954 public demonstration](#georgetown-ibm) to the [1966 US review](#alpac), the debate centered on whether a machine could translate unrestricted text. Canada narrowed the task to weather forecasts. For translators, an early consequence was a change in which sentences they had to translate by hand each day."
     ],
     "sources": [
       {

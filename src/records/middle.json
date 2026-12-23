@@ -867,8 +867,8 @@
       "Each turn in Go offers many choices. Experienced players judge which moves deserve deeper study. DeepMind’s AlphaGo learned from human games and from playing against itself. It used neural networks to select promising moves for further search and to evaluate positions. Its 37th move in the second game against Lee Sedol in Seoul surprised many experts."
     ],
     "now": [
-      "AlphaGo 以 4 比 1 获胜。据 DeepMind 统计，全球有超过两亿人观看比赛。后来，研究者回看 1950 至 2021 年间超过 580 万手职业棋谱，发现超强围棋程序出现后，职业棋手试出更多新招，按 AI 评估的决策质量也有所提高。研究观察到的是棋坛长期变化，无法单独算出这场比赛的作用。",
-      "AlphaGo won 4–1. DeepMind reported a global audience of over 200 million. Years later, researchers reviewed more than 5.8 million professional moves played from 1950 to 2021. After programs surpassed elite players, professionals tried more novel moves and the quality of their decisions rose as measured by AI analysis. The study tracked a long-term shift in play and could not isolate the contribution of that single match."
+      "AlphaGo 以 4 比 1 获胜。据 DeepMind 统计，全球有超过两亿人观看比赛。后来，研究者回看 1950 至 2021 年间超过 580 万手职业棋谱，发现超强围棋程序出现后，职业棋手试出更多新招，按 AI 评估的决策质量也有所提高。研究观察到的是棋坛长期变化，无法单独算出这场比赛的作用。\n\n1997 年，[深蓝击败卡斯帕罗夫](#deep-blue)时，媒体把比赛看作对人类智力的考验。到 2010 年，托帕洛夫已用超级计算机备战国际象棋世界冠军赛。两种棋的历史都提醒我们，比分能排出谁下得更好，却衡量不了棋手从对手身上学到了什么。",
+      "AlphaGo won 4–1. DeepMind reported a global audience of over 200 million. Years later, researchers reviewed more than 5.8 million professional moves played from 1950 to 2021. After programs surpassed elite players, professionals tried more novel moves and the quality of their decisions rose as measured by AI analysis. The study tracked a long-term shift in play and could not isolate the contribution of that single match.\n\nWhen [Deep Blue beat Garry Kasparov](#deep-blue) in 1997, the press treated the match as a test of human intelligence. By 2010, Veselin Topalov was preparing for the world chess championship with a supercomputer. In both chess and Go the score tells us who played better. It cannot measure what players learned from their opponent."
     ],
     "sources": [
       {
@@ -1082,8 +1082,8 @@
       "When translating “The trophy won’t fit in the box because it is too big,” a system must work out what “it” refers to. The paper Attention Is All You Need introduced the Transformer. Its attention mechanism lets each word weigh clues from other words directly. During training it can process many positions in parallel, reducing the need to pass information along one word at a time."
     ],
     "now": [
-      "研究者最初用英译德、英译法测试这套设计。到 2020 年，谷歌称基于它开发的 BERT 已参与处理几乎所有英语搜索，帮助判断用户真正要查什么。2023 年的 GPT-4 技术报告又记录了这套架构怎样用于生成文字。同一项翻译研究由此进入搜索和对话两种日常服务。",
-      "The researchers first tested the design on English-to-German and English-to-French translation. By 2020 Google said BERT, built on that design, helped interpret nearly every English search. The 2023 GPT-4 technical report documented the use of the same architecture to generate text. Work first evaluated on translation had reached everyday search and conversation."
+      "研究者最初用英译德、英译法测试这套设计。到 2020 年，谷歌称基于它开发的 [BERT](#bert) 已参与处理几乎所有英语搜索，帮助判断用户真正要查什么。2023 年的 [GPT-4](#gpt-4) 技术报告又记录了这套架构怎样用于生成文字。同一项翻译研究由此进入搜索和对话两种日常服务。",
+      "The researchers first tested the design on English-to-German and English-to-French translation. By 2020 Google said [BERT](#bert), built on that design, helped interpret nearly every English search. The 2023 [GPT-4](#gpt-4) technical report documented the use of the same architecture to generate text. Work first evaluated on translation had reached everyday search and conversation."
     ],
     "sources": [
       {
@@ -1283,8 +1283,8 @@
       "Diabetes can damage the retina before patients notice changes in vision. The US Food and Drug Administration authorized IDx-DR for adults with diabetes who had no previous diagnosis of diabetic retinopathy. Staff at a primary care clinic could take retinal photographs and have the system analyze them and recommend a referral."
     ],
     "now": [
-      "基层医护人员可以在患者就诊时就拿到筛查结果，省去等待眼科医生逐张阅片的步骤。美国 10 家诊所招募 900 人参加验证试验。在可分析的样本中，系统识别出约 87% 达到转诊标准的患者，仍有一部分患者被漏掉。",
-      "Primary care staff could obtain a screening result during a visit without waiting for an eye specialist to read each image. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients, the system identified about 87% of those who met the disease threshold for referral. Some cases were missed."
+      "基层医护人员可以在患者就诊时就拿到筛查结果，省去等待眼科医生逐张阅片的步骤。美国 10 家诊所招募 900 人参加验证试验。在可分析的样本中，系统识别出约 87% 达到转诊标准的患者，仍有一部分患者被漏掉。\n\n判读准确率之外，还有多少人能真正做完检查？另一项针对年轻患者的[美国试验](#eye-exams)在 2024 年公布结果。能在糖尿病门诊当场检查的 81 人全部完成了筛查，但其中 25 人结果异常，后来只有 16 人完成眼科随访。",
+      "Primary care staff could obtain a screening result during a visit without waiting for an eye specialist to read each image. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients, the system identified about 87% of those who met the disease threshold for referral. Some cases were missed.\n\nHow many patients actually get screened? A [separate US trial in younger patients](#eye-exams) reported results in 2024. All 81 offered an exam at the diabetes clinic completed screening. Of the 25 with abnormal results, only 16 went on to see an eye care provider."
     ],
     "sources": [
       {
@@ -1481,8 +1481,8 @@
       "Which patients with chronic conditions should receive extra care? Ziad Obermeyer and colleagues reported in Science that a widely used US algorithm ranked patients by predicted medical spending. The design treated higher spending as a sign of greater illness, overlooking differences in access to care among people with similar needs."
     ],
     "now": [
-      "病情相近时，黑人患者的医疗开支较低。结果在风险评分相同的一组人中，黑人患者实际病情更重。研究者估计，这种计分方式使入选额外照护的黑人患者人数减少了一半以上。他们改用健康需求作为预测目标后，测试中的这项差异消失了。",
-      "Less was spent on Black patients at similar levels of illness. As a result, among patients with the same risk score, Black patients were sicker. The researchers estimated that using spending as a proxy cut the number of Black patients flagged for extra care by more than half. Predicting health needs directly removed that disparity in their test."
+      "病情相近时，黑人患者的医疗开支较低。结果在风险评分相同的一组人中，黑人患者实际病情更重。研究者估计，这种计分方式使入选额外照护的黑人患者人数减少了一半以上。他们改用健康需求作为预测目标后，测试中的这项差异消失了。\n\n三十多年前，[伦敦一所医学院的招生程序](#st-georges-admissions)照搬评审人员的取舍，复制了他们的偏见。在美国这项研究中，病情相近的人获得的医疗服务有多有少，差别体现在账单上，账单又影响了他们下一次获得照护的机会。",
+      "Less was spent on Black patients at similar levels of illness. As a result, among patients with the same risk score, Black patients were sicker. The researchers estimated that using spending as a proxy cut the number of Black patients flagged for extra care by more than half. Predicting health needs directly removed that disparity in their test.\n\nMore than three decades earlier, [a London medical school’s admissions program](#st-georges-admissions) reproduced bias by copying reviewers’ decisions. In the US study, patients with similar health needs received different amounts of care. The resulting differences in their bills then affected their chances of receiving extra care."
     ],
     "sources": [
       {

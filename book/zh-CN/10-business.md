@@ -2,7 +2,7 @@
 
 # [AI 如何影响商业与创业？](11-business.md)
 
-[打开新版章节](11-business.md) · [全部问题](../../README.md#questions)
+[查看本领域的全部事件](11-business.md) · [所有影响领域](../../README.md#questions)
 
 <a name="gpt-3"></a>
 

@@ -1,22 +1,14 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#expertise) · [简体中文](../zh-CN/03-expertise.md)
-
 <a name="expertise"></a>
 
-# 03 · How does AI affect education and learning?
+# How does AI affect education and learning?
 
-> **Conclusion**　A correct answer during practice may not carry over to a test. How the tutor helps matters.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/03-expertise.md)
 
-**Observed effects**　At [one Turkish high school](../../en.md#math-tutors), nearly a thousand students practiced math in groups assigned by class. Both standard chat and guided hints improved practice scores. Without the tools, the standard chat group scored 17% below controls. Guided help showed no significant difference from controls. A completed worksheet could overstate independent mastery.
-
-In [another trial in the US](../../en.md#tutor-copilot), tutors received suggestions and chose how to question students. End-of-session pass rates rose from 62% to 66%. In [a Harvard physics class](../../en.md#physics-tutor), students alternated between interactive lessons and a custom AI tutor, scoring higher immediately after tutoring. Who used the tool, what help it gave and when students were tested all matter.
-
-**Potential effects**　Students who see complete solutions first may get less practice choosing a method. An unfamiliar problem several weeks later, solved independently and explained in the student’s own words, could reveal what they retained.
-
-## Related milestones · 12
+12 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="kurzweil-reader"></a>1976 | [A reading machine gives printed pages a voice](../../en.md#kurzweil-reader) |
 | <a name="st-georges-admissions"></a>1988-03-05 | [Medical school software reproduces discrimination](../../en.md#st-georges-admissions) |
@@ -31,4 +23,4 @@ In [another trial in the US](../../en.md#tutor-copilot), tutors received suggest
 | <a name="ilo-exposure"></a>2025-05-20 | [The ILO revises its global exposure index](../../en.md#ilo-exposure) · *Pending evidence* |
 | <a name="early-career"></a>2026-08 | [US payroll records show a divide in young employment](../../en.md#early-career) · *Pending evidence* |
 
-[← Pay and inequality](02-income.md) · [Contents](../../README.md#questions) · [Thinking →](04-thinking.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

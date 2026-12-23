@@ -2,7 +2,7 @@
 
 # [How does AI affect information and its credibility?](07-information.md)
 
-[Read the updated chapter](07-information.md) · [All questions](../../README.md#questions)
+[View all events in this topic](07-information.md) · [All topics](../../README.md#questions)
 
 <a name="imagenet"></a>
 

@@ -2,7 +2,7 @@
 
 # [AI 如何影响医疗与人类寿命？](05-health.md)
 
-[打开新版章节](05-health.md) · [全部问题](../../README.md#questions)
+[查看本领域的全部事件](05-health.md) · [所有影响领域](../../README.md#questions)
 
 <a name="eye-exams"></a>
 

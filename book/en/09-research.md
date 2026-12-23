@@ -2,7 +2,7 @@
 
 # [How does AI affect scientific research?](13-research.md)
 
-[Read the updated chapter](13-research.md) · [All questions](../../README.md#questions)
+[View all events in this topic](13-research.md) · [All topics](../../README.md#questions)
 
 <a name="dartmouth"></a>
 

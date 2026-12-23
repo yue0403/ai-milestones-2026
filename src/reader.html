@@ -26,7 +26,7 @@
 }
 * { box-sizing: border-box }
 html { background: var(--paper) }
-#reading, #entries, .entry, .tail, .group, .search-box, .sources a { scroll-margin-top: calc(var(--bar) + 18px) }
+#reading, #entries, .entry, .group, .search-box, .sources a { scroll-margin-top: calc(var(--bar) + 18px) }
 body { margin: 0; color: var(--body); font: 16px/1.68 var(--sans); overflow-wrap: anywhere }
 :lang(zh) { line-break: strict }
 button, input, select, a { color: inherit; font: inherit; -webkit-tap-highlight-color: transparent }
@@ -66,12 +66,17 @@ h1:lang(zh) { font-size: clamp(42px, 4.3vw, 62px); font-weight: 700; line-height
 #art { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 29.7%; pointer-events: none }
 .layout { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: clamp(38px, 4.55vw, 72px); align-items: start; padding-top: 38px }
 .panel { position: sticky; top: calc(var(--bar) + 26px); max-height: calc(100dvh - var(--bar) - 48px); overflow-y: auto; scrollbar-width: thin; padding: 5px; margin: -5px }
-.switch { display: flex; padding: 3px; border: 1px solid #bdccc3; border-radius: 6px; margin-bottom: 17px }
-.switch button { flex: 1; border-radius: 3px; min-height: 36px; font-size: 14px; font-weight: 600; line-height: 1.25; padding: 5px }
-.switch button[aria-pressed="true"] { color: #fff; background: var(--teal) }
+select { display: block; width: 100%; min-width: 0; height: 44px; border: 1px solid #a8beb2; border-radius: 6px; padding-inline: 10px; font-weight: 600; font-size: 14px; background: var(--paper); color: var(--teal); text-overflow: ellipsis }
+#impact { margin-bottom: 18px; background: #fffefa }
 .small { font: 600 12px/1.55 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted) }
 .small:lang(zh) { font-size: 13px; letter-spacing: .095em }
-#themes { margin-top: 10px }
+#themes { margin-top: 10px; position: relative }
+@media (min-width: 936px) and (min-height: 540px) {
+  .panel { display: flex; flex-direction: column }
+  .panel > :not(#themes) { flex-shrink: 0 }
+  #themes { overflow-y: auto; scrollbar-width: thin; min-height: 120px }
+  #themes button:focus-visible { outline-offset: -3px }
+}
 #themes button { display: flex; align-items: baseline; gap: 10px; justify-content: space-between; text-align: left; width: 100%; padding: 7px 9px 7px 12px; line-height: 1.55; border-left: 2px solid transparent; font-size: 14px }
 #themes button:hover { background: #eff3ef }
 #themes button[aria-pressed="true"] { color: var(--teal); background: var(--soft); border-color: var(--teal); font-weight: 700 }
@@ -85,14 +90,8 @@ details p { margin-top: 8px; line-height: 1.75 }
 .group { border-bottom: 1px solid var(--rule); margin: 0 0 26px; padding: 0 0 24px }
 .entry + .group { border-top: 1px solid #92aaa1; padding-top: 32px; margin-top: 9px }
 .group .chapter { color: var(--accent); margin-bottom: 7px; font-variant-numeric: tabular-nums }
-.group .sub { font-family: var(--serif); font-size: 20px; line-height: 1.46; margin-top: 9px; color: var(--teal) }
-.group .sub:lang(zh) { font-size: 17px; font-weight: 600 }
 .group .answer { font-size: 17px; margin-top: 8px; line-height: 1.68; color: var(--body); text-wrap: pretty }
 .group .answer:lang(zh) { line-height: 1.9; font-size: 16.5px }
-.text .takeaway { font: 20px/1.5 var(--serif); color: var(--teal); margin-bottom: 18px }
-.text .takeaway:lang(zh) { font: 600 17px/1.82 var(--sans) }
-.event-title { font: 600 15px/1.6 var(--sans); color: var(--ink); margin: 0 0 4px }
-.evidence { display: inline-block; vertical-align: baseline; font: 500 13px/1.5 var(--sans); color: var(--muted); margin-inline-start: .75em; padding-left: .75em; border-left: 1px solid #9eb4aa }
 #find { display: none }
 .search-box { display: flex; align-items: center; gap: 8px; padding-inline: 11px 2px; background: #fffefa; border: 1px solid #a8beb2; border-radius: 6px; margin-bottom: 14px; color: var(--teal); height: 44px }
 .search-box:focus-within { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--teal); border-color: var(--teal) }
@@ -102,7 +101,6 @@ details p { margin-top: 8px; line-height: 1.75 }
 #clear { flex: 0 0 36px; height: 38px; border-radius: 4px }
 #clear:hover { background: var(--soft) }
 #clear svg { margin-inline: auto }
-#themes .unmatched { color: #6a766e }
 #results { margin-bottom: 23px; padding: 10px 0 12px; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: 14px }
 #results:not([hidden]) { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: baseline; justify-content: space-between }
 .reset { color: var(--teal); font-weight: 600; text-decoration: underline; text-underline-offset: .24em }
@@ -113,7 +111,7 @@ details p { margin-top: 8px; line-height: 1.75 }
 #toc .chapter-link span { color: var(--accent); font-family: var(--sans) }
 #toc li:has(.chapter-link):not(:first-child) { border-top: 1px solid #92aaa1; margin-top: 8px }
 #toc a { overflow-wrap: anywhere }
-#afterword[hidden], [hidden] { display: none !important }
+[hidden] { display: none !important }
 .group h2 { font-size: clamp(32px, 3.1vw, 41px); font-weight: 600; line-height: 1.28; letter-spacing: -.02em }
 .group h2:lang(zh) { font-size: clamp(29px, 2.75vw, 36px); letter-spacing: .02em }
 
@@ -123,7 +121,6 @@ details p { margin-top: 8px; line-height: 1.75 }
 .entry.first::before { top: 16px }
 .entry.last::before { bottom: 40px }
 .year { align-self: start; position: relative; font: 37px/1.12 var(--serif); font-variant-numeric: lining-nums tabular-nums; letter-spacing: -.04em; color: var(--teal); padding-right: 14px }
-.year.long { font-size: 23px; line-height: 1.45; letter-spacing: -.03em }
 .year::after { content: ""; position: absolute; background: var(--teal); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--teal); width: 8px; height: 8px; border-radius: 50%; top: 12px; right: -4.5px }
 .text { padding-left: var(--indent); min-width: 0; line-height: 1.72; font-size: 17px; text-wrap: pretty }
 .text:lang(zh) { font-size: 16.5px; line-height: 1.94 }
@@ -139,10 +136,6 @@ details p { margin-top: 8px; line-height: 1.75 }
 .sources a { color: var(--teal); text-decoration-color: #88aaa0; text-underline-offset: .24em }
 .sources a::after { content: "↗"; font: 13px var(--sans); display: inline-block; margin-left: 4px }
 .sources a:hover { text-decoration-color: currentColor }
-.tail { margin-top: 10px; border-top: 1px solid #92aaa1; padding: 32px 0 46px; break-inside: avoid }
-.tail h2 { color: var(--teal) }
-.tail p { margin-block: 11px 17px; font: 20px/1.55 var(--serif) }
-.tail p:lang(zh) { font-size: 17px; line-height: 1.9 }
 .foot { justify-content: space-between; gap: 20px; border-top: 1px solid var(--rule); padding-block: 13px 20px; font-size: 14px; color: var(--muted) }
 .return { text-decoration: none }
 dialog { padding: 0; color: var(--ink); background: var(--paper); width: min(680px, calc(100% - 28px)); max-height: 83dvh; border: 1px solid var(--rule); border-radius: 6px; overscroll-behavior: contain }
@@ -159,7 +152,6 @@ dialog h2 { font-size: 22px }
 @media (max-width: 1100px) {
   :root { --rail: 196px; --year: 108px; --indent: 24px }
   .year { font-size: 32px }
-  .year.long { font-size: 20px }
   .layout { gap: 34px }
   #print span { display: none }
 }
@@ -169,9 +161,9 @@ dialog h2 { font-size: 22px }
   #find { display: inline-flex }
   .search-box { grid-column: 1 / -1; grid-row: 1; margin-bottom: 2px; padding-left: 13px }
   #search { font-size: 16px }
-  .panel { position: static; max-height: none; overflow: visible; margin: 0 0 27px; padding: 0 0 16px; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 1fr) 226px; gap: 8px 16px; align-items: start }
-  #mobile { grid-row: 2; grid-column: 1; display: block; width: 100%; height: 44px; border: 1px solid #bdccc3; border-radius: 6px; padding-inline: 12px; font-weight: 600; font-size: 15px; background: var(--paper); color: var(--teal); text-overflow: ellipsis }
-  .switch { margin: 0; grid-column: 2; grid-row: 2 }
+  .panel { position: static; max-height: none; overflow: visible; margin: 0 0 27px; padding: 0 0 16px; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; align-items: start }
+  #mobile { grid-row: 2; grid-column: 1; display: block }
+  #impact { margin: 0; grid-column: 2; grid-row: 2 }
   #themes, #filterTitle { display: none }
   details { border-top: 0; padding: 0; margin: 0; grid-row: 3; grid-column: 1 / -1 }
   #intro { max-width: 74%; font-size: 19px }
@@ -193,16 +185,14 @@ dialog h2 { font-size: 22px }
   .summary span + span::before { margin-right: 6px }
   h1, h1:lang(zh) { max-width: none; margin-block: 10px 12px; font-size: clamp(35px, 8.7vw, 46px) }
   h1:lang(en) { font-size: clamp(39px, 10vw, 50px) }
-  .panel { grid-template-columns: 1fr auto; gap: 8px 10px; padding-bottom: 11px; margin-bottom: 24px }
-  .switch button { min-width: 63px; font-size: 13px }
-  .switch button:lang(en) { min-width: 78px; white-space: nowrap }
-  #mobile { font-size: 14px; min-width: 0; padding-inline: 6px }
+  .panel { gap: 8px 10px; padding-bottom: 11px; margin-bottom: 24px }
+  select { padding-inline: 6px }
   .layout { padding-top: 17px }
   .entry { display: block; padding-left: 22px; padding-bottom: 29px }
   .entry + .entry { padding-top: 25px }
   .entry::before { left: 1px }
   .entry.last::before { bottom: 28px }
-  .year, .year.long { font-size: 28px; line-height: 1.14; margin-bottom: 8px }
+  .year { font-size: 28px; line-height: 1.14; margin-bottom: 8px }
   .year::after { left: -24.5px; width: 7px; height: 7px }
   .text, .text:lang(zh) { padding-left: 0; font-size: 16px }
   .kicker { font-size: 11px; padding-top: 0; margin-bottom: 6px }
@@ -215,15 +205,9 @@ dialog h2 { font-size: 22px }
   .group h2:lang(zh) { font-size: 26px }
   .group { padding-bottom: 21px; margin-bottom: 23px }
   .entry + .group { padding-top: 25px }
-  .group .sub { font-size: 18px }
-  .group .sub:lang(zh), .group .answer, .group .answer:lang(zh) { font-size: 16px }
-  .text .takeaway { font-size: 18px; margin-bottom: 15px }
-  .text .takeaway:lang(zh) { font-size: 16px }
-  .event-title { font-size: 14px }
-  .evidence { font-size: 12px }
+  .group .answer, .group .answer:lang(zh) { font-size: 16px }
   #results { margin-top: -12px; margin-bottom: 18px }
   #toc .chapter-link { font-size: 17px }
-  .tail { padding-block: 24px 30px }
   .foot { font-size: 13px }
   #toc a { grid-template-columns: 1fr; gap: 2px }
 }
@@ -239,7 +223,7 @@ dialog h2 { font-size: 22px }
   #lang svg { display: none }
   .utility { gap: 5px }
   .panel { grid-template-columns: 1fr }
-  .switch { grid-row: 3; grid-column: 1 }
+  #impact { grid-row: 3; grid-column: 1 }
   details { grid-row: 4 }
 }
 @page { margin: 15mm }
@@ -260,16 +244,12 @@ dialog h2 { font-size: 22px }
   .layout { display: block; padding-top: 6mm }
   .group { break-after: avoid; padding-bottom: 3mm; margin-bottom: 4mm }
   .group h2, .group h2:lang(zh) { font-size: 16pt }
-  .group .sub, .group .sub:lang(zh), .group .answer, .group .answer:lang(zh), .text .takeaway, .text .takeaway:lang(zh) { font-size: 11pt; line-height: 1.5; margin-top: 1.5mm }
-  .text .takeaway, .text .takeaway:lang(zh) { margin-bottom: 2.5mm }
+  .group .answer, .group .answer:lang(zh) { font-size: 11pt; line-height: 1.5; margin-top: 1.5mm }
   .entry + .group { padding-top: 3mm; margin-top: 0 }
-  .event-title { font-size: 10pt }
-  .evidence { font-size: 9pt }
-  #results, .reset { display: none !important }
+  .reset { display: none !important }
   .entry { display: grid; padding-left: 0; padding-bottom: 6mm; grid-template-columns: var(--year) 1fr }
   .entry + .entry { padding-top: 6mm }
-  .year, .year.long { font-size: 17pt; margin: 0 }
-  .year.long { font-size: 11pt; line-height: 1.4 }
+  .year { font-size: 17pt; margin: 0 }
   .entry::before { left: var(--year) }
   .entry.last::before { bottom: 6mm }
   .year::after { left: auto; top: 8px; right: -4px; width: 6px; height: 6px; border: 1px solid var(--teal) }
@@ -279,12 +259,9 @@ dialog h2 { font-size: 22px }
   .text p + p, .text .future { margin-top: 2mm }
   .text .future { margin-bottom: 2mm }
   .sources, .sources .small { font-size: 8.5pt; gap: 1mm 3mm }
-  .tail { padding-block: 5mm }
-  .tail p, .tail p:lang(zh) { font-size: 11pt; line-height: 1.55 }
 }
-.observed + .sources { margin-top: 19px }
+.observed + .sources, .context + .sources { margin-top: 19px }
 .pending { font: 500 13px/1.5 var(--sans); color: var(--accent) }
-.pending-note { font-size:14px; margin:10px 0 6px; color:var(--muted) }
 .sources.related { margin-top: 12px; font-size: 14px }
 @media print { .sources.related { display:none } }
 
@@ -293,28 +270,12 @@ dialog h2 { font-size: 22px }
 .year time { display:block; color:var(--muted); font: 500 15px/1.6 var(--sans); letter-spacing:.04em }
 .railname { display:grid; gap:2px }
 .railname small { color: var(--muted); font-size:12px; font-variant-numeric:tabular-nums }
-.group .answer strong { margin-right:.6em; font-size: .9em; color:var(--teal) }
-.group .answer.forecast strong { color:var(--accent) }
-.group .answer.forecast { margin:15px 0 0; color:#4b3d33 }
-.group .sub { font-size:21px; margin:17px 0 }
-.group details { margin-top:20px }
-.group li { list-style:none; border-bottom:1px solid var(--rule) }
-.group ul { padding:0 }
-.group li a { display:grid; grid-template-columns:106px 1fr; text-decoration:none; gap:12px; line-height:1.5; padding:10px 0 }
-.group li a:hover { text-decoration:underline }
-.group li time { font-size:14px; font-variant-numeric:tabular-nums; color:var(--teal) }
-.group .answer a { color:var(--teal); text-decoration-color:#88aaa0; text-underline-offset:.2em }
-.group .answer + .answer { margin-top:14px }
-.group .answer a:hover { text-decoration-color:currentColor }
-.group summary { font-size:16px }
-#entries .group:last-child { border-bottom:none }
+.text p a { color:var(--teal); text-decoration-color:#88aaa0 }
+.text p a:hover { text-decoration-color:currentColor }
 @media(max-width:690px){
  .year time { display:inline; margin-left:8px }
- .group li a, #toc a { grid-template-columns: 90px 1fr; gap:9px }
- .group li time, #toc span { font-size:13px }
- .group details { border-top:1px solid var(--rule); padding-top:12px }
+ #toc span { font-size:13px }
 }
-@media print { .group.question { break-after:auto } .group details { display:none } }
 </style>
 </head>
 <body id="top">
@@ -364,10 +325,10 @@ dialog h2 { font-size: 22px }
         <span id="searchHelp" class="sr"></span>
         <button id="clear" hidden><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m4 4 12 12m0-12L4 16"/></svg></button>
       </div>
-      <div class="switch" role="group" id="order"><button id="time"></button><button id="topic"></button></div>
+      <select id="impact" aria-controls="entries"></select>
       <div class="small" id="filterTitle"></div>
       <div id="themes" role="group" aria-labelledby="filterTitle"></div>
-      <select id="mobile"></select>
+      <select id="mobile" aria-controls="entries"></select>
       <details id="methodBox"><summary id="methodTitle"></summary><p id="method"></p></details>
     </aside>
     <div>
@@ -414,9 +375,18 @@ function sources(box, links) {
     box.append(a);
   }
 }
-function impact(kind, title, text) {
+// Use the same inline references as the Markdown timeline, without parsing arbitrary HTML.
+function paragraph(kind, text, title) {
   const p = el("p",kind);
-  p.append(el("strong","",title), document.createTextNode(" " + text));
+  if (title) p.append(el("strong","",title)," ");
+  let start = 0;
+  for (const m of text.matchAll(/\[([^\]\n]+)\]\(#([a-z0-9-]+)\)/g)) {
+    const a = link(m[2],m[1]);
+    a.title = t(eventMap.get(m[2]).title);
+    p.append(text.slice(start,m.index),a);
+    start = m.index + m[0].length;
+  }
+  p.append(text.slice(start));
   return p;
 }
 function progress() {
@@ -444,17 +414,15 @@ function draw() {
 
 const {themes, periods, events, kinds} = data;
 const eventMap = new Map(events.map(e => [e.id, e]));
-const byPeriod = new Map(periods.map(p => [p.id, events.filter(e => e.period === p.id)]));
 const topicIds = e => [...new Set([...e.topics, ...(e.potentialTopics || [])])];
 const byTopic = new Map(themes.map(th => [th.id, events.filter(e => topicIds(e).includes(th.number))]));
-const pad = n => String(n).padStart(2, "0");
 const fold = s => s.normalize("NFKC").toLowerCase().replace(/[‐‑–—]/gu, "-");
 const index = new Map(events.map(e => [e.id, fold(JSON.stringify([
   e.date, e.title, e.what, e.now, e.future, e.sources, kinds[e.kind-1],
-  topicIds(e).map(i => themes[i-1].title),
+  topicIds(e).map(i => [themes[i-1].short, themes[i-1].title]),
   e.potentialTopics?.some(i => !e.topics.includes(i)) ? data.pending : []
 ]))]));
-let topicMode = false, selected = "";
+let periodId = "", topicId = "";
 function link(id, text, cls = "") {
   const a = el("a",cls,text);
   a.href = "#" + id;
@@ -470,13 +438,12 @@ function labels() {
   const words = {
     skip:["跳到正文","Skip to content"], brand:["AI 与社会","AI & Society"],
     period:[years,years], openText:["目录","Contents"], printText:["打印","Print"],
-    dimensions:[themes.length + " 个问题",themes.length + " questions"],
+    dimensions:[themes.length + " 个影响领域",themes.length + " areas of impact"],
     cutoff:["截至 " + data.cutoff[0],"Through " + data.cutoff[1]],
     title:data.title, intro:data.intro, method:data.method, printMethod:data.method,
-    methodTitle:["选取与分期说明","Selection and dates"],
-    filterTitle:topicMode ? ["社会影响","Social impact"] : ["历史阶段","Periods"],
-    time:["按时间","Timeline"], topic:["按问题","Questions"],
-    reset:["清除筛选","Reset filters"], searchHelp:["搜索中英文问题、事件、资料来源。","Search bilingual questions, events and sources."],
+    methodTitle:["日期与证据说明","Dates and evidence"],
+    filterTitle:["历史阶段","Periods"],
+    reset:["清除筛选","Reset filters"], searchHelp:["在所选时期和领域中搜索双语事件、影响与来源。","Search events, impacts and sources in both languages within the current filters."],
     back:["返回顶部","Back to top"],indexTitle:["目录","Contents"],
     langText:["English","简体中文"]
   };
@@ -486,7 +453,7 @@ function labels() {
   $("langText").lang = langTag[1-lang];
   $("search").placeholder = t(["中英文搜索","Search both languages"]);
   label("mobile", t(words.filterTitle));
-  label("order",t(["阅读方式","Reading mode"]));
+  label("impact",t(["影响领域","Area of impact"]));
   label("utility",t(["阅读工具","Tools"]));
   label("panel",t(["阅读选项","Reading options"]));
   label("lang",t(["切换至 English","Switch to 简体中文"]));
@@ -495,19 +462,6 @@ function labels() {
   label("close",t(["关闭目录","Close contents"]));
   label("find",t(["搜索","Search"]));
   label("print",t(words.printText));
-  pressed($("time"),!topicMode);
-  pressed($("topic"),topicMode);
-}
-function shortDate(e) {
-  if (!e.season) return e.date;
-  return t([e.date + " 年" + e.season[0],e.season[1]+" "+e.date]);
-}
-function dated(e, li, n) {
-  const a = link(e.id,"");
-  const title = el("span","",t(e.title));
-  if (!e.topics.includes(n)) title.append(el("small","pending"," · "+t(data.pending)));
-  a.append(el("time","",shortDate(e)),title);
-  li.append(a);
 }
 function article(e, first, last) {
   const a = el("article","entry" + (first ? " first" : "") + (last ? " last" : ""));
@@ -537,9 +491,18 @@ function article(e, first, last) {
     if (!e.topics.includes(i)) a.append(el("small","pending",t(["（待观察）"," (pending evidence)"])));
     topics.append(a);
   }
-  text.append(el("div","small kicker",t(kinds[e.kind-1])),headline,el("p","event",t(e.what)));
-  if (e.now) text.append(impact("observed",t(["已经发生的影响","Observed effects"]),t(e.now)));
-  if (e.future) text.append(impact("future",t(["潜在影响","Potential effects"]),t(e.future)));
+  const category = el("div","small kicker",t(kinds[e.kind-1]));
+  const focus = themes.find(th => th.id === topicId);
+  if (focus && !e.topics.includes(focus.number)) {
+    category.append(el("span","pending","　·　" + t(focus.short) + " · " + t(data.pending)));
+  }
+  text.append(category,headline,paragraph("event", t(e.what)));
+  if (e.now) {
+    const [first,...rest] = t(e.now).split("\n\n");
+    text.append(paragraph("observed",first,t(["已经发生的影响","Observed effects"])));
+    for (const note of rest) text.append(paragraph("context",note));
+  }
+  if (e.future) text.append(paragraph("future",t(e.future),t(["潜在影响","Potential effects"])));
   text.append(refs,topics);
   a.append(year,text);
   return a;
@@ -551,61 +514,36 @@ function group(item, text) {
   box.append(el("div","small chapter",text),el("h2","",t(item.title)));
   return box;
 }
-function question(th, open) {
-  const block = group(th,pad(th.number) + "　/　" + t(th.short));
-  block.classList.add("question");
-  block.append(el("p","sub",t(th.answer)));
-  // Each translated paragraph contains links to the milestones it discusses.
-  for (const [i,paragraph] of t(th.now).split("\n\n").entries()) {
-    const p = el("p","answer");
-    if (!i) p.append(el("strong","",t(["已经发生的影响","Observed effects"]))," ");
-    let start = 0;
-    for (const m of paragraph.matchAll(/\[([^\]\n]+)\]\(#([a-z0-9-]+)\)/g)) {
-      const a = link(m[2],m[1]);
-      a.title = t(eventMap.get(m[2]).title);
-      p.append(paragraph.slice(start,m.index),a);
-      start = m.index + m[0].length;
-    }
-    p.append(paragraph.slice(start));
-    block.append(p);
-  }
-  const more = el("details");
-  more.open = open;
-  const items = byTopic.get(th.id);
-  const ul = el("ul");
-  for (const e of items) {
-    const li = el("li");
-    dated(e,li,th.number);
-    ul.append(li);
-  }
-  more.append(el("summary","",t(["相关历史事件","Related milestones"])+" · "+items.length));
-  if (items.some(e => !e.topics.includes(th.number))) more.append(el("p","pending-note",t(data.pendingNote)));
-  more.append(ul);
-  block.append(impact("answer forecast",t(["未来可能的影响","Potential effects"]),t(th.future)),more);
-  return block;
+function choose(period, topic) {
+  go([period,topic].filter(Boolean).join("/") || "timeline");
 }
 function menu() {
-  const list = topicMode ? themes : periods;
-  const all = t(topicMode ? ["全部问题","All questions"] : ["全部时期","All periods"]);
+  const all = t(["全部时期","All periods"]);
   $("mobile").replaceChildren(new Option(all,""));
+  $("impact").replaceChildren(new Option(t(["全部影响领域","All topics"]),""));
+  for (const th of themes) {
+    const opt = new Option(t(th.short),th.id);
+    opt.title = t(th.title);
+    $("impact").add(opt);
+  }
+  $("impact").value = topicId;
   $("themes").replaceChildren();
-  for (const item of [{id:""},...list]) {
-    const title = !item.id ? all : topicMode ? pad(item.number)+"  "+t(item.short) : item.span+"  "+t(item.title);
-    if (item.id) $("mobile").add(new Option(title,item.id));
+  for (const item of [{id:""},...periods]) {
+    if (item.id) $("mobile").add(new Option(item.span,item.id));
     const b = el("button");
-    const name = el("span","railname",title);
+    const name = el("span","railname",all);
     if (item.span) name.replaceChildren(el("small","",item.span),document.createTextNode(t(item.title)));
-    b.append(name);
-    const n = item.id ? (topicMode ? byTopic : byPeriod).get(item.id).length : (topicMode ? themes : events).length;
-    b.append(el("span","count",String(n)));
-    pressed(b,selected === item.id);
-    b.onclick = () => go(item.id || (topicMode ? "questions" : "timeline"));
+    const n = el("span","count");
+    b.append(name,n);
+    b.dataset.period = item.id;
+    pressed(b,periodId === item.id);
+    b.onclick = () => choose(item.id,topicId);
     $("themes").append(b);
   }
-  $("mobile").value = selected;
+  $("mobile").value = periodId;
   const current = $("themes").querySelector('[aria-pressed="true"]');
-  if (current && $("panel").clientHeight < $("panel").scrollHeight)
-    $("panel").scrollTop = Math.max(0,current.offsetTop - $("panel").clientHeight / 2);
+  if (current && $("themes").clientHeight < $("themes").scrollHeight)
+    $("themes").scrollTop = Math.max(0,current.offsetTop - $("themes").clientHeight / 2);
 }
 function contents() {
   const toc = $("toc");
@@ -617,49 +555,41 @@ function contents() {
     li.append(a);
     toc.append(li);
   }
-  line("timeline","01",t(["AI 发展大事记","AI timeline"]),true);
+  line("timeline",t(["全部","All"]),t(["完整年表","Full timeline"]),true);
   for (const p of periods) line(p.id,p.span,t(p.title));
-  line("questions","02",t(["AI 如何影响人类社会？","How does AI affect society?"]),true);
-  for (const th of themes) line(th.id,pad(th.number),t(th.title));
+  line("themes",t(["筛选","Filter"]),t(["按影响领域查阅","Browse by impact"]),true);
+  for (const th of themes) line(th.id,counts(byTopic.get(th.id).length),t(th.title));
 }
 function renderBody() {
   const terms = fold($("search").value).trim().split(/\s+/).filter(Boolean);
-  const match = s => terms.every(term => s.includes(term));
+  const th = themes.find(q => q.id === topicId);
+  const matches = (th ? byTopic.get(th.id) : events).filter(e =>
+    terms.every(term => index.get(e.id).includes(term)));
   const out = document.createDocumentFragment();
-  const filter = terms.length > 0;
-  let n = 0;
-  if (topicMode || filter) {
-    for (const th of themes) {
-      if (selected && th.id !== selected) continue;
-      if (!match(fold(JSON.stringify([th.title,th.short,th.answer,th.now,th.future])))) continue;
-      out.append(question(th,!!selected));
-      n++;
-    }
+  let count = 0;
+  for (const btn of $("themes").children) {
+    const id = btn.dataset.period;
+    const items = id ? matches.filter(e => e.period === id) : matches;
+    btn.querySelector(".count").textContent = items.length;
+    if (!id || !items.length || (periodId && id !== periodId)) continue;
+    const p = periods.find(item => item.id === id);
+    count += items.length;
+    const section = group(p,p.span + "　/　" + counts(items.length));
+    if (!th && !terms.length) section.append(el("p","answer",t(p.intro)));
+    out.append(section);
+    items.forEach((e,i) => out.append(article(e,i === 0,i === items.length-1)));
   }
-  let m = 0;
-  if (!topicMode || filter) {
-    for (const p of periods) {
-      if (selected && p.id !== selected) continue;
-      const items = byPeriod.get(p.id).filter(e => match(index.get(e.id)) || match(fold(JSON.stringify([p.title,p.intro]))));
-      if (!items.length) continue;
-      m += items.length;
-      const section = group(p,p.span + "　/　" + counts(items.length));
-      section.append(el("p","answer",t(p.intro)));
-      out.append(section);
-      items.forEach((e,i) => out.append(article(e,i === 0,i === items.length-1)));
-    }
-  }
-  const result = [n ? t([n+" 个问题",n+(n === 1 ? " question" : " questions")]) : "",m ? counts(m) : ""].filter(Boolean).join(" · ");
-  if (!n && !m) {
+  const result = [th ? t(th.title) : "",counts(count)].filter(Boolean).join(" · ");
+  if (!count) {
     const box = el("section","empty");
-    box.append(el("h2","",t(["未找到相关条目","No matches"])),el("p","",t(["试试年份、人名或其他关键词。","Try a year, a name or a different keyword."])));
+    box.append(el("h2","",t(["未找到相关条目","No matches"])),el("p","",t(["试试其他年份、影响领域或关键词。","Try a different period, topic or keyword."])));
     out.append(box);
   }
   $("entries").replaceChildren(out);
-  $("results").hidden = !filter && !selected;
-  $("clear").hidden = !filter;
-  set("matchText",result || counts(0));
-  set("status",result || counts(0));
+  $("results").hidden = !terms.length && !periodId && !th;
+  $("clear").hidden = !terms.length;
+  set("matchText",result);
+  set("status",result);
   progress();
 }
 function render() {
@@ -676,26 +606,28 @@ function route(id, scroll = true) {
   }
   if (id.startsWith("chapter-")) id = id.slice(8);
   if (id === "science") id = "health";
-  const th = themes.find(q => q.id === id);
-  const p = periods.find(p => p.id === id);
   const e = eventMap.get(id);
-  topicMode = !!th || id === "questions" || id === "themes";
-  selected = th?.id || p?.id || e?.period || "";
-  $("search").value = "";
+  const filters = id.split("/");
+  const th = themes.find(q => filters.includes(q.id));
+  const p = periods.find(p => filters.includes(p.id));
+  const legacy = id === "themes" || id === "questions";
+  topicId = th?.id || "";
+  periodId = p?.id || e?.period || "";
+  if (e || legacy || !id) $("search").value = "";
   render();
   if (scroll) {
-    const node = (e || p || th) ? $(id) : $("reading");
+    const node = e ? $(e.id) : $("reading");
     node.scrollIntoView({block:"start"});
-    if (node.tabIndex === -1) node.focus({preventScroll:true});
+    if (e) node.focus({preventScroll:true});
+    if (legacy) $("impact").focus({preventScroll:true});
   }
 }
 function go(id) {
   if (location.hash === "#"+id) route(id);
   else location.hash = id;
 }
-$("time").onclick = () => go("timeline");
-$("topic").onclick = () => go("questions");
-$("mobile").onchange = e => go(e.target.value || (topicMode ? "questions" : "timeline"));
+$("impact").onchange = e => choose(periodId,e.target.value);
+$("mobile").onchange = e => choose(e.target.value,topicId);
 $("contents").onclick = () => { $("index").showModal(); $("index").scrollTop = 0; };
 $("close").onclick = () => $("index").close();
 $("index").onclick = e => { if (e.target === $("index")) $("index").close(); };
@@ -706,14 +638,14 @@ document.addEventListener("click", e => {
   const id = anchor.hash.slice(1);
   if (id === "entries" || id === "top") return;
   e.preventDefault();
+  $("search").value = "";
   go(id);
 });
 $("find").onclick = () => { $("search").focus(); $("reading").scrollIntoView(); };
 $("print").onclick = () => window.print();
-$("reset").onclick = () => go(topicMode ? "questions" : "timeline");
+$("reset").onclick = () => { $("search").value = ""; go("timeline"); };
 $("clear").onclick = () => { $("search").value = ""; renderBody(); $("search").focus(); };
 $("search").oninput = () => {
-  if (selected) { selected = ""; menu(); }
   renderBody();
   if (innerWidth > 935 && $("reading").getBoundingClientRect().top < 0) $("reading").scrollIntoView();
 };
@@ -725,10 +657,8 @@ $("lang").onclick = () => {
   const active = [...document.querySelectorAll(".group,article")].find(a => a.getBoundingClientRect().bottom > limit);
   const preserve = active && $("reading").getBoundingClientRect().top < limit;
   const offset = active?.getBoundingClientRect().top;
-  const expanded = [...document.querySelectorAll(".question details[open]")].map(d => d.parentNode.id);
   lang = 1-lang;
   render();
-  for (const id of expanded) if ($(id)) $(id).querySelector("details").open = true;
   if (preserve && $(active.id)) window.scrollBy(0,$(active.id).getBoundingClientRect().top - offset);
 };
 window.addEventListener("hashchange", () => route(location.hash.slice(1)));

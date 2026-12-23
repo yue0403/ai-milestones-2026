@@ -101,8 +101,8 @@
       "When an unfamiliar problem comes in, a support agent needs to find the right technical document and explain the solution to a customer. A software company began with a small pilot and gradually introduced an assistant that suggested internal references and replies based on the conversation. Agents could edit or ignore the suggestions."
     ],
     "now": [
-      "2025 年发表的研究分析了 5,172 名客服的记录。获得助手后，平均每小时解决的问题增加 15%。经验较少的员工答得更快，质量也有提高。经验最丰富、技能最强的一组只快了一点，回答质量略有下降。这里统计的是解决问题的效率，无法据此推算工资涨幅。",
-      "A study published in 2025 analyzed records from 5,172 agents. Access to the assistant raised the average number of issues resolved per hour by 15%. Less experienced staff improved both speed and quality. The most experienced, highly skilled agents gained a little speed and lost a little quality. These measures tell us about service performance, leaving changes in pay unresolved."
+      "2025 年发表的研究分析了 5,172 名客服的记录。获得助手后，平均每小时解决的问题增加 15%。经验较少的员工答得更快，质量也有提高。经验最丰富、技能最强的一组只快了一点，回答质量略有下降。这里统计的是解决问题的效率，无法据此推算工资涨幅。\n\n另一项研究把[丹麦员工使用聊天机器人的调查](#danish-pay)与工资记录相连。到 2024 年底，研究者未测出平均收入或登记工时有显著变化。两项研究追踪的人群不同，也说明要弄清效率提高后谁能受益，还得看工时和工资怎么变。",
+      "A study published in 2025 analyzed records from 5,172 agents. Access to the assistant raised the average number of issues resolved per hour by 15%. Less experienced staff improved both speed and quality. The most experienced, highly skilled agents gained a little speed and lost a little quality. These measures tell us about service performance, leaving changes in pay unresolved.\n\nA [Danish study of chatbot use and payroll records](#danish-pay) detected no significant change in average earnings or recorded hours through 2024. It followed a different workforce. To see who benefits from a productivity gain, researchers also need to track how hours and pay change."
     ],
     "sources": [
       {
@@ -167,8 +167,8 @@
       "Proteins are chains of amino acids folded into three-dimensional shapes. Knowing the order of the links does not reveal the shape. In the international CASP14 assessment, teams received sequences of proteins whose structures had just been measured. Organizers kept those measurements secret until the teams submitted their predictions."
     ],
     "now": [
-      "DeepMind 的 AlphaFold2 在许多目标上给出了接近实验精度的答案。2021 年首批预测结构向研究者开放，实验室能在安排测量前先查看一个可供检验的模型。诺奖委员会报告，到 2024 年，已有来自 190 个国家的逾 200 万人使用过 AlphaFold2。",
-      "For many targets, DeepMind’s AlphaFold2 came close to experimental accuracy. A public collection opened in 2021, giving labs a model to examine before planning measurements. By 2024 the Nobel committee reported that more than two million people in 190 countries had used AlphaFold2."
+      "DeepMind 的 AlphaFold2 在许多目标上给出了接近实验精度的答案。2021 年[首批预测结构](#afdb)向研究者开放，实验室能在安排测量前先查看一个可供检验的模型。[诺奖委员会](#nobel-chemistry)报告，到 2024 年，已有来自 190 个国家的逾 200 万人使用过 AlphaFold2。",
+      "For many targets, DeepMind’s AlphaFold2 came close to experimental accuracy. [A public collection](#afdb) opened in 2021, giving labs a model to examine before planning measurements. By 2024 [the Nobel committee](#nobel-chemistry) reported that more than two million people in 190 countries had used AlphaFold2."
     ],
     "sources": [
       {
@@ -248,8 +248,8 @@
       "Programmers often pause to check documentation or look for an example. GitHub put a code generation model inside the editor. A developer could describe a task in a comment or start writing a few lines. Copilot would use the surrounding context to suggest what came next, sometimes supplying a whole function."
     ],
     "now": [
-      "2023 年公布的一项对照实验要求开发者用 JavaScript 写一个能接收并响应网页请求的简单服务器。可以使用 Copilot 的一组完成这项任务平均快了 55.8%。实验测的是从头实现明确功能的速度，长期维护已有项目还涉及理解旧代码、审查修改等工作。",
-      "In a controlled experiment reported in 2023, developers built a simple server in JavaScript to receive and answer web requests. The group given Copilot completed the assignment 55.8% faster on average. The test timed a clearly defined task built from scratch. Maintaining an existing project also requires understanding earlier code and reviewing changes."
+      "2023 年公布的一项对照实验要求开发者用 JavaScript 写一个能接收并响应网页请求的简单服务器。可以使用 Copilot 的一组完成这项任务平均快了 55.8%。实验测的是从头实现明确功能的速度，长期维护已有项目还涉及理解旧代码、审查修改等工作。\n\n到 2025 年，[一项开源项目实验](#metr)把计时范围扩大到开发者在自己长期维护的项目里完成真实任务的全过程。允许使用 AI 时，平均用时反而增加了 19%。两次实验的工具、人员和任务都不同，不能据此判断同一款工具变慢了。",
+      "In a controlled experiment reported in 2023, developers built a simple server in JavaScript to receive and answer web requests. The group given Copilot completed the assignment 55.8% faster on average. The test timed a clearly defined task built from scratch. Maintaining an existing project also requires understanding earlier code and reviewing changes.\n\nIn 2025 [an experiment in open-source projects](#metr) timed developers completing real tasks in codebases they had long maintained. With AI allowed, they took 19% longer on average. The tools, participants and assignments differed between the studies, so the comparison cannot tell us whether a particular tool got slower."
     ],
     "sources": [
       {
@@ -302,6 +302,13 @@
         ],
         "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/"
       }
+    ],
+    "potentialTopics": [
+      13
+    ],
+    "future": [
+      "如果实验室还公布哪些预测经不起验证，其他团队可能少做一些重复实验。要估计能节省多少时间，需要把查到的预测、后续验证和实际实验工时联系起来。",
+      "If labs also share predictions that failed independent checks, other teams could avoid repeating some experiments. Measuring time saved would require linking database lookups to validation results and actual hours in the lab."
     ]
   },
   {
@@ -532,7 +539,8 @@
     "kind": 2,
     "topics": [
       1,
-      11
+      11,
+      7
     ],
     "title": [
       "ChatGPT 向公众开放",
@@ -543,8 +551,8 @@
       "Many earlier language models reached the public through developer interfaces or specialized applications. With the ChatGPT research preview, people could describe what they wanted in a message. A user could ask for an email draft, read it and then request a shorter or more informal version. The system drew on the preceding exchange to revise it."
     ],
     "now": [
-      "研究者跟踪了一家全球自由职业平台。上线后八个月内，容易自动化的写作和编程任务发帖量相对手工技能类下降 21%。接单者面对更激烈的竞争，留下的项目通常更复杂、开价更高。这些变化描述的是一个市场里的订单，无法据此推算失业人数。",
-      "Researchers tracked a global freelance platform. Within eight months of launch, postings for automation-prone writing and coding work fell 21% relative to manual-skill jobs. Freelancers faced more competition, while remaining assignments tended to be more complex and offer higher pay. These figures describe opportunities in one market and cannot establish how many people lost work."
+      "研究者跟踪了一家全球自由职业平台。上线后八个月内，容易自动化的写作和编程任务发帖量相对手工技能类下降 21%。接单者面对更激烈的竞争，留下的项目通常更复杂、开价更高。这些变化描述的是一个市场里的订单，无法据此推算失业人数。\n\n两年多后，[一项对 150 万段对话的分析](#chatgpt-use)发现，样本中约七成使用与工作无关。实用指导、查找信息和写作是最常见的用途。只看招聘和接单记录，会漏掉人们在工作之外怎样使用这项工具。",
+      "Researchers tracked a global freelance platform. Within eight months of launch, postings for automation-prone writing and coding work fell 21% relative to manual-skill jobs. Freelancers faced more competition, while remaining assignments tended to be more complex and offer higher pay. These figures describe opportunities in one market and cannot establish how many people lost work.\n\nMore than two years later, [an analysis of 1.5 million conversations](#chatgpt-use) found that about seven in ten uses in the sample were unrelated to work. Practical guidance, finding information and writing were the most common activities. Hiring records alone miss much of what people do with the tool outside work."
     ],
     "sources": [
       {
@@ -595,6 +603,13 @@
     "season": [
       "秋",
       "Autumn"
+    ],
+    "potentialTopics": [
+      3
+    ],
+    "future": [
+      "如果学生总能先看到完整解答，自己选择解题方法的机会可能减少。几周后换一道陌生的题，让学生独立做完并讲清理由，才能进一步判断哪些知识留了下来。",
+      "If students routinely see complete solutions first, they may get less practice choosing a method. Asking them to solve an unfamiliar problem unaided and explain it several weeks later would give a better measure of what they retained."
     ]
   },
   {
@@ -646,8 +661,8 @@
       "The creator of Zarya of the Dawn wrote the story, prompted Midjourney to make images, selected the pictures and arranged them with text on each page. After learning how the comic was made, the US Copyright Office revisited its registration. The reviewers examined which expressive choices belonged to the author and which details the software determined."
     ],
     "now": [
-      "版权局认可文字和图文选择、编排中的人类创作。对于单幅生成图，审查人员认为，在本案所用的操作方式下，作者无法预先控制画面的具体表达，因此将这些图排除在保护范围之外。随后发布的登记指南要求申请人说明自己的贡献，列明超过微量的生成内容。",
-      "The office recognized authorship of the text and of the selection and arrangement of material. It excluded individual generated images because, in this case, the artist could not control in advance how the system would render the details. Subsequent registration guidance asked applicants to identify their contributions and exclude more than minimal AI-generated material from their claims."
+      "版权局认可文字和图文选择、编排中的人类创作。对于单幅生成图，审查人员认为，在本案所用的操作方式下，作者无法预先控制画面的具体表达，因此将这些图排除在保护范围之外。随后发布的登记指南要求申请人说明自己的贡献，列明超过微量的生成内容。\n\n[文生图工具普及后的一项研究](#stable-diffusion)发现，使用者平均每月发布的作品更多了。对需要出售作品使用权的创作者来说，能发布多少张图，和能把哪些权利授予出版社，取决于不同的条件。",
+      "The office recognized authorship of the text and of the selection and arrangement of material. It excluded individual generated images because, in this case, the artist could not control in advance how the system would render the details. Subsequent registration guidance asked applicants to identify their contributions and exclude more than minimal AI-generated material from their claims.\n\nA [study of text-to-image tools](#stable-diffusion) found that users posted more work each month on average. For creators who license their work, an increase in the number of images they can publish leaves open which rights they can grant to a publisher."
     ],
     "sources": [
       {
@@ -664,6 +679,13 @@
         ],
         "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-16/html/2023-05321.htm"
       }
+    ],
+    "potentialTopics": [
+      6
+    ],
+    "future": [
+      "如果出版社要求作者证明自己有权独家授权，留存草图、分层文件和修改记录，可能有助于说明作品中哪些表达由本人完成。",
+      "If publishers ask creators to show that they can grant exclusive rights, sketches, layered files and revision histories could help document which parts of a work they created."
     ]
   },
   {
@@ -683,8 +705,8 @@
       "When OpenAI introduced GPT-4, it demonstrated how the model could consider an image together with a written question. To illustrate the difficulty of tasks it could handle, the team also administered simulated exams, including a US bar exam. Readers could compare the model’s scores with those of people taking similar tests."
     ],
     "now": [
-      "GPT-4 在模拟美国律师资格考试中的分数约处于前 10%。技术报告也记录了它编造事实和推理出错的情况。同年秋季，土耳其一所高中把 GPT-4 用于数学辅导。研究人员改用学生独立考试的表现来衡量效果，考查模型能答对多少题之外的另一个问题。",
-      "GPT-4 scored around the top 10% on the simulated US bar exam. The technical report also documented invented facts and reasoning errors. That autumn, a Turkish high school used GPT-4 in math tutoring. Researchers assessed students on a later test taken without assistance, shifting attention from how many questions the model could answer to what learners retained."
+      "GPT-4 在模拟美国律师资格考试中的分数约处于前 10%。技术报告也记录了它编造事实和推理出错的情况。同年秋季，[土耳其一所高中](#math-tutors)把 GPT-4 用于数学辅导。研究人员改用学生独立考试的表现来衡量效果，考查模型能答对多少题之外的另一个问题。",
+      "GPT-4 scored around the top 10% on the simulated US bar exam. The technical report also documented invented facts and reasoning errors. That autumn, [a Turkish high school](#math-tutors) used GPT-4 in math tutoring. Researchers assessed students on a later test taken without assistance, shifting attention from how many questions the model could answer to what learners retained."
     ],
     "sources": [
       {
@@ -745,6 +767,13 @@
         ],
         "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf"
       }
+    ],
+    "potentialTopics": [
+      16
+    ],
+    "future": [
+      "如果求职者能够了解评分依据并要求复核，一些被误筛的人可能重新获得面试机会。要判断申诉有没有用，可以追踪有多少人提出异议，最后有多少人进入了面试。",
+      "If applicants can learn how they were scored and request a review, some people screened out in error may get another chance. Tracking how many challenge a decision and eventually get an interview would help show whether the review works."
     ]
   },
   {
@@ -893,8 +922,8 @@
       "In Hollywood, writing a first screenplay and revising an existing one carry different rules for pay and credit. If a studio generated a rough draft with software and brought in a writer to replace it, which fee should apply? The Writers Guild of America and producers addressed that question in their 2023 collective agreement."
     ],
     "now": [
-      "协议覆盖的项目中，若制片方交来一份此前没有发表或使用过的 AI 剧本，接手的编剧按第一位编剧对待，不能只拿改稿费。公司还必须披露交给编剧的材料中是否含有 AI 生成内容。编剧经同意可按公司规定使用工具，公司也不能强迫编剧使用。",
-      "On covered projects, a writer receiving a previously unpublished and unused AI screenplay must be treated as its first writer and cannot be paid only a rewrite fee. Companies also have to disclose generated material they supply. Writers may choose to use AI with company consent and in line with company policies. Companies cannot demand that they do so."
+      "协议覆盖的项目中，若制片方交来一份此前没有发表或使用过的 AI 剧本，接手的编剧按第一位编剧对待，不能只拿改稿费。公司还必须披露交给编剧的材料中是否含有 AI 生成内容。编剧经同意可按公司规定使用工具，公司也不能强迫编剧使用。\n\n同年，美国版权局在[《黎明的扎里娅》一案](#comic)中认可了作者写的文字和图文编排，排除了单幅生成图。对创作者来说，作品中哪些部分受版权保护，和自己为这份工作能拿多少报酬，分别要看版权规则和合同。",
+      "On covered projects, a writer receiving a previously unpublished and unused AI screenplay must be treated as its first writer and cannot be paid only a rewrite fee. Companies also have to disclose generated material they supply. Writers may choose to use AI with company consent and in line with company policies. Companies cannot demand that they do so.\n\nEarlier that year, the US Copyright Office recognized the author’s text and arrangement of words and images in [Zarya of the Dawn](#comic) while excluding the individual generated images. Copyright rules governed which parts of the work were protected. The screenwriters’ contract governed how writers would be paid for their labor."
     ],
     "sources": [
       {
@@ -969,8 +998,8 @@
       "An employee in Hong Kong received an email purporting to come from the chief financial officer at the company’s UK headquarters. A video meeting about confidential transactions appeared to show the executive speaking. The call ended quickly, and payment instructions continued by instant message. The employee authorized transfers to five local bank accounts."
     ],
     "now": [
-      "公司损失约 2 亿港元。香港特区政府在 6 月答复立法会时说明，警方相信骗子利用网上公开的影像和声音，预先制作了整段会议。职员在会中并没有与对方实时互动。原本看似能当面确认身份的视频画面，实际上也是冒充行为的一部分。",
-      "The company lost about HK$200 million. In a June response to the Legislative Council, the Hong Kong government said police believed the entire meeting had been prepared in advance from publicly available footage and audio. The employee had no live interaction with the apparent participants. The video that seemed to confirm identity was itself part of the impersonation."
+      "公司损失约 2 亿港元。香港特区政府在 6 月答复立法会时说明，警方相信骗子利用网上公开的影像和声音，预先制作了整段会议。职员在会中并没有与对方实时互动。原本看似能当面确认身份的视频画面，实际上也是冒充行为的一部分。\n\n美国监管机构在 [Rite Aid 药店案](#rite-aid)中指控，人脸识别系统把普通顾客误认成了观察名单上的人。香港案里，认错人的是职员，他把预先合成的影像当成了同事本人。",
+      "The company lost about HK$200 million. In a June response to the Legislative Council, the Hong Kong government said police believed the entire meeting had been prepared in advance from publicly available footage and audio. The employee had no live interaction with the apparent participants. The video that seemed to confirm identity was itself part of the impersonation.\n\nIn the [Rite Aid case](#rite-aid), US regulators alleged that facial recognition software mistook customers for people on a watchlist. In Hong Kong, a person made the mistake. The employee believed the people in a fabricated recording were colleagues attending a live meeting."
     ],
     "sources": [
       {
@@ -987,6 +1016,13 @@
         ],
         "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
       }
+    ],
+    "potentialTopics": [
+      10
+    ],
+    "future": [
+      "如果企业在大额付款前通过原有通讯录单独联系授权人，即使有人伪造整场会议，也可能在资金转出前被发现。还需记录复核拦下了多少笔错误付款。",
+      "If companies verify large payments by contacting the approver through an existing directory, staff may catch even a convincing imitation before money moves. Records of mistaken payments stopped during review would help test that safeguard."
     ]
   },
   {
@@ -1172,8 +1208,8 @@
       "Pew Research Center analyzed browsing records from 900 US adults. In March 2025, users clicked a traditional result on 8% of visits with an AI summary and 15% without one. They clicked a link inside the summary on just 1% of visits with a summary. Longer queries were more likely to trigger summaries, making the effect of layout alone hard to isolate."
     ],
     "future": [
-      "如果大量读者在搜索页就得到答案，依靠访问量获得广告或订阅收入的网站，可能更难承担原创调查和长期维护资料的成本。",
-      "If many readers get their answers on the search page, sites that depend on visits for advertising or subscriptions may find it harder to fund original reporting and maintain reference material."
+      "如果大量读者在搜索页就得到答案，依靠访问量获得广告或订阅收入的网站，可能更难承担原创调查和长期维护资料的成本。 如果原报道后来更正，摘要要多久才跟着更新，也会影响读者能否及时看到更正。",
+      "If many readers get their answers on the search page, sites that depend on visits for advertising or subscriptions may find it harder to fund original reporting and maintain reference material. If the original story is corrected, how quickly the summary updates may determine whether readers see the correction."
     ],
     "sources": [
       {
@@ -1192,7 +1228,8 @@
       }
     ],
     "potentialTopics": [
-      11
+      11,
+      7
     ]
   },
   {
@@ -1212,8 +1249,8 @@
       "Sorting spam and screening résumés can both involve classifying text, yet a mistake has different consequences for the person affected. The EU AI Act assigns duties according to risk and use. Hiring tools can fall into a high-risk category, certain practices are prohibited, and providers of general-purpose models have their own obligations."
     ],
     "now": [
-      "法律生效后，各项要求分批适用。2025 年 2 月，首批禁令开始执行，包括原则上禁止在工作场所和学校用 AI 推断人的情绪。通用模型的有关义务从同年 8 月起分阶段适用。2026 年的修法又推迟了部分高风险系统的实施期限。",
-      "Requirements took effect in stages. The first bans applied in February 2025, including a general prohibition on using AI to infer emotions at work and in educational institutions, subject to exceptions. General-purpose model duties started phasing in that August. A 2026 amendment postponed deadlines for some high-risk systems."
+      "法律生效后，各项要求分批适用。2025 年 2 月，首批禁令开始执行，包括原则上禁止在工作场所和学校用 AI 推断人的情绪。通用模型的有关义务从同年 8 月起分阶段适用。[2026 年的修法](#eu-amendment)又推迟了部分高风险系统的实施期限。",
+      "Requirements took effect in stages. The first bans applied in February 2025, including a general prohibition on using AI to infer emotions at work and in educational institutions, subject to exceptions. General-purpose model duties started phasing in that August. [A 2026 amendment](#eu-amendment) postponed deadlines for some high-risk systems."
     ],
     "sources": [
       {
@@ -1314,8 +1351,8 @@
       "What shape will a chain of amino acids adopt? Working in the other direction, what sequence would produce a particular shape? The 2024 chemistry Nobel brought those questions together. David Baker was honored for computational protein design, and Demis Hassabis and John Jumper for protein structure prediction."
     ],
     "now": [
-      "面向公众的评奖说明用贝克团队设计的 Top7 展示了计算方法怎样帮助人们创造自然界已知蛋白质中没有的结构。说明还介绍了 AlphaFold2 怎样估计预测结果的可信程度。通过这两个例子，公众可以了解计算机在设计新结构和推断已有结构时承担的不同任务。",
-      "The committee’s public account used Top7, a protein designed by Baker’s team, to show how computation helped create a structure unlike those then known in nature. It also explained how AlphaFold2 provides confidence estimates alongside its predictions. Recognizing the two achievements together illustrated the distinct roles of computation in designing structures and investigating how proteins fold."
+      "面向公众的评奖说明用贝克团队设计的 Top7 展示了计算方法怎样帮助人们创造自然界已知蛋白质中没有的结构。说明还介绍了 AlphaFold2 怎样估计预测结果的可信程度。通过这两个例子，公众可以了解计算机在设计新结构和推断已有结构时承担的不同任务。\n\n[2020 年的盲测](#alphafold)让研究者看到了 AlphaFold2 的预测精度。[次年开放的数据库](#afdb)让他们能直接查找自己研究的蛋白质。据诺奖委员会统计，到获奖时，已有 190 个国家的逾 200 万人用过 AlphaFold2。",
+      "The committee’s public account used Top7, a protein designed by Baker’s team, to show how computation helped create a structure unlike those then known in nature. It also explained how AlphaFold2 provides confidence estimates alongside its predictions. Recognizing the two achievements together illustrated the distinct roles of computation in designing structures and investigating how proteins fold.\n\nThe [2020 blind test](#alphafold) showed how well AlphaFold2 performed. The [database that opened the following year](#afdb) let researchers look up the proteins they studied. By the time of the award, more than two million people in 190 countries had used AlphaFold2, according to the Nobel committee."
     ],
     "sources": [
       {
@@ -1380,8 +1417,8 @@
       "A website can show a model’s replies while keeping the model files on the provider’s servers. China’s DeepSeek released the original R1 weights under the MIT license. Teams could download and adapt them, use them commercially and train other models on the replies. The weights alone do not reveal the full training dataset."
     ],
     "now": [
-      "同月，微软在 Azure AI Foundry 和 GitHub 上提供 R1，开发者不必先准备自己的运行设备。英伟达后来披露，一款模型的训练资料包含 R1 更新版生成的 500 万条回答，涉及编程、数学和科学。开放后的模型既成了可直接调用的服务，也被用于制作训练材料。",
-      "That month Microsoft offered R1 through Azure AI Foundry and GitHub, letting developers try it without setting up their own hardware. NVIDIA later disclosed that training data for one model included five million coding, math and science responses from an updated R1. The model had become both a hosted service and a source of training examples."
+      "同月，微软在 Azure AI Foundry 和 GitHub 上提供 R1，开发者不必先准备自己的运行设备。英伟达后来披露，一款模型的训练资料包含 R1 更新版生成的 500 万条回答，涉及编程、数学和科学。开放后的模型既成了可直接调用的服务，也被用于制作训练材料。\n\n早在 [GPT-3 开放接口](#gpt-3)时，搜索公司 Algolia 就能用现成模型改进文档搜索。后来，[Llama 2](#llama-2) 和 R1 开放了权重，做这类产品的团队还可以在自己的设备上运行模型，自己负责日常维护。",
+      "That month Microsoft offered R1 through Azure AI Foundry and GitHub, letting developers try it without setting up their own hardware. NVIDIA later disclosed that training data for one model included five million coding, math and science responses from an updated R1. The model had become both a hosted service and a source of training examples.\n\nWhen the [GPT-3 API](#gpt-3) became available, the search company Algolia used a ready-made model to improve document search. With the release of weights for [Llama 2](#llama-2) and later R1, teams building similar products could also run the models on their own equipment and take on the upkeep themselves."
     ],
     "future": [
       "如果更多团队能自行部署和替换推理模型，小企业进入市场的成本可能下降。是否真正省钱，还要把租用算力、维护设备和重新测试模型的费用算进去。",
@@ -1492,8 +1529,8 @@
       "Swedish breast screening typically had two radiologists read each mammogram independently. The MASAI randomized trial tested a different workflow. An AI system scored each exam on a ten-point scale. Two doctors still read the highest-scoring exams, while one read the others. The system could also mark areas for closer inspection."
     ],
     "now": [
-      "AI 辅助组每筛查一千人检出 6.4 例乳腺癌，常规组为 5.0 例。由于许多影像省去了第二次判读，阅片总次数减少了 44.2%。这个数字只计算医生读了多少份影像，没有把后续检查、确诊和治疗花费的时间算进去。",
-      "The AI-assisted group detected 6.4 cancers per 1,000 people screened, compared with 5.0 under standard practice. Skipping the second reading for many exams cut the number of readings by 44.2%. That figure counts image reviews. It does not include time spent on follow-up tests, diagnosis or treatment."
+      "AI 辅助组每筛查一千人检出 6.4 例乳腺癌，常规组为 5.0 例。由于许多影像省去了第二次判读，阅片总次数减少了 44.2%。这个数字只计算医生读了多少份影像，没有把后续检查、确诊和治疗花费的时间算进去。\n\n少读了片子，会不会漏掉更多病例？[2026 年公布的随访](#screening)追踪了两轮筛查之间确诊的患者。结果达到了试验事先规定的安全标准，仍不足以证明这类病例减少了。",
+      "The AI-assisted group detected 6.4 cancers per 1,000 people screened, compared with 5.0 under standard practice. Skipping the second reading for many exams cut the number of readings by 44.2%. That figure counts image reviews. It does not include time spent on follow-up tests, diagnosis or treatment.\n\nDid fewer readings mean more missed cases? A [follow-up published in 2026](#screening) tracked diagnoses between screening rounds. The results met the trial’s prespecified safety criterion. They did not establish a reduction in such cases."
     ],
     "sources": [
       {
@@ -1528,8 +1565,8 @@
       "Weather forecasters start with the state of the atmosphere and estimate how it will change over the next few days. The European Centre for Medium-Range Weather Forecasts traditionally solved physical equations for atmospheric motion. Its new AIFS learned patterns from past weather. The centre began running it alongside the physical model, updating forecasts every six hours."
     ],
     "now": [
-      "同年，印度的季风预报项目把两种 AI 模型 AIFS 和 NeuralGCM 的结果与当地历年降雨记录结合，估算雨季何时到达不同地区。农民收到的短信把天气数据变成了整地和播种时能参考的日期。这项服务来自多套预报与本地资料的结合。",
-      "That year an Indian monsoon project combined forecasts from AIFS and another AI model, NeuralGCM, with local rainfall records. It estimated when rains would arrive in each region. Farmers received text messages with dates they could use when planning land preparation and sowing. The service drew on several forecasts and local information."
+      "同年，[印度的季风预报项目](#monsoon)把两种 AI 模型 AIFS 和 NeuralGCM 的结果与当地历年降雨记录结合，估算雨季何时到达不同地区。农民收到的短信把天气数据变成了整地和播种时能参考的日期。这项服务来自多套预报与本地资料的结合。",
+      "That year [an Indian monsoon project](#monsoon) combined forecasts from AIFS and another AI model, NeuralGCM, with local rainfall records. It estimated when rains would arrive in each region. Farmers received text messages with dates they could use when planning land preparation and sowing. The service drew on several forecasts and local information."
     ],
     "sources": [
       {
@@ -1571,8 +1608,8 @@
       "Early coding assistants often suggested the next line as a programmer typed. GitHub’s Copilot coding agent could take a task directly from a project’s issue tracker. A developer described a problem and assigned it to the agent, which could inspect files, change code and run tests in the background."
     ],
     "now": [
-      "开发者收到的是一份可以逐行查看的修改草案。审查者可以指出哪处不合要求，智能体再提交修改。2026 年公布的 AIDev 数据集已经记录了 Copilot 等工具的这类提交。任务交给工具之后，是否把改动纳入项目仍需审查。",
-      "Developers received a proposed change they could inspect line by line. A reviewer could flag a problem and the agent could revise the proposal. The AIDev dataset released in 2026 documented such submissions from Copilot and other tools. The project still had to review which changes to accept."
+      "开发者收到的是一份可以逐行查看的修改草案。审查者可以指出哪处不合要求，智能体再提交修改。2026 年公布的 [AIDev 数据集](#aidev)已经记录了 Copilot 等工具的这类提交。任务交给工具之后，是否把改动纳入项目仍需审查。",
+      "Developers received a proposed change they could inspect line by line. A reviewer could flag a problem and the agent could revise the proposal. The [AIDev dataset](#aidev) released in 2026 documented such submissions from Copilot and other tools. The project still had to review which changes to accept."
     ],
     "future": [
       "如果草案生成得比人审查得快，维护者可能把更多时间花在核对需求、找错和退回修改上。比较一项任务从提出到验收的总用时，才能看出团队是否真正省下了时间。",
@@ -1646,8 +1683,8 @@
       "Coding tests often ask people to solve a self-contained problem from scratch. Professional developers also work on projects they have maintained for years. METR asked 16 experienced open-source developers for 246 real tasks, including bug fixes and new features. Researchers randomly allowed or prohibited the available AI tools on each task and timed the work."
     ],
     "now": [
-      "允许使用 AI 时，完成任务平均多花了 19% 的时间。即使做完实验，开发者仍估计自己节省了约 20% 的时间。两组数字分别来自计时和人的判断。这项研究说明，在熟悉的大型项目中，感觉写得更快和实际更早完工可能相差很远。",
-      "Tasks took 19% longer on average when AI was allowed. Even after the experiment, developers estimated that AI had saved them about 20% of their time. The first figure came from timing the work, the second from participants’ estimates. On these large, familiar projects, the feeling of speed differed sharply from the time to completion."
+      "允许使用 AI 时，完成任务平均多花了 19% 的时间。即使做完实验，开发者仍估计自己节省了约 20% 的时间。两组数字分别来自计时和人的判断。这项研究说明，在熟悉的大型项目中，感觉写得更快和实际更早完工可能相差很远。\n\n同样是写程序，[早期 Copilot 实验](#copilot)中使用助手的一组平均快了 55.8%。那次要求从头写一个简单的服务器，这次要把改动放进运转多年的项目，读懂旧代码、核对改动也得算进工时。",
+      "Tasks took 19% longer on average when AI was allowed. Even after the experiment, developers estimated that AI had saved them about 20% of their time. The first figure came from timing the work, the second from participants’ estimates. On these large, familiar projects, the feeling of speed differed sharply from the time to completion.\n\nIn an [earlier Copilot experiment](#copilot), developers with the assistant finished 55.8% faster on average. They built a simple server from scratch. Here they had to fit changes into established projects, where reading existing code and checking edits also took time."
     ],
     "sources": [
       {
@@ -1813,8 +1850,8 @@
       "Sow too early and seeds may wait too long for rain. Sow too late and part of the growing season is lost. An Indian project combined two AI weather models with 125 years of domestic rainfall records to estimate local monsoon arrival. The agriculture ministry sent messages in five regional languages to about 38.85 million farmers in 13 states."
     ],
     "now": [
-      "农业部门在中央邦和比哈尔邦进行电话回访。两地有 31% 至 52% 的受访者说自己调整了种植决策，主要涉及何时整地、何时播种。短信发送人数和接受回访的人数相差很大，不能用这两个邦的回答推算全国有多少人增产或增收。",
-      "In follow-up calls in Madhya Pradesh and Bihar, 31–52% of respondents reported changing planting decisions, chiefly when to prepare fields or sow. The calls covered only part of the population sent messages. Those responses cannot tell us how many farmers across India improved their yields or earnings."
+      "农业部门在中央邦和比哈尔邦进行电话回访。两地有 31% 至 52% 的受访者说自己调整了种植决策，主要涉及何时整地、何时播种。短信发送人数和接受回访的人数相差很大，不能用这两个邦的回答推算全国有多少人增产或增收。\n\n其中一套模型是[欧洲中期天气预报中心的 AIFS](#weather)。欧洲的运行记录告诉我们，预报每六小时更新一次。印度的电话回访让人看到，一条预报到了农民手里，会改变哪一天开始干哪一件农活。",
+      "In follow-up calls in Madhya Pradesh and Bihar, 31–52% of respondents reported changing planting decisions, chiefly when to prepare fields or sow. The calls covered only part of the population sent messages. Those responses cannot tell us how many farmers across India improved their yields or earnings.\n\nOne of the models was [AIFS, used by the European Centre for Medium-Range Weather Forecasts](#weather). European records tell us that forecasts were updated every six hours. India’s follow-up calls tell us which farm tasks respondents rescheduled after receiving a forecast."
     ],
     "future": [
       "若农户能及时调到种子、农机和人手，更准确的预报可能减少重复播种的成本。要判断收入有没有提高，还要比较农户的投入、收成和卖粮时的价格。",
@@ -1857,8 +1894,8 @@
       "Does finding more cancers at screening mean fewer cases go undetected until later? Sweden’s MASAI trial followed 105,915 women. Researchers compared breast cancers diagnosed after one screen and before the next scheduled exam. These interval cancers can include cases missed earlier and tumors that developed in the meantime."
     ],
     "now": [
-      "两轮筛查之间，AI 辅助组每千人确诊 1.55 例，常规组为 1.76 例。试验排除了 AI 组间期癌发生率比常规组高出 20% 以上的情形，达到事先规定的安全比较标准。两组差异未达统计显著，仍无法断定 AI 降低了间期癌发生率或死亡率。",
-      "Between screens, 1.55 cancers per 1,000 were diagnosed in the AI-assisted group and 1.76 in the standard group. The study ruled out a relative increase of 20% or more under AI assistance, meeting its prespecified safety margin. The difference between groups was not statistically significant. A reduction in interval cancers or deaths remains unproven."
+      "两轮筛查之间，AI 辅助组每千人确诊 1.55 例，常规组为 1.76 例。试验排除了 AI 组间期癌发生率比常规组高出 20% 以上的情形，达到事先规定的安全比较标准。两组差异未达统计显著，仍无法断定 AI 降低了间期癌发生率或死亡率。\n\n[2025 年公布的结果](#masai-detection)显示，AI 组每千人多检出 1.4 例乳腺癌，医生阅片次数少了 44.2%。一次筛查结束就能算出少读了多少份影像。要知道此后有多少人在下一次筛查前确诊，就得等这一轮随访。",
+      "Between screens, 1.55 cancers per 1,000 were diagnosed in the AI-assisted group and 1.76 in the standard group. The study ruled out a relative increase of 20% or more under AI assistance, meeting its prespecified safety margin. The difference between groups was not statistically significant. A reduction in interval cancers or deaths remains unproven.\n\n[Results published in 2025](#masai-detection) showed 1.4 additional cancers detected per 1,000 women screened and 44.2% fewer image readings in the AI group. The team could count the readings saved as soon as screening ended. Counting diagnoses between rounds took another period of follow-up."
     ],
     "sources": [
       {
@@ -1882,6 +1919,13 @@
         ],
         "url": "https://pubmed.ncbi.nlm.nih.gov/41620232/"
       }
+    ],
+    "potentialTopics": [
+      5
+    ],
+    "future": [
+      "如果医院没有同步增加复查和治疗能力，等待可能从筛查环节移到确诊环节。患者能否更早接受治疗、长期死亡率是否下降，需要继续随访。",
+      "If hospitals cannot expand follow-up testing and treatment, queues may shift from screening to diagnosis. Longer follow-up could show whether patients receive treatment earlier and whether mortality falls."
     ]
   },
   {
@@ -1894,8 +1938,8 @@
       "AIDev documents coding agent contributions"
     ],
     "what": [
-      "编程智能体改完一段代码，可以向项目提交一份“合并请求”，请维护者检查并决定是否把修改纳入正式版本。AIDev 研究团队从 116,211 个 GitHub 仓库收集了五种智能体提交的 932,791 份请求。这个数字只记录提议了多少次修改，无法直接换算成被采纳的成果。",
-      "After editing code, an agent can open a pull request, asking maintainers to review its changes and decide whether to include them in the project. AIDev researchers collected 932,791 such requests from five agents across 116,211 GitHub repositories. The count tells us how many changes agents proposed, without establishing how many were accepted."
+      "[编程智能体](#coding-agents)改完一段代码，可以向项目提交一份“合并请求”，请维护者检查并决定是否把修改纳入正式版本。AIDev 研究团队从 116,211 个 GitHub 仓库收集了五种智能体提交的 932,791 份请求。这个数字只记录提议了多少次修改，无法直接换算成被采纳的成果。",
+      "After editing code, [an agent](#coding-agents) can open a pull request, asking maintainers to review its changes and decide whether to include them in the project. AIDev researchers collected 932,791 such requests from five agents across 116,211 GitHub repositories. The count tells us how many changes agents proposed, without establishing how many were accepted."
     ],
     "future": [
       "如果草稿大量增加，作者节省的编写时间可能被维护者新增的审核和返工时间抵消。还要看一份请求通常经历几轮修改、最后是否合并，以及上线后出了多少需要修复的问题。",
@@ -1932,8 +1976,8 @@
       "On X, people can read posts from accounts they follow in time order or see a selection ranked by predicted interest. During a seven-week US experiment in summer 2023, researchers randomly assigned participants to different feeds, measured activity on the platform and surveyed political attitudes. The results appeared in 2026."
     ],
     "now": [
-      "从时间排序改看推荐内容后，用户互动增加，对部分政治议题的看法向保守方向移动，包括对乌克兰战争的看法。研究没有测出受访者自报的党派认同发生显著变化。人对具体政策的判断和他自认属于哪个政治阵营，变化可以不同步。",
-      "Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same."
+      "从时间排序改看推荐内容后，用户互动增加，对部分政治议题的看法向保守方向移动，包括对乌克兰战争的看法。研究没有测出受访者自报的党派认同发生显著变化。人对具体政策的判断和他自认属于哪个政治阵营，变化可以不同步。\n\n[2020 年美国大选期间](#meta-feeds)，脸书和 Instagram 用户改看时间排序后，看到更多政治内容，三个月内却未测出政治立场分化程度有显著变化。看到多少政治消息、赞成哪项政策、与另一阵营相距多远，是三个不同的问题。",
+      "Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same.\n\nIn [an experiment during the 2020 US election](#meta-feeds), Facebook and Instagram users who switched to chronological feeds saw more political content. Researchers detected no significant change in polarization over three months. How much political news people see, which policies they support and how far apart the two sides stand are three distinct questions."
     ],
     "sources": [
       {
@@ -1963,8 +2007,8 @@
       "When workers say they can draft emails faster, does the saving appear on their pay slips? Danish researchers linked surveys of chatbot use across 11 occupations to administrative records of pay and hours. A late-2024 survey covered 25,000 workers at about 7,000 workplaces. The linked data let researchers compare reported use with recorded outcomes."
     ],
     "now": [
-      "2026 年更新的工作论文记载，一些人开始负责检查 AI 输出、把工具接入原来的流程。到 2024 年底，研究者仍未测出平均收入或登记工时有显著变化，估计结果可排除超过 2% 的平均效应。岗位内的工作内容已经改变，短期平均工资却没有跟着明显变化。",
-      "The working paper updated in 2026 documented new duties, including reviewing AI output and integrating tools into existing workflows. Through the end of 2024 the researchers found no significant average effect on earnings or recorded hours, ruling out effects larger than 2%. Duties changed while average pay showed no clear shift during the study."
+      "2026 年更新的工作论文记载，一些人开始负责检查 AI 输出、把工具接入原来的流程。到 2024 年底，研究者仍未测出平均收入或登记工时有显著变化，估计结果可排除超过 2% 的平均效应。岗位内的工作内容已经改变，短期平均工资却没有跟着明显变化。\n\n另一项[写作实验](#writing)发现，使用 ChatGPT 的人完成一份文稿平均少花 40% 的时间。丹麦研究追踪的却是整份工作。两种结果可以同时成立，一个人在写初稿时省下半小时，又用这半小时核对材料，工资单就不会显示出这种变化。",
+      "The working paper updated in 2026 documented new duties, including reviewing AI output and integrating tools into existing workflows. Through the end of 2024 the researchers found no significant average effect on earnings or recorded hours, ruling out effects larger than 2%. Duties changed while average pay showed no clear shift during the study.\n\nIn a separate [writing experiment](#writing), people using ChatGPT spent 40% less time on a writing assignment on average. The Danish records covered the whole job. Both findings can hold at once. Someone who saves half an hour on a draft might spend it checking another document, leaving no trace of the change on a payslip."
     ],
     "sources": [
       {
@@ -1993,8 +2037,8 @@
       "Training models and answering user queries both consume electricity in data centers. Those facilities also provide storage, video and other services. To understand the changing demand, the International Energy Agency compared growth in electricity consumption across all data centers in 2025 with growth in the subset focused on AI."
     ],
     "now": [
-      "全球数据中心用电量较上年增长 17%，以 AI 为主的设施增长 50%。后者的意思是，一批去年使用 100 度电的设施，按这一增速今年要用 150 度。两个百分比都是各自与上年比较的增幅，不能相加，也不能当作占全球用电的份额。",
-      "Electricity use grew 17% across all data centers and 50% at AI-focused facilities. At the second rate, a group of facilities that used 100 units of power the year before would use 150. Both percentages measure growth from separate baselines. Adding them together or treating them as shares of world power use would be misleading."
+      "全球数据中心用电量较上年增长 17%，以 AI 为主的设施增长 50%。后者的意思是，一批去年使用 100 度电的设施，按这一增速今年要用 150 度。两个百分比都是各自与上年比较的增幅，不能相加，也不能当作占全球用电的份额。\n\n早在 2016 年，DeepMind 就报告用 AI [降低单个数据中心的冷却用电](#data-centre-cooling)。即使每台设备散热时用的电更少，设备增加、运行时间变长，所有机房加起来仍可能更耗电。估算排放还得知道电从哪里来。",
+      "Electricity use grew 17% across all data centers and 50% at AI-focused facilities. At the second rate, a group of facilities that used 100 units of power the year before would use 150. Both percentages measure growth from separate baselines. Adding them together or treating them as shares of world power use would be misleading.\n\nAs early as 2016, DeepMind reported [reducing the electricity used for cooling](#data-centre-cooling) at a data center. Even if each machine needs less energy for cooling, more machines running for longer can raise total consumption. Estimating emissions also requires knowing how the electricity was generated."
     ],
     "future": [
       "如果计算设施集中在电力供应紧张的地区，当地电网可能要加快扩建。新增费用由数据中心、其他企业还是居民分担，取决于接入合同和当地电价规则。",
@@ -2039,8 +2083,8 @@
       "The 2023 Writers Guild of America deal addressed credit and pay when AI material entered the writing process. The new agreement also covered a different transaction. Even a writer who never used AI might see a company license a script or the production based on it to train a commercial generative system."
     ],
     "now": [
-      "对于符合条款的训练授权，公司须向工会发出书面通知。工会可以要求与公司讨论授权安排，包括编剧能否获得报酬。这让工会有权知道一笔授权何时发生，并就收入分配提出问题。合同没有为每位编剧约定自动到账的分成。",
-      "For covered training licenses the company must notify the guild in writing. The guild can request discussions about the license, including compensation for writers. This gives it notice of the transaction and a way to raise payment questions. The agreement guarantees no automatic royalty for each writer."
+      "对于符合条款的训练授权，公司须向工会发出书面通知。工会可以要求与公司讨论授权安排，包括编剧能否获得报酬。这让工会有权知道一笔授权何时发生，并就收入分配提出问题。合同没有为每位编剧约定自动到账的分成。\n\n同一份剧本可能牵涉两笔收入。[2023 年的协议](#writers)规定，在特定情形下，接手 AI 草稿的编剧有权拿初稿费。三年后，如果公司再把成稿授权给模型开发者，编剧能否从这第二笔交易中拿到钱，仍要另谈。",
+      "For covered training licenses the company must notify the guild in writing. The guild can request discussions about the license, including compensation for writers. This gives it notice of the transaction and a way to raise payment questions. The agreement guarantees no automatic royalty for each writer.\n\nA single script could generate two payments. Under the [2023 agreement](#writers), a writer handed an AI draft could qualify for a first-draft fee. Three years later, if the studio licenses the finished work to a model developer, the writer’s share of that second transaction is still open to negotiation."
     ],
     "future": [
       "授权记录积累后，工会可能更容易了解作品被重复使用的规模。编剧能否多一项收入，还得看后续谈判是否明确哪些人有资格、如何计价和何时支付。",
@@ -2115,8 +2159,8 @@
       "A company can reduce headcount by hiring fewer beginners even if departures stay level. To distinguish these patterns, Stanford researchers used US payroll records from ADP to track employment and hiring by age. They grouped occupations into five levels according to how much of the work AI could handle and compared employees aged 22 to 25."
     ],
     "now": [
-      "从 2022 年 11 月到 2026 年 6 月，暴露程度最高两组的这一年龄段员工人数约降 11%，其余三组约增 10%。差距主要来自新人入职放缓。统计追踪的是样本企业中有工资记录的人，无法说明每名求职者的遭遇，也无法单凭组间差异确定 AI 是原因。",
-      "From November 2022 to June 2026, employment at those ages fell about 11% in the two most exposed groups and rose about 10% in the other three. Slower hiring accounted for much of the difference. The figures cover workers on participating employers’ payrolls. They cannot describe every job seeker or isolate AI as the cause."
+      "从 2022 年 11 月到 2026 年 6 月，暴露程度最高两组的这一年龄段员工人数约降 11%，其余三组约增 10%。差距主要来自新人入职放缓。统计追踪的是样本企业中有工资记录的人，无法说明每名求职者的遭遇，也无法单凭组间差异确定 AI 是原因。\n\n找到第一份工作和在岗学会做事，是新人要过的两道关。[客服新人](#support)用上助手后，答得更快也更好。[一家自由职业平台](#chatgpt)上容易自动化的写作和编程任务却相对减少，靠接单积累经验的人面临更激烈的竞争。",
+      "From November 2022 to June 2026, employment at those ages fell about 11% in the two most exposed groups and rose about 10% in the other three. Slower hiring accounted for much of the difference. The figures cover workers on participating employers’ payrolls. They cannot describe every job seeker or isolate AI as the cause.\n\nGetting a first job and learning it are separate challenges. [Less experienced support staff](#support) gave faster, better answers with an assistant. On [one freelance platform](#chatgpt), a relative decline in postings for easily automated writing and coding tasks meant stiffer competition for people hoping to build experience."
     ],
     "future": [
       "如果初级岗位持续减少，毕业生可能更难靠日常工作积累经验。几年后，企业能否从内部找到熟悉业务的接班人，可以通过首次入职人数、培训机会和后续晋升率继续追踪。",

@@ -2,7 +2,7 @@
 
 # [AI 如何影响农业、能源与环境？](15-climate.md)
 
-[打开新版章节](15-climate.md) · [全部问题](../../README.md#questions)
+[查看本领域的全部事件](15-climate.md) · [所有影响领域](../../README.md#questions)
 
 <a name="floods"></a>
 

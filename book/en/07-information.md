@@ -1,20 +1,12 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#information) · [简体中文](../zh-CN/07-information.md)
-
 <a name="information"></a>
 
-# 07 · How does AI affect information and its credibility?
+# How does AI affect information and its credibility?
 
-> **Conclusion**　Rankings influence what people see first. Readers also click through to the original source less often when a search shows an AI summary.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/07-information.md)
 
-**Observed effects**　A different feed order puts different messages in front of the same person. In [a randomized experiment on X](../../en.md#x-feed), switching to ranked posts increased engagement and shifted some political views. Search offers another choice. [Pew’s browsing study](../../en.md#overviews) found clicks on traditional links in 8% of visits with a summary and 15% without. The queries themselves may differ.
+35 milestones. Select an event to read what happened, its effects and the sources.
 
-The origin of a message can be difficult to judge. [Before the New Hampshire primary](../../en.md#robocalls), 9,581 calls imitated Joe Biden’s voice to discourage voting. [China’s labeling measures](../../en.md#labels) require platforms to check synthetic content marks. Establishing how a recording was made and whether its claims are true takes two kinds of evidence.
-
-**Potential effects**　If more readers stop at summaries, corrections will need to reach them there. A story with a documented correction offers a way to measure how long summaries take to update and whether platforms continue to recommend outdated claims.
-
-## Related milestones · 34
-
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="georgetown-ibm"></a>1954-01-07 | [Russian-to-English translation goes on show](../../en.md#georgetown-ibm) |
 | <a name="alpac"></a>1966 | [A US review questions automatic translation](../../en.md#alpac) |
@@ -40,6 +32,7 @@ The origin of a message can be difficult to judge. [Before the New Hampshire pri
 | <a name="recommendation-law"></a>2022-03-01 | [China’s algorithmic recommendation rules take effect](../../en.md#recommendation-law) |
 | <a name="nllb"></a>2022-07 | [NLLB-200 expands translation for underserved languages](../../en.md#nllb) |
 | <a name="whisper"></a>2022-09-21 | [Whisper opens multilingual speech recognition](../../en.md#whisper) |
+| <a name="chatgpt"></a>2022-11-30 | [ChatGPT opens to the public](../../en.md#chatgpt) |
 | <a name="deep-synthesis"></a>2023-01-10 | [China regulates deep synthesis services](../../en.md#deep-synthesis) |
 | <a name="video-call"></a>2024-01 | [Hong Kong police receive a report of a staged video call](../../en.md#video-call) |
 | <a name="robocalls"></a>2024-01-21 | [Voice-cloned calls precede the New Hampshire primary](../../en.md#robocalls) |
@@ -51,4 +44,4 @@ The origin of a message can be difficult to judge. [Before the New Hampshire pri
 | <a name="chatgpt-use"></a>2025-09-15 | [A study maps 1.5 million ChatGPT conversations](../../en.md#chatgpt-use) |
 | <a name="x-feed"></a>2026-02-18 | [Nature publishes a field experiment on X’s feed](../../en.md#x-feed) |
 
-[← Art and copyright](06-creation.md) · [Contents](../../README.md#questions) · [Relationships →](08-relations.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

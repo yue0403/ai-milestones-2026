@@ -1,22 +1,14 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#business) · [简体中文](../zh-CN/11-business.md)
-
 <a name="business"></a>
 
-# 11 · How does AI affect business and entrepreneurship?
+# How does AI affect business and entrepreneurship?
 
-> **Conclusion**　Small teams can build products around existing models. Running costs depend on usage, maintenance and the ability to switch suppliers.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/11-business.md)
 
-**Observed effects**　What does a small company need to help customers find answers inside a collection of documents? The [GPT-3 interface](../../en.md#gpt-3) let teams call an existing model. Search provider Algolia used it to lead readers to relevant passages. By March 2021 OpenAI reported over 300 applications using GPT-3.
-
-When [DeepSeek released R1’s weights](../../en.md#deepseek), teams could download the trained model files and run them on their own equipment. They could also use Microsoft’s hosted service, available that same month. The first choice entails hardware and upkeep, the second recurring service fees. These choices change the cost of getting started without guaranteeing a profit.
-
-**Potential effects**　If a supplier changes prices, access to portable data and tests could affect a team’s bargaining position. Over several years, usage, human review and switching costs may matter more than the introductory price.
-
-## Related milestones · 35
+35 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="lisp"></a>1958 | [Lisp turns programs into data](../../en.md#lisp) |
 | <a name="dendral"></a>1965 | [DENDRAL narrows the search for molecular structures](../../en.md#dendral) |
@@ -54,4 +46,4 @@ When [DeepSeek released R1’s weights](../../en.md#deepseek), teams could downl
 | <a name="eu-amendment"></a>2026-07-27 | [EU amendment shifts high-risk AI deadlines](../../en.md#eu-amendment) · *Pending evidence* |
 | <a name="open-traffic"></a>2026-11-23 | [Open-weight models gain share on OpenRouter](../../en.md#open-traffic) · *Pending evidence* |
 
-[← Privacy and safety](10-trust.md) · [Contents](../../README.md#questions) · [The economy →](12-economy.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

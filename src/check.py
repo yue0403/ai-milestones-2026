@@ -10,6 +10,8 @@ anchors = {p: re.findall(r'<a name="([^"]+)"></a>', body) for p, body in pages.i
 links = 0
 for p, text in pages.items():
     assert len(anchors[p]) == len(set(anchors[p])), f"Duplicate anchors in {p}"
+    # Literal Markdown examples in code spans are not links.
+    text = re.sub(r"`[^`\n]+`", "", text)
     for target in re.findall(r'\]\(([^)]+)\)', text):
         url = urlsplit(target)
         if url.scheme or url.netloc:
@@ -24,6 +26,9 @@ for p, text in pages.items():
 html = (ROOT / "index.html").read_text(encoding="utf-8")
 data, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
 assert "__TIMELINE_DATA__" not in html
+overview = json.loads((ROOT / "src/overview.json").read_text(encoding="utf-8"))
+assert overview == {k: v for k, v in data.items() if k != "events"}
+assert all(set(t) == {"id", "short", "number", "title"} for t in data["themes"])
 records = {e["id"]: e for f in (ROOT / "src/records").glob("*.json")
            for e in json.loads(f.read_text(encoding="utf-8"))}
 assert len(data["events"]) == len(records)
@@ -36,6 +41,10 @@ for l, lang in enumerate(("zh-CN", "en")):
     for event in data["events"]:
         section = pages[path].split(f'<a name="{event["id"]}"></a>', 1)[1].split('<a name=', 1)[0]
         assert event["what"][l] in section
+        assert pages[path].count(event["what"][l]) == 1
+        for source in event["sources"]:
+            url = source["url"].replace("(", "%28").replace(")", "%29")
+            assert f'[{source["label"][l]}]({url})' in section, (path, event["id"], url)
         for field, label in (("now", ("已经发生的影响", "Observed effects")),
                              ("future", ("潜在影响", "Potential effects"))):
             assert (field in event) == (f"**{label[l]}**" in section), event["id"]
@@ -46,12 +55,15 @@ for l, lang in enumerate(("zh-CN", "en")):
         f = ROOT / f"book/{lang}/{n:02}-{k}.md"
         related = [e for e in data["events"] if n in e["topics"] + e.get("potentialTopics", [])]
         assert anchors[f] == [k] + [e["id"] for e in related], f
-        assert set(theme["refs"]) <= {e["id"] for e in related if n in e["topics"]}
-        for excerpt in theme["now"][l].split("\n\n"):
-            assert excerpt in pages[path]
-            assert excerpt.replace("](#", f"](../../{lang}.md#") in pages[f]
+        assert f"](book/{lang}/{f.name})" in pages[path]
+        assert k in anchors[path] and theme["title"][l] in pages[f]
+        assert [key for key in re.findall(r"\]\(\.\./\.\./" + lang + r"\.md#([a-z0-9-]+)\)", pages[f])
+                if key in records] == [e["id"] for e in related]
         for e in related:
+            assert e["what"][l] not in pages[f], (f, e["id"])
+            assert f'](book/{lang}/{f.name}#{e["id"]})' in pages[path]
             row = pages[f].split(f'<a name="{e["id"]}"></a>', 1)[1].splitlines()[0]
+            assert f'[{e["title"][l]}](../../{lang}.md#{e["id"]})' in row, (f, e["id"])
             assert (data["pending"][l] in row) == (n not in e["topics"]), (f, e["id"])
     old = json.loads((ROOT / "src/bookmarks.json").read_text(encoding="utf-8"))
     for n, obj in enumerate(old, 1):

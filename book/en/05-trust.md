@@ -2,7 +2,7 @@
 
 # [How does AI affect privacy and public safety?](10-trust.md)
 
-[Read the updated chapter](10-trust.md) · [All questions](../../README.md#questions)
+[View all events in this topic](10-trust.md) · [All topics](../../README.md#questions)
 
 <a name="video-call"></a>
 

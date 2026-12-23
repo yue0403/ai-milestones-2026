@@ -2,7 +2,7 @@
 
 # [How does AI affect law and social fairness?](16-power.md)
 
-[Read the updated chapter](16-power.md) · [All questions](../../README.md#questions)
+[View all events in this topic](16-power.md) · [All topics](../../README.md#questions)
 
 <a name="gender-shades"></a>
 

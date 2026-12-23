@@ -2,7 +2,7 @@
 
 # [How does AI affect art and copyright?](06-creation.md)
 
-[Read the updated chapter](06-creation.md) · [All questions](../../README.md#questions)
+[View all events in this topic](06-creation.md) · [All topics](../../README.md#questions)
 
 <a name="stable-diffusion"></a>
 

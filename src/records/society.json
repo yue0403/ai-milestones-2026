@@ -211,8 +211,8 @@
       "Messaging apps can offer several ready-made answers to an incoming message. The recipient can send one with a tap. Researchers ran two randomized experiments to see how these suggestions changed conversations. In one, 219 pairs chatted, with access to suggested replies assigned randomly. The partners then rated each other."
     ],
     "now": [
-      "使用建议后，交流速度提高，措辞更积极，参与者对谈话伙伴的印象也更亲近。另一个发现与信任有关。只要怀疑对方依赖自动回复，参与者往往给对方更低的评价。系统实际提供了多少帮助，与谈话对象以为它帮了多少忙，产生了不同的效果。",
-      "With suggestions, people communicated faster, used more positive words and felt closer to their partners. A different pattern emerged when researchers looked at perceptions. Participants who suspected their partners relied on automated replies tended to rate them less favorably. Actual assistance and perceived reliance had different social consequences."
+      "使用建议后，交流速度提高，措辞更积极，参与者对谈话伙伴的印象也更亲近。另一个发现与信任有关。只要怀疑对方依赖自动回复，参与者往往给对方更低的评价。系统实际提供了多少帮助，与谈话对象以为它帮了多少忙，产生了不同的效果。\n\n同年 1 月公布的 [TalkLife 互助平台实验](#peer-empathy)发现，收到 AI 修改建议的一组，回复的共情评分平均高出 19.6%。一句话读起来多体贴，和收信人觉得对方花了多少心思，可能并不一致。",
+      "With suggestions, people communicated faster, used more positive words and felt closer to their partners. A different pattern emerged when researchers looked at perceptions. Participants who suspected their partners relied on automated replies tended to rate them less favorably. Actual assistance and perceived reliance had different social consequences.\n\nIn [a trial on TalkLife](#peer-empathy) published that January, replies from people who received AI suggestions scored 19.6% higher on empathy. How caring a message sounds can differ from how much effort the recipient thinks the sender put into it."
     ],
     "sources": [
       {
@@ -222,6 +222,13 @@
         ],
         "url": "https://www.nature.com/articles/s41598-023-30938-9"
       }
+    ],
+    "potentialTopics": [
+      8
+    ],
+    "future": [
+      "如果代写越来越普遍，收信人可能更看重双方才知道的细节，以及对方事后有没有兑现承诺。一次短暂聊天，还看不出长期交往中彼此的信任会怎样变化。",
+      "If assisted writing becomes routine, recipients may put more weight on details only the two people know and on promises kept afterward. A brief exchange leaves the effects on long-term trust open."
     ]
   },
   {
@@ -323,8 +330,8 @@
       "When a student makes a mistake, a tutor can give the answer or first ask where the student got stuck. In a southern US school district, randomly selected online tutors gained access to Tutor CoPilot. During lessons it suggested questions and explanations. The tutors decided which ideas to use in their own replies."
     ],
     "now": [
-      "试验从 3 月 27 日持续到 5 月 17 日。对照组学生的课末测验通过率为 62%，老师可用助手的一组为 66%，相差四个百分点。原本评分较低的辅导老师所带学生提高了九个百分点。工具直接帮助的是老师，研究衡量的是学生当堂掌握了多少。",
-      "The trial ran from 27 March to 17 May. Students passed end-of-session checks 62% of the time in the control group and 66% when their tutors had access, a four-percentage-point gap. The gain was nine points for students of lower-rated tutors. The tutors received the assistance, and the measured outcome was their students’ immediate mastery."
+      "试验从 3 月 27 日持续到 5 月 17 日。对照组学生的课末测验通过率为 62%，老师可用助手的一组为 66%，相差四个百分点。原本评分较低的辅导老师所带学生提高了九个百分点。工具直接帮助的是老师，研究衡量的是学生当堂掌握了多少。\n\n在[土耳其一所高中的实验](#math-tutors)中，学生直接向 AI 提问。两组练习成绩都比对照组高，但撤掉工具后，普通助手组考得更差。美国这次试验由老师决定怎样提示学生。两项试验测验的时点不同，课末答对一道题，还不能说明过几周能独立解决同类问题。",
+      "The trial ran from 27 March to 17 May. Students passed end-of-session checks 62% of the time in the control group and 66% when their tutors had access, a four-percentage-point gap. The gain was nine points for students of lower-rated tutors. The tutors received the assistance, and the measured outcome was their students’ immediate mastery.\n\nIn [a Turkish high school](#math-tutors), students consulted AI directly. Both AI groups did better in practice, but the group with a general-purpose assistant fell behind the control group when tested without it. In the US trial a tutor chose what hints to give. A quiz at the end of class leaves open how well students could solve a similar problem independently weeks later."
     ],
     "sources": [
       {
@@ -435,8 +442,8 @@
       "Could a daily conversation with a chatbot change how people interact with friends and family? MIT and OpenAI researchers asked participants to use GPT-4o for at least five minutes a day for four weeks. They randomly assigned text or different voices and personal, impersonal or open-ended topics. Weekly surveys covered loneliness, social contact and dependence."
     ],
     "now": [
-      "2,539 人入组，981 人完成了实验。2025 年公布的分析发现，随机分配到不同对话方式的人，各项社交指标没有显著差异。自愿聊得更久的人报告了更强的孤独感和情感依赖。每天多聊多久由参加者自己决定，原本更孤独的人也可能更愿意长聊。",
-      "Of 2,539 enrollees, 981 finished. The analysis published in 2025 found no significant differences in social outcomes across assigned conditions. People who voluntarily chatted longer reported greater loneliness and emotional dependence. Participants chose how long to stay beyond the minimum, so people who were already lonelier might have chosen longer conversations."
+      "2,539 人入组，981 人完成了实验。2025 年公布的分析发现，随机分配到不同对话方式的人，各项社交指标没有显著差异。自愿聊得更久的人报告了更强的孤独感和情感依赖。每天多聊多久由参加者自己决定，原本更孤独的人也可能更愿意长聊。\n\n同年启动的 [Therabot 试验](#therabot)让一组人使用心理支持工具，另一组人先等待。这次试验中，每组都要和机器人聊天，所以无法判断一个人开始每天聊天后，会不会比完全不聊更孤独。",
+      "Of 2,539 enrollees, 981 finished. The analysis published in 2025 found no significant differences in social outcomes across assigned conditions. People who voluntarily chatted longer reported greater loneliness and emotional dependence. Participants chose how long to stay beyond the minimum, so people who were already lonelier might have chosen longer conversations.\n\nIn the [Therabot trial](#therabot) launched that same year, one group used a mental health tool while another waited. Here, every group chatted with a bot. The experiment leaves open whether someone who starts chatting daily feels lonelier than they would without the chatbot."
     ],
     "sources": [
       {
@@ -472,8 +479,8 @@
       "International debate over military AI had focused heavily on weapons capable of selecting and attacking targets autonomously. UN General Assembly resolution 79/239 broadened the discussion to the development, deployment and use of AI across the military domain, affirming that international law applies throughout. It was the Assembly’s first resolution specifically on military AI and international peace and security."
     ],
     "now": [
-      "联合国随后公开了各国、红十字国际委员会和民间团体等提交的意见。秘书长提交的 A/80/78 号报告专门讨论了致命自主武器以外的用途和风险。各方对责任归属和安全的不同意见有了集中查阅的公开记录，决议本身并未禁止一类武器。",
-      "The UN published submissions from states, the ICRC and civil society, among others. The Secretary-General’s report A/80/78 focused on applications and risks beyond lethal autonomous weapons. The process assembled a public record of differing views on safety and accountability. The resolution itself imposed no ban on a class of weapons."
+      "联合国随后公开了各国、红十字国际委员会和民间团体等提交的意见。秘书长提交的 A/80/78 号报告专门讨论了致命自主武器以外的用途和风险。各方对责任归属和安全的不同意见有了集中查阅的公开记录，决议本身并未禁止一类武器。\n\n2023 年，[联合国秘书长和红十字国际委员会主席](#autonomous-weapons)共同呼吁各国就自主武器展开谈判。当时的焦点是哪些武器应受限制。联大决议之后，各方还讨论了军队在其他环节使用 AI 时由谁负责。",
+      "The UN published submissions from states, the ICRC and civil society, among others. The Secretary-General’s report A/80/78 focused on applications and risks beyond lethal autonomous weapons. The process assembled a public record of differing views on safety and accountability. The resolution itself imposed no ban on a class of weapons.\n\nIn 2023, the [UN Secretary-General and the president of the International Committee of the Red Cross](#autonomous-weapons) jointly called for negotiations on autonomous weapons. Their appeal and the later resolution raise distinct questions about which weapons to restrict and who bears responsibility for other military uses of AI."
     ],
     "sources": [
       {
@@ -483,6 +490,13 @@
         ],
         "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/artificial-intelligence-military-domain"
       }
+    ],
+    "potentialTopics": [
+      17
+    ],
+    "future": [
+      "如果各国明确每一步由谁作决定，并保存人工审查记录，平民受害后的调查可能更容易查明当时有哪些信息、谁作出了判断。",
+      "If states assign responsibility for each decision and keep records of human review, investigators looking into civilian harm may be better able to establish who made the decision and what information they had."
     ]
   },
   {
@@ -583,8 +597,8 @@
       "Writing a work report might start with gathering sources and outlining an argument. With an AI draft already on screen, the writer may instead begin by checking its claims. Researchers from Microsoft and partner institutions surveyed 319 knowledge workers about 936 real examples, asking where they exercised critical judgment."
     ],
     "now": [
-      "受访者对 AI 完成某项任务越有信心，越少报告自己主动质疑结果。另一些人把精力从起草转向核实资料、整合回答和判断成品是否符合要求。这些材料来自工作者对具体任务的回忆，研究没有连续测试同一批人独立思考能力的变化。",
-      "Greater confidence in AI on a task went with less reported critical scrutiny. Some workers redirected effort from drafting to checking sources, combining answers and judging whether the result met the brief. These were accounts of particular tasks. The study did not repeatedly test the same workers’ ability to reason independently over time."
+      "受访者对 AI 完成某项任务越有信心，越少报告自己主动质疑结果。另一些人把精力从起草转向核实资料、整合回答和判断成品是否符合要求。这些材料来自工作者对具体任务的回忆，研究没有连续测试同一批人独立思考能力的变化。\n\n[职业围棋的棋谱](#alphago)提供了另一种观察思考过程的办法。研究者可以核对，超强围棋程序出现以后，职业棋手在比赛中是否真的尝试了更多新招。职场问卷很难记录一个人想到过哪些方案、又放弃了哪些。",
+      "Greater confidence in AI on a task went with less reported critical scrutiny. Some workers redirected effort from drafting to checking sources, combining answers and judging whether the result met the brief. These were accounts of particular tasks. The study did not repeatedly test the same workers’ ability to reason independently over time.\n\n[Professional Go records](#alphago) offer another way to study thinking. Researchers could check whether players actually tried more new moves in competition after superhuman Go programs appeared. A workplace survey has a harder time capturing which alternatives a person considered and discarded."
     ],
     "future": [
       "如果单位只按交付速度考核，刚入行的人可能很少有机会从头提出自己的方案。比较他们在没有工具时发现错误、解释判断的表现，能帮助判断长期训练是否受到影响。",
@@ -776,8 +790,8 @@
       "Before a car body can be welded, workers or machines must place sheet metal parts precisely in fixtures that hold them still. At BMW’s Spartanburg plant in the US, a Figure humanoid repeatedly picked up parts, moved them and set them into the fixtures. In November 2025 Figure released results from 11 months of factory operation."
     ],
     "now": [
-      "据 Figure 报告，机器人累计运行超过 1,250 小时，装载超过 9 万件零件，参与了 3 万多辆 X3 的生产。硬件最常出故障的地方是前臂，团队据此修改了下一代机器人的腕部设计。车辆数字反映参与过这道工序的产量，整车仍由多道工序共同完成。",
-      "Figure reported over 1,250 operating hours and more than 90,000 parts loaded, contributing to production of over 30,000 X3 vehicles. The forearm was the most frequent hardware failure point, informing the next model’s wrist design. The vehicle count covers cars that passed through this step in a much longer production process."
+      "据 Figure 报告，机器人累计运行超过 1,250 小时，装载超过 9 万件零件，参与了 3 万多辆 X3 的生产。硬件最常出故障的地方是前臂，团队据此修改了下一代机器人的腕部设计。车辆数字反映参与过这道工序的产量，整车仍由多道工序共同完成。\n\n1961 年，[通用汽车的机械臂](#unimate)接手取放高温铸件的工作。后来，[亚马逊的仓储机器人](#kiva)让拣货员少走了路。宝马记录了机器搬了多少零件，要算出工人省了多少力，还得知道他们原来每天搬多少次、搬多远。",
+      "Figure reported over 1,250 operating hours and more than 90,000 parts loaded, contributing to production of over 30,000 X3 vehicles. The forearm was the most frequent hardware failure point, informing the next model’s wrist design. The vehicle count covers cars that passed through this step in a much longer production process.\n\nIn 1961 a [robot arm at General Motors](#unimate) took over the handling of hot castings. Later, [Amazon’s warehouse robots](#kiva) saved pickers trips through the aisles. At BMW, gauging the physical effort saved would still require knowing how often workers had moved parts each day and how far."
     ],
     "future": [
       "如果其他工厂也能稳定运行这类设备，工人可能少做重复搬运，转而处理停机和异常。比较换线前后的工伤、维修工时和岗位培训，才能看清负担转移到了哪里。",

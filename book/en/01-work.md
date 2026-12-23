@@ -1,22 +1,14 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#work) · [简体中文](../zh-CN/01-work.md)
-
 <a name="work"></a>
 
-# 01 · How does AI affect jobs?
+# How does AI affect jobs?
 
-> **Conclusion**　New support staff resolved more issues with AI. At the same time, some writing and coding assignments suitable for beginners became scarcer.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/01-work.md)
 
-**Observed effects**　In 2020 a software company introduced [an assistant for support staff](../../en.md#support). A new hire could draw on colleagues’ earlier solutions while speaking to a customer. A later study of 5,172 agents found that access increased problems resolved per hour by 15% on average, with larger gains for beginners.
-
-For people looking for work, the change appeared earlier in the hiring process. In the eight months after [ChatGPT launched](../../en.md#chatgpt), postings for automation-prone writing and coding work on one freelance platform fell 21% relative to manual work. [US payroll data](../../en.md#early-career) also showed fewer young workers in some occupations, largely through slower hiring. These studies cannot attribute all of the changes to AI.
-
-**Potential effects**　If junior assignments keep disappearing, graduates may have fewer ways to gain experience. Employers’ ability to fill senior positions later may depend on how many entry jobs they retain, what mentoring they provide and how many beginners advance.
-
-## Related milestones · 25
+25 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="unimate"></a>1961 | [Unimate takes on hot metal handling](../../en.md#unimate) |
 | <a name="meteo"></a>1977-03 | [Canada puts machine translation to work on forecasts](../../en.md#meteo) |
@@ -44,4 +36,4 @@ For people looking for work, the change appeared earlier in the hiring process. 
 | <a name="danish-pay"></a>2026-03-13 | [Danish researchers link chatbot surveys to pay records](../../en.md#danish-pay) |
 | <a name="early-career"></a>2026-08 | [US payroll records show a divide in young employment](../../en.md#early-career) |
 
-[Contents](../../README.md#questions) · [Pay and inequality →](02-income.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

@@ -2,7 +2,7 @@
 
 # [AI 如何影响隐私与公共安全？](10-trust.md)
 
-[打开新版章节](10-trust.md) · [全部问题](../../README.md#questions)
+[查看本领域的全部事件](10-trust.md) · [所有影响领域](../../README.md#questions)
 
 <a name="video-call"></a>
 

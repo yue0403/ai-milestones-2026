@@ -1,20 +1,12 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#climate) · [简体中文](../zh-CN/15-climate.md)
-
 <a name="climate"></a>
 
-# 15 · How does AI affect agriculture, energy and the environment?
+# How does AI affect agriculture, energy and the environment?
 
-> **Conclusion**　Some surveyed farmers said they adjusted planting after receiving AI-assisted forecasts. Meanwhile, power use at AI-focused data centers grew rapidly.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/15-climate.md)
 
-**Observed effects**　A farmer preparing a field needs to know when the rain will reach that location. After [Europe’s AI forecasting system](../../en.md#weather) entered routine use, an Indian team combined it with another model and local records. [Monsoon forecasts](../../en.md#monsoon) reached about 38.85 million farmers by text. In two states, 31–52% of survey respondents reported changing planting decisions. Yield gains remain unproven.
+9 milestones. Select an event to read what happened, its effects and the sources.
 
-Running models also draws electricity. [IEA estimates](../../en.md#iea-power) put growth in 2025 power use at 17% for all data centers and 50% for the subset focused on AI. Electricity demand indicates pressure on infrastructure. Calculating emissions also requires knowing how the power was generated.
-
-**Potential effects**　Forecasts may reduce losses where farmers have time and resources to act. Local records of warning times, harvests, additional electricity and power sources could help compare benefits and environmental costs.
-
-## Related milestones · 9
-
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="meteo"></a>1977-03 | [Canada puts machine translation to work on forecasts](../../en.md#meteo) |
 | <a name="data-centre-cooling"></a>2016-07-20 | [Machine learning tunes data centre cooling](../../en.md#data-centre-cooling) |
@@ -26,4 +18,4 @@ Running models also draws electricity. [IEA estimates](../../en.md#iea-power) pu
 | <a name="monsoon"></a>2025-12-09 | [India reports feedback on monsoon forecast texts](../../en.md#monsoon) |
 | <a name="iea-power"></a>2026-04-16 | [IEA reports on data center power demand](../../en.md#iea-power) |
 
-[← Physical work](14-labor.md) · [Contents](../../README.md#questions) · [Law and fairness →](16-power.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026

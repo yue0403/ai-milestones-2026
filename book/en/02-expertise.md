@@ -2,7 +2,7 @@
 
 # [How does AI affect education and learning?](03-expertise.md)
 
-[Read the updated chapter](03-expertise.md) · [All questions](../../README.md#questions)
+[View all events in this topic](03-expertise.md) · [All topics](../../README.md#questions)
 
 <a name="deep-blue"></a>
 

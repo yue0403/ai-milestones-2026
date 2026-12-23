@@ -2,7 +2,7 @@
 
 # [How does AI affect health care and life expectancy?](05-health.md)
 
-[Read the updated chapter](05-health.md) · [All questions](../../README.md#questions)
+[View all events in this topic](05-health.md) · [All topics](../../README.md#questions)
 
 <a name="eye-exams"></a>
 

@@ -1,22 +1,14 @@
-[Questions](../../README.md#questions) · [Full edition](../../en.md#power) · [简体中文](../zh-CN/16-power.md)
-
 <a name="power"></a>
 
-# 16 · How does AI affect law and social fairness?
+# How does AI affect law and social fairness?
 
-> **Conclusion**　Past inequalities can enter scoring rules. Even a system that predicts its target accurately can push people most in need down the list.
+[Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/16-power.md)
 
-**Observed effects**　A British medical school built past admissions decisions into a screening program. [An investigation reported in 1988](../../en.md#st-georges-admissions) found that the program also reproduced earlier biases. Contemporary estimates suggested that up to 60 of about 2,000 applicants each year could lose an interview because of sex or ethnicity.
-
-[A US health study](../../en.md#health-cost-bias) found a different mechanism. A tool used spending to estimate care needs. Black patients had lower spending at similar levels of illness, so the tool could underrate their needs. Changing the target removed the disparity in tests. [New York City hiring rules](../../en.md#nyc-hiring) require audits for certain tools, leaving remedies as a separate question.
-
-**Potential effects**　Access to scoring criteria, supporting documents and review could make mistakes easier to correct. To evaluate appeals, follow the people who challenged decisions and see who ultimately received an interview, treatment or compensation.
-
-## Related milestones · 33
+33 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
-| Date | Events and sources |
+| Date | Event |
 | :--- | :--- |
 | <a name="st-georges-admissions"></a>1988-03-05 | [Medical school software reproduces discrimination](../../en.md#st-georges-admissions) |
 | <a name="netflix-prize"></a>2006-10-02 | [The Netflix Prize exposes a privacy risk](../../en.md#netflix-prize) |
@@ -52,4 +44,4 @@
 | <a name="wga-license"></a>2026-05-02 | [US writers secure notice of AI training licenses](../../en.md#wga-license) |
 | <a name="eu-amendment"></a>2026-07-27 | [EU amendment shifts high-risk AI deadlines](../../en.md#eu-amendment) · *Pending evidence* |
 
-[← Farming, energy and environment](15-climate.md) · [Contents](../../README.md#questions) · [War and world affairs →](17-geopolitics.md)　·　23 December 2026
+[Browse by impact](../../en.md#themes)　·　23 December 2026
