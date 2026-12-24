@@ -76,6 +76,18 @@ Each event has one chronological entry. Topic indexes point to that entry. When 
 
 For example, the [2025 screening report](../en.md#masai-detection) measured the number of image readings saved. Counting diagnoses between rounds took [a follow-up published in 2026](../en.md#screening). The entries link to each other so readers can follow the evidence from either date.
 
+## 图表与问题目录 · Charts and questions
+
+首页借鉴了[《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter)按现实问题查阅章节的方式。[问题和短答](features.json)与年表共用事件编号。每个示例都指向该领域已有影响记录的条目。原研究有更新时，请一并复查短答。客服案例图取材于[同一项研究的不同版本](../zh-CN.md#support)。
+
+年度图每格代表一件事件，按事件本身的年份排列。总图中，一件事件只占一格。只要有一个领域已有影响记录，就用绿色。分领域图只看该领域，所以同一事件在不同图中可能有不同颜色。较早年份的空白只能说明本项目尚未收录相应事件。
+
+The [questions and short answers](features.json) link to events with documented effects in the selected topic. Review the answers when the underlying studies change. The [support study](../en.md#support) illustrates how an estimate can change between publications.
+
+Each square counts one entry in the year of the event. The overview counts each entry once and colors it green if any topic has documented effects. A topic chart only counts evidence for that topic. Blank years show gaps in this collection.
+
+[graphics.py](graphics.py) 生成封面、图标和图表。修改数据后运行下方构建命令，随正文一起提交 `assets`。The build generates the cover, icons and charts. Commit the updated `assets` with the text.
+
 ## 更新方法 · Updating the project
 
 [overview.json](overview.json) 管理分期、六种事件类别和影响领域。[records](records) 保存双语条目。保留已有的 `id`，将新的来源补在 `sources` 中。每组文字依次为中文和英文。`kind` 从 1 开始。

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" fill="none" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>一项客服研究的历年资料</title><rect width="960" height="230" rx="14" fill="#f6f1e5"/>
+<path d="M117 91H838" stroke="#bfb899" stroke-width="2"/>
+<text x="120" y="60" text-anchor="middle" font-size="36" fill="#0b3735" font-weight="600" font-family="Georgia, Times New Roman, Songti SC, Noto Serif CJK SC, serif">2020</text>
+<circle cx="120" cy="91" r="12" fill="#f6f1e5" stroke="#117868" stroke-width="2"/>
+<circle cx="120" cy="91" r="6" fill="#117868"/>
+<text x="120" y="141" text-anchor="middle" font-size="24" fill="#117868" font-weight="700" >开始试用</text>
+<text x="120" y="177" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >一家软件公司</text>
+<text x="120" y="204" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >引入客服助手</text>
+<text x="360" y="60" text-anchor="middle" font-size="36" fill="#0b3735" font-weight="600" font-family="Georgia, Times New Roman, Songti SC, Noto Serif CJK SC, serif">2023</text>
+<circle cx="360" cy="91" r="12" fill="#f6f1e5" stroke="#9e4624" stroke-width="2"/>
+<circle cx="360" cy="91" r="6" fill="#9e4624"/>
+<text x="360" y="141" text-anchor="middle" font-size="24" fill="#9e4624" font-weight="700" >工作论文</text>
+<text x="360" y="177" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >5,179 名客服</text>
+<text x="360" y="204" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >效率提高 14%</text>
+<text x="600" y="60" text-anchor="middle" font-size="36" fill="#0b3735" font-weight="600" font-family="Georgia, Times New Roman, Songti SC, Noto Serif CJK SC, serif">2024</text>
+<circle cx="600" cy="91" r="12" fill="#f6f1e5" stroke="#9e4624" stroke-width="2"/>
+<circle cx="600" cy="91" r="6" fill="#9e4624"/>
+<text x="600" y="141" text-anchor="middle" font-size="24" fill="#9e4624" font-weight="700" >修订稿</text>
+<text x="600" y="177" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >5,172 名客服</text>
+<text x="600" y="204" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >效率提高 15%</text>
+<text x="840" y="60" text-anchor="middle" font-size="36" fill="#0b3735" font-weight="600" font-family="Georgia, Times New Roman, Songti SC, Noto Serif CJK SC, serif">2025</text>
+<circle cx="840" cy="91" r="12" fill="#f6f1e5" stroke="#117868" stroke-width="2"/>
+<circle cx="840" cy="91" r="6" fill="#117868"/>
+<text x="840" y="141" text-anchor="middle" font-size="24" fill="#117868" font-weight="700" >期刊发表</text>
+<text x="840" y="177" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >沿用 15% 的估计</text>
+<text x="840" y="204" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="500" >新手进步更明显</text>
+</svg>

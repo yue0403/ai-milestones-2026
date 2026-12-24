@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/07-information.md)
 
-36 milestones. Select an event to read what happened, its effects and the sources.
+## How often do people click links when search shows an AI summary?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> Pew studied searches by 900 US adults. With an AI summary, users clicked a regular result on 8% of visits and a link in the summary on just 1%. Without a summary, they clicked a regular result on 15% of visits. [Read the entry and sources](../../en.md#overviews)
+
+## Related milestones · 36
+
+![Entries by year](../../assets/years/information.svg)
+
+Each square marks one event by year. Green marks 35 events with documented effects in this topic. Orange marks 1 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

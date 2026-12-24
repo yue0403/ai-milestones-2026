@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="135" viewBox="0 0 916 135" fill="none" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>年度收录分布 · Entries by year</title><rect width="916" height="135" rx="13" fill="#f4f6f1"/>
+<path d="M24 89H892" stroke="#94aca3"/>
+<path d="M43 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="43" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1943</text>
+<path d="M113 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="113" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1950</text>
+<path d="M213 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="213" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1960</text>
+<path d="M313 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="313" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1970</text>
+<path d="M413 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="413" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1980</text>
+<path d="M513 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="513" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1990</text>
+<path d="M613 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="613" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2000</text>
+<path d="M713 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="713" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2010</text>
+<path d="M813 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="813" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2020</text>
+<path d="M873 15V95" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="873" y="121" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2026</text>
+<rect data-event="st-georges-admissions" x="489" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="netflix-prize" x="669" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="word2vec" x="739" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="tay" x="769" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="compas" x="769" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gender-shades" x="789" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deepfakes" x="789" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="tempe-crash" x="789" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="idx-dr" x="789" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gdpr-decisions" x="789" y="41" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="oecd-principles" x="799" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="health-cost-bias" x="799" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="ofqual" x="809" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dalle" x="819" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="autonomous-weapons" x="819" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="unesco-ethics" x="819" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="recommendation-law" x="829" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="whisper" x="829" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-synthesis" x="839" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="comic" x="839" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="nyc-hiring" x="839" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="china-genai" x="839" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="opera" x="839" y="41" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="writers" x="839" y="32" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="rite-aid" x="839" y="23" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="robocalls" x="849" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="ai-act" x="849" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="military-ai-resolution" x="849" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="hiroshima-reporting" x="859" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpai-code" x="859" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="labels" x="859" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="companion-inquiry" x="859" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="character-teens" x="859" y="41" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="wga-license" x="869" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="eu-amendment" x="869" y="68" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="gemini-children" x="869" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+</svg>

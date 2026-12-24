@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/16-power.md)
 
-36 milestones. Select an event to read what happened, its effects and the sources.
+## Whose needs get underestimated when costs stand in for illness?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> A US algorithm used expected medical costs to prioritize patients for extra care. Less was spent on Black patients with similar illnesses. As a result, Black patients were sicker than others with the same risk score. [Read the entry and sources](../../en.md#health-cost-bias)
+
+## Related milestones · 36
+
+![Entries by year](../../assets/years/power.svg)
+
+Each square marks one event by year. Green marks 35 events with documented effects in this topic. Orange marks 1 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

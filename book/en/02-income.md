@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/02-income.md)
 
-5 milestones. Select an event to read what happened, its effects and the sources.
+## Did time saved with AI translate into higher pay?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> Danish researchers tracked 11 occupations. Some workers took on duties such as checking AI answers, but the study found no significant change in average earnings or recorded hours through 2024. [Read the entry and sources](../../en.md#danish-pay)
+
+## Related milestones · 5
+
+![Entries by year](../../assets/years/income.svg)
+
+Each square marks one event by year. Green marks 3 events with documented effects in this topic. Orange marks 2 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

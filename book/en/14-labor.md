@@ -4,7 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/14-labor.md)
 
-9 milestones. Select an event to read what happened, its effects and the sources.
+## What jobs did early factory robots take on?
+
+> In 1961, a robotic arm at General Motors took over moving hot metal castings, letting workers step away from a hazardous task. People still had to plan the movements for each new operation. [Read the entry and sources](../../en.md#unimate)
+
+## Related milestones · 9
+
+![Entries by year](../../assets/years/labor.svg)
+
+Each square marks one event by year. All 9 have documented effects in this topic.
 
 | Date | Event |
 | :--- | :--- |

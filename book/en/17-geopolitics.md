@@ -4,7 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/17-geopolitics.md)
 
-10 milestones. Select an event to read what happened, its effects and the sources.
+## Do US chip controls cover chips made abroad?
+
+> US export controls on shipments to China in 2022 also covered certain goods made outside the US. Suppliers had to check specifications, destination and end use. Some orders required a license. [Read the entry and sources](../../en.md#chip-controls)
+
+## Related milestones · 10
+
+![Entries by year](../../assets/years/geopolitics.svg)
+
+Each square marks one event by year. All 10 have documented effects in this topic.
 
 | Date | Event |
 | :--- | :--- |

@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/04-thinking.md)
 
-17 milestones. Select an event to read what happened, its effects and the sources.
+## Did Go players still invent moves after AI overtook them?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> Researchers reviewed over 5.8 million moves in professional Go. After programs surpassed top players, professionals tried more novel moves and made better decisions by AI measures. [Read the entry and sources](../../en.md#alphago)
+
+## Related milestones · 17
+
+![Entries by year](../../assets/years/thinking.svg)
+
+Each square marks one event by year. Green marks 15 events with documented effects in this topic. Orange marks 2 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

@@ -14,11 +14,38 @@ Entries follow event dates. “Evidence over time” dates selected materials by
 
 <a name="questions"></a>
 
-**Browse by impact**　<a name="work"></a>[Jobs](book/en/01-work.md) · <a name="income"></a>[Pay and inequality](book/en/02-income.md) · <a name="expertise"></a>[Education](book/en/03-expertise.md) · <a name="thinking"></a>[Thinking](book/en/04-thinking.md) · <a name="science"></a><a name="health"></a>[Health and longevity](book/en/05-health.md) · <a name="creation"></a>[Art and copyright](book/en/06-creation.md) · <a name="information"></a>[Information and trust](book/en/07-information.md) · <a name="relations"></a>[Relationships](book/en/08-relations.md) · <a name="mental-health"></a>[Mental health](book/en/09-mental-health.md) · <a name="trust"></a>[Privacy and safety](book/en/10-trust.md) · <a name="business"></a>[Business](book/en/11-business.md) · <a name="economy"></a>[The economy](book/en/12-economy.md) · <a name="research"></a>[Research](book/en/13-research.md) · <a name="labor"></a>[Physical work](book/en/14-labor.md) · <a name="climate"></a>[Farming, energy and environment](book/en/15-climate.md) · <a name="power"></a>[Law and fairness](book/en/16-power.md) · <a name="geopolitics"></a>[War and world affairs](book/en/17-geopolitics.md) · <a name="meaning"></a>[Human worth](book/en/18-meaning.md)
+## Browse by impact
+
+Choose a question for a short answer, sources and a timeline. An event can appear in more than one topic.
+
+| Topic | A question to explore | Events |
+| :--- | :--- | :--- |
+| <a name="work"></a>[Jobs](book/en/01-work.md) | [Who gains more from AI in customer support?](book/en/01-work.md) | 25 |
+| <a name="income"></a>[Pay and inequality](book/en/02-income.md) | [Did time saved with AI translate into higher pay?](book/en/02-income.md) | 5 |
+| <a name="expertise"></a>[Education](book/en/03-expertise.md) | [After practicing with AI, can students solve problems alone?](book/en/03-expertise.md) | 14 |
+| <a name="thinking"></a>[Thinking](book/en/04-thinking.md) | [Did Go players still invent moves after AI overtook them?](book/en/04-thinking.md) | 17 |
+| <a name="science"></a><a name="health"></a>[Health and longevity](book/en/05-health.md) | [Do more patients get eye exams if they can skip a second trip?](book/en/05-health.md) | 15 |
+| <a name="creation"></a>[Art and copyright](book/en/06-creation.md) | [Which parts of a comic with AI art get copyright protection?](book/en/06-creation.md) | 13 |
+| <a name="information"></a>[Information and trust](book/en/07-information.md) | [How often do people click links when search shows an AI summary?](book/en/07-information.md) | 36 |
+| <a name="relations"></a>[Relationships](book/en/08-relations.md) | [Does using AI to reply make you seem less thoughtful?](book/en/08-relations.md) | 12 |
+| <a name="mental-health"></a>[Mental health](book/en/09-mental-health.md) | [Are people who chat longer with bots lonelier?](book/en/09-mental-health.md) | 5 |
+| <a name="trust"></a>[Privacy and safety](book/en/10-trust.md) | [Can you trust a familiar face on a video call?](book/en/10-trust.md) | 19 |
+| <a name="business"></a>[Business](book/en/11-business.md) | [Why does the same store recommend different books to us?](book/en/11-business.md) | 35 |
+| <a name="economy"></a>[The economy](book/en/12-economy.md) | [Did coding with AI save as much time as it seemed to?](book/en/12-economy.md) | 12 |
+| <a name="research"></a>[Research](book/en/13-research.md) | [Can scientists look up a protein’s 3D shape?](book/en/13-research.md) | 59 |
+| <a name="labor"></a>[Physical work](book/en/14-labor.md) | [What jobs did early factory robots take on?](book/en/14-labor.md) | 9 |
+| <a name="climate"></a>[Farming, energy and environment](book/en/15-climate.md) | [Can a weather forecast by text change when farmers sow?](book/en/15-climate.md) | 9 |
+| <a name="power"></a>[Law and fairness](book/en/16-power.md) | [Whose needs get underestimated when costs stand in for illness?](book/en/16-power.md) | 36 |
+| <a name="geopolitics"></a>[War and world affairs](book/en/17-geopolitics.md) | [Do US chip controls cover chips made abroad?](book/en/17-geopolitics.md) | 10 |
+| <a name="meaning"></a>[Human worth](book/en/18-meaning.md) | [How can a chatbot make someone feel heard?](book/en/18-meaning.md) | 15 |
 
 <a name="timeline"></a>
 
 ## AI Timeline
+
+![Entries by year](assets/years.svg)
+
+Each square marks one event by year. Green marks 156 events with documented effects in at least one topic. Orange marks 8 that still await evidence.
 
 | Dates | Period |
 | :--- | :--- |

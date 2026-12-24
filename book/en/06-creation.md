@@ -4,7 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/06-creation.md)
 
-13 milestones. Select an event to read what happened, its effects and the sources.
+## Which parts of a comic with AI art get copyright protection?
+
+> For Zarya of the Dawn, the US Copyright Office protected the author’s text and the selection and arrangement of words and images. It excluded the individual AI-generated images in this case. [Read the entry and sources](../../en.md#comic)
+
+## Related milestones · 13
+
+![Entries by year](../../assets/years/creation.svg)
+
+Each square marks one event by year. All 13 have documented effects in this topic.
 
 | Date | Event |
 | :--- | :--- |

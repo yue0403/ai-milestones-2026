@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/05-health.md)
 
-15 milestones. Select an event to read what happened, its effects and the sources.
+## Do more patients get eye exams if they can skip a second trip?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> In a US trial of patients aged 8 to 21 with diabetes, all 81 offered AI screening during their regular visit completed it. Of 83 referred for a separate appointment, 22% completed screening within six months. [Read the entry and sources](../../en.md#eye-exams)
+
+## Related milestones · 15
+
+![Entries by year](../../assets/years/health.svg)
+
+Each square marks one event by year. Green marks 13 events with documented effects in this topic. Orange marks 2 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

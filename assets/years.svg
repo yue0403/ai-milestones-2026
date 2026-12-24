@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="270" viewBox="0 0 916 270" fill="none" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>年度收录分布 · Entries by year</title><rect width="916" height="270" rx="13" fill="#f4f6f1"/>
+<path d="M24 224H892" stroke="#94aca3"/>
+<path d="M43 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="43" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1943</text>
+<path d="M113 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="113" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1950</text>
+<path d="M213 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="213" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1960</text>
+<path d="M313 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="313" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1970</text>
+<path d="M413 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="413" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1980</text>
+<path d="M513 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="513" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1990</text>
+<path d="M613 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="613" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2000</text>
+<path d="M713 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="713" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2010</text>
+<path d="M813 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="813" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2020</text>
+<path d="M873 15V230" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="873" y="256" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2026</text>
+<text x="843" y="30" text-anchor="end" font-size="19" fill="#0b3735" font-weight="650" >2025  ·  22</text>
+<path d="M849 24h10" stroke="#117868" stroke-width="2"/>
+<rect x="25" y="20" width="417" height="101" rx="8" fill="#f4f6f1"/>
+<text x="40" y="52" text-anchor="start" font-size="27" fill="#0b3735" font-weight="700" >按年份看收录事件</text>
+<text x="40" y="82" text-anchor="start" font-size="22" fill="#0b3735" font-weight="450" font-family="Georgia, Times New Roman, Songti SC, Noto Serif CJK SC, serif" font-style="italic">Events by year</text>
+<rect x="40" y="102" width="12" height="12" fill="#117868" rx="2"/>
+<text x="61" y="114" text-anchor="start" font-size="18" fill="#0b3735" font-weight="500" >已有观察  Observed</text>
+<rect x="267" y="102" width="12" height="12" fill="#c16b24" rx="2"/>
+<text x="288" y="114" text-anchor="start" font-size="18" fill="#0b3735" font-weight="500" >待观察  Pending</text>
+<rect data-event="artificial-neuron" x="39" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="cybernetics" x="89" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="hebbian-learning" x="99" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="i-robot" x="109" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="imitation-game" x="109" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="georgetown-ibm" x="149" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="logic-theorist" x="159" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dartmouth" x="169" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lisp" x="189" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="perceptron" x="189" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="samuel-checkers" x="199" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="unimate" x="219" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dendral" x="259" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alpac" x="269" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="shakey" x="269" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="eliza" x="269" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="mansfield-amendment" x="299" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="ijcai" x="299" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="speech-understanding" x="319" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="mycin" x="329" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lunar" x="329" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lighthill-report" x="339" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="kurzweil-reader" x="369" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="meteo" x="379" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="aaron-drawings" x="389" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="stanford-cart" x="399" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="chinese-room" x="409" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="xcon" x="409" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="fifth-generation" x="429" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="hopfield" x="429" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alvey-programme" x="439" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="boltzmann-machine" x="459" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="backprop" x="469" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="st-georges-admissions" x="489" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dragon-dictate" x="509" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="statistical-translation" x="509" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="symbolics-bankruptcy" x="539" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="grouplens" x="549" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="navlab" x="559" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="support-vector-networks" x="559" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="cheque-readers" x="569" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-blue" x="579" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lstm" x="579" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="pagerank" x="589" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-space-one" x="589" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lenet" x="589" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="viola-jones" x="619" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="item-recommendations" x="639" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="stanley" x="659" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="cuda" x="669" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="google-translate" x="669" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-belief-nets" x="669" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="netflix-prize" x="669" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="imagenet-dataset" x="699" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="kinect" x="709" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="watson" x="719" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="siri" x="719" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="imagenet" x="729" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="kiva" x="729" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="word2vec" x="739" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gan" x="749" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dqn" x="759" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="tensorflow" x="759" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="resnet" x="759" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alphago" x="769" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="tay" x="769" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="compas" x="769" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="data-centre-cooling" x="769" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="feeds" x="769" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="translation" x="769" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="transformer" x="779" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="china-ai-plan" x="779" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gender-shades" x="789" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deepfakes" x="789" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="tempe-crash" x="789" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="idx-dr" x="789" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gdpr-decisions" x="789" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="bert" x="789" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpt-2" x="799" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="oecd-principles" x="799" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="health-cost-bias" x="799" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="live-transcribe" x="809" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpt-3" x="809" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="support" x="809" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="ofqual" x="809" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="meta-feeds" x="809" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alphafold" x="809" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dalle" x="819" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="autonomous-weapons" x="819" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="copilot" x="819" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="afdb" x="819" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="unesco-ethics" x="819" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="instructgpt" x="829" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="recommendation-law" x="829" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="nllb" x="829" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="stable-diffusion" x="829" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="whisper" x="829" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="chip-controls" x="829" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="chatgpt" x="829" y="158" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-synthesis" x="839" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="peer-empathy" x="839" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="comic" x="839" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpt-4" x="839" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="smart-replies" x="839" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="nyc-hiring" x="839" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="writing" x="839" y="158" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="llama-2" x="839" y="149" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="china-genai" x="839" y="140" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="math-tutors" x="839" y="131" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="physics-tutor" x="839" y="122" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="opera" x="839" y="113" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="writers" x="839" y="104" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="rite-aid" x="839" y="95" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="video-call" x="849" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="fishing-vessels" x="849" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="eye-exams" x="849" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="robocalls" x="849" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="therabot" x="849" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="floods" x="849" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="tutor-copilot" x="849" y="158" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alphafold-3" x="849" y="149" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpt-4o" x="849" y="140" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="overviews" x="849" y="131" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="industrial-copilot" x="849" y="122" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="ai-act" x="849" y="113" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="o1" x="849" y="104" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="debunkbot" x="849" y="95" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="nobel-physics" x="849" y="86" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="nobel-chemistry" x="849" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="apple" x="849" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="chatbot-dependence" x="849" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="military-ai-resolution" x="849" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deepseek" x="859" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="praim" x="859" y="203" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="contrails" x="859" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="hiroshima-reporting" x="859" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-research" x="859" y="176" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="masai-detection" x="859" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="weather" x="859" y="158" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="critical-thinking" x="859" y="149" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="therapy-safety" x="859" y="140" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="coding-agents" x="859" y="131" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="ilo-exposure" x="859" y="122" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="deepfleet" x="859" y="113" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="metr" x="859" y="104" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpai-code" x="859" y="95" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="chatgpt-agent" x="859" y="86" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="firesat" x="859" y="77" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="labels" x="859" y="68" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="companion-inquiry" x="859" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="chatgpt-use" x="859" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="bmw-humanoid" x="859" y="41" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="character-teens" x="859" y="32" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="monsoon" x="859" y="23" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="screening" x="869" y="212" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="aidev" x="869" y="203" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="x-feed" x="869" y="194" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="danish-pay" x="869" y="185" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="iea-power" x="869" y="176" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="wga-license" x="869" y="167" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="eu-amendment" x="869" y="158" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="early-career" x="869" y="149" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="open-traffic" x="869" y="140" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="gemini-children" x="869" y="131" width="8" height="8" rx="1.4" fill="#117868"/>
+</svg>

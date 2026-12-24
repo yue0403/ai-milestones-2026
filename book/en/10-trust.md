@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/10-trust.md)
 
-19 milestones. Select an event to read what happened, its effects and the sources.
+## Can you trust a familiar face on a video call?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> A Hong Kong employee approved transfers after a video call, costing the company about HK$200 million. Police believed scammers had fabricated the whole meeting in advance. There was no live exchange. [Read the entry and sources](../../en.md#video-call)
+
+## Related milestones · 19
+
+![Entries by year](../../assets/years/trust.svg)
+
+Each square marks one event by year. Green marks 17 events with documented effects in this topic. Orange marks 2 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

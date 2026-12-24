@@ -6,6 +6,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import graphics
+
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 OFFLINE = "https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html"
@@ -55,6 +57,18 @@ def read_data():
     d = load(SRC / "overview.json")
     d["events"] = sorted((e for p in sorted((SRC / "records").glob("*.json"))
                           for e in load(p)), key=chronological_key)
+    d["features"] = load(SRC / "features.json")
+    d["groups"] = list(graphics.groups())
+    indexes = {item["id"]: item["number"] for item in d["themes"]}
+    members = [key for group in d["groups"] for key in group["ids"]]
+    if sorted(members) != sorted(indexes) or d["features"].keys() != indexes.keys():
+        raise ValueError("Every topic needs one group and one reading example")
+    records = {e["id"]: e for e in d["events"]}
+    for key, example in d["features"].items():
+        pair(example["q"])
+        pair(example["a"])
+        if indexes[key] not in records[example["event"]]["topics"]:
+            raise ValueError(f"Example lacks an observed effect in {key}")
     evidence = d["evidence"]
     date.fromisoformat(evidence["reviewDate"])
     for field, value in evidence.items():
@@ -219,17 +233,83 @@ def topic_path(l, t):
     return f"book/{LANGS[l]}/{filename(t)}"
 
 
-def topic_links(l, bookmarks=False):
-    # Keep old topic bookmarks next to the corresponding link to the filtered index.
-    links = []
+by_topic = {t["id"]: t for t in themes}
+
+
+def related_events(t):
+    return [e for e in events if t["number"] in topic_ids(e)]
+
+
+def guide(l):
+    rows = []
+    for group in data["groups"]:
+        key = group["ids"][0]
+        question = md(data["features"][key]["q"][l], topic_path(l, by_topic[key]))
+        links = [md(by_topic[k]["short"][l], topic_path(l, by_topic[k])) for k in group["ids"]]
+        rows.append([f"![](assets/{key}.svg)", "**" + question + "**", join(links)])
+    return table(["", ["从一个问题读起", "Start with a question"][l], ["相关领域", "Explore topics"][l]], rows)
+
+
+def questions(l):
+    rows = []
     for t in themes:
-        prefix = ""
-        if bookmarks:
-            if t["id"] == "health":
-                prefix = a("science").strip()
-            prefix += a(t["id"]).strip()
-        links.append(prefix + md(t["short"][l], topic_path(l, t)))
-    return join(links)
+        key = t["id"]
+        anchor = (a("science").strip() if key == "health" else "") + a(key).strip()
+        items = related_events(t)
+        path = topic_path(l, t)
+        rows.append([anchor + md(t["short"][l], path), md(data["features"][key]["q"][l], path),
+                     str(len(items))])
+    return table([["领域", "Topic"][l], ["你可能想问", "A question to explore"][l],
+                  ["件数", "Events"][l]], rows)
+
+
+def annual(l, items, topic=None):
+    key = "years/" + topic["id"] if topic else "years"
+    total = len(items)
+    observed = sum(topic["number"] in e["topics"] if topic else "now" in e for e in items)
+    prefix = "../../" if topic else ""
+    status = (["在本领域", "in this topic"] if topic
+              else ["在至少一个领域", "in at least one topic"])
+    label = [f"每格代表一件大事，按发生年份排列。{observed} 件{status[0]}已有影响记录（绿色），另有 {total-observed} 件尚待观察（橙色）。",
+             f"Each square marks one event by year. Green marks {observed} events with documented effects {status[1]}. Orange marks {total-observed} that still await evidence."][l]
+    if observed == total:
+        label = [f"每格代表一件大事，按发生年份排列。{total} 件均有本领域的影响记录。",
+                 f"Each square marks one event by year. All {total} have documented effects in this topic."][l]
+    alt = ["按年份排列的收录事件", "Entries by year"][l]
+    return "!" + md(alt, f"{prefix}assets/{key}.svg") + "\n\n" + label
+
+
+def evidence_example(l):
+    alt = ["2020 年试用，2023 年初稿估计效率提高 14%，2024 年修订为 15%，2025 年期刊版沿用修订值。",
+           "Pilot in 2020. A 2023 estimate of 14% was revised to 15% in 2024 and retained in the 2025 journal article."][l]
+    caption = ["一家软件公司在 2020 年试用 AI 助手。研究人员在 2023 年估计，客服平均每小时多解决了 **14%** 的问题。调整样本后，同一研究将估计值修订为 **15%**。两个数字的差异来自研究修订，不能用来衡量逐年的效率变化。",
+               "In 2020, a software firm tested an AI assistant. In 2023, researchers estimated that support staff resolved **14%** more issues per hour. After revising the sample, they updated that estimate to **15%**. These figures cannot tell us how productivity changed from year to year."][l]
+    case = md(["查看研究与各版原文", "Read the study and its revisions"][l], LANGS[l] + ".md#support")
+    return "!" + md(alt, "assets/support-" + LANGS[l] + ".svg") + "\n\n" + caption + " " + case
+
+
+def visuals():
+    save("assets/cover.svg", graphics.cover(data, years, len(sources)))
+    for group in data["groups"]:
+        save("assets/" + group["ids"][0] + ".svg", group["icon"])
+    start, end = int(events[0]["date"][:4]), int(data["asOf"][:4])
+    save("assets/years.svg", graphics.chronology(events, start, end))
+    for t in themes:
+        save("assets/years/" + t["id"] + ".svg",
+             graphics.chronology(related_events(t), start, end, t["number"]))
+    support = by_id["support"]
+    dates = [support["date"][:4]] + [s["date"][:4] for s in support["trail"][:3]]
+    if dates != ["2020", "2023", "2024", "2025"]:
+        raise ValueError("Review the support study diagram against the new source dates")
+    steps = [
+        (dates[0], ("开始试用", "一家软件公司", "引入客服助手"), ("Pilot", "A software firm", "tests an AI assistant")),
+        (dates[1], ("工作论文", "5,179 名客服", "效率提高 14%"), ("Working paper", "5,179 agents", "14% more issues/hr")),
+        (dates[2], ("修订稿", "5,172 名客服", "效率提高 15%"), ("Revision", "5,172 agents", "15% more issues/hr")),
+        (dates[3], ("期刊发表", "沿用 15% 的估计", "新手进步更明显"), ("Journal article", "Estimate stays at 15%", "Newer staff gain more")),
+    ]
+    for l, code in enumerate(LANGS):
+        save(f"assets/support-{code}.svg", graphics.evidence_strip(steps, l))
+
 
 
 def review_index():
@@ -261,21 +341,29 @@ def home():
     tracked = sum(bool(e.get("trail")) for e in events)
     # In the overview each example must lead into its own language edition.
     intros = [text.replace("](#", f"]({lang}.md#") for lang, text in zip(LANGS, data["intro"])]
-    lines = ["# " + data["title"][0], "*" + data["title"][1] + "*",
-             "**" + join([md("中文大事记", "zh-CN.md"), md("English timeline", "en.md"),
-                            md("按影响领域查阅 · Topics", "#questions"),
+    lines = ["# !" + md(join(data["title"]), "assets/cover.svg"),
+             "**" + join([md("中文大事记", "zh-CN.md"), md("English edition", "en.md"),
+                            md("按问题查阅", "#questions"), md("按年代查阅", "#timeline"),
                             md("下载离线版 · Offline reader", OFFLINE)]) + "**",
-             f"{years}　｜　{len(events)} 件大事 · {len(themes)} 个影响领域 · {len(sources)} 个来源链接　｜　截至 {data['cutoff'][0]}",
-             *intros,
-             a("questions") + "**按影响领域查阅**　" + topic_links(0),
-             "**Browse by impact**　" + topic_links(1),
+             intros[0],
+             '<details>\n<summary>English introduction</summary>\n\n' + intros[1] + '\n\n</details>',
+             a("questions") + "## AI 如何影响我？",
+             guide(0),
+             join([md(f"查看全部 {len(themes)} 个问题", "zh-CN.md#themes"),
+                   md(f"All {len(themes)} questions in English", "en.md#themes")]),
+             '<details>\n<summary>Browse by topic in English</summary>\n\n' + guide(1) + '\n\n</details>',
+             '## 几年后再看，AI 让客服效率提高了多少？', evidence_example(0),
+             '<details>\n<summary>How the evidence changed over time</summary>\n\n' + evidence_example(1) + '\n\n</details>',
              a("timeline") + "## " + join(timeline),
-             table(["时期 · Period", "中文版", "English", "事件 · Events"],
-                   ([p["span"], md(p["title"][0], "zh-CN.md#" + p["id"]),
+             annual(0, events) + " 数量反映本项目的收录范围。",
+             f"{years}　·　{len(events)} events　·　{len(themes)} topics　·　{len(sources)} source URLs　·　Through {data['cutoff'][1]}",
+             table(["时期", "中文 · English", "件数"],
+                   ([p["span"], md(p["title"][0], "zh-CN.md#" + p["id"]) + "<br>" +
                      md(p["title"][1], "en.md#" + p["id"]), str(len(groups[p["id"]]))] for p in periods)),
+             "## 阅读与查证 · Reading and sources",
              f"离线版可按时期、领域和关键词筛选。选择“证据截至”年份，可回看 {tracked} 条事件的历年资料选编，比较当时已能查到什么。试读[客服助手与工作效率](zh-CN.md#support)、[仓库机器人与工伤](zh-CN.md#kiva)或[乳腺癌筛查](zh-CN.md#masai-detection)。“待观察”表示该领域仍缺少结果证据。",
              f"Filter the downloaded reader by period, topic and keyword. Choose an evidence year for a selection of dated sources across {tracked} entries. Try [AI assistants in customer support](en.md#support), [warehouse injuries](en.md#kiva) or [breast screening](en.md#masai-detection). “Pending evidence” marks an outcome still unverified in that field.",
-             f"信源复核于 {evidence['reviewDate']}。每条事件下可展开核对说明。链接按网址去重，同一论文的摘要、工作稿和期刊版可能对应多个网址。",
+             f"事件截至 {data['cutoff'][0]}。信源复核于 {evidence['reviewDate']}。每条事件下可展开核对说明。链接按网址去重，同一论文的摘要、工作稿和期刊版可能对应多个网址。",
              f"Sources reviewed on {evidence['reviewDate']}. Expand the notes under each event to see what was checked. Different URLs may refer to the same study.",
              join([md("编写与来源说明 · Editorial notes", "src/README.md"),
                    md("27 条复核记录", "src/review-zh-CN.md"), md("Review of 27 entries", "src/review-en.md"),
@@ -286,15 +374,17 @@ def home():
 def topic_index(l, t):
     base = f"../../{LANGS[l]}.md"
     n = t["number"]
-    related = [e for e in events if n in topic_ids(e)]
+    related = related_events(t)
+    feature = data["features"][t["id"]]
+    read = md(["阅读原条目与来源", "Read the entry and sources"][l], base + "#" + feature["event"])
     lines = [a(t["id"]) + "# " + t["title"][l],
              join([md(["完整年表", "Full timeline"][l], base),
                    md(["其他领域", "Other topics"][l], base + "#themes"),
                    md(["English", "简体中文"][l], f"../{LANGS[1-l]}/{filename(t)}")]),
-             [f"共 {len(related)} 件大事。点击事件标题，查看经过、影响和来源。",
-              f"{len(related)} milestones. Select an event to read what happened, its effects and the sources."][l]]
-    if any(n not in e["topics"] for e in related):
-        lines.append(data["pendingNote"][l])
+             "## " + feature["q"][l],
+             "> " + feature["a"][l] + " " + read,
+             ["## 相关大事记", "## Related milestones"][l] + f" · {len(related)}",
+             annual(l, related, t)]
 
     def row(e):
         title = md(e["title"][l], base + "#" + e["id"])
@@ -359,8 +449,12 @@ def edition(l):
              [f"**{len(events)} 件大事 · {len(themes)} 个影响领域**　截至 {data['cutoff'][0]}",
               f"**{len(events)} milestones · {len(themes)} areas of impact**　Through {data['cutoff'][1]}"][l],
              data["intro"][l], data["method"][l],
-             a("themes") + a("questions") + "**" + filters[l] + "**　" + topic_links(l, bookmarks=True),
+             a("themes") + a("questions") + "## " + filters[l],
+             ["点击问题，先读一个有出处的回答，再沿年表追踪。数字按领域统计，同一事件可以涉及多个领域。",
+              "Choose a question for a short answer, sources and a timeline. An event can appear in more than one topic."][l],
+             questions(l),
              a("timeline") + "## " + timeline[l],
+             annual(l, events),
              table([["时间", "Dates"][l], ["历史阶段", "Period"][l]],
                    ([p["span"], md(p["title"][l], "#" + p["id"])] for p in periods))]
     for p in periods:
@@ -374,6 +468,7 @@ def edition(l):
 
 
 def build():
+    visuals()
     home()
     review_index()
     for l in (0, 1):

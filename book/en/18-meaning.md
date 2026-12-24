@@ -4,7 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/18-meaning.md)
 
-15 milestones. Select an event to read what happened, its effects and the sources.
+## How can a chatbot make someone feel heard?
+
+> An ELIZA script described in 1966 picked out keywords and turned people’s words into follow-up questions. Some users thought they were talking to a person until a reply made no sense. [Read the entry and sources](../../en.md#eliza)
+
+## Related milestones · 15
+
+![Entries by year](../../assets/years/meaning.svg)
+
+Each square marks one event by year. All 15 have documented effects in this topic.
 
 | Date | Event |
 | :--- | :--- |

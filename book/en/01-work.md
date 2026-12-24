@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/01-work.md)
 
-25 milestones. Select an event to read what happened, its effects and the sources.
+## Who gains more from AI in customer support?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> At one software firm, agents with AI resolved 15% more issues per hour on average. Newer staff gave faster, better answers. The most skilled veterans saw a small gain in speed and a slight drop in quality. [Read the entry and sources](../../en.md#support)
+
+## Related milestones · 25
+
+![Entries by year](../../assets/years/work.svg)
+
+Each square marks one event by year. Green marks 22 events with documented effects in this topic. Orange marks 3 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

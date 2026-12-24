@@ -14,11 +14,38 @@
 
 <a name="questions"></a>
 
-**按影响领域查阅**　<a name="work"></a>[就业](book/zh-CN/01-work.md) · <a name="income"></a>[收入与差距](book/zh-CN/02-income.md) · <a name="expertise"></a>[教育与学习](book/zh-CN/03-expertise.md) · <a name="thinking"></a>[思考能力](book/zh-CN/04-thinking.md) · <a name="science"></a><a name="health"></a>[医疗与寿命](book/zh-CN/05-health.md) · <a name="creation"></a>[艺术与版权](book/zh-CN/06-creation.md) · <a name="information"></a>[信息与真实性](book/zh-CN/07-information.md) · <a name="relations"></a>[人际关系](book/zh-CN/08-relations.md) · <a name="mental-health"></a>[心理健康](book/zh-CN/09-mental-health.md) · <a name="trust"></a>[隐私与公共安全](book/zh-CN/10-trust.md) · <a name="business"></a>[商业与创业](book/zh-CN/11-business.md) · <a name="economy"></a>[经济发展](book/zh-CN/12-economy.md) · <a name="research"></a>[科学研究](book/zh-CN/13-research.md) · <a name="labor"></a>[制造与体力劳动](book/zh-CN/14-labor.md) · <a name="climate"></a>[农业、能源与环境](book/zh-CN/15-climate.md) · <a name="power"></a>[法律与公平](book/zh-CN/16-power.md) · <a name="geopolitics"></a>[战争与国际格局](book/zh-CN/17-geopolitics.md) · <a name="meaning"></a>[人的价值](book/zh-CN/18-meaning.md)
+## 按影响领域查阅
+
+点击问题，先读一个有出处的回答，再沿年表追踪。数字按领域统计，同一事件可以涉及多个领域。
+
+| 领域 | 你可能想问 | 件数 |
+| :--- | :--- | :--- |
+| <a name="work"></a>[就业](book/zh-CN/01-work.md) | [用上 AI 助手，新手和老手谁进步更大？](book/zh-CN/01-work.md) | 25 |
+| <a name="income"></a>[收入与差距](book/zh-CN/02-income.md) | [用 AI 省下的时间换来加薪了吗？](book/zh-CN/02-income.md) | 5 |
+| <a name="expertise"></a>[教育与学习](book/zh-CN/03-expertise.md) | [用 AI 做对的数学题，考试还会做吗？](book/zh-CN/03-expertise.md) | 14 |
+| <a name="thinking"></a>[思考能力](book/zh-CN/04-thinking.md) | [AI 下赢人类后，棋手还会想出新招吗？](book/zh-CN/04-thinking.md) | 17 |
+| <a name="science"></a><a name="health"></a>[医疗与寿命](book/zh-CN/05-health.md) | [少跑一趟医院，会有更多人查眼底吗？](book/zh-CN/05-health.md) | 15 |
+| <a name="creation"></a>[艺术与版权](book/zh-CN/06-creation.md) | [用 AI 画漫画，哪些部分有版权？](book/zh-CN/06-creation.md) | 13 |
+| <a name="information"></a>[信息与真实性](book/zh-CN/07-information.md) | [有 AI 摘要时，读者还会点链接吗？](book/zh-CN/07-information.md) | 36 |
+| <a name="relations"></a>[人际关系](book/zh-CN/08-relations.md) | [用 AI 回消息，会让人觉得敷衍吗？](book/zh-CN/08-relations.md) | 12 |
+| <a name="mental-health"></a>[心理健康](book/zh-CN/09-mental-health.md) | [跟聊天机器人聊得越久，人越孤独吗？](book/zh-CN/09-mental-health.md) | 5 |
+| <a name="trust"></a>[隐私与公共安全](book/zh-CN/10-trust.md) | [视频里见到同事，就能确认是本人吗？](book/zh-CN/10-trust.md) | 19 |
+| <a name="business"></a>[商业与创业](book/zh-CN/11-business.md) | [同一家网店为何给你我推荐不同的书？](book/zh-CN/11-business.md) | 35 |
+| <a name="economy"></a>[经济发展](book/zh-CN/12-economy.md) | [用 AI 编程，真的省时间吗？](book/zh-CN/12-economy.md) | 12 |
+| <a name="research"></a>[科学研究](book/zh-CN/13-research.md) | [想看蛋白质长什么样，能直接查到吗？](book/zh-CN/13-research.md) | 59 |
+| <a name="labor"></a>[制造与体力劳动](book/zh-CN/14-labor.md) | [早期工厂机器人替工人做了什么？](book/zh-CN/14-labor.md) | 9 |
+| <a name="climate"></a>[农业、能源与环境](book/zh-CN/15-climate.md) | [一条天气预报短信会改变播种时间吗？](book/zh-CN/15-climate.md) | 9 |
+| <a name="power"></a>[法律与公平](book/zh-CN/16-power.md) | [按医疗费判断病情，谁容易被低估？](book/zh-CN/16-power.md) | 36 |
+| <a name="geopolitics"></a>[战争与国际格局](book/zh-CN/17-geopolitics.md) | [美国也管制在境外制造的芯片吗？](book/zh-CN/17-geopolitics.md) | 10 |
+| <a name="meaning"></a>[人的价值](book/zh-CN/18-meaning.md) | [聊天程序为什么能让人觉得被倾听？](book/zh-CN/18-meaning.md) | 15 |
 
 <a name="timeline"></a>
 
 ## AI 大事记
+
+![按年份排列的收录事件](assets/years.svg)
+
+每格代表一件大事，按发生年份排列。156 件在至少一个领域已有影响记录（绿色），另有 8 件尚待观察（橙色）。
 
 | 时间 | 历史阶段 |
 | :--- | :--- |

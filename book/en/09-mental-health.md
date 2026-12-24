@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/09-mental-health.md)
 
-5 milestones. Select an event to read what happened, its effects and the sources.
+## Are people who chat longer with bots lonelier?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> In a four-week experiment, people who chose to chat longer reported greater loneliness. Which came first is unclear. People who already felt lonelier may have wanted longer conversations. [Read the entry and sources](../../en.md#chatbot-dependence)
+
+## Related milestones · 5
+
+![Entries by year](../../assets/years/mental-health.svg)
+
+Each square marks one event by year. Green marks 3 events with documented effects in this topic. Orange marks 2 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

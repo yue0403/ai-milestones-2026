@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/11-business.md)
 
-35 milestones. Select an event to read what happened, its effects and the sources.
+## Why does the same store recommend different books to us?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> Amazon identified items often bought by the same shoppers. Each book you picked could change your recommendations. Engineers reported more clicks on personalized suggestions than on shared bestseller lists. [Read the entry and sources](../../en.md#item-recommendations)
+
+## Related milestones · 35
+
+![Entries by year](../../assets/years/business.svg)
+
+Each square marks one event by year. Green marks 31 events with documented effects in this topic. Orange marks 4 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

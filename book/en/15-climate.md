@@ -4,7 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/15-climate.md)
 
-9 milestones. Select an event to read what happened, its effects and the sources.
+## Can a weather forecast by text change when farmers sow?
+
+> India sent farmers text messages with AI forecasts of monsoon arrival. In follow-up calls in two states, 31–52% of respondents said they changed planting plans, chiefly when to prepare fields or sow. [Read the entry and sources](../../en.md#monsoon)
+
+## Related milestones · 9
+
+![Entries by year](../../assets/years/climate.svg)
+
+Each square marks one event by year. All 9 have documented effects in this topic.
 
 | Date | Event |
 | :--- | :--- |

@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/13-research.md)
 
-59 milestones. Select an event to read what happened, its effects and the sources.
+## Can scientists look up a protein’s 3D shape?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> By 2024, the public AlphaFold database held over 214 million predicted protein structures. Researchers could look up a 3D model and check confidence estimates for each region. [Read the entry and sources](../../en.md#afdb)
+
+## Related milestones · 59
+
+![Entries by year](../../assets/years/research.svg)
+
+Each square marks one event by year. Green marks 58 events with documented effects in this topic. Orange marks 1 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

@@ -68,6 +68,66 @@ h1:lang(zh) { font-size: clamp(39px, 4.3vw, 62px); font-weight: 700; line-height
 #intro a { color: var(--teal); text-decoration-color: #8aaea5 }
 #intro a:hover { text-decoration-color: currentColor }
 #art { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 29.7%; pointer-events: none }
+#guide { scroll-margin-top: var(--bar); border-bottom: 1px solid #92aaa1; padding-bottom: 12px }
+.guide-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 0 24px; margin-bottom: 4px; border-bottom: 1px solid var(--rule) }
+.guide-tools button { min-height: 52px; font-weight: 600; font-size: 16px; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px }
+.guide-tools button[aria-pressed=true] { color: var(--teal); border-color: currentColor }
+.guide-tools button:hover { color: var(--teal) }
+#expandTopics, #chartNote { margin-left: auto; font-size: 13px }
+#expandTopics { color: var(--teal); border: 0; margin-bottom: 0 }
+#expandTopics::after { content: "＋"; margin-left: .35em }
+#expandTopics[aria-expanded=true]::after { content: "−" }
+#chartNote { color: var(--muted); line-height: 1.5 }
+#questions, #eras { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); column-gap: clamp(22px,3vw,44px) }
+#guide a { display: grid; align-items: center; color: var(--ink); text-decoration: none; padding: 12px 0; gap: 0 12px; position: relative; line-height: 1.5 }
+#guide a::before { content: ""; position: absolute; inset: 0 -6px; border-radius: 5px; z-index: -1 }
+#guide a:hover::before, #guide a:focus-visible::before { background: #edf2ed }
+#guide a::after { content: ""; width: 6px; height: 6px; transform: rotate(-45deg); border: solid var(--teal); border-width: 0 1.5px 1.5px 0; margin-right: 4px }
+#guide a:hover { color: var(--teal) }
+#questions a { grid-template-columns: 42px 1fr auto }
+#questions svg { width: 100%; height: auto }
+#questions a:nth-child(n+4), #eras a + a:not(.first-era) { border-top: 1px solid var(--rule) }
+.question { display: grid; gap: 3px; font: 600 17px/1.35 var(--serif); text-wrap: pretty }
+.question:lang(zh) { font: 500 15px/1.55 var(--sans) }
+.question small { font: 650 13px/1.4 var(--sans); color: var(--teal) }
+#eras { grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(var(--rows),auto); grid-auto-flow: column; font-size: 14px }
+#eras a { grid-template-columns: 104px minmax(0,1fr) 17% 22px auto; min-height: 46px; padding-block: 7px; column-gap: 9px; font-variant-numeric: tabular-nums }
+#eras .span, #eras b { font-size: 13px; color: var(--teal); font-weight: 650 }
+#eras b { text-align: right }
+.track { height: 8px; border-radius: 1px; background: #dde7e0 }
+.track span { display: block; height: 100%; background: #3d7e72; border-radius: inherit }
+#eras a:hover .track span { background: var(--accent) }
+#results .actions { display: flex; flex-wrap: wrap; gap: 0 18px }
+#guideBack { color: var(--teal); font-weight: 600 }
+#guideBack::before { content: "↑"; margin-right: .4em }
+.feature { padding: 20px 24px; background: #edf2ed; border-left: 3px solid var(--teal); margin-bottom: 28px; scroll-margin-top: calc(var(--bar) + 20px) }
+.feature h2 { font-size: clamp(21px,2vw,26px); line-height: 1.45 }
+.feature p { margin: 10px 0; line-height: 1.8; text-wrap: pretty }
+.feature a { color: var(--teal); font-weight: 600; font-size: 14px; text-wrap: pretty }
+@media (max-width: 1050px) {
+  #questions { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #questions a:nth-child(3) { border-top: 1px solid var(--rule) }
+}
+@media (max-width: 935px) {
+  #eras a { grid-template-columns: 1fr 21% 20px auto; padding-block: 9px }
+  #eras .span { grid-column: 1 / -1 }
+}
+@media (max-width: 710px) {
+  #questions, #eras { grid-template-columns: 1fr }
+  #eras { grid-template-rows: none; grid-auto-flow: row }
+  #questions a:nth-child(2), #eras a.first-era { border-top: 1px solid var(--rule) }
+  #questions a { padding-block: 10px; grid-template-columns: 36px 1fr auto; column-gap: 10px }
+  .guide-tools { column-gap: 16px }
+  .guide-tools button { min-height: 46px; font-size: 15px }
+  #chartNote { width: 100%; margin-block: 8px; line-height: 1.55 }
+  .feature { padding: 15px 16px }
+}
+@media (max-width: 365px) {
+  .guide-tools { column-gap: 10px }
+  .guide-tools button { font-size: 14px }
+  #expandTopics { font-size: 12px }
+}
+@media print { #guide, #guideBack { display: none } .feature { break-inside: avoid } }
 .layout { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: clamp(38px, 4.55vw, 72px); align-items: start; padding-top: 38px }
 .panel { position: sticky; top: calc(var(--bar) + 26px); max-height: calc(100dvh - var(--bar) - 48px); overflow-y: auto; scrollbar-width: thin; padding: 5px; margin: -5px }
 select { display: block; width: 100%; min-width: 0; height: 44px; border: 1px solid #a8beb2; border-radius: 6px; padding-inline: 10px; font-weight: 600; font-size: 14px; background: var(--paper); color: var(--teal); text-overflow: ellipsis }
@@ -355,7 +415,17 @@ dialog h2 { font-size: 22px }
     <p id="printMethod" hidden></p>
     <svg id="art" aria-hidden="true" viewBox="0 0 360 190" fill="none"></svg>
   </div>
-  <div class="layout" id="reading">
+  <nav id="guide" tabindex="-1">
+    <div class="guide-tools">
+      <button id="byQuestion" aria-controls="questions"></button>
+      <button id="byEra" aria-controls="eras"></button>
+      <button id="expandTopics" aria-controls="questions"></button>
+      <span id="chartNote" hidden></span>
+    </div>
+    <div id="questions" aria-labelledby="byQuestion"></div>
+    <div id="eras" aria-labelledby="byEra" aria-describedby="chartNote" hidden></div>
+  </nav>
+  <div class="layout" id="reading" tabindex="-1">
     <aside class="panel" id="panel">
       <div class="search-box" role="search">
         <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>
@@ -372,7 +442,7 @@ dialog h2 { font-size: 22px }
     </aside>
     <div>
       <div class="sr" id="status" role="status" aria-atomic="true"></div>
-      <div id="results" hidden><span id="matchText"></span><button id="reset" class="reset"></button></div>
+      <div id="results" hidden><span id="matchText"></span><span class="actions"><a id="guideBack" href="#guide"></a><button id="reset" class="reset"></button></span></div>
       <p id="asOfNote" hidden></p>
       <div id="entries" tabindex="-1"></div>
     </div>
@@ -535,6 +605,66 @@ function link(id, text, cls = "") {
 function counts(n) {
   return t([n + " 件大事", n + (n === 1 ? " milestone" : " milestones")]);
 }
+let showEras = false, expanded = false;
+const eraCounts = periods.map(p => events.filter(e => e.period === p.id).length);
+const maxEraCount = Math.max(...eraCounts);
+function guide() {
+  label("guide",t(["阅读导航","Explore the history"]));
+  set("byQuestion",t(["从问题读起","Questions"]));
+  set("byEra",t(["按年代查阅","Timeline"]));
+  set("guideBack",t(["返回导航","Back to guide"]));
+  set("chartNote",t(["条形长度表示各时期收录的事件数，不能据此判断影响大小。",
+    "Each bar counts entries in a period. These counts do not measure impact."]));
+  set("expandTopics",expanded ? t(["收起","Show less"]) :
+      t(["全部 "+themes.length+" 个问题","All "+themes.length+" questions"]));
+  pressed($("byQuestion"),!showEras);
+  pressed($("byEra"),showEras);
+  $("expandTopics").setAttribute("aria-expanded",String(expanded));
+  $("questions").hidden = $("expandTopics").hidden = showEras;
+  $("eras").hidden = $("chartNote").hidden = !showEras;
+
+  const questions = $("questions");
+  questions.replaceChildren();
+  // Keep the six opening questions in place when revealing the others.
+  const first = data.groups.map(g => g.ids[0]);
+  const ids = expanded ? first.concat(data.groups.flatMap(g => g.ids.slice(1))) : first;
+  const parser = new DOMParser();
+  for (const id of ids) {
+    const th = themes.find(item => item.id === id);
+    const group = data.groups.find(g => g.ids.includes(id));
+    const icon = parser.parseFromString(group.icon,"image/svg+xml").documentElement;
+    icon.setAttribute("aria-hidden","true");
+    const a = link(id,"");
+    const q = el("span","question");
+    q.append(el("small","",t(th.short)),t(data.features[id].q));
+    a.append(document.importNode(icon,true),q);
+    questions.append(a);
+  }
+  const eras = $("eras"), rows = Math.ceil(periods.length/2);
+  eras.replaceChildren();
+  eras.style.setProperty("--rows",rows);
+  periods.forEach((p,i) => {
+    const n = eraCounts[i];
+    const a = link(p.id,"",i === rows ? "first-era" : "");
+    a.setAttribute("aria-label",[p.span,t(p.title),counts(n)].join(" · "));
+    const track = el("span","track"), fill = el("span");
+    track.setAttribute("aria-hidden","true");
+    fill.style.width = (100*n/maxEraCount)+"%";
+    track.append(fill);
+    a.append(el("span","span",p.span),el("span","",t(p.title)),track,el("b","",n));
+    eras.append(a);
+  });
+  progress();
+}
+function feature(th) {
+  const f = data.features[th.id], e = eventMap.get(f.event);
+  const box = el("section","feature");
+  box.id = th.id;
+  box.tabIndex = -1;
+  box.append(el("h2","",t(f.q)),el("p","",t(f.a)),
+    link(e.id,t(["原条目与来源","Entry and sources"])+" · "+t(e.title)+"\u00a0→"));
+  return box;
+}
 function labels() {
   document.documentElement.lang = langTag[lang];
   const years = events[0].date.slice(0,4) + "–" + data.asOf.slice(0,4);
@@ -685,6 +815,7 @@ function contents() {
     li.append(a);
     toc.append(li);
   }
+  line("questions",t(["导航","Guide"]),t(["从问题读起","Browse questions"]),true);
   line("timeline",t(["全部","All"]),t(["AI 大事记","AI Timeline"]),true);
   const path = id => horizon ? horizon+"/"+id : id;
   for (const p of periods) {
@@ -705,6 +836,9 @@ function renderBody() {
     return terms.every(term => text.includes(term));
   });
   const out = document.createDocumentFragment();
+  const unrestricted = !terms.length && !periodId && !horizon;
+  $("guide").hidden = !unrestricted || !!th;
+  if (unrestricted && th) out.append(feature(th));
   let count = 0;
   for (const btn of $("themes").children) {
     const id = btn.dataset.period;
@@ -733,11 +867,13 @@ function renderBody() {
 }
 function render() {
   labels();
+  guide();
   menu();
   contents();
   renderBody();
 }
 function route(id, scroll = true) {
+  const fromGuide = $("guide").contains(document.activeElement);
   if (id === "afterword") id = "iea-power";
   if (id === "entries" || id === "top") {
     $(id).scrollIntoView();
@@ -751,21 +887,26 @@ function route(id, scroll = true) {
   const th = themes.find(q => filters.includes(q.id));
   const p = periods.find(p => filters.includes(p.id));
   const legacy = filters.includes("themes") || id === "questions";
+  const toGuide = !id || id === "guide" || id === "questions";
+  if (id === "questions") showEras = false;
   topicId = th?.id || "";
   periodId = p?.id || e?.period || "";
-  if (e || legacy || !id) $("search").value = "";
+  if (e || legacy || toGuide) $("search").value = "";
   render();
   if (scroll) {
-    const node = e ? $(e.id) : $("reading");
+    const node = toGuide ? $("guide") : e ? $(e.id) : $("reading");
     node.scrollIntoView({block:"start"});
-    if (e) node.focus({preventScroll:true});
-    if (legacy) $("impact").focus({preventScroll:true});
+    if (e || toGuide || fromGuide) node.focus({preventScroll:true});
+    else if (legacy) $("impact").focus({preventScroll:true});
   }
 }
 function go(id) {
   if (location.hash === "#"+id) route(id);
   else location.hash = id;
 }
+$("byQuestion").onclick = () => { showEras = false; guide(); };
+$("byEra").onclick = () => { showEras = true; guide(); };
+$("expandTopics").onclick = () => { expanded = !expanded; guide(); };
 $("horizon").onchange = e => { horizon = e.target.value; choose(periodId,topicId); };
 $("impact").onchange = e => choose(periodId,e.target.value);
 $("mobile").onchange = e => choose(e.target.value,topicId);

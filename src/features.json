@@ -1,0 +1,200 @@
+{
+  "work": {
+    "event": "support",
+    "q": [
+      "用上 AI 助手，新手和老手谁进步更大？",
+      "Who gains more from AI in customer support?"
+    ],
+    "a": [
+      "一家软件公司的客服用上助手后，平均每小时多解决 15% 的问题。新手答得更快也更好，最熟练的一组只快了一点，回答质量还略有下降。",
+      "At one software firm, agents with AI resolved 15% more issues per hour on average. Newer staff gave faster, better answers. The most skilled veterans saw a small gain in speed and a slight drop in quality."
+    ]
+  },
+  "income": {
+    "event": "danish-pay",
+    "q": [
+      "用 AI 省下的时间换来加薪了吗？",
+      "Did time saved with AI translate into higher pay?"
+    ],
+    "a": [
+      "丹麦研究者追踪了 11 类职业。有些人开始负责核对 AI 的回答，但截至 2024 年底，研究者没发现平均收入或登记工时有显著变化。",
+      "Danish researchers tracked 11 occupations. Some workers took on duties such as checking AI answers, but the study found no significant change in average earnings or recorded hours through 2024."
+    ]
+  },
+  "expertise": {
+    "event": "math-tutors",
+    "q": [
+      "用 AI 做对的数学题，考试还会做吗？",
+      "After practicing with AI, can students solve problems alone?"
+    ],
+    "a": [
+      "土耳其一所高中的实验中，普通 GPT-4 助手组的练习成绩比对照组高 48%，独立考试时却低 17%。另一组使用带教师设计提示的助手，独立考分与对照组没有显著差异。",
+      "In one Turkish high school, students with a standard GPT-4 assistant scored 48% above the control group in practice and 17% below it on an unaided exam. Students with a hint-based tutor showed no significant exam difference from the control group."
+    ]
+  },
+  "thinking": {
+    "event": "alphago",
+    "q": [
+      "AI 下赢人类后，棋手还会想出新招吗？",
+      "Did Go players still invent moves after AI overtook them?"
+    ],
+    "a": [
+      "研究者分析了职业棋手下过的 580 多万手棋。超强围棋程序出现后，职业棋手尝试了更多新招，按 AI 评估的决策质量也有所提高。",
+      "Researchers reviewed over 5.8 million moves in professional Go. After programs surpassed top players, professionals tried more novel moves and made better decisions by AI measures."
+    ]
+  },
+  "health": {
+    "event": "eye-exams",
+    "q": [
+      "少跑一趟医院，会有更多人查眼底吗？",
+      "Do more patients get eye exams if they can skip a second trip?"
+    ],
+    "a": [
+      "美国一项针对 8 至 21 岁糖尿病患者的试验中，在原门诊安排了 AI 眼底筛查的一组共 81 人，全部完成检查。另约眼科的一组共 83 人，半年内仅 22% 完成。",
+      "In a US trial of patients aged 8 to 21 with diabetes, all 81 offered AI screening during their regular visit completed it. Of 83 referred for a separate appointment, 22% completed screening within six months."
+    ]
+  },
+  "creation": {
+    "event": "comic",
+    "q": [
+      "用 AI 画漫画，哪些部分有版权？",
+      "Which parts of a comic with AI art get copyright protection?"
+    ],
+    "a": [
+      "美国版权局审查《黎明的扎里娅》时，认可了作者写的文字和对图文的选择、编排。该案中，单幅 AI 生成的图片没有获得保护。",
+      "For Zarya of the Dawn, the US Copyright Office protected the author’s text and the selection and arrangement of words and images. It excluded the individual AI-generated images in this case."
+    ]
+  },
+  "information": {
+    "event": "overviews",
+    "q": [
+      "有 AI 摘要时，读者还会点链接吗？",
+      "How often do people click links when search shows an AI summary?"
+    ],
+    "a": [
+      "皮尤分析了 900 名美国成年人的搜索记录。常规结果的点击率在有 AI 摘要时为 8%，无摘要时为 15%。摘要内链接的点击率仅为 1%。",
+      "Pew studied searches by 900 US adults. With an AI summary, users clicked a regular result on 8% of visits and a link in the summary on just 1%. Without a summary, they clicked a regular result on 15% of visits."
+    ]
+  },
+  "relations": {
+    "event": "smart-replies",
+    "q": [
+      "用 AI 回消息，会让人觉得敷衍吗？",
+      "Does using AI to reply make you seem less thoughtful?"
+    ],
+    "a": [
+      "聊天实验中，用了自动回复建议的人措辞更积极，也觉得彼此更亲近。可一旦怀疑对方依赖自动回复，参与者往往就会给对方更低的评价。",
+      "In chat experiments, people using suggested replies wrote more positively and felt closer to each other. Yet participants who suspected their partner relied on automatic replies tended to rate them less favorably."
+    ]
+  },
+  "mental-health": {
+    "event": "chatbot-dependence",
+    "q": [
+      "跟聊天机器人聊得越久，人越孤独吗？",
+      "Are people who chat longer with bots lonelier?"
+    ],
+    "a": [
+      "一项为期四周的实验中，自愿聊得更久的人报告了更强的孤独感。谁先谁后还说不清，也可能是原本更孤独的人更愿意长聊。",
+      "In a four-week experiment, people who chose to chat longer reported greater loneliness. Which came first is unclear. People who already felt lonelier may have wanted longer conversations."
+    ]
+  },
+  "trust": {
+    "event": "video-call",
+    "q": [
+      "视频里见到同事，就能确认是本人吗？",
+      "Can you trust a familiar face on a video call?"
+    ],
+    "a": [
+      "香港一名职员参加视频会议后批准转账，公司损失约 2 亿港元。警方认为整场会议由骗子事先合成，职员在会中没有和对方实时交谈。",
+      "A Hong Kong employee approved transfers after a video call, costing the company about HK$200 million. Police believed scammers had fabricated the whole meeting in advance. There was no live exchange."
+    ]
+  },
+  "business": {
+    "event": "item-recommendations",
+    "q": [
+      "同一家网店为何给你我推荐不同的书？",
+      "Why does the same store recommend different books to us?"
+    ],
+    "a": [
+      "亚马逊先从购物记录里找出常被同一批人购买的商品。你每选一本书，推荐就能跟着变。工程师报告，这些推荐比统一的畅销榜更常引来点击。",
+      "Amazon identified items often bought by the same shoppers. Each book you picked could change your recommendations. Engineers reported more clicks on personalized suggestions than on shared bestseller lists."
+    ]
+  },
+  "economy": {
+    "event": "metr",
+    "q": [
+      "用 AI 编程，真的省时间吗？",
+      "Did coding with AI save as much time as it seemed to?"
+    ],
+    "a": [
+      "16 名资深开发者在熟悉的项目上完成了 246 项任务。他们估计 AI 省时约 20%，计时却显示，允许用 AI 时平均多花了 19% 的时间。",
+      "Sixteen experienced developers tackled 246 tasks on familiar open-source projects. They estimated that AI saved about 20% of their time. Timed tasks actually took 19% longer on average when AI was allowed."
+    ]
+  },
+  "research": {
+    "event": "afdb",
+    "q": [
+      "想看蛋白质长什么样，能直接查到吗？",
+      "Can scientists look up a protein’s 3D shape?"
+    ],
+    "a": [
+      "到 2024 年，AlphaFold 数据库已公开超过 2.14 亿个蛋白质结构预测结果。研究者能查看三维模型，还能逐段检查预测的可信度。",
+      "By 2024, the public AlphaFold database held over 214 million predicted protein structures. Researchers could look up a 3D model and check confidence estimates for each region."
+    ]
+  },
+  "labor": {
+    "event": "unimate",
+    "q": [
+      "早期工厂机器人替工人做了什么？",
+      "What jobs did early factory robots take on?"
+    ],
+    "a": [
+      "1961 年，通用汽车用机械臂反复取放滚烫的金属铸件，工人可以离开这个危险的位置。换一道工序，仍要由人重新安排动作。",
+      "In 1961, a robotic arm at General Motors took over moving hot metal castings, letting workers step away from a hazardous task. People still had to plan the movements for each new operation."
+    ]
+  },
+  "climate": {
+    "event": "monsoon",
+    "q": [
+      "一条天气预报短信会改变播种时间吗？",
+      "Can a weather forecast by text change when farmers sow?"
+    ],
+    "a": [
+      "印度用 AI 预测季风何时到来，再用短信通知农民。在两个邦的电话回访中，31% 至 52% 的受访者说自己调整了种植安排，主要是整地和播种时间。",
+      "India sent farmers text messages with AI forecasts of monsoon arrival. In follow-up calls in two states, 31–52% of respondents said they changed planting plans, chiefly when to prepare fields or sow."
+    ]
+  },
+  "power": {
+    "event": "health-cost-bias",
+    "q": [
+      "按医疗费判断病情，谁容易被低估？",
+      "Whose needs get underestimated when costs stand in for illness?"
+    ],
+    "a": [
+      "美国一款算法按预计医疗费给需要额外照护的患者排序。病情相近时，黑人患者的医疗开支较低。结果在风险评分相同的人中，黑人患者实际病情更重。",
+      "A US algorithm used expected medical costs to prioritize patients for extra care. Less was spent on Black patients with similar illnesses. As a result, Black patients were sicker than others with the same risk score."
+    ]
+  },
+  "geopolitics": {
+    "event": "chip-controls",
+    "q": [
+      "美国也管制在境外制造的芯片吗？",
+      "Do US chip controls cover chips made abroad?"
+    ],
+    "a": [
+      "美国 2022 年出台的对华出口管制也覆盖部分在美国境外制造的产品。供应商交货前要核对产品性能、目的地和最终用途，有些订单还得先拿到许可。",
+      "US export controls on shipments to China in 2022 also covered certain goods made outside the US. Suppliers had to check specifications, destination and end use. Some orders required a license."
+    ]
+  },
+  "meaning": {
+    "event": "eliza",
+    "q": [
+      "聊天程序为什么能让人觉得被倾听？",
+      "How can a chatbot make someone feel heard?"
+    ],
+    "a": [
+      "1966 年介绍的 ELIZA 有一套脚本，会抓住关键词，把用户的话改成追问。一些人起初以为对面是真人，直到程序答非所问才发现破绽。",
+      "An ELIZA script described in 1966 picked out keywords and turned people’s words into follow-up questions. Some users thought they were talking to a person until a reply made no sense."
+    ]
+  }
+}

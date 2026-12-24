@@ -4,6 +4,7 @@ import re
 from html import escape
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 pages = {p.resolve(): p.read_text(encoding="utf-8") for p in ROOT.rglob("*.md")}
@@ -28,7 +29,11 @@ html = (ROOT / "index.html").read_text(encoding="utf-8")
 data, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
 assert "__TIMELINE_DATA__" not in html
 overview = json.loads((ROOT / "src/overview.json").read_text(encoding="utf-8"))
-assert overview == {k: v for k, v in data.items() if k != "events"}
+assert overview == {k: v for k, v in data.items() if k not in {"events", "features", "groups"}}
+assert data["features"] == json.loads((ROOT / "src/features.json").read_text(encoding="utf-8"))
+assert sorted(k for g in data["groups"] for k in g["ids"]) == sorted(data["features"])
+for g in data["groups"]:
+    assert g["icon"] == (ROOT / "assets" / (g["ids"][0] + ".svg")).read_text(encoding="utf-8").strip()
 assert f"<title>{escape(' · '.join(data['title']))}</title>" in html
 assert all(set(t) == {"id", "short", "number", "title"} for t in data["themes"])
 records = {e["id"]: e for f in (ROOT / "src/records").glob("*.json")
@@ -43,6 +48,24 @@ for e in data["events"]:
                    for r in e["sources"]), f"Missing evidence for effects of {e['id']}"
         assert e["now"][0].count("\n\n") == e["now"][1].count("\n\n"), e["id"]
 assert set(e["period"] for e in data["events"]) == {p["id"] for p in data["periods"]}
+for graphic in (ROOT / "assets").rglob("*.svg"):
+    assert ET.parse(graphic).getroot().tag == "{http://www.w3.org/2000/svg}svg"
+
+
+def check_years(file, entries, topic=None):
+    dots = ET.parse(ROOT / "assets" / file).findall(".//*[@data-event]")
+    assert [dot.get("data-event") for dot in dots] == [e["id"] for e in entries]
+    for dot, e in zip(dots, entries):
+        observed = topic in e["topics"] if topic else "now" in e
+        assert dot.get("fill") == ("#117868" if observed else "#c16b24")
+        assert int(dot.get("x")) == 39 + 10 * (int(e["date"][:4]) - int(data["events"][0]["date"][:4]))
+
+
+check_years("years.svg", data["events"])
+for theme in data["themes"]:
+    n = theme["number"]
+    check_years(f"years/{theme['id']}.svg",
+                [e for e in data["events"] if n in e["topics"] + e.get("potentialTopics", [])], n)
 for l, lang in enumerate(("zh-CN", "en")):
     path = ROOT / f"{lang}.md"
     home = pages[ROOT / "README.md"]
@@ -78,8 +101,12 @@ for l, lang in enumerate(("zh-CN", "en")):
         assert anchors[f] == [k] + [e["id"] for e in related], f
         assert f"](book/{lang}/{f.name})" in pages[path]
         assert k in anchors[path] and theme["title"][l] in pages[f]
+        example = data["features"][k]
+        assert n in records[example["event"]]["topics"]
+        assert example["q"][l] in pages[path] and example["q"][l] in pages[f]
+        assert example["a"][l] in pages[f] and f"](book/{lang}/{f.name})" in home
         assert [key for key in re.findall(r"\]\(\.\./\.\./" + lang + r"\.md#([a-z0-9-]+)\)", pages[f])
-                if key in records] == [e["id"] for e in related]
+                if key in records] == [example["event"]] + [e["id"] for e in related]
         for e in related:
             assert e["what"][l] not in pages[f], (f, e["id"])
             assert f'](book/{lang}/{f.name}#{e["id"]})' in pages[path]

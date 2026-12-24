@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/08-relations.md)
 
-12 milestones. Select an event to read what happened, its effects and the sources.
+## Does using AI to reply make you seem less thoughtful?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> In chat experiments, people using suggested replies wrote more positively and felt closer to each other. Yet participants who suspected their partner relied on automatic replies tended to rate them less favorably. [Read the entry and sources](../../en.md#smart-replies)
+
+## Related milestones · 12
+
+![Entries by year](../../assets/years/relations.svg)
+
+Each square marks one event by year. Green marks 11 events with documented effects in this topic. Orange marks 1 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

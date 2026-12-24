@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/03-expertise.md)
 
-14 milestones. Select an event to read what happened, its effects and the sources.
+## After practicing with AI, can students solve problems alone?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> In one Turkish high school, students with a standard GPT-4 assistant scored 48% above the control group in practice and 17% below it on an unaided exam. Students with a hint-based tutor showed no significant exam difference from the control group. [Read the entry and sources](../../en.md#math-tutors)
+
+## Related milestones · 14
+
+![Entries by year](../../assets/years/expertise.svg)
+
+Each square marks one event by year. Green marks 12 events with documented effects in this topic. Orange marks 2 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |

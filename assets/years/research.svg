@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="117" viewBox="0 0 916 117" fill="none" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>年度收录分布 · Entries by year</title><rect width="916" height="117" rx="13" fill="#f4f6f1"/>
+<path d="M24 71H892" stroke="#94aca3"/>
+<path d="M43 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="43" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1943</text>
+<path d="M113 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="113" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1950</text>
+<path d="M213 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="213" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1960</text>
+<path d="M313 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="313" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1970</text>
+<path d="M413 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="413" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1980</text>
+<path d="M513 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="513" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >1990</text>
+<path d="M613 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="613" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2000</text>
+<path d="M713 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="713" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2010</text>
+<path d="M813 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="813" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2020</text>
+<path d="M873 15V77" stroke="#b7c9be" stroke-dasharray="3 4"/>
+<text x="873" y="103" text-anchor="middle" font-size="20" fill="#0b3735" font-weight="550" >2026</text>
+<rect data-event="artificial-neuron" x="39" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="cybernetics" x="89" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="hebbian-learning" x="99" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="imitation-game" x="109" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="georgetown-ibm" x="149" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="logic-theorist" x="159" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dartmouth" x="169" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lisp" x="189" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="perceptron" x="189" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="samuel-checkers" x="199" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dendral" x="259" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alpac" x="269" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="shakey" x="269" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="mansfield-amendment" x="299" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="ijcai" x="299" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="speech-understanding" x="319" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="mycin" x="329" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lunar" x="329" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lighthill-report" x="339" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="stanford-cart" x="399" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="fifth-generation" x="429" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="hopfield" x="429" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alvey-programme" x="439" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="boltzmann-machine" x="459" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="backprop" x="469" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="statistical-translation" x="509" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="grouplens" x="549" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="navlab" x="559" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="support-vector-networks" x="559" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="lstm" x="579" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-space-one" x="589" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="viola-jones" x="619" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="stanley" x="659" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="cuda" x="669" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-belief-nets" x="669" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="imagenet-dataset" x="699" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="kinect" x="709" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="imagenet" x="729" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="word2vec" x="739" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="dqn" x="759" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="tensorflow" x="759" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="resnet" x="759" y="41" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="transformer" x="779" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="china-ai-plan" x="779" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="bert" x="789" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpt-2" x="799" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="gpt-3" x="809" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alphafold" x="809" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="afdb" x="819" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="instructgpt" x="829" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="fishing-vessels" x="849" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="floods" x="849" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="alphafold-3" x="849" y="41" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="nobel-physics" x="849" y="32" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="nobel-chemistry" x="849" y="23" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deepseek" x="859" y="59" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="contrails" x="859" y="50" width="8" height="8" rx="1.4" fill="#117868"/>
+<rect data-event="deep-research" x="859" y="41" width="8" height="8" rx="1.4" fill="#c16b24"/>
+<rect data-event="firesat" x="859" y="32" width="8" height="8" rx="1.4" fill="#117868"/>
+</svg>

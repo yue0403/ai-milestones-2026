@@ -4,9 +4,15 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/12-economy.md)
 
-12 milestones. Select an event to read what happened, its effects and the sources.
+## Did coding with AI save as much time as it seemed to?
 
-“Pending evidence” marks an effect on this topic that has yet to be established.
+> Sixteen experienced developers tackled 246 tasks on familiar open-source projects. They estimated that AI saved about 20% of their time. Timed tasks actually took 19% longer on average when AI was allowed. [Read the entry and sources](../../en.md#metr)
+
+## Related milestones · 12
+
+![Entries by year](../../assets/years/economy.svg)
+
+Each square marks one event by year. Green marks 9 events with documented effects in this topic. Orange marks 3 that still await evidence.
 
 | Date | Event |
 | :--- | :--- |
