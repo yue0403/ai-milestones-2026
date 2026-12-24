@@ -2,6 +2,7 @@
 import json
 import re
 from datetime import date
+from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -41,6 +42,13 @@ def stamp(e, l):
 def topic_ids(e):
     # An outcome may be documented in one field and still unknown in another.
     return list(dict.fromkeys(e["topics"] + e.get("potentialTopics", [])))
+
+
+def check_references(texts, allowed, context):
+    cited = [sorted(re.findall(r"\[[^\]\n]+\]\(#([a-z0-9-]+)\)", text)) for text in texts]
+    if (cited[0] != cited[1] or not set(cited[0]) <= allowed
+            or any(text.count("](") != len(links) for text, links in zip(texts, cited))):
+        raise ValueError(f"Check bilingual event references in {context}")
 
 
 def read_data():
@@ -120,15 +128,11 @@ def read_data():
         if t["number"] != n or not any(n in topic_ids(e) for e in d["events"]):
             raise ValueError(f"Invalid or unused topic: {t['id']}")
     event_ids = {e["id"] for e in d["events"]}
+    check_references(d["intro"], event_ids, "intro")
     for e in d["events"]:
         for field in ("what", "now", "future"):
-            if field not in e:
-                continue
-            cited = [sorted(re.findall(r"\[[^\]\n]+\]\(#([a-z0-9-]+)\)", text))
-                     for text in e[field]]
-            if (cited[0] != cited[1] or not set(cited[0]) <= event_ids - {e["id"]}
-                    or any(text.count("](") != len(links) for text, links in zip(e[field], cited))):
-                raise ValueError(f"Check bilingual event references in {e['id']}, {field}")
+            if field in e:
+                check_references(e[field], event_ids - {e["id"]}, f"{e['id']}, {field}")
     return d
 
 
@@ -140,7 +144,7 @@ sources = {r["url"] for e in events for r in e["sources"]}
 by_id = {e["id"]: e for e in events}
 groups = {p["id"]: [e for e in events if e["period"] == p["id"]] for p in periods}
 years = events[0]["date"][:4] + "–" + data["asOf"][:4]
-timeline = ["时间目录", "Timeline"]
+timeline = ["AI 大事记", "AI Timeline"]
 filters = ["按影响领域查阅", "Browse by impact"]
 
 
@@ -255,14 +259,18 @@ def review_index():
 
 def home():
     tracked = sum(bool(e.get("trail")) for e in events)
-    lines = ["# 人工智能大事记 · AI & Human Society",
-             "**" + join([md("中文全文", "zh-CN.md"), md("English edition", "en.md"),
+    # In the overview each example must lead into its own language edition.
+    intros = [text.replace("](#", f"]({lang}.md#") for lang, text in zip(LANGS, data["intro"])]
+    lines = ["# " + data["title"][0], "*" + data["title"][1] + "*",
+             "**" + join([md("中文大事记", "zh-CN.md"), md("English timeline", "en.md"),
+                            md("按影响领域查阅 · Topics", "#questions"),
                             md("下载离线版 · Offline reader", OFFLINE)]) + "**",
              f"{years}　｜　{len(events)} 件大事 · {len(themes)} 个影响领域 · {len(sources)} 个来源链接　｜　截至 {data['cutoff'][0]}",
-             data["intro"][0], data["intro"][1],
+             *intros,
              a("questions") + "**按影响领域查阅**　" + topic_links(0),
              "**Browse by impact**　" + topic_links(1),
-             a("timeline") + table(["时期 · Period", "中文版", "English", "事件 · Events"],
+             a("timeline") + "## " + join(timeline),
+             table(["时期 · Period", "中文版", "English", "事件 · Events"],
                    ([p["span"], md(p["title"][0], "zh-CN.md#" + p["id"]),
                      md(p["title"][1], "en.md#" + p["id"]), str(len(groups[p["id"]]))] for p in periods)),
              f"离线版可按时期、领域和关键词筛选。选择“证据截至”年份，可回看 {tracked} 条事件的历年资料选编，比较当时已能查到什么。试读[客服助手与工作效率](zh-CN.md#support)、[仓库机器人与工伤](zh-CN.md#kiva)或[乳腺癌筛查](zh-CN.md#masai-detection)。“待观察”表示该领域仍缺少结果证据。",
@@ -352,7 +360,8 @@ def edition(l):
               f"**{len(events)} milestones · {len(themes)} areas of impact**　Through {data['cutoff'][1]}"][l],
              data["intro"][l], data["method"][l],
              a("themes") + a("questions") + "**" + filters[l] + "**　" + topic_links(l, bookmarks=True),
-             a("timeline") + table([["时间", "Dates"][l], ["历史阶段", "Period"][l]],
+             a("timeline") + "## " + timeline[l],
+             table([["时间", "Dates"][l], ["历史阶段", "Period"][l]],
                    ([p["span"], md(p["title"][l], "#" + p["id"])] for p in periods))]
     for p in periods:
         lines.extend([a(p["id"]) + f"## {p['span']}　{p['title'][l]}", p["intro"][l]])
@@ -370,6 +379,7 @@ def build():
     for l in (0, 1):
         edition(l)
     html = (SRC / "reader.html").read_text(encoding="utf-8")
+    html = html.replace("__PROJECT_TITLE__", escape(join(data["title"])))
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     save("index.html", html.replace("__TIMELINE_DATA__", payload))
     print(f"{len(events)} events, {len(periods)} periods, {len(themes)} topics, {len(sources)} source URLs")

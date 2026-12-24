@@ -1,6 +1,7 @@
 """Check both published editions, internal bookmarks and embedded offline data."""
 import json
 import re
+from html import escape
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -28,6 +29,7 @@ data, _ = json.JSONDecoder().raw_decode(html.split("const data = ", 1)[1])
 assert "__TIMELINE_DATA__" not in html
 overview = json.loads((ROOT / "src/overview.json").read_text(encoding="utf-8"))
 assert overview == {k: v for k, v in data.items() if k != "events"}
+assert f"<title>{escape(' · '.join(data['title']))}</title>" in html
 assert all(set(t) == {"id", "short", "number", "title"} for t in data["themes"])
 records = {e["id"]: e for f in (ROOT / "src/records").glob("*.json")
            for e in json.loads(f.read_text(encoding="utf-8"))}
@@ -43,6 +45,10 @@ for e in data["events"]:
 assert set(e["period"] for e in data["events"]) == {p["id"] for p in data["periods"]}
 for l, lang in enumerate(("zh-CN", "en")):
     path = ROOT / f"{lang}.md"
+    home = pages[ROOT / "README.md"]
+    assert data["title"][l] in home and pages[path].startswith("# " + data["title"][l])
+    assert data["intro"][l] in pages[path]
+    assert data["intro"][l].replace("](#", f"]({lang}.md#") in home
     assert [s for s in anchors[path] if s in records] == [e["id"] for e in data["events"]]
     for event in data["events"]:
         section = pages[path].split(f'<a name="{event["id"]}"></a>', 1)[1].split('<a name=', 1)[0]

@@ -1,12 +1,14 @@
-# AI & Human Society · 1943–2026
+# A Social History of Artificial Intelligence · 1943–2026
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 **164 milestones · 18 areas of impact**　Through 23 December 2026
 
-Years can pass between an AI breakthrough and the moment its effects on society become clear. You can measure the time AI saves you on a report that same day. It can take much longer to see how it affects jobs and pay across an industry.
+It takes time for a breakthrough to reach everyday life. In 2012, [AlexNet won an image recognition contest](#imagenet). Four years later, blind Facebook users could hear AI-generated descriptions of photos their friends shared.
 
-This site records milestones in AI history and follows their effects on everyday life. We want to help readers today understand the changes they are living through and give future readers a record they can check against the sources.
+It also takes time to see who benefits. In 2020, a software company [tested an AI assistant with its support staff](#support). Three years later, researchers reported that less experienced staff saw larger productivity gains.
+
+This timeline traces how AI changes the way we work, learn and live. We add new findings to earlier entries to help readers make sense of changes in their own lives. Future readers can see what people knew at the time and which questions remained open.
 
 Entries follow event dates. “Evidence over time” dates selected materials by when they became public. Expand the sources to see the scope of each check. “Pending evidence” marks an outcome still unverified in that field.
 
@@ -17,6 +19,8 @@ Entries follow event dates. “Evidence over time” dates selected materials by
 **Browse by impact**　<a name="work"></a>[Jobs](book/en/01-work.md) · <a name="income"></a>[Pay and inequality](book/en/02-income.md) · <a name="expertise"></a>[Education](book/en/03-expertise.md) · <a name="thinking"></a>[Thinking](book/en/04-thinking.md) · <a name="science"></a><a name="health"></a>[Health and longevity](book/en/05-health.md) · <a name="creation"></a>[Art and copyright](book/en/06-creation.md) · <a name="information"></a>[Information and trust](book/en/07-information.md) · <a name="relations"></a>[Relationships](book/en/08-relations.md) · <a name="mental-health"></a>[Mental health](book/en/09-mental-health.md) · <a name="trust"></a>[Privacy and safety](book/en/10-trust.md) · <a name="business"></a>[Business](book/en/11-business.md) · <a name="economy"></a>[The economy](book/en/12-economy.md) · <a name="research"></a>[Research](book/en/13-research.md) · <a name="labor"></a>[Physical work](book/en/14-labor.md) · <a name="climate"></a>[Farming, energy and environment](book/en/15-climate.md) · <a name="power"></a>[Law and fairness](book/en/16-power.md) · <a name="geopolitics"></a>[War and world affairs](book/en/17-geopolitics.md) · <a name="meaning"></a>[Human worth](book/en/18-meaning.md)
 
 <a name="timeline"></a>
+
+## AI Timeline
 
 | Dates | Period |
 | :--- | :--- |
@@ -198,7 +202,7 @@ Can a formula describe a neuron? Can a machine hold a conversation? The question
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-02"></a>
 
@@ -457,7 +461,7 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-03"></a>
 
@@ -635,7 +639,7 @@ Research programs came under scrutiny in Britain and elsewhere. Forecast transla
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-04"></a>
 
@@ -796,7 +800,7 @@ Engineers encoded expert judgment as rules for tasks such as configuring orders.
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-05"></a>
 
@@ -966,7 +970,7 @@ Specialized hardware suppliers struggled. Researchers learned patterns from bili
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-06"></a>
 
@@ -1174,7 +1178,7 @@ A chess match captured public attention while rankings and recommendations quiet
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-07"></a>
 
@@ -1404,7 +1408,7 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-08"></a>
 
@@ -1784,7 +1788,7 @@ From image recognition to translation and Go, deep networks changed expectations
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-09"></a>
 
@@ -2418,7 +2422,7 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-10"></a>
 
@@ -2926,7 +2930,7 @@ People began producing text and images with everyday language. Teachers, writers
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-11"></a>
 
@@ -3635,7 +3639,7 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-12"></a>
 
@@ -4196,4 +4200,4 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 </details>
 
-[Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[Home](README.md) · [AI Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
-<title>人工智能大事记 · AI &amp; Human Society</title>
+<title>__PROJECT_TITLE__</title>
 <style>
 :root {
   --paper: #fbfaf6;
@@ -60,11 +60,13 @@ svg { flex: none; display: block }
 .summary { gap: 12px; flex-wrap: wrap; font-size: 13px; letter-spacing: .04em; line-height: 1.5; font-weight: 600; color: var(--teal) }
 .summary span + span::before { content: '·'; margin-right: 12px; color: var(--accent) }
 h1 { max-width: 71%; margin: 15px 0 17px; font-size: clamp(48px, 5vw, 72px); line-height: 1.12; font-weight: 500; letter-spacing: -.045em }
-h1:lang(zh) { font-size: clamp(42px, 4.3vw, 62px); font-weight: 700; line-height: 1.26; letter-spacing: .025em }
+h1:lang(zh) { font-size: clamp(39px, 4.3vw, 62px); font-weight: 700; line-height: 1.26; letter-spacing: .025em }
 #intro { font: 21px/1.51 var(--serif); max-width: min(68%, 730px); text-wrap: pretty }
 #intro:lang(zh) { font: 17px/1.9 var(--sans) }
 #intro p { margin: 0 }
 #intro p + p { margin-top: .65em }
+#intro a { color: var(--teal); text-decoration-color: #8aaea5 }
+#intro a:hover { text-decoration-color: currentColor }
 #art { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 29.7%; pointer-events: none }
 .layout { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: clamp(38px, 4.55vw, 72px); align-items: start; padding-top: 38px }
 .panel { position: sticky; top: calc(var(--bar) + 26px); max-height: calc(100dvh - var(--bar) - 48px); overflow-y: auto; scrollbar-width: thin; padding: 5px; margin: -5px }
@@ -185,8 +187,8 @@ dialog h2 { font-size: 22px }
   #intro:lang(zh) { font-size: 16px; line-height: 1.85 }
   .summary { gap: 6px; font-size: 12px; letter-spacing: 0 }
   .summary span + span::before { margin-right: 6px }
-  h1, h1:lang(zh) { max-width: none; margin-block: 10px 12px; font-size: clamp(35px, 8.7vw, 46px) }
-  h1:lang(en) { font-size: clamp(39px, 10vw, 50px) }
+  h1, h1:lang(zh) { max-width: none; margin-block: 10px 12px; font-size: clamp(26px, 8.8vw, 46px) }
+  h1:lang(en) { font-size: clamp(31px, 8.8vw, 50px) }
   .panel { gap: 8px 10px; padding-bottom: 11px; margin-bottom: 24px }
   select { padding-inline: 6px }
   .layout { padding-top: 17px }
@@ -538,7 +540,7 @@ function labels() {
   const years = events[0].date.slice(0,4) + "–" + data.asOf.slice(0,4);
   document.title = t(data.title) + " · " + years;
   const words = {
-    skip:["跳到正文","Skip to content"], brand:["AI 与社会","AI & Society"],
+    skip:["跳到正文","Skip to content"], brand:["AI 社会史","AI History"],
     period:[years,years], openText:["目录","Contents"], printText:["打印","Print"],
     dimensions:[themes.length + " 个影响领域",themes.length + " areas of impact"],
     cutoff:["截至 " + data.cutoff[0],"Through " + data.cutoff[1]],
@@ -550,7 +552,7 @@ function labels() {
     langText:["English","简体中文"]
   };
   for (const [id,v] of Object.entries(words)) set(id,t(v));
-  $("intro").replaceChildren(...t(data.intro).split("\n\n").map(text => el("p","",text)));
+  $("intro").replaceChildren(...t(data.intro).split("\n\n").map(text => paragraph("",text)));
   set("footerText",document.title+t([" · 信源复核 "," · Sources reviewed "])+evidence.reviewDate);
   set("total",counts(events.length));
   $("langText").lang = langTag[1-lang];
@@ -683,7 +685,7 @@ function contents() {
     li.append(a);
     toc.append(li);
   }
-  line("timeline",t(["全部","All"]),t(["完整年表","Full timeline"]),true);
+  line("timeline",t(["全部","All"]),t(["AI 大事记","AI Timeline"]),true);
   const path = id => horizon ? horizon+"/"+id : id;
   for (const p of periods) {
     if (!horizon || events.some(e => e.period === p.id && eligible(e))) line(path(p.id),p.span,t(p.title));

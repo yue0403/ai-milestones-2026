@@ -1,12 +1,14 @@
-# 人工智能大事记 · 1943–2026
+# AI 与人类社会变迁史 · 1943–2026
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 **164 件大事 · 18 个影响领域**　截至 2026 年 12 月 23 日
 
-从 AI 技术取得突破，到它的社会影响逐渐显现，往往有一段时间差。用 AI 写一份报告省了多少时间，当天就能算出来。它会怎样影响一个行业的就业和收入，可能要几年后才看得清。
+技术走进日常生活需要时间。2012 年，[AlexNet 在图像识别大赛中夺冠](#imagenet)。四年后，Facebook 用深度学习为照片生成文字描述，视障用户可以用读屏软件听到朋友分享的照片里有什么。
 
-这个网站记录 AI 发展史上的重要事件，持续追踪它们对普通人生活的影响。我们希望帮助今天的读者理解自己正在经历的变化，也为后人留下一份有据可查的历史记录。
+看清技术的影响也需要时间。2020 年，一家软件公司的[客服开始试用 AI 助手](#support)。三年后，研究人员公布了初步结果，发现新手的工作效率提升更明显。
+
+这份大事记追踪 AI 如何改变普通人的工作、学习和生活。我们把后来的发现补回当年的条目，帮助今天的读者理解身边的变化，也让后人看到当时有哪些证据，哪些问题还没有答案。
 
 按事件发生时间排列，后续证据补回原条目。“历年资料”按选取的材料公开时间排列，可与事件日期对照。展开来源可查核对范围。“待观察”表示该领域还缺少结果证据。
 
@@ -17,6 +19,8 @@
 **按影响领域查阅**　<a name="work"></a>[就业](book/zh-CN/01-work.md) · <a name="income"></a>[收入与差距](book/zh-CN/02-income.md) · <a name="expertise"></a>[教育与学习](book/zh-CN/03-expertise.md) · <a name="thinking"></a>[思考能力](book/zh-CN/04-thinking.md) · <a name="science"></a><a name="health"></a>[医疗与寿命](book/zh-CN/05-health.md) · <a name="creation"></a>[艺术与版权](book/zh-CN/06-creation.md) · <a name="information"></a>[信息与真实性](book/zh-CN/07-information.md) · <a name="relations"></a>[人际关系](book/zh-CN/08-relations.md) · <a name="mental-health"></a>[心理健康](book/zh-CN/09-mental-health.md) · <a name="trust"></a>[隐私与公共安全](book/zh-CN/10-trust.md) · <a name="business"></a>[商业与创业](book/zh-CN/11-business.md) · <a name="economy"></a>[经济发展](book/zh-CN/12-economy.md) · <a name="research"></a>[科学研究](book/zh-CN/13-research.md) · <a name="labor"></a>[制造与体力劳动](book/zh-CN/14-labor.md) · <a name="climate"></a>[农业、能源与环境](book/zh-CN/15-climate.md) · <a name="power"></a>[法律与公平](book/zh-CN/16-power.md) · <a name="geopolitics"></a>[战争与国际格局](book/zh-CN/17-geopolitics.md) · <a name="meaning"></a>[人的价值](book/zh-CN/18-meaning.md)
 
 <a name="timeline"></a>
+
+## AI 大事记
 
 | 时间 | 历史阶段 |
 | :--- | :--- |
@@ -198,7 +202,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-02"></a>
 
@@ -457,7 +461,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-03"></a>
 
@@ -635,7 +639,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-04"></a>
 
@@ -796,7 +800,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-05"></a>
 
@@ -966,7 +970,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-06"></a>
 
@@ -1174,7 +1178,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-07"></a>
 
@@ -1404,7 +1408,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-08"></a>
 
@@ -1784,7 +1788,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-09"></a>
 
@@ -2418,7 +2422,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-10"></a>
 
@@ -2926,7 +2930,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-11"></a>
 
@@ -3635,7 +3639,7 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
 <a name="period-12"></a>
 
@@ -4196,4 +4200,4 @@
 
 </details>
 
-[项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
+[项目首页](README.md) · [AI 大事记](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
