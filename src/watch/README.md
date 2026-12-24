@@ -6,6 +6,16 @@
 
 One employer started a pilot in 2020. An early paper reported a 14% increase in issues resolved per hour. The 2024 revision already reported 15%, the estimate retained in 2025. The three versions belong to one study in the [original entry](../../en.md#support).
 
+## 查看定时采集 · Scheduled checks
+
+[GitHub Actions 的 Evidence watch](https://github.com/yue0403/ai-milestones-2026/actions/workflows/evidence.yml) 每天计划于北京时间 09:17 采集一次，周日及手动运行时另查 Crossref。点一次运行看摘要，在 Artifacts 下载 `evidence-review`，打开 `leads.md`。清单保留 30 天，未审核的内容不会写入年表。GitHub 可能延迟调度，也可能在公共仓库长期无活动时暂停定时运行。
+
+2026 年 12 月 24 日的[常规运行](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504438501)成功读取 18 个入口。美国联邦贸易委员会和劳工统计局对 GitHub 运行环境返回 HTTP 403。同日工作区测试能读取全部 20 个入口。运行成功只表示程序生成了清单，覆盖范围请看摘要和失败列表。
+
+[Evidence watch](https://github.com/yue0403/ai-milestones-2026/actions/workflows/evidence.yml) is scheduled daily at 01:17 UTC. Sunday and manual runs also check Crossref. Open a run, download `evidence-review` under Artifacts and read `leads.md`. Review packets are retained for 30 days. The workflow has read-only repository permissions. GitHub may delay scheduled runs or suspend schedules after prolonged public repository inactivity.
+
+The [regular run on 24 December 2026](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504438501) read 18 of 20 feeds. US FTC and BLS returned HTTP 403 on the hosted runner. All 20 were readable in a separate workspace check that day. Review coverage and failures even on a successful run.
+
 ## 先收线索 · Intake
 
 在仓库根目录运行。只需 Python 3.9 或更新版本。输出放在仓库以外，避免把未核材料混入正文。
@@ -20,7 +30,7 @@ python3 -B src/test_monitor.py
 | 文件 · File | 用途 · Purpose |
 | --- | --- |
 | [feeds.json](feeds.json) | 20 个公开入口，标记期刊、工作稿、调查、监管、统计背景、企业与媒体。20 public endpoints, classified by origin. |
-| [aliases.json](aliases.json) | 项目名、试验名、法规名和其他检索词。一个词可指向多条相关记录。Names and aliases can point to several milestones. |
+| [aliases.json](aliases.json) | 164 条事件的项目名、试验名、法规名等。新增事件时也要补充中英文检索词。Names and aliases can point to several milestones. Include aliases when adding a new record. |
 | [topics.json](topics.json) | 18 个领域的中英文检索词。Bilingual patterns for 18 topics. |
 | [decisions.json](decisions.json) | 人工确认已处理或排除的链接和理由。勘误始终保留。Reviewed links and reasons. Publication notices remain visible. |
 | [monitor.py](../monitor.py) | 读取公开订阅、中国网信网首页有日期的链接和可识别 DOI 的出版记录。Collect feeds, dated links from the CAC index and DOI update records. |
