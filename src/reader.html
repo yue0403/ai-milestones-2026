@@ -260,7 +260,17 @@ dialog h2 { font-size: 22px }
   .text .future { margin-bottom: 2mm }
   .sources, .sources .small { font-size: 8.5pt; gap: 1mm 3mm }
 }
-.observed + .sources, .context + .sources { margin-top: 19px }
+.references { margin: 15px 0 0; border-top: 1px solid var(--rule); padding: 7px 0 0; font: 14px/1.65 var(--sans) }
+.references summary { line-height: 1.6; text-transform: none }
+.references summary span { color: var(--accent); font-size: .95em; font-weight: 500 }
+.references ol { list-style: decimal; margin: 5px 0 0; padding-left: 1.6em }
+.references li { padding: 9px 0; color: var(--body) }
+.references li + li { border-top: 1px dotted var(--rule) }
+.references li a { font-weight: 600; color: var(--teal); text-decoration-color: #88aaa0 }
+.references li small { display: block; margin-block: 4px; color: var(--muted); font-size: 13px }
+.references li::marker { color: var(--teal); font-variant-numeric: tabular-nums }
+.context strong { color: var(--muted) }
+@media print { .references { font-size: 8pt } .references li { padding: 1mm 0 } }
 .pending { font: 500 13px/1.5 var(--sans); color: var(--accent) }
 .sources.related { margin-top: 12px; font-size: 14px }
 @media print { .sources.related { display:none } }
@@ -364,16 +374,41 @@ function el(name, cls, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
-function sources(box, links) {
-  box.replaceChildren(el("span","small",t(["资料来源",links.length === 1 ? "Source" : "Sources"])));
+const evidence = data.evidence;
+const openNotes = new Set();
+function sources(event) {
+  const links = event.sources;
+  const box = el("details","references");
+  box.open = openNotes.has(event.id);
+  box.ontoggle = () => {
+    if (!box.isConnected) return;
+    if (box.open) openNotes.add(event.id);
+    else openNotes.delete(event.id);
+    progress();
+  };
+  const summary = el("summary","",t(evidence.summary)+" ("+links.length+")");
+  const substantiated = links.filter(r => ["both","effect"].includes(r.role) && ["text","abstract"].includes(r.access));
+  const flag = k => summary.append(el("span",""," · "+t(evidence[k])));
+  if (event.now && !substantiated.length) flag("pending");
+  if (event.now && substantiated.length && substantiated.every(r => r.type === "company")) flag("corporate");
+  if (event.now && substantiated.length && substantiated.every(r => r.access === "abstract")) flag("limited");
+  const list = el("ol");
+  const groups = links.map(r => r.group);
   for (const source of links) {
+    const item = el("li");
     const a = el("a","",t(source.label));
     a.href = source.url;
     a.rel = "noopener noreferrer";
     a.target = "_blank";
     a.append(el("span","sr", t(["（在新标签页打开）"," (opens in a new tab)"])));
-    box.append(a);
+    const tags = ["role","type","access"].map(k => t(evidence[k][source[k]]));
+    if (source.group && groups.indexOf(source.group) !== groups.lastIndexOf(source.group))
+      tags.push(t(evidence.shared)+" "+(groups.indexOf(source.group)+1));
+    item.append(a,el("small","",tags.join(" · ")),el("div","",t(source.note)));
+    list.append(item);
   }
+  box.append(summary,list);
+  return box;
 }
 // Use the same inline references as the Markdown timeline, without parsing arbitrary HTML.
 function paragraph(kind, text, title) {
@@ -418,7 +453,7 @@ const topicIds = e => [...new Set([...e.topics, ...(e.potentialTopics || [])])];
 const byTopic = new Map(themes.map(th => [th.id, events.filter(e => topicIds(e).includes(th.number))]));
 const fold = s => s.normalize("NFKC").toLowerCase().replace(/[‐‑–—]/gu, "-");
 const index = new Map(events.map(e => [e.id, fold(JSON.stringify([
-  e.date, e.title, e.what, e.now, e.future, e.sources, kinds[e.kind-1],
+  e.date, e.title, e.what, e.now, e.future, e.sources.map(r => [r.label,r.url,r.note,evidence.type[r.type],evidence.access[r.access]]), kinds[e.kind-1],
   topicIds(e).map(i => [themes[i-1].short, themes[i-1].title]),
   e.potentialTopics?.some(i => !e.topics.includes(i)) ? data.pending : []
 ]))]));
@@ -448,7 +483,7 @@ function labels() {
     langText:["English","简体中文"]
   };
   for (const [id,v] of Object.entries(words)) set(id,t(v));
-  set("footerText",document.title);
+  set("footerText",document.title+t([" · 信源复核 "," · Sources reviewed "])+evidence.reviewDate);
   set("total",counts(events.length));
   $("langText").lang = langTag[1-lang];
   $("search").placeholder = t(["中英文搜索","Search both languages"]);
@@ -481,8 +516,7 @@ function article(e, first, last) {
   const headline = el("h3","headline",t(e.title));
   headline.id = "title-"+e.id;
   a.setAttribute("aria-labelledby",headline.id);
-  const refs = el("div","sources");
-  sources(refs,e.sources);
+  const refs = sources(e);
   const topics = el("div","sources related");
   topics.append(el("span","small",t(["影响领域","Topics"])));
   for (const i of topicIds(e)) {
@@ -500,10 +534,10 @@ function article(e, first, last) {
   if (e.now) {
     const [first,...rest] = t(e.now).split("\n\n");
     text.append(paragraph("observed",first,t(["已经发生的影响","Observed effects"])));
-    for (const note of rest) text.append(paragraph("context",note));
+    for (const note of rest) text.append(paragraph("context",note,t(evidence.comparison)));
   }
-  if (e.future) text.append(paragraph("future",t(e.future),t(["潜在影响","Potential effects"])));
-  text.append(refs,topics);
+  if (e.future) text.append(paragraph("future",t(e.future),t(evidence.forecast)));
+  text.append(topics,refs);
   a.append(year,text);
   return a;
 }
@@ -661,6 +695,15 @@ $("lang").onclick = () => {
   render();
   if (preserve && $(active.id)) window.scrollBy(0,$(active.id).getBoundingClientRect().top - offset);
 };
+let closedForPrint = [];
+window.addEventListener("beforeprint", () => {
+  closedForPrint = [...document.querySelectorAll(".references:not([open])")];
+  for (const node of closedForPrint) node.open = true;
+});
+window.addEventListener("afterprint", () => {
+  for (const node of closedForPrint) node.open = false;
+  closedForPrint = [];
+});
 window.addEventListener("hashchange", () => route(location.hash.slice(1)));
 window.addEventListener("scroll",progress,{passive:true});
 window.addEventListener("resize",progress);

@@ -2,7 +2,7 @@
 
 **[中文全文](zh-CN.md) · [English edition](en.md) · [下载离线版 · Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)**
 
-1943–2026　｜　163 件大事 · 18 个影响领域 · 256 个来源链接　｜　截至 2026 年 12 月 23 日
+1943–2026　｜　163 件大事 · 18 个影响领域 · 310 个来源链接　｜　截至 2026 年 12 月 23 日
 
 一家软件公司在 2020 年让[客服试用 AI 助手](zh-CN.md#support)。直到 2025 年，覆盖 5,172 名员工的研究才正式发表。年表按事件发生的时间排列，把后来查明的影响写回原条目。
 
@@ -35,4 +35,8 @@ A software company began testing [an AI assistant for support staff](en.md#suppo
 
 “Pending evidence” marks an outcome that remains unverified in that field. Open the downloaded HTML in a browser to filter by period, impact and keyword together.
 
-[编写与来源说明 · Editorial notes](src/README.md)
+信源复核于 2026-12-24。每条事件下可展开核对说明。链接按网址去重，同一论文的摘要、工作稿和期刊版可能对应多个网址。
+
+Sources reviewed on 2026-12-24. Expand the notes under each event to see what was checked. Different URLs may refer to the same study.
+
+[编写与来源说明 · Editorial notes](src/README.md) · [信源检查工具 · Source checker](src/source_check.py)

@@ -11,7 +11,7 @@
 | Date | Event |
 | :--- | :--- |
 | <a name="unimate"></a>1961 | [Unimate takes on hot metal handling](../../en.md#unimate) |
-| <a name="meteo"></a>1977-03 | [Canada puts machine translation to work on forecasts](../../en.md#meteo) |
+| <a name="meteo"></a>1977-05-25 | [METEO starts translating forecasts from two Canadian offices](../../en.md#meteo) |
 | <a name="xcon"></a>1980-01 | [An expert system configures computer orders](../../en.md#xcon) |
 | <a name="alvey-programme"></a>1983 | [Britain’s Alvey Programme links universities and industry](../../en.md#alvey-programme) |
 | <a name="cheque-readers"></a>1996-06 | [Banks automate cheque reading at scale](../../en.md#cheque-readers) |

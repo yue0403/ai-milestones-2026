@@ -23,10 +23,31 @@
     "sources": [
       {
         "label": [
+          "计算机历史博物馆 · 决胜局",
+          "Computer History Museum · final game"
+        ],
+        "url": "https://www.computerhistory.org/chess/defeating-the-world-chess-champion/",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "计算机历史博物馆的国际象棋展览将决胜局记为 1997 年 5 月 11 日。",
+          "The Computer History Museum’s chess exhibition dates the final game to 11 May 1997."
+        ]
+      },
+      {
+        "label": [
           "IBM 史料 · 深蓝与棋手备战",
           "IBM history · the match and later training"
         ],
-        "url": "https://www.ibm.com/history/deep-blue"
+        "url": "https://www.ibm.com/history/deep-blue",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "IBM 项目回顾，1996、1997 年赛果，每秒两亿个局面及 2010 年托帕洛夫备战。",
+          "IBM’s history covers both matches, 200 million positions a second and Topalov’s training in 2010."
+        ]
       }
     ]
   },
@@ -56,14 +77,28 @@
           "《神经计算》原论文",
           "Neural Computation paper"
         ],
-        "url": "https://doi.org/10.1162/neco.1997.9.8.1735"
+        "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Hochreiter 与 Schmidhuber，1997 年《神经计算》第 9 卷第 8 期。经 PubMed 核对记忆机制摘要。",
+          "Hochreiter and Schmidhuber, Neural Computation 9(8), 1997. The abstract on PubMed describes the memory mechanism."
+        ]
       },
       {
         "label": [
           "谷歌语音团队的部署记录",
           "Google speech team rollout"
         ],
-        "url": "https://research.google/blog/google-voice-search-faster-and-more-accurate/"
+        "url": "https://research.google/blog/google-voice-search-faster-and-more-accurate/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌语音团队，2015 年 9 月。以 museum 的读音说明 LSTM 的作用，识别表现由团队报告。",
+          "Google’s speech team, September 2015. The “museum” example illustrates LSTM. Performance is self-reported."
+        ]
       }
     ]
   },
@@ -92,14 +127,44 @@
           "谷歌搜索原型论文",
           "Google prototype paper"
         ],
-        "url": "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/"
+        "url": "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Brin 与 Page，1998 年。《Computer Networks》论文摘要给出原型的网页收录规模。",
+          "Brin and Page, Computer Networks, 1998. The abstract gives the size of the prototype’s index."
+        ],
+        "group": "pagerank-paper"
       },
       {
         "label": [
           "谷歌搜索排序指南",
           "Google Search ranking guide"
         ],
-        "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide"
+        "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌排序指南“链接分析系统和 PageRank”一节说明当前用途，未公布排名权重。",
+          "Google’s “Link analysis systems and PageRank” section confirms continuing use without disclosing ranking weights."
+        ]
+      },
+      {
+        "label": [
+          "斯坦福大学存档 · 论文全文",
+          "Stanford archive · full paper"
+        ],
+        "url": "https://web.stanford.edu/class/archive/cs/cs240/cs240.1046/readings/google.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Brin 与 Page，1998 年，第 2.1 节说明怎样根据网页间的引用关系排序。",
+          "Brin and Page, 1998, §2.1, on how links between pages inform PageRank."
+        ],
+        "group": "pagerank-paper"
       }
     ]
   },
@@ -128,14 +193,28 @@
           "美国航天局任务档案",
           "NASA mission archive"
         ],
-        "url": "https://science.nasa.gov/mission/deep-space-1/"
+        "url": "https://science.nasa.gov/mission/deep-space-1/",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "NASA 深空一号任务档案，发射日期、12 项试验和 AutoNav、Remote Agent 两套软件。",
+          "NASA’s Deep Space 1 mission archive lists the launch, 12 tests, AutoNav and the Remote Agent."
+        ]
       },
       {
         "label": [
           "喷气推进实验室的火星车记录",
           "JPL rover operations"
         ],
-        "url": "https://www.jpl.nasa.gov/news/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/"
+        "url": "https://www.jpl.nasa.gov/news/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "喷气推进实验室，2021 年。毅力号沿途制图和避障是另一项任务的记录。",
+          "JPL, 2021. Mapping and obstacle avoidance on Perseverance document a separate mission."
+        ]
       }
     ]
   },
@@ -165,14 +244,28 @@
           "IEEE 文档识别论文",
           "IEEE paper on document recognition"
         ],
-        "url": "https://doi.org/10.1109/5.726791"
+        "url": "https://doi.org/10.1109/5.726791",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "LeCun 等，1998 年 IEEE 论文。摘要介绍卷积网络识别手写数字与支票的应用。",
+          "LeCun et al., Proceedings of the IEEE, 1998. The abstract covers handwritten digits and cheque recognition."
+        ]
       },
       {
         "label": [
           "《自然》深度学习综述",
           "Nature review of deep learning"
         ],
-        "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf"
+        "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "LeCun、Bengio 与 Hinton，2015 年《自然》综述。美国支票占比来自研究者回顾。",
+          "LeCun, Bengio and Hinton, Nature, 2015. The US cheque share comes from the researchers’ retrospective."
+        ]
       }
     ]
   },
@@ -202,14 +295,28 @@
           "2001 年计算机视觉会议论文",
           "CVPR 2001 paper"
         ],
-        "url": "https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf"
+        "url": "https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Viola 与 Jones，CVPR 2001。论文说明眼部特征和 700 MHz 电脑上每秒 15 帧的测试条件。",
+          "Viola and Jones, CVPR 2001. The paper describes eye features and the 15 fps test on a 700 MHz PC."
+        ]
       },
       {
         "label": [
           "OpenCV 检测器文档",
           "OpenCV detector documentation"
         ],
-        "url": "https://docs.opencv.org/4.x/db/d28/tutorial_cascade_classifier.html"
+        "url": "https://docs.opencv.org/4.x/db/d28/tutorial_cascade_classifier.html",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "OpenCV 4.x 级联分类器教程，示例调用两个检测器寻找面孔与眼睛。",
+          "The OpenCV 4.x Cascade Classifier tutorial shows how two detectors locate faces and eyes."
+        ]
       }
     ]
   },
@@ -238,14 +345,28 @@
           "亚马逊工程师原文",
           "Amazon engineers’ paper"
         ],
-        "url": "https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf"
+        "url": "https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Linden 等，2003 年《IEEE Internet Computing》。图 2 为购物车推荐，点击与转化比较由亚马逊团队报告。",
+          "Linden et al., IEEE Internet Computing, 2003. Figure 2 shows cart recommendations. Amazon’s team reports the click and conversion comparison."
+        ]
       },
       {
         "label": [
           "亚马逊科学团队回顾",
           "Amazon Science retrospective"
         ],
-        "url": "https://www.amazon.science/the-history-of-amazons-recommendation-algorithm"
+        "url": "https://www.amazon.science/the-history-of-amazons-recommendation-algorithm",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Amazon Science 回顾商品关联计算及畅销品偏差，属于同一企业的资料。",
+          "Amazon Science recounts item associations and bestseller bias. It is another account from the same company."
+        ]
       }
     ]
   },
@@ -275,7 +396,28 @@
           "斯坦福团队的赛后报告",
           "Stanford team’s race report"
         ],
-        "url": "https://robots.stanford.edu/papers/thrun.stanley05.pdf"
+        "url": "https://robots.stanford.edu/papers/thrun.stanley05.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Thrun 等，2006 年《Journal of Field Robotics》。引言列出两届完赛情况，感知章节介绍道路识别。",
+          "Thrun et al., Journal of Field Robotics, 2006. The introduction compares both races and the perception sections explain road detection."
+        ]
+      },
+      {
+        "label": [
+          "DARPA · 赛事档案",
+          "DARPA · competition archive"
+        ],
+        "url": "https://www.darpa.mil/about/innovation-timeline/grand-challenge",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "赛事主办方记载 2005 年 10 月 8 日斯坦福车队夺冠，共五支车队完成 132 英里赛程。",
+          "The organizer records Stanford’s win on 8 October 2005 and five finishers on the 132-mile course."
+        ]
       }
     ]
   },
@@ -304,14 +446,29 @@
           "英伟达技术年表",
           "NVIDIA timeline"
         ],
-        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "英伟达公司年表，2006 年 CUDA 条目记载架构公布。",
+          "NVIDIA’s corporate timeline records the unveiling of CUDA under 2006."
+        ]
       },
       {
         "label": [
           "AlexNet 论文与硬件记录",
           "AlexNet training details"
         ],
-        "url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+        "url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Krizhevsky 等，NIPS 2012。网络结构部分列明两块 GTX 580、训练时间及程序链接。",
+          "Krizhevsky et al., NIPS 2012. The architecture section identifies two GTX 580s, training time and a code link."
+        ],
+        "group": "alexnet-2012"
       }
     ]
   },
@@ -341,14 +498,42 @@
           "谷歌翻译十年回顾",
           "Ten years of Google Translate"
         ],
-        "url": "https://blog.google/products/translate/ten-years-of-google-translate/"
+        "url": "https://blog.google/products/translate/ten-years-of-google-translate/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "谷歌翻译十周年回顾，2016 年 4 月。语种、用户数及离线相机功能均为企业披露。",
+          "Google Translate’s April 2016 retrospective reports languages, users and offline camera translation."
+        ]
       },
       {
         "label": [
           "统计翻译的技术背景",
           "Google on statistical translation"
         ],
-        "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+        "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "谷歌翻译团队，2016 年 11 月。开头回顾早期的统计翻译路线。",
+          "Google Translate, November 2016. The opening recounts the service’s early use of statistical translation."
+        ]
+      },
+      {
+        "label": [
+          "统计短语翻译原理",
+          "Statistical phrase-based translation"
+        ],
+        "url": "https://aclanthology.org/N03-1017.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Koehn 等，2003 年。第 1–2 页介绍翻译模型和语言模型，说明技术背景。",
+          "Koehn et al., 2003, pp. 1–2. The translation and language models explain the technical background."
+        ]
       }
     ]
   },
@@ -378,14 +563,28 @@
           "深度信念网络原论文",
           "Deep belief networks paper"
         ],
-        "url": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf"
+        "url": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Hinton、Osindero 与 Teh，2006 年《神经计算》作者稿。逐层训练及手写数字实验。",
+          "Hinton, Osindero and Teh, author manuscript for Neural Computation, 2006. Layerwise training and digit experiments."
+        ]
       },
       {
         "label": [
           "谷歌的安卓语音部署",
           "Google on Android speech recognition"
         ],
-        "url": "https://research.google/blog/speech-recognition-and-deep-learning/"
+        "url": "https://research.google/blog/speech-recognition-and-deep-learning/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌语音团队，2012 年 8 月。安卓部署和错误率改善来自团队报告，见该文参考资料 3。",
+          "Google’s speech team, August 2012. Its rollout report and reference 3 cover pretraining and the reduction in errors."
+        ]
       }
     ]
   },
@@ -416,14 +615,28 @@
           "美国联邦贸易委员会结案函",
           "FTC closing letter"
         ],
-        "url": "https://www.ftc.gov/sites/default/files/documents/closing_letters/netflix-inc./100312netflixletter.pdf"
+        "url": "https://www.ftc.gov/sites/default/files/documents/closing_letters/netflix-inc./100312netflixletter.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国联邦贸易委员会，2010 年 3 月 12 日结案信。首批数据的规模、日期及第二轮暂停计划。",
+          "FTC closing letter of 12 March 2010. It records the first dataset’s size and date and plans to suspend the second contest."
+        ]
       },
       {
         "label": [
           "得州大学研究",
           "University of Texas study"
         ],
-        "url": "https://arxiv.org/abs/cs/0610105"
+        "url": "https://arxiv.org/abs/cs/0610105v2",
+        "type": "working",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Narayanan 与 Shmatikov，arXiv 2007 年修订稿 v2。摘要说明匿名评分可能关联到个人。",
+          "Narayanan and Shmatikov, arXiv v2, 2007. The abstract documents the privacy risk in the rating data."
+        ]
       }
     ]
   },
@@ -449,17 +662,47 @@
     "sources": [
       {
         "label": [
-          "ImageNet 及竞赛组织者回顾",
-          "ImageNet organisers’ review"
+          "邓嘉等 · 2009 年论文",
+          "Deng et al. · 2009 paper"
         ],
-        "url": "https://arxiv.org/pdf/1409.0575"
+        "url": "https://doi.org/10.1109/CVPR.2009.5206848",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "邓嘉等，CVPR 2009。IEEE 摘要介绍以 WordNet 词义层级组织照片的方法。",
+          "Deng et al., CVPR 2009. The IEEE abstract explains the WordNet hierarchy used to organize the images."
+        ]
       },
       {
         "label": [
-          "参赛机构统计",
-          "Challenge participation"
+          "ImageNet 及竞赛组织者回顾",
+          "ImageNet organisers’ review"
         ],
-        "url": "https://arxiv.org/abs/1409.0575"
+        "url": "https://arxiv.org/pdf/1409.0575v3",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Russakovsky 等，2015 年作者稿 v3。图像标注过程、1,000 类比赛任务和历年结果。",
+          "Russakovsky et al., author manuscript v3, 2015. Image labeling, the 1,000-class task and annual results."
+        ],
+        "group": "imagenet-survey"
+      },
+      {
+        "label": [
+          "赛事回顾 · 同文摘要",
+          "Challenge review · same study, abstract"
+        ],
+        "url": "https://arxiv.org/abs/1409.0575v3",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "同篇赛事回顾的摘要，2014 年首次提交。逾 50 家机构是累计参与数。",
+          "Abstract of the same review, first submitted in 2014. More than 50 institutions participated across editions."
+        ],
+        "group": "imagenet-survey"
       }
     ]
   },
@@ -480,8 +723,8 @@
       "Microsoft introduced Kinect for Xbox 360. When players raised an arm in front of the television, a depth camera measured how far different parts of the body were from it. A method published by Microsoft researchers assigned points in the image to body parts, then estimated positions of joints such as shoulders and elbows."
     ],
     "now": [
-      "在支持体感操作的游戏中，玩家可以直接用身体动作指挥屏幕角色。微软团队随后发表研究，介绍怎样从单张深度图辨认不同体形、衣着和姿势的人。他们在 Xbox 360 的图形处理器上测试时，程序处理一帧画面只花约 5 毫秒。",
-      "In compatible games, players controlled characters through their movements. Microsoft researchers later described how their software could estimate a pose from a single depth image despite differences in body shape and clothing. On the Xbox 360 graphics processor, it analyzed a frame in about five milliseconds."
+      "在支持体感操作的游戏中，玩家可以直接用身体动作指挥屏幕角色。微软团队随后发表研究，介绍怎样从单张深度图辨认不同体形、衣着和姿势的人。他们在 Xbox 360 的图形处理器上测试时，程序处理一帧画面用时不到 5 毫秒。",
+      "In compatible games, players controlled characters through their movements. Microsoft researchers later described how their software could estimate a pose from a single depth image despite differences in body shape and clothing. On the Xbox 360 graphics processor, it analyzed a frame in under five milliseconds."
     ],
     "sources": [
       {
@@ -489,14 +732,28 @@
           "微软 2011 年年报",
           "Microsoft 2011 annual report"
         ],
-        "url": "https://www.microsoft.com/investor/reports/ar11/shareholder_letter/index.html"
+        "url": "https://www.microsoft.com/investor/reports/ar11/shareholder_letter/index.html",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "微软 2011 财年报告，致股东信中的 Xbox 段落记载 Kinect 于 11 月推出。",
+          "Microsoft’s fiscal 2011 shareholder letter records the November Kinect launch in its Xbox discussion."
+        ]
       },
       {
         "label": [
           "Kinect 姿态识别论文",
           "Kinect pose estimation paper"
         ],
-        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/BodyPartRecognition.pdf"
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/BodyPartRecognition.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Shotton 等，单帧深度图姿态识别论文。少于 5 毫秒是 Xbox 360 上的算法耗时。",
+          "Shotton et al. on pose recognition from a single depth image. Under 5 ms refers to processing time on the Xbox 360 GPU."
+        ]
       }
     ]
   },
@@ -528,7 +785,28 @@
           "IBM 沃森项目史",
           "IBM history of Watson"
         ],
-        "url": "https://www.ibm.com/history/watson-jeopardy"
+        "url": "https://www.ibm.com/history/watson-jeopardy",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "IBM 的 Watson 项目史记载 2011 年比赛、抢答机制和后续客服用途，未独立评估服务效果。",
+          "IBM’s Watson history covers the 2011 match, confidence thresholds and customer service use. It gives no independent assessment of service outcomes."
+        ]
+      },
+      {
+        "label": [
+          "《卫报》· 电视赛果",
+          "The Guardian · match result"
+        ],
+        "url": "https://www.theguardian.com/technology/2011/feb/17/ibm-computer-watson-wins-jeopardy",
+        "type": "media",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "《卫报》2011 年 2 月 17 日报道，记录两名对手及比赛最终得分。",
+          "The Guardian, 17 February 2011. The match report names both opponents and gives the final scores."
+        ]
       }
     ]
   },
@@ -557,21 +835,42 @@
           "苹果发布记录",
           "Apple launch announcement"
         ],
-        "url": "https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/"
+        "url": "https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "苹果 2011 年 10 月 4 日的 iPhone 4S 公告，Siri 段落以回家后提醒打电话为例。",
+          "Apple’s iPhone 4S announcement, 4 October 2011. The Siri example uses a location-based reminder to call home."
+        ]
       },
       {
         "label": [
           "设备端唤醒词识别",
           "On-device wake word detection"
         ],
-        "url": "https://machinelearning.apple.com/research/hey-siri"
+        "url": "https://machinelearning.apple.com/research/hey-siri",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "苹果机器学习团队，2017 年 10 月。“Hey Siri”技术说明讨论设备端唤醒词检测。",
+          "Apple Machine Learning Research, October 2017. “Hey Siri” describes on-device wake-word detection."
+        ]
       },
       {
         "label": [
           "苹果隐私调整声明",
           "Apple’s privacy changes"
         ],
-        "url": "https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/"
+        "url": "https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "苹果 2019 年 8 月 28 日声明，列出暂停人工评估、录音默认设置和自愿参与安排。",
+          "Apple’s 28 August 2019 statement covers the review pause, default audio settings and opt-in arrangements."
+        ]
       }
     ]
   },
@@ -598,24 +897,62 @@
     "sources": [
       {
         "label": [
-          "AlexNet 论文",
-          "AlexNet paper"
+          "AlexNet · 论文全文",
+          "AlexNet · full paper"
         ],
-        "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+        "url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Krizhevsky 等，2012 年，第 3.2 节说明怎样在两块显卡上训练。论文所报 15.3% 使用了额外数据。",
+          "Krizhevsky et al., 2012, §3.2 on training across two GPUs. The 15.3% contest score used additional data."
+        ],
+        "group": "alexnet-2012"
+      },
+      {
+        "label": [
+          "AlexNet · 同文摘要",
+          "AlexNet · same study, abstract"
+        ],
+        "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Krizhevsky 等，NIPS 2012 摘要。不同数据集和参赛版本的错误率要分别比较。",
+          "Krizhevsky et al., NIPS 2012 abstract. Error rates depend on the dataset and model variant."
+        ],
+        "group": "alexnet-2012"
       },
       {
         "label": [
           "赛事回顾 · 表 5",
           "Challenge review · table 5"
         ],
-        "url": "https://arxiv.org/pdf/1409.0575"
+        "url": "https://arxiv.org/pdf/1409.0575v3",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Russakovsky 等，v3 表 5。2012 年 CLS 栏中 SuperVision 为 16.4%，ISI 为 26.2%。",
+          "Russakovsky et al., v3, Table 5. The 2012 CLS column gives 16.4% for SuperVision and 26.2% for ISI."
+        ],
+        "group": "imagenet-survey"
       },
       {
         "label": [
           "Facebook · 照片替代文字",
           "Facebook · automatic alt text"
         ],
-        "url": "https://about.fb.com/news/2016/04/using-artificial-intelligence-to-help-blind-people-see-facebook/"
+        "url": "https://about.fb.com/news/2016/04/using-artificial-intelligence-to-help-blind-people-see-facebook/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Facebook，2016 年 4 月。自动替代文字的读屏示例说明同类技术的用途，未指明使用 AlexNet。",
+          "Facebook, April 2016. The screen-reader example shows a related use of vision technology. It does not name AlexNet."
+        ]
       }
     ]
   },
@@ -646,21 +983,42 @@
           "亚马逊收购公告",
           "Amazon acquisition announcement"
         ],
-        "url": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc"
+        "url": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "亚马逊 2012 年 3 月 19 日收购公告。约 7.75 亿美元为协议公布时的金额。",
+          "Amazon’s 19 March 2012 acquisition announcement gives the agreement’s approximate value of $775 million."
+        ]
       },
       {
         "label": [
           "仓库作业方式",
           "Warehouse operations"
         ],
-        "url": "https://www.aboutamazon.com/news/operations/10-years-of-amazon-robotics-how-robots-help-sort-packages-move-product-and-improve-safety"
+        "url": "https://www.aboutamazon.com/news/operations/10-years-of-amazon-robotics-how-robots-help-sort-packages-move-product-and-improve-safety",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "亚马逊物流团队，2022 年 6 月。移动货架与拣货工位的分工。",
+          "Amazon Operations, June 2022. The article describes mobile shelves and picking stations."
+        ]
       },
       {
         "label": [
           "2025 年机器人部署数量",
           "Robot deployments in 2025"
         ],
-        "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+        "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "亚马逊机器人部门，2025 年 6 月 30 日。部署总量包含多类机器人，无法换算成裁员数。",
+          "Amazon Robotics, 30 June 2025. The fleet count covers multiple robot types and cannot establish job losses."
+        ]
       }
     ]
   },
@@ -690,14 +1048,28 @@
           "词向量原论文",
           "Word vector paper"
         ],
-        "url": "https://arxiv.org/abs/1301.3781"
+        "url": "https://arxiv.org/abs/1301.3781v3",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Mikolov 等，arXiv 2013 年 1 月首发、9 月修订至 v3。摘要提出两种词向量模型。",
+          "Mikolov et al., arXiv, January 2013, revised to v3 in September. The abstract introduces two vector models."
+        ]
       },
       {
         "label": [
           "2016 年偏差研究",
           "2016 study of bias"
         ],
-        "url": "https://arxiv.org/abs/1607.06520"
+        "url": "https://arxiv.org/abs/1607.06520v1",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Bolukbasi 等，2016 年作者稿。摘要给出谷歌新闻语料及“接待员”示例。",
+          "Bolukbasi et al., author manuscript, 2016. The abstract identifies Google News as the corpus and gives the receptionist example."
+        ]
       }
     ]
   },
@@ -727,14 +1099,28 @@
           "生成对抗网络论文",
           "GAN paper"
         ],
-        "url": "https://arxiv.org/abs/1406.2661"
+        "url": "https://arxiv.org/abs/1406.2661v1",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Goodfellow 等，2014 年 6 月 10 日作者稿。摘要说明生成器与判别器的对抗训练。",
+          "Goodfellow et al., author manuscript of 10 June 2014. The abstract explains training a generator against a discriminator."
+        ]
       },
       {
         "label": [
           "佳士得拍卖记录",
           "Christie’s sale report"
         ],
-        "url": "https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1"
+        "url": "https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "佳士得 2018 年拍卖回顾及创作团队访谈。成交额来自拍卖行，训练画作数量由团队自述。",
+          "Christie’s 2018 sale account and artist interview. The auction house reports the price and the artists describe their training collection."
+        ]
       }
     ]
   },
@@ -764,14 +1150,28 @@
           "《自然》49 款游戏测试",
           "Nature study of 49 games"
         ],
-        "url": "https://www.nature.com/articles/nature14236"
+        "url": "https://www.nature.com/articles/nature14236",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Mnih 等，2015 年 2 月 25 日《自然》在线发表。摘要说明 49 款游戏使用共同设置。",
+          "Mnih et al., published online in Nature on 25 February 2015. The abstract describes a common setup across 49 games."
+        ]
       },
       {
         "label": [
           "DeepMind 后续评测",
           "DeepMind follow-up benchmark"
         ],
-        "url": "https://deepmind.google/blog/agent57-outperforming-the-human-atari-benchmark/"
+        "url": "https://deepmind.google/blog/agent57-outperforming-the-human-atari-benchmark/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "DeepMind，2020 年 3 月。Agent57 的 57 款游戏成绩采用团队指定的人类基准。",
+          "DeepMind, March 2020. Its Agent57 results compare 57 games against the team’s specified human baseline."
+        ]
       }
     ]
   },
@@ -793,8 +1193,8 @@
       "Training a neural network involves repeatedly measuring its errors and adjusting its internal settings. Google opened the source code for TensorFlow, software for carrying out these calculations. Outside developers could inspect and modify it and experiment with models without first writing the underlying numerical routines themselves."
     ],
     "now": [
-      "谷歌把 TensorFlow 用于照片搜索，让人能按照片里出现的东西寻找旧照片。支付平台 PayPal 也用同一套工具训练模型，识别随时间变化的欺诈交易模式。据 TensorFlow 项目公布的案例，PayPal 拦截欺诈交易的准确性有所提高。",
-      "Google used TensorFlow in photo search so people could find pictures by what appeared in them. The payment service PayPal used the same toolkit to train models to recognize changing patterns of fraudulent transactions. According to the project’s case study, PayPal became more accurate at identifying which fraudulent payments to decline."
+      "谷歌在公告中以按画面内容搜索旧照片为例，说明机器学习的日常用途。支付平台 PayPal 则用 TensorFlow 训练模型，识别随时间变化的欺诈交易模式。据 TensorFlow 项目公布的案例，PayPal 拦截欺诈交易的准确性有所提高。",
+      "Google’s announcement used photo search as an everyday example of machine learning. The payment service PayPal used TensorFlow to train models to recognize changing patterns of fraudulent transactions. According to the project’s case study, PayPal became more accurate at identifying which fraudulent payments to decline."
     ],
     "sources": [
       {
@@ -802,14 +1202,28 @@
           "谷歌开源公告",
           "Google release announcement"
         ],
-        "url": "https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/"
+        "url": "https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "谷歌 2015 年 11 月的开源公告，举出照片搜索等应用。",
+          "Google’s November 2015 open-source announcement includes photo search among its examples."
+        ]
       },
       {
         "label": [
           "TensorFlow 应用案例",
           "TensorFlow case studies"
         ],
-        "url": "https://www.tensorflow.org/about/case-studies"
+        "url": "https://www.tensorflow.org/about/case-studies",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "TensorFlow 案例页的 PayPal 条目称欺诈识别改善，未给出独立评测。",
+          "The PayPal entry in TensorFlow’s case studies reports improved fraud detection without an independent evaluation."
+        ]
       }
     ]
   },
@@ -838,14 +1252,28 @@
           "ResNet 论文",
           "ResNet paper"
         ],
-        "url": "https://arxiv.org/abs/1512.03385"
+        "url": "https://arxiv.org/abs/1512.03385v1",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "He 等，2015 年 12 月 10 日作者稿。摘要介绍残差学习、152 层网络和竞赛成绩。",
+          "He et al., author manuscript of 10 December 2015. The abstract covers residual learning, 152 layers and the competition."
+        ]
       },
       {
         "label": [
           "Mask R-CNN 论文",
           "Mask R-CNN paper"
         ],
-        "url": "https://arxiv.org/pdf/1703.06870"
+        "url": "https://arxiv.org/pdf/1703.06870v3",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "He 等，Mask R-CNN 2018 年修订稿 v3。图 1 给出采用 ResNet-101 的实例分割示例。",
+          "He et al., Mask R-CNN v3, 2018. Figure 1 illustrates instance segmentation with ResNet-101."
+        ]
       }
     ]
   },
@@ -876,14 +1304,42 @@
           "DeepMind · 对局记录",
           "DeepMind · match record"
         ],
-        "url": "https://deepmind.google/research/alphago/"
+        "url": "https://deepmind.google/research/alphago/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "DeepMind 对局回顾，2016 年首尔赛果、第二局第 37 手及团队公布的观众规模。",
+          "DeepMind’s match history covers the 2016 result in Seoul, move 37 in game two and its audience estimate."
+        ]
+      },
+      {
+        "label": [
+          "路透社 · 第五局赛果",
+          "Reuters · game five"
+        ],
+        "url": "https://www.yahoo.com/news/google-ai-beats-south-korean-091849880.html",
+        "type": "media",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "路透社 2016 年 3 月 15 日韩国首尔电，记录第五局和全场比分。",
+          "Reuters, Seoul, 15 March 2016, on game five and the final match score."
+        ]
       },
       {
         "label": [
           "PNAS · 职业棋谱研究",
           "PNAS · professional game records"
         ],
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10041097/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10041097/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Shin 等，2023 年 PNAS。1950 至 2021 年职业棋谱的长期比较，无法单独归因于首尔赛果。",
+          "Shin et al., PNAS, 2023. The 1950–2021 game records cannot isolate the effect of the Seoul match."
+        ]
       }
     ]
   },
@@ -905,23 +1361,51 @@
       "Microsoft launched Tay on Twitter to study informal conversation. The chatbot spoke in the style of a teenager and anyone could talk to it in public. Some people deliberately prompted Tay to repeat abusive material. Its account began posting insults and racist statements."
     ],
     "now": [
-      "这些回复出现在公开时间线上，受到攻击的群体和没有参加对话的人都能看到。上线约 16 小时后，Tay 停止发帖。微软删除了部分言论，宣布调整系统。原本研究人与程序怎样对话的试验，几小时内就变成了公开平台上的内容管理事件。",
-      "The replies appeared on a public feed where people targeted by the abuse and bystanders could see them. Tay stopped posting about 16 hours after launch. Microsoft removed some messages and announced changes to the system. Within hours an experiment in conversation had become a public content moderation incident."
+      "这些回复出现在公开时间线上，受到攻击的群体和没有参加对话的人都能看到。上线约 16 小时后，Tay 停止发帖。微软在 3 月 25 日公开道歉，确认已让 Tay 下线，并表示会改进系统。原本研究人与程序怎样对话的试验，几小时内就变成了公开平台上的内容管理事件。",
+      "The replies appeared on a public feed where people targeted by the abuse and bystanders could see them. Tay stopped posting about 16 hours after launch. On 25 March Microsoft apologized, confirmed that Tay was offline and announced plans to improve the system. Within hours an experiment in conversation had become a public content moderation incident."
     ],
     "sources": [
+      {
+        "label": [
+          "微软 · Tay 下线声明",
+          "Microsoft · Tay statement"
+        ],
+        "url": "https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "微软 Peter Lee 于 2016 年 3 月 25 日确认暂停服务并解释原因。",
+          "Microsoft’s Peter Lee confirmed the suspension and gave the company’s explanation on 25 March 2016."
+        ]
+      },
       {
         "label": [
           "《卫报》事件时间线",
           "The Guardian timeline"
         ],
-        "url": "https://www.theguardian.com/technology/2016/mar/24/tay-microsofts-ai-chatbot-gets-a-crash-course-in-racism-from-twitter"
+        "url": "https://www.theguardian.com/technology/2016/mar/24/tay-microsofts-ai-chatbot-gets-a-crash-course-in-racism-from-twitter",
+        "type": "media",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "《卫报》2016 年 3 月 24 日报道，根据账号发帖记录还原约 16 小时的经过。",
+          "The Guardian, 24 March 2016. The timeline of roughly 16 hours is based on the account’s posts."
+        ]
       },
       {
         "label": [
           "英国广播公司报道与微软回应",
           "BBC reporting and Microsoft’s response"
         ],
-        "url": "https://www.bbc.com/news/technology-35890188"
+        "url": "https://www.bbc.com/news/technology-35890188",
+        "type": "media",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "BBC 记者 Jane Wakefield 报道攻击性回复，并引述微软调整系统的回应。",
+          "The BBC’s Jane Wakefield reports on offensive replies and quotes Microsoft’s plans to adjust the system."
+        ]
       }
     ]
   },
@@ -950,14 +1434,28 @@
           "ProPublica 调查",
           "ProPublica investigation"
         ],
-        "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+        "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
+        "type": "media",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "ProPublica，2016 年 5 月。佛罗里达州布劳沃德县的两年追踪及 Northpointe 的异议。",
+          "ProPublica, May 2016. The investigation covers two years of Broward County records and Northpointe’s objection."
+        ]
       },
       {
         "label": [
           "威斯康星州最高法院判决",
           "Wisconsin Supreme Court ruling"
         ],
-        "url": "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=171690"
+        "url": "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=171690",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "威斯康星州最高法院，2016 WI 68。Loomis 案判决列出使用评分的限制与告知要求。",
+          "Wisconsin Supreme Court, 2016 WI 68. The Loomis opinion sets limits on scoring and requires cautions."
+        ]
       }
     ]
   },
@@ -978,8 +1476,8 @@
       "Servers generate heat continuously. Pumps, cooling towers and other equipment work together to keep temperatures safe. DeepMind described how its team used temperature, power and pump speed readings from thousands of sensors in a Google facility to train neural networks to predict energy use and temperatures under different settings."
     ],
     "now": [
-      "工程师可以先比较几套设置对能耗和温度的影响，再决定怎样运行设备。团队报告，实际测试期间，制冷所需的耗电量最多下降了 40%。服务器执行计算本身也用电，因此不能把这项结果理解为整座数据中心少用了四成电。",
-      "Engineers could compare the energy and temperature consequences of different settings before changing how the equipment ran. DeepMind reported savings of up to 40% in electricity for cooling during live tests. Servers also used power to perform computations, so the figure cannot be applied to the electricity bill of the whole facility."
+      "工程师可以先比较几套设置对能耗和温度的影响，再决定怎样运行设备。团队报告，实际测试期间，制冷所需的耗电量最多下降了 40%。服务器执行计算本身也用电，因此不能把这项结果理解为整座数据中心少用了四成电。2018 年，团队报告部分机房已由系统直接调节制冷设备，操作员负责监督。",
+      "Engineers could compare the energy and temperature consequences of different settings before changing how the equipment ran. DeepMind reported savings of up to 40% in electricity for cooling during live tests. Servers also used power to perform computations, so the figure cannot be applied to the electricity bill of the whole facility. In 2018 the team reported that some facilities had moved to automated cooling control under operator supervision."
     ],
     "sources": [
       {
@@ -987,7 +1485,28 @@
           "DeepMind 现场测试",
           "DeepMind field test"
         ],
-        "url": "https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/"
+        "url": "https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Evans 与 Gao，DeepMind 2016 年现场测试。最高 40% 的节省仅指制冷能耗。",
+          "Evans and Gao, DeepMind, 2016. The reported saving of up to 40% applies to cooling alone."
+        ]
+      },
+      {
+        "label": [
+          "DeepMind · 2018 年后续部署",
+          "DeepMind · 2018 deployment"
+        ],
+        "url": "https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "同一团队 2018 年 8 月 17 日报告从人工执行建议转向有人监督的自动控制。",
+          "A follow-up from the same team, 17 August 2018, documents a shift from human implementation to supervised automatic control."
+        ]
       }
     ]
   },
@@ -1017,14 +1536,28 @@
           "YouTube · 推荐系统论文",
           "YouTube · system paper"
         ],
-        "url": "https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/"
+        "url": "https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Covington 等，RecSys 2016 摘要。团队说明候选生成和排序两阶段。",
+          "Covington et al., RecSys 2016. The abstract distinguishes candidate generation from ranking."
+        ]
       },
       {
         "label": [
           "YouTube · 观看来源",
           "YouTube · viewing sources"
         ],
-        "url": "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/"
+        "url": "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "YouTube，2021 年。平台自行比较推荐、订阅和搜索带来的观看量，并说明满意度调查。",
+          "YouTube’s 2021 account compares referrals from recommendations, subscriptions and searches and describes satisfaction surveys."
+        ]
       }
     ]
   },
@@ -1054,14 +1587,28 @@
           "谷歌 · 2016 年上线记录",
           "Google · 2016 rollout"
         ],
-        "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+        "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "谷歌 2016 年 11 月 15 日上线公告。八个语言对覆盖逾 35% 的请求，比例按请求量计算。",
+          "Google’s 15 November 2016 announcement says the eight language pairs accounted for over 35% of requests."
+        ]
       },
       {
         "label": [
           "谷歌 · 2024 年语种扩展",
           "Google · 2024 expansion"
         ],
-        "url": "https://blog.google/products/translate/google-translate-new-languages-2024/"
+        "url": "https://blog.google/products/translate/google-translate-new-languages-2024/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌翻译团队，2024 年 6 月 27 日。新增 110 种语言的名单及举例，未逐项报告译文质量。",
+          "Google Translate, 27 June 2024. The announcement gives examples of the 110 new languages without evaluating quality for each."
+        ]
       }
     ]
   },
@@ -1091,28 +1638,56 @@
           "Transformer 原始论文",
           "Original Transformer paper"
         ],
-        "url": "https://arxiv.org/abs/1706.03762"
+        "url": "https://arxiv.org/abs/1706.03762v7",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Vaswani 等，2017 年 6 月 12 日首发，2023 年 v7 摘要。架构设计、并行训练和翻译测试。",
+          "Vaswani et al., first posted 12 June 2017. The 2023 v7 abstract covers the architecture, parallel training and translation tests."
+        ]
       },
       {
         "label": [
           "谷歌 · 搜索实例",
           "Google · search example"
         ],
-        "url": "https://blog.google/products/search/search-language-understanding-bert/"
+        "url": "https://blog.google/products/search/search-language-understanding-bert/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌 2019 年搜索公告，巴西旅客签证查询示例说明 BERT 如何处理介词。",
+          "Google’s 2019 search announcement illustrates how BERT handles a preposition in a Brazilian traveler’s visa query."
+        ]
       },
       {
         "label": [
           "谷歌 · BERT 使用范围",
           "Google · BERT deployment"
         ],
-        "url": "https://blog.google/products/search/search-on/"
+        "url": "https://blog.google/products/search/search-on/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌 2020 年搜索公告，BERT 的覆盖范围按英语查询计算。",
+          "Google’s 2020 search announcement measures the extent of BERT use in English queries."
+        ]
       },
       {
         "label": [
           "GPT-4 技术报告",
           "GPT-4 technical report"
         ],
-        "url": "https://arxiv.org/pdf/2303.08774"
+        "url": "https://arxiv.org/pdf/2303.08774v6",
+        "type": "working",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "OpenAI 的 GPT-4 技术报告，2023 年首发，2024 年 v6 摘要说明采用 Transformer。",
+          "OpenAI’s GPT-4 technical report, first released in 2023. The 2024 v6 abstract identifies a Transformer architecture."
+        ]
       }
     ]
   },
@@ -1130,12 +1705,12 @@
       "China publishes its national AI development plan"
     ],
     "what": [
-      "从语音识别到工业生产，不同领域都在尝试使用 AI，却各自需要数据、技术人员和开发工具。中国国务院公布《新一代人工智能发展规划》，把基础研究、人才培养和产业应用列入同一份面向 2030 年的规划，并提出建设开放创新平台。",
-      "Fields ranging from speech recognition to manufacturing needed data, skilled workers and tools to develop AI applications. China’s State Council published its New Generation Artificial Intelligence Development Plan. The strategy through 2030 brought basic research, education and industrial applications together and called for open innovation platforms."
+      "从语音识别到工业生产，不同领域都在尝试使用 AI，却各自需要数据、技术人员和开发工具。中国国务院公布《新一代人工智能发展规划》，把基础研究、人才培养和产业应用列入同一份面向 2030 年的规划，并提出建设人工智能创新平台，推动软件、硬件和数据共享。",
+      "Fields ranging from speech recognition to manufacturing needed data, skilled workers and tools to develop AI applications. China’s State Council published its New Generation Artificial Intelligence Development Plan. The strategy through 2030 brought basic research, education and industrial applications together and called for AI innovation platforms to share software, hardware and data."
     ],
     "now": [
-      "科技部随后制定了平台建设指引。2019 年 8 月下旬就有十个新平台启动，参与者包括企业和研究机构。各个平台围绕语音识别、计算机视觉、智能家居等特定方向组织资源，向其他开发者提供工具和技术服务。",
-      "The Ministry of Science and Technology issued guidelines for building the platforms. Ten new ones launched in late August 2019 alone. Companies and research institutions organized resources around specific areas such as speech recognition, computer vision and smart home devices to make tools and technical services available to other developers."
+      "2019 年 8 月 1 日，科技部印发了开放创新平台建设指引。当月下旬，十个新平台启动。各个平台围绕语音识别、计算机视觉、智能家居等特定方向组织资源，向其他开发者提供工具和技术服务。",
+      "On 1 August 2019, the Ministry of Science and Technology issued guidelines for building open innovation platforms. Ten new ones launched later that month. Companies and research institutions organized resources around specific areas such as speech recognition, computer vision and smart home devices to make tools and technical services available to other developers."
     ],
     "sources": [
       {
@@ -1143,14 +1718,42 @@
           "中国国务院规划原文",
           "State Council plan"
         ],
-        "url": "https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm"
+        "url": "https://app.www.gov.cn/govdata/gov/201707/20/408540/article.html",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "国务院国发〔2017〕35 号，7 月 8 日成文、20 日公开。规划列出建设目标。",
+          "China’s State Council, document 35 of 2017, dated 8 July and published 20 July. The plan sets out policy goals."
+        ]
       },
       {
         "label": [
-          "乔治敦大学科技部指引译文与背景",
-          "Georgetown translation and platform history"
+          "科技部 · 2019 年建设指引",
+          "MOST · 2019 guidance"
         ],
-        "url": "https://cset.georgetown.edu/publication/ministry-of-science-and-technology-notice-on-the-publication-of-the-guidance-on-national-new-generation-artificial-intelligence-open-innovation-platform-construction-work/"
+        "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2019/201908/t20190801_148109.html",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "国科发高〔2019〕265 号，2019 年 8 月 1 日。科技部已标注文件失效，此处只引用当年规定。",
+          "Ministry of Science and Technology, document 265 of 1 August 2019. The ministry now marks it as expired. It documents the historical rules."
+        ]
+      },
+      {
+        "label": [
+          "乔治敦大学 CSET · 平台启动记录",
+          "Georgetown CSET · platform launches"
+        ],
+        "url": "https://cset.georgetown.edu/publication/ministry-of-science-and-technology-notice-on-the-publication-of-the-guidance-on-national-new-generation-artificial-intelligence-open-innovation-platform-construction-work/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "乔治敦大学 CSET，2019 年 9 月 17 日。译文导言记载 8 月下旬启动十个平台及其领域。",
+          "Georgetown CSET, 17 September 2019. The translation’s introduction records ten launches in late August and gives examples of focus areas."
+        ]
       }
     ]
   },
@@ -1179,14 +1782,28 @@
           "原始审计 · PMLR",
           "Original audit · PMLR"
         ],
-        "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+        "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Buolamwini 与 Gebru，FAT* 2018 摘要。34.7% 和 0.8% 是各组在三个系统中的最高错误率。",
+          "Buolamwini and Gebru, FAT* 2018 abstract. The 34.7% and 0.8% figures are group maxima across three systems."
+        ]
       },
       {
         "label": [
           "AIES · 厂商更新与复测",
           "AIES · vendor updates and retesting"
         ],
-        "url": "https://dam-prod.media.mit.edu/x/2019/01/24/AIES-19_paper_223.pdf"
+        "url": "https://dam-prod.media.mit.edu/x/2019/01/24/AIES-19_paper_223.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Raji 与 Buolamwini，AIES 2019。2018 年 8 月在 PPB 数据集复测三家厂商的新版接口。",
+          "Raji and Buolamwini, AIES 2019. The authors retested three updated APIs on the PPB dataset in August 2018."
+        ]
       }
     ]
   },
@@ -1217,14 +1834,28 @@
           "The Verge 平台规则报道",
           "The Verge on the rule change"
         ],
-        "url": "https://www.theverge.com/2018/2/7/16982046/reddit-deepfakes-ai-celebrity-face-swap-porn-community-ban"
+        "url": "https://www.theverge.com/2018/2/7/16982046/reddit-deepfakes-ai-celebrity-face-swap-porn-community-ban",
+        "type": "media",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "The Verge，2018 年 2 月 7 日。报道附 Reddit 当天的政策声明及当事人举报渠道。",
+          "The Verge, 7 February 2018. The report reproduces Reddit’s policy statement and guidance for people reporting abuse."
+        ]
       },
       {
         "label": [
           "美国政府问责局技术简报",
           "US GAO technology brief"
         ],
-        "url": "https://www.gao.gov/products/gao-20-379sp"
+        "url": "https://www.gao.gov/products/gao-20-379sp",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "美国政府问责局简报 GAO-20-379SP，2020 年。指出此类滥用对女性的伤害尤其突出。",
+          "US GAO, brief GAO-20-379SP, 2020. It notes that women were disproportionately affected by this abuse."
+        ]
       }
     ]
   },
@@ -1246,23 +1877,51 @@
       "In Tempe, Arizona, Elaine Herzberg was walking a bicycle across a road at night when an Uber test vehicle operating in autonomous mode struck her. She died after being taken to hospital. A safety driver was in the vehicle. Testing on public streets meant pedestrians also depended on how the system and its human supervisor worked together."
     ],
     "now": [
-      "优步暂停了在北美各城市的自动驾驶道路测试。美国国家运输安全委员会和国家公路交通安全管理局派员调查。一起发生在坦佩的事故使多地试验同时中断，也让安全员在自动驾驶测试中承担的职责受到公众审视。",
-      "Uber suspended self-driving road tests in every North American city where it was testing. The US National Transportation Safety Board and National Highway Traffic Safety Administration sent investigators. One crash in Tempe had interrupted trials across several cities and drawn public scrutiny to the responsibilities of safety drivers."
+      "优步暂停在北美各城市的自动驾驶道路测试。美国国家运输安全委员会调查发现，安全员因手机分心，优步的风险评估与人员监督也有不足。委员会建议亚利桑那州要求开发者提交防范安全员分心等风险的计划，并交由专家审查后再发测试许可。",
+      "Uber suspended self-driving road tests across North America. The US National Transportation Safety Board found that the operator was distracted by her phone and identified shortcomings in Uber’s risk assessment and supervision. It recommended that Arizona require test applicants to address risks such as operator inattention and have experts review their plans before issuing permits."
     ],
     "sources": [
+      {
+        "label": [
+          "美国国家运输安全委员会 · 调查结论",
+          "NTSB · findings and recommendations"
+        ],
+        "url": "https://www.ntsb.gov/investigations/Pages/HWY18MH010.aspx",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "NTSB 案号 HWY18MH010。事故经过、原因分析及对亚利桑那州的安全建议 H-19-49、H-19-50。",
+          "NTSB investigation HWY18MH010. See the findings and recommendations H-19-49 and H-19-50 to Arizona."
+        ]
+      },
       {
         "label": [
           "英国广播公司事故与停测报道",
           "BBC on the crash and suspension"
         ],
-        "url": "https://www.bbc.com/news/business-43459156"
+        "url": "https://www.bbc.com/news/business-43459156",
+        "type": "media",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "BBC 2018 年 3 月 20 日报道，优步停测范围及两个美国联邦机构的调查安排。",
+          "BBC, 20 March 2018. The account covers Uber’s test suspension and the response of two US federal agencies."
+        ]
       },
       {
         "label": [
           "《卫报》现场调查报道",
           "The Guardian on the crash"
         ],
-        "url": "https://www.theguardian.com/technology/2018/mar/19/uber-self-driving-car-kills-woman-arizona-tempe"
+        "url": "https://www.theguardian.com/technology/2018/mar/19/uber-self-driving-car-kills-woman-arizona-tempe",
+        "type": "media",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "《卫报》2018 年 3 月 19 日现场报道，记录警方最初披露的案情。",
+          "The Guardian, 19 March 2018. The initial account draws on information from local police."
+        ]
       }
     ]
   },
@@ -1283,8 +1942,8 @@
       "Diabetes can damage the retina before patients notice changes in vision. The US Food and Drug Administration authorized IDx-DR for adults with diabetes who had no previous diagnosis of diabetic retinopathy. Staff at a primary care clinic could take retinal photographs and have the system analyze them and recommend a referral."
     ],
     "now": [
-      "基层医护人员可以在患者就诊时就拿到筛查结果，省去等待眼科医生逐张阅片的步骤。美国 10 家诊所招募 900 人参加验证试验。在可分析的样本中，系统识别出约 87% 达到转诊标准的患者，仍有一部分患者被漏掉。\n\n判读准确率之外，还有多少人能真正做完检查？另一项针对年轻患者的[美国试验](#eye-exams)在 2024 年公布结果。能在糖尿病门诊当场检查的 81 人全部完成了筛查，但其中 25 人结果异常，后来只有 16 人完成眼科随访。",
-      "Primary care staff could obtain a screening result during a visit without waiting for an eye specialist to read each image. A validation trial enrolled 900 people at 10 US clinics. Among evaluable patients, the system identified about 87% of those who met the disease threshold for referral. Some cases were missed.\n\nHow many patients actually get screened? A [separate US trial in younger patients](#eye-exams) reported results in 2024. All 81 offered an exam at the diabetes clinic completed screening. Of the 25 with abnormal results, only 16 went on to see an eye care provider."
+      "基层医护人员可以在患者就诊时就拿到筛查结果，省去等待眼科医生逐张阅片的步骤。美国 10 家诊所招募 900 人参加验证试验。其中 819 人的资料可供完整分析。在达到转诊标准的人中，系统识别出了 87.2%，仍有一部分患者被漏掉。\n\n判读准确率之外，还有多少人能真正做完检查？另一项针对年轻患者的[美国试验](#eye-exams)在 2024 年公布结果。能在糖尿病门诊当场检查的 81 人全部完成了筛查，但其中 25 人结果异常，后来只有 16 人完成眼科随访。",
+      "Primary care staff could obtain a screening result during a visit without waiting for an eye specialist to read each image. A validation trial enrolled 900 people at 10 US clinics. Of those enrolled, 819 had complete data for analysis. The system identified 87.2% of those who met the disease threshold for referral. Some cases were missed.\n\nHow many patients actually get screened? A [separate US trial in younger patients](#eye-exams) reported results in 2024. All 81 offered an exam at the diabetes clinic completed screening. Of the 25 with abnormal results, only 16 went on to see an eye care provider."
     ],
     "sources": [
       {
@@ -1292,21 +1951,44 @@
           "美国药监局决定日期",
           "FDA decision record"
         ],
-        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN180001"
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN180001",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "FDA 分类档案 DEN180001 中的 Decision Date 为 2018 年 4 月 11 日。",
+          "The FDA classification record for DEN180001 lists a decision date of 11 April 2018."
+        ],
+        "group": "idx-dr-fda"
       },
       {
         "label": [
           "设备用途与限制",
           "FDA indications and limitations"
         ],
-        "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf"
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "同一 FDA 审评的适用范围和限制章节，列明适用人群与检测目标。",
+          "The indications and limitations sections of the same FDA review define eligible patients and the screening target."
+        ],
+        "group": "idx-dr-fda"
       },
       {
         "label": [
           "基层诊所关键试验",
           "Pivotal primary care trial"
         ],
-        "url": "https://www.nature.com/articles/s41746-018-0040-6"
+        "url": "https://www.nature.com/articles/s41746-018-0040-6",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Abràmoff 等，2018 年《npj Digital Medicine》。研究人群与图 1 区分 900 名入组者及 819 名可完整分析者。",
+          "Abràmoff et al., npj Digital Medicine, 2018. “Study population” and Figure 1 distinguish 900 enrollees from 819 fully analyzable participants."
+        ]
       }
     ]
   },
@@ -1333,24 +2015,61 @@
     "sources": [
       {
         "label": [
-          "欧盟委员会适用日期",
-          "European Commission timeline"
+          "欧盟公报 · 第 22 条",
+          "Official Journal of the EU · Article 22"
         ],
-        "url": "https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en"
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "欧盟条例 2016/679 第 22 条第 1–3 款，规定适用条件、例外和人工介入等保障。",
+          "Regulation (EU) 2016/679, Article 22(1)–(3). Scope, exceptions and safeguards including human intervention."
+        ],
+        "group": "gdpr-22"
       },
       {
         "label": [
-          "条例第 22 条",
-          "Article 22"
+          "欧盟委员会适用日期",
+          "European Commission timeline"
         ],
-        "url": "https://gdpr-info.eu/art-22-gdpr/"
+        "url": "https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "欧盟委员会法律框架说明，区分条例于 2016 年生效和 2018 年 5 月 25 日开始适用。",
+          "The European Commission distinguishes entry into force in 2016 from application on 25 May 2018."
+        ]
+      },
+      {
+        "label": [
+          "第 22 条转录",
+          "Article 22 transcription"
+        ],
+        "url": "https://gdpr-info.eu/art-22-gdpr/",
+        "type": "other",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "GDPR-Info 的第 22 条英文转录，便于逐款核对，官方文本见 EUR-Lex。",
+          "GDPR-Info’s English transcription of Article 22 is a reading aid. EUR-Lex carries the official text."
+        ],
+        "group": "gdpr-22"
       },
       {
         "label": [
           "欧盟法院征信评分判决",
           "EU court on credit scoring"
         ],
-        "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230186en.pdf"
+        "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230186en.pdf",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "欧盟法院第 186/23 号新闻稿，2023 年 12 月 7 日。SCHUFA 征信评分须对授信决定具有决定性作用。",
+          "CJEU press release 186/23, 7 December 2023. It specifies the decisive role of SCHUFA scores in lending."
+        ]
       }
     ]
   },
@@ -1379,21 +2098,42 @@
           "BERT 原始论文",
           "BERT paper"
         ],
-        "url": "https://arxiv.org/abs/1810.04805"
+        "url": "https://arxiv.org/abs/1810.04805v2",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Devlin 等，2018 年 10 月 11 日首发，2019 年 v2 摘要。解释如何同时使用左右文。",
+          "Devlin et al., first posted 11 October 2018. The 2019 v2 abstract explains the use of both left and right contexts."
+        ]
       },
       {
         "label": [
           "谷歌签证查询示例",
           "Google visa query example"
         ],
-        "url": "https://blog.google/products/search/search-language-understanding-bert/"
+        "url": "https://blog.google/products/search/search-language-understanding-bert/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌 2019 年搜索公告，巴西旅客签证查询示例说明 BERT 如何处理介词。",
+          "Google’s 2019 search announcement illustrates how BERT handles a preposition in a Brazilian traveler’s visa query."
+        ]
       },
       {
         "label": [
           "谷歌 2020 年使用范围",
           "Google deployment in 2020"
         ],
-        "url": "https://blog.google/products/search/search-on/"
+        "url": "https://blog.google/products/search/search-on/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌 2020 年搜索公告，BERT 的覆盖范围按英语查询计算。",
+          "Google’s 2020 search announcement measures the extent of BERT use in English queries."
+        ]
       }
     ]
   },
@@ -1423,7 +2163,28 @@
           "分阶段发布报告及附录",
           "Staged release report and appendices"
         ],
-        "url": "https://arxiv.org/pdf/1908.09203"
+        "url": "https://arxiv.org/pdf/1908.09203v2",
+        "type": "working",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Solaiman 等，2019 年 11 月 v2 报告第 10 页及注 9。约 66% 的可信评价来自人工挑选的样本。",
+          "Solaiman et al., November 2019 report v2, page 10 and note 9. The 66% credibility figure applies to handpicked outputs."
+        ]
+      },
+      {
+        "label": [
+          "OpenAI · 完整模型发布",
+          "OpenAI · full model release"
+        ],
+        "url": "https://openai.com/index/gpt-2-1-5b-release/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "OpenAI 于 2019 年 11 月 5 日公布 15 亿参数版本，标志分阶段发布结束。",
+          "OpenAI’s announcement of the 1.5-billion-parameter model on 5 November 2019 documents the final release."
+        ]
       }
     ]
   },
@@ -1450,17 +2211,45 @@
     "sources": [
       {
         "label": [
+          "经合组织理事会建议原文",
+          "OECD Council recommendation"
+        ],
+        "url": "https://legalinstruments.oecd.org/public/doc/648/648.en.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "OECD/LEGAL/0449 第 3 页记录 2019 年 5 月 22 日的通过日期，现行汇编含后续修订。",
+          "OECD/LEGAL/0449, p. 3, records adoption on 22 May 2019. The consolidated text includes later revisions."
+        ]
+      },
+      {
+        "label": [
           "经合组织人工智能原则",
           "OECD AI Principles"
         ],
-        "url": "https://oecd.ai/en/ai-principles"
+        "url": "https://oecd.ai/en/ai-principles",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "经合组织 AI 原则概览，记载 2019 年 5 月通过及 2024 年 5 月修订。",
+          "The OECD overview records adoption in May 2019 and revision in May 2024."
+        ]
       },
       {
         "label": [
           "经合组织定义修订说明",
           "OECD definition update"
         ],
-        "url": "https://oecd.ai/en/wonk/ai-system-definition-update"
+        "url": "https://oecd.ai/en/wonk/ai-system-definition-update",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Russell、Grobelnik 与 Perset，2023 年 11 月。作者对照新旧定义，标明新增的“内容”。",
+          "Russell, Grobelnik and Perset, November 2023. Their comparison identifies the addition of “content” to the definition."
+        ]
       }
     ]
   },
@@ -1481,23 +2270,54 @@
       "Which patients with chronic conditions should receive extra care? Ziad Obermeyer and colleagues reported in Science that a widely used US algorithm ranked patients by predicted medical spending. The design treated higher spending as a sign of greater illness, overlooking differences in access to care among people with similar needs."
     ],
     "now": [
-      "病情相近时，黑人患者的医疗开支较低。结果在风险评分相同的一组人中，黑人患者实际病情更重。研究者估计，这种计分方式使入选额外照护的黑人患者人数减少了一半以上。他们改用健康需求作为预测目标后，测试中的这项差异消失了。\n\n三十多年前，[伦敦一所医学院的招生程序](#st-georges-admissions)照搬评审人员的取舍，复制了他们的偏见。在美国这项研究中，病情相近的人获得的医疗服务有多有少，差别体现在账单上，账单又影响了他们下一次获得照护的机会。",
-      "Less was spent on Black patients at similar levels of illness. As a result, among patients with the same risk score, Black patients were sicker. The researchers estimated that using spending as a proxy cut the number of Black patients flagged for extra care by more than half. Predicting health needs directly removed that disparity in their test.\n\nMore than three decades earlier, [a London medical school’s admissions program](#st-georges-admissions) reproduced bias by copying reviewers’ decisions. In the US study, patients with similar health needs received different amounts of care. The resulting differences in their bills then affected their chances of receiving extra care."
+      "病情相近时，黑人患者的医疗开支较低。结果在风险评分相同的一组人中，黑人患者实际病情更重。以风险评分最高的 3% 为自动入选范围，入选者中有 17.7% 是黑人。研究者模拟了按慢性病数量消除同分患者病情差异的情形，估计这一占比会升至 46.5%。研究没有观察到调整政策后实际接受照护的人数。\n\n三十多年前，[伦敦一所医学院的招生程序](#st-georges-admissions)照搬评审人员的取舍，复制了他们的偏见。在美国这项研究中，病情相近的人获得的医疗服务有多有少，差别体现在账单上，账单又影响了他们下一次获得照护的机会。",
+      "Less was spent on Black patients at similar levels of illness. As a result, among patients with the same risk score, Black patients were sicker. Black patients accounted for 17.7% of those automatically selected at the top 3% risk threshold. Researchers simulated removing the gap in chronic disease counts at a given score. They estimated that the share would rise to 46.5%. The study did not measure care received after a policy change.\n\nMore than three decades earlier, [a London medical school’s admissions program](#st-georges-admissions) reproduced bias by copying reviewers’ decisions. In the US study, patients with similar health needs received different amounts of care. The resulting differences in their bills then affected their chances of receiving extra care."
     ],
     "sources": [
+      {
+        "label": [
+          "伯克利法学院存档 · 原文图 1B",
+          "Berkeley Law · full paper, Fig. 1B"
+        ],
+        "url": "https://www.law.berkeley.edu/wp-content/uploads/archive/2025/09/Obermeyer-Science-Dissecting-Racial-Bias-in-Algorithm-used-to-manage-the-health-of-populations.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Obermeyer 等，2019 年《科学》第 449 页图 1B 及正文。以第 97 百分位为门槛，模拟入选人群构成。",
+          "Obermeyer et al., Science, 2019, p. 449, discussion of Figure 1B. The simulation uses the 97th percentile as the selection threshold."
+        ],
+        "group": "health-cost-study"
+      },
       {
         "label": [
           "《科学》医疗算法研究",
           "Science study of health risk prediction"
         ],
-        "url": "https://doi.org/10.1126/science.aax2342"
+        "url": "https://doi.org/10.1126/science.aax2342",
+        "type": "paper",
+        "role": "both",
+        "access": "metadata",
+        "note": [
+          "Obermeyer 等，2019 年《科学》第 366 卷，447–453 页。经 PubMed 核对题录。",
+          "Obermeyer et al., Science 366, 447–453, 2019. Bibliographic details checked against PubMed."
+        ],
+        "group": "health-cost-study"
       },
       {
         "label": [
           "PubMed · 论文摘要",
           "PubMed · abstract"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "同一研究的 PubMed 摘要。17.7% 和 46.5% 比较实际分配和纠偏估算，未观察到政策实施后的结果。",
+          "PubMed abstract of the same study. The 17.7% and 46.5% figures compare the allocation with a modeled correction, without observing a policy rollout."
+        ],
+        "group": "health-cost-study"
       }
     ]
   }

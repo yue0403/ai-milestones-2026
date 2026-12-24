@@ -12,8 +12,8 @@
     "Can AI help new hires learn faster while making a first job harder to find? Can students solve a problem once the hints disappear? Follow the timeline or choose a topic to see how each event changed daily life."
   ],
   "method": [
-    "日期对应事件发生的时间。后续研究和随访结果写在相关事件下，可能的影响另行标明。“待观察”表示该领域的结果还缺少证据。最后一个时期从 2025 年 5 月 19 日起算。",
-    "Dates refer to the original events. Each entry brings together later findings and follow-up studies. Possible effects are labeled separately. “Pending evidence” means an outcome in that field remains unverified. The final period starts on 19 May 2025."
+    "按事件发生时间排列，后续证据补回原条目。展开“来源与核对说明”可查资料用途、版本和核对范围。“待观察”表示该领域还缺少结果证据。编者对照和未来推断单独标出。",
+    "Entries are dated by event. Later findings appear alongside them. Open “Sources and checks” for the role, edition and review scope of each reference. “Pending evidence” marks unverified outcomes. Editorial comparisons and possible effects are labeled separately."
   ],
   "kinds": [
     [
@@ -425,5 +425,106 @@
   "pendingNote": [
     "“待观察”表示该事件对本主题的影响尚待验证。",
     "“Pending evidence” marks an effect on this topic that has yet to be established."
-  ]
+  ],
+  "evidence": {
+    "reviewDate": "2026-12-24",
+    "type": {
+      "paper": [
+        "研究论文",
+        "Research paper"
+      ],
+      "working": [
+        "工作稿或预印本",
+        "Working paper or preprint"
+      ],
+      "official": [
+        "官方文件或统计",
+        "Official record or statistics"
+      ],
+      "company": [
+        "企业披露",
+        "Company account"
+      ],
+      "archive": [
+        "原始档案",
+        "Primary document"
+      ],
+      "history": [
+        "回顾与解读",
+        "Retrospective or commentary"
+      ],
+      "media": [
+        "新闻报道",
+        "News report"
+      ],
+      "other": [
+        "其他资料",
+        "Other source"
+      ]
+    },
+    "role": {
+      "event": [
+        "事件经过",
+        "Event"
+      ],
+      "effect": [
+        "后续影响",
+        "Effects"
+      ],
+      "both": [
+        "事件与影响",
+        "Event and effects"
+      ],
+      "update": [
+        "出版记录",
+        "Publication history"
+      ]
+    },
+    "access": {
+      "text": [
+        "已核对相关段落",
+        "Relevant passages checked"
+      ],
+      "abstract": [
+        "仅核对摘要",
+        "Abstract checked only"
+      ],
+      "metadata": [
+        "仅核对题录",
+        "Bibliographic details only"
+      ],
+      "unverified": [
+        "原文待核",
+        "Original not yet checked"
+      ]
+    },
+    "summary": [
+      "来源与核对说明",
+      "Sources and checks"
+    ],
+    "comparison": [
+      "编者对照",
+      "Editorial comparison"
+    ],
+    "forecast": [
+      "潜在影响（编者推断）",
+      "Possible effects (editorial assessment)"
+    ],
+    "corporate": [
+      "影响仅据企业披露",
+      "Effects reported by companies only"
+    ],
+    "limited": [
+      "影响证据仅核到摘要",
+      "Effects checked in abstracts only"
+    ],
+    "pending": [
+      "影响依据待补核",
+      "Evidence for effects needs review"
+    ],
+    "shared": [
+      "同源组",
+      "Source group"
+    ]
+  }
 }

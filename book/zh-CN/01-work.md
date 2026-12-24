@@ -11,7 +11,7 @@
 | 时间 | 事件 |
 | :--- | :--- |
 | <a name="unimate"></a>1961 | [Unimate 接手高温铸件搬运](../../zh-CN.md#unimate) |
-| <a name="meteo"></a>1977-03 | [加拿大让机器协助翻译天气预报](../../zh-CN.md#meteo) |
+| <a name="meteo"></a>1977-05-25 | [METEO 开始翻译加拿大两地的天气预报](../../zh-CN.md#meteo) |
 | <a name="xcon"></a>1980-01 | [专家系统开始配置商业电脑订单](../../zh-CN.md#xcon) |
 | <a name="alvey-programme"></a>1983 | [英国阿尔维计划推动大学与企业合作](../../zh-CN.md#alvey-programme) |
 | <a name="cheque-readers"></a>1996-06 | [银行开始大规模自动读取支票金额](../../zh-CN.md#cheque-readers) |

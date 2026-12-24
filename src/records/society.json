@@ -25,21 +25,42 @@
           "安卓功能更新",
           "Android release notes"
         ],
-        "url": "https://blog.google/products-and-platforms/platforms/android/accessibility-updates-help-tech-work-everyone/"
+        "url": "https://blog.google/products-and-platforms/platforms/android/accessibility-updates-help-tech-work-everyone/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "谷歌，2020-05-21。Live Transcribe 更新清单列出自定义词表和姓名振动提醒。",
+          "Google, 21 May 2020. The Live Transcribe feature list covers custom vocabulary and name alerts."
+        ]
       },
       {
         "label": [
           "谷歌使用数据与访谈",
           "Google usage figures and interview"
         ],
-        "url": "https://blog.google/company-news/outreach-and-initiatives/accessibility/world-hearing-day-2022/"
+        "url": "https://blog.google/company-news/outreach-and-initiatives/accessibility/world-hearing-day-2022/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌，2022 年世界听力日。使用者谈口罩与读唇困难，日活人数是整款应用的公司统计。",
+          "Google, World Hearing Day 2022. A user describes masks and lipreading. Daily use covers the entire app."
+        ]
       },
       {
         "label": [
           "疫情期间的家庭探访",
           "A family visit during the pandemic"
         ],
-        "url": "https://blog.google/company-news/inside-google/googlers/family-live-transcribe-covid-19/"
+        "url": "https://blog.google/company-news/inside-google/googlers/family-live-transcribe-covid-19/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌，2020-06-12。受访家庭讲述就医时核对字幕的经历，无法代表所有用户。",
+          "Google, 12 June 2020. One family describes checking captions during medical appointments."
+        ]
       }
     ]
   },
@@ -69,21 +90,42 @@
           "红十字国际委员会立场文件",
           "ICRC position paper"
         ],
-        "url": "https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems"
+        "url": "https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "红十字国际委员会，2021-05-12。结尾列明主张禁止或限制的情形，这是立场文件。",
+          "ICRC, 12 May 2021. The closing recommendations set out proposed prohibitions and limits."
+        ]
       },
       {
         "label": [
           "联合国与红十字国际委员会联合呼吁",
           "Joint UN and ICRC appeal"
         ],
-        "url": "https://www.icrc.org/en/document/joint-call-un-and-icrc-establish-prohibitions-and-restrictions-autonomous-weapons-systems"
+        "url": "https://www.icrc.org/en/document/joint-call-un-and-icrc-establish-prohibitions-and-restrictions-autonomous-weapons-systems",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "联合呼吁，2023-10-05。末段呼吁到 2026 年完成谈判，未订立条约。",
+          "Joint appeal, 5 October 2023. The closing call to conclude negotiations by 2026 did not create a treaty."
+        ]
       },
       {
         "label": [
           "联合国裁军事务厅对自主性与 AI 的说明",
           "UN disarmament office on autonomy and AI"
         ],
-        "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/lethal-autonomous-weapon-systems"
+        "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/lethal-autonomous-weapon-systems",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "联合国裁军事务厅的致命自主武器资料页。用于界定术语及追溯各方文件。",
+          "UNODA, lethal autonomous weapons overview. See the terminology and document list for the policy context."
+        ]
       }
     ]
   },
@@ -114,21 +156,42 @@
           "建议书原文",
           "Text of the recommendation"
         ],
-        "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+        "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "联合国教科文组织，巴黎。通过日期栏载明 2021-11-23，正文列出成员国政策行动。",
+          "UNESCO, Paris. The adoption field gives 23 November 2021. See also the policy action areas."
+        ]
       },
       {
         "label": [
           "国家准备度评估方法",
           "Readiness assessment methodology"
         ],
-        "url": "https://www.unesco.org/ethics-ai/en/ram"
+        "url": "https://www.unesco.org/ethics-ai/en/ram",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "联合国教科文组织的国家准备度评估方法说明，列出政策评估的用途及参与国。",
+          "UNESCO’s Readiness Assessment Methodology explains the policy review and lists participating countries."
+        ]
       },
       {
         "label": [
           "哥伦比亚评估记录",
           "Colombia’s assessment"
         ],
-        "url": "https://www.unesco.org/en/articles/ai-readiness-assessment-methodology-colombia"
+        "url": "https://www.unesco.org/en/articles/ai-readiness-assessment-methodology-colombia",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "联合国教科文组织哥伦比亚案例。参与人数和培训涉及的机构数来自项目方记录。",
+          "UNESCO’s Colombia case study reports participation, training and agency counts from the programme."
+        ]
       }
     ]
   },
@@ -157,7 +220,14 @@
           "哈佛物理课随机交叉试验",
           "Harvard physics crossover trial"
         ],
-        "url": "https://www.nature.com/articles/s41598-025-97652-6"
+        "url": "https://www.nature.com/articles/s41598-025-97652-6",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Kestin 等，2025，结果部分。194 人是课程人数，两种教学条件下实际纳入的课后测验分别为 142 和 174 份。",
+          "Kestin et al., 2025, Results. The course had 194 students. The post-test medians use 142 AI and 174 classroom observations."
+        ]
       }
     ],
     "season": [
@@ -191,7 +261,14 @@
           "《自然·机器智能》同伴互助试验",
           "Nature Machine Intelligence peer support trial"
         ],
-        "url": "https://www.nature.com/articles/s42256-022-00593-2"
+        "url": "https://www.nature.com/articles/s42256-022-00593-2",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Sharma 等，2023，摘要及图 1、2 的公开说明。19.6% 是总体差异，38.9% 限于自述有困难的子组。",
+          "Sharma et al., 2023, abstract and public captions for Figs. 1–2. The 38.9% figure is for a subgroup, compared with 19.6% overall."
+        ]
       }
     ]
   },
@@ -220,7 +297,30 @@
           "《科学报告》两项交流实验",
           "Scientific Reports communication experiments"
         ],
-        "url": "https://www.nature.com/articles/s41598-023-30938-9"
+        "url": "https://www.nature.com/articles/s41598-023-30938-9",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Hohenstein 等，2023。第一项实验的 219 对参与者及实际使用和感知使用的分析。",
+          "Hohenstein et al., 2023. Study 1 reports 219 pairs. See separate analyses for actual and perceived use."
+        ],
+        "group": "smart-replies"
+      },
+      {
+        "label": [
+          "期刊勘误 · 资助信息",
+          "Publisher correction on funding"
+        ],
+        "url": "https://www.nature.com/articles/s41598-023-43601-0",
+        "type": "paper",
+        "role": "update",
+        "access": "text",
+        "note": [
+          "2023-10-03，出版方补列原文遗漏的研究资助声明。",
+          "3 October 2023. The publisher restored the funding statement omitted from the original version."
+        ],
+        "group": "smart-replies"
       }
     ],
     "potentialTopics": [
@@ -257,7 +357,30 @@
           "《自然》全球海洋工业活动地图",
           "Nature map of industrial activity at sea"
         ],
-        "url": "https://www.nature.com/articles/s41586-023-06825-8"
+        "url": "https://www.nature.com/articles/s41586-023-06825-8",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Paolo 等，2024。卫星探测与船舶追踪数据比对，72% 至 76% 为工业渔船的估计范围。",
+          "Paolo et al., 2024. Satellite detections compared with tracking records. The 72–76% range is an estimate for industrial fishing vessels."
+        ],
+        "group": "fishing-vessels"
+      },
+      {
+        "label": [
+          "作者勘误 · 方法公式",
+          "Author correction to a formula"
+        ],
+        "url": "https://www.nature.com/articles/s41586-024-07123-7",
+        "type": "paper",
+        "role": "update",
+        "access": "text",
+        "note": [
+          "2024-02-02。更正作者姓名及方法部分 SAR 与 AIS 匹配公式的一个符号，本文依据更新后的论文。",
+          "2 February 2024. A name and a symbol in the SAR and AIS integration method were corrected. The figures here follow the updated paper."
+        ],
+        "group": "fishing-vessels"
       }
     ]
   },
@@ -291,21 +414,45 @@
           "临床试验登记与日期",
           "Trial registry and dates"
         ],
-        "url": "https://clinicaltrials.gov/study/NCT06013137"
+        "url": "https://clinicaltrials.gov/study/NCT06013137",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "ClinicalTrials.gov 登记 NCT06013137。实际启动日为 2024-03-11，入组人数为 210。",
+          "ClinicalTrials.gov NCT06013137. Actual start on 11 March 2024, actual enrollment of 210."
+        ],
+        "group": "therabot-rct"
       },
       {
         "label": [
           "《NEJM AI》随机试验",
           "NEJM AI randomized trial"
         ],
-        "url": "https://doi.org/10.1056/AIoa2400802"
+        "url": "https://doi.org/10.1056/AIoa2400802",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "2025 年《NEJM AI》试验摘要。比较的是使用组和等待组在第 4、8 周的症状评分变化。",
+          "NEJM AI, 2025, trial abstract. Symptom score changes at weeks 4 and 8 were compared with a waitlist."
+        ],
+        "group": "therabot-rct"
       },
       {
         "label": [
           "PubMed · 论文摘要",
           "PubMed · abstract"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42932588/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42932588/",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "PMID 42932588。与期刊链接为同一篇论文，核对摘要中的组别和随访结果。",
+          "PMID 42932588. The same trial abstract supplies the comparison groups and follow-up outcomes."
+        ],
+        "group": "therabot-rct"
       }
     ],
     "potentialTopics": [
@@ -330,8 +477,8 @@
       "When a student makes a mistake, a tutor can give the answer or first ask where the student got stuck. In a southern US school district, randomly selected online tutors gained access to Tutor CoPilot. During lessons it suggested questions and explanations. The tutors decided which ideas to use in their own replies."
     ],
     "now": [
-      "试验从 3 月 27 日持续到 5 月 17 日。对照组学生的课末测验通过率为 62%，老师可用助手的一组为 66%，相差四个百分点。原本评分较低的辅导老师所带学生提高了九个百分点。工具直接帮助的是老师，研究衡量的是学生当堂掌握了多少。\n\n在[土耳其一所高中的实验](#math-tutors)中，学生直接向 AI 提问。两组练习成绩都比对照组高，但撤掉工具后，普通助手组考得更差。美国这次试验由老师决定怎样提示学生。两项试验测验的时点不同，课末答对一道题，还不能说明过几周能独立解决同类问题。",
-      "The trial ran from 27 March to 17 May. Students passed end-of-session checks 62% of the time in the control group and 66% when their tutors had access, a four-percentage-point gap. The gain was nine points for students of lower-rated tutors. The tutors received the assistance, and the measured outcome was their students’ immediate mastery.\n\nIn [a Turkish high school](#math-tutors), students consulted AI directly. Both AI groups did better in practice, but the group with a general-purpose assistant fell behind the control group when tested without it. In the US trial a tutor chose what hints to give. A quiz at the end of class leaves open how well students could solve a similar problem independently weeks later."
+      "试验从 3 月 27 日持续到 5 月 17 日。按老师最初的随机分组计算，对照组的课末测验通过率为 61.7%。老师获准使用助手后，学生的通过率估计提高了 4 个百分点。原本评分较低的辅导老师所带学生提高了 9 个百分点。研究衡量的是当堂表现。\n\n在[土耳其一所高中的实验](#math-tutors)中，学生直接向 AI 提问。两组练习成绩都比对照组高，但撤掉工具后，普通助手组考得更差。美国这次试验由老师决定怎样提示学生。两项试验测验的时点不同，课末答对一道题，还不能说明过几周能独立解决同类问题。",
+      "The trial ran from 27 March to 17 May. The control group passed 61.7% of end-of-session checks. Assigning tutors access to the assistant increased the estimated pass rate by four percentage points overall and nine points for students of lower-rated tutors. The outcome was performance at the end of a lesson.\n\nIn [a Turkish high school](#math-tutors), students consulted AI directly. Both AI groups did better in practice, but the group with a general-purpose assistant fell behind the control group when tested without it. In the US trial a tutor chose what hints to give. A quiz at the end of class leaves open how well students could solve a similar problem independently weeks later."
     ],
     "sources": [
       {
@@ -339,14 +486,30 @@
           "研究版本与首次公开日期",
           "Study and publication history"
         ],
-        "url": "https://arxiv.org/abs/2410.03017"
+        "url": "https://arxiv.org/abs/2410.03017v3",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Wang 等，2024-10-03 首次公开。采用 2026-10-10 的第 3 版，摘要区分总体和子组。",
+          "Wang et al., first posted 3 October 2024. Version 3, 10 October 2026, distinguishes the average and subgroup effects."
+        ],
+        "group": "tutor-copilot"
       },
       {
         "label": [
           "课堂实施时间与测验结果",
           "Trial dates and exit-ticket results"
         ],
-        "url": "https://arxiv.org/html/2410.03017v3"
+        "url": "https://arxiv.org/html/2410.03017v3",
+        "type": "working",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "第 3 版表 1，A 栏最后一列。对照均值 0.617，分配到使用组的估计效应为 0.040。",
+          "Version 3, Table 1, panel A, last column. Control mean 0.617 and estimated intent-to-treat effect 0.040."
+        ],
+        "group": "tutor-copilot"
       }
     ]
   },
@@ -377,7 +540,14 @@
           "西门子与蒂森克虏伯应用案例",
           "Siemens and thyssenkrupp case study"
         ],
-        "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai"
+        "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "西门子，2024 年 10 月。产品上市时间、企业使用数及蒂森克虏伯案例均为供应商披露。",
+          "Siemens, October 2024. The vendor reports the release month, customer count and thyssenkrupp use case."
+        ]
       }
     ]
   },
@@ -398,8 +568,8 @@
       "Two people may believe the same conspiracy theory for entirely different reasons. A general fact-check might miss the point each finds persuasive. Researchers asked participants to describe a claim they believed and the evidence behind it. GPT-4 Turbo then engaged them in three rounds of dialogue addressing the reasons they had given."
     ],
     "now": [
-      "对话后，参与者对自己所述阴谋论的相信程度平均下降约 20%，两个月后再次测量时仍能观察到变化。这个比例描述的是信念强度的平均变化。要知道一条消息是否因此传播得更慢，还需要观察人们在真实社交网络上转发了什么。",
-      "After the conversations, participants’ reported belief in their chosen theory declined by about 20% on average. The change was still detectable two months later. The percentage describes the average strength of belief. Determining whether a claim spread more slowly would require observing what people actually shared on social networks."
+      "2024 年论文报告，参加者对自己所述阴谋论的相信程度平均下降约 20%，两个月后仍能测到差异。2026 年 6 月，《科学》编辑部指出，样本筛选和公开数据的合并存在问题，10 月期刊刊登了勘误。这里保留原论文当时报告的数字，更正后的精确幅度仍待核对。实验测量了个人信念，无法据此得出谣言传播量减少了多少。",
+      "In 2024 the authors reported an average decline of about 20% in belief in the chosen theory, with a difference still detectable two months later. In June 2026 Science flagged issues with sample screening and the merging of public data. An erratum followed in October. The 20% figure is the original report. The exact corrected estimate remains to be checked. The experiment measured personal belief, leaving changes in actual circulation unknown."
     ],
     "sources": [
       {
@@ -407,21 +577,60 @@
           "《科学》实验论文",
           "Science study"
         ],
-        "url": "https://doi.org/10.1126/science.adq1814"
+        "url": "https://doi.org/10.1126/science.adq1814",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Costello 等，2024 年《科学》摘要。约 20% 是原报告的平均相对变化，后有勘误。",
+          "Costello et al., Science, 2024, abstract. About 20% was the originally reported relative change. A correction followed."
+        ],
+        "group": "beliefs"
       },
       {
         "label": [
           "2026 年 10 月勘误",
           "October 2026 correction"
         ],
-        "url": "https://doi.org/10.1126/science.aem1178"
+        "url": "https://doi.org/10.1126/science.aem1178",
+        "type": "paper",
+        "role": "update",
+        "access": "metadata",
+        "note": [
+          "《科学》，2026-10-22，勘误 eaem1178。已核对与原文的对应关系，未核到更正后的全部数值。",
+          "Science, 22 October 2026, erratum eaem1178. The correction is linked to this paper. Revised estimates have not all been checked."
+        ],
+        "group": "beliefs"
       },
       {
         "label": [
           "麻省理工学院研究说明",
           "MIT research summary"
         ],
-        "url": "https://mitsloan.mit.edu/press/can-ai-talk-us-out-conspiracy-theories"
+        "url": "https://mitsloan.mit.edu/press/can-ai-talk-us-out-conspiracy-theories",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "麻省理工学院斯隆管理学院，2024 年研究说明。转述作者的早期结果，早于勘误。",
+          "MIT Sloan’s 2024 account summarizes the researchers’ early results and predates the correction."
+        ],
+        "group": "beliefs"
+      },
+      {
+        "label": [
+          "编辑部说明 · 2026 年 6 月",
+          "Editorial notice · June 2026"
+        ],
+        "url": "https://www.eurekalert.org/news-releases/1131247",
+        "type": "archive",
+        "role": "update",
+        "access": "text",
+        "note": [
+          "美国科学促进会，2026-06-11。编辑说明列出筛选规则和数据合并的问题，后续另见 10 月勘误。",
+          "AAAS, 11 June 2026. The editorial notice identifies screening and data-merging issues. See also the October correction."
+        ],
+        "group": "beliefs"
       }
     ]
   },
@@ -451,14 +660,30 @@
           "研究摘要与版本记录",
           "Study abstract and revisions"
         ],
-        "url": "https://arxiv.org/abs/2503.17473"
+        "url": "https://arxiv.org/abs/2503.17473v2",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Fang 等，2025 年第 2 版。摘要列出随机分配的对话条件和四项自报结果。",
+          "Fang et al., version 2, 2025. The abstract gives the randomized conversation conditions and four self-reported outcomes."
+        ],
+        "group": "chatbot-trial"
       },
       {
         "label": [
           "研究时间和参与者分析",
           "Study timing and participant analysis"
         ],
-        "url": "https://arxiv.org/html/2503.17473v2"
+        "url": "https://arxiv.org/html/2503.17473v2",
+        "type": "working",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "第 2 版方法及结果。入组 2,539 人，完成 981 人。实际聊天时长由参与者选择。",
+          "Version 2, methods and results. Of 2,539 enrolled, 981 finished. Participants chose how long to chat beyond the minimum."
+        ],
+        "group": "chatbot-trial"
       }
     ]
   },
@@ -488,7 +713,28 @@
           "联合国裁军事务厅决议与报告档案",
           "UN disarmament office resolution and report archive"
         ],
-        "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/artificial-intelligence-military-domain"
+        "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/artificial-intelligence-military-domain",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "联合国裁军事务厅，联大工作及各方提交意见栏目。后续秘书长报告编号 A/80/78。",
+          "UNODA’s General Assembly and submissions sections link to the follow-up report A/80/78."
+        ]
+      },
+      {
+        "label": [
+          "联大第 79/239 号决议原文",
+          "UN resolution 79/239"
+        ],
+        "url": "https://digitallibrary.un.org/record/4071348/files/A_RES_79_239-EN.pdf",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "联合国大会，2024-12-24。序言重申国际法适用，正文要求征求各方意见并提出报告。",
+          "UN General Assembly, 24 December 2024. The preamble affirms applicable law. The resolution requests views and a report."
+        ]
       }
     ],
     "potentialTopics": [
@@ -529,21 +775,45 @@
           "航班试验预印本",
           "Flight trial preprint"
         ],
-        "url": "https://arxiv.org/abs/2603.06909"
+        "url": "https://arxiv.org/abs/2603.06909v1",
+        "type": "working",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Sankar 等，2026-03-06 预印本。摘要区分获准避让与实际按方案飞行的航班。",
+          "Sankar et al., preprint of 6 March 2026. The abstract distinguishes eligible flights from those following the plan."
+        ],
+        "group": "contrail-trial"
       },
       {
         "label": [
           "谷歌与美国航空项目说明",
           "Google and American Airlines project overview"
         ],
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-research/"
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-research/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌项目说明。62% 对应实际按避让计划飞行的子组，沿用同一次试验。",
+          "Google’s project account reports 62% for the subgroup that followed the avoidance plan in the same trial."
+        ],
+        "group": "contrail-trial"
       },
       {
         "label": [
           "试验全文 · 第三节",
           "Full preprint · Section 3"
         ],
-        "url": "https://arxiv.org/html/2603.06909v1"
+        "url": "https://arxiv.org/html/2603.06909v1",
+        "type": "working",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "第 1 版，试验设计及结果。核对 17 周、1,232 个获准航班、112 个按计划飞行航班和机型不平衡。",
+          "Version 1, design and results. See the 17 weeks, 1,232 eligible flights, 112 flown as planned and aircraft-type imbalance."
+        ],
+        "group": "contrail-trial"
       }
     ],
     "potentialTopics": [
@@ -576,7 +846,28 @@
           "经合组织框架及首批报告分析",
           "OECD framework and analysis of early reports"
         ],
-        "url": "https://oecd.ai/en/hiroshima"
+        "url": "https://oecd.ai/en/hiroshima",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "经合组织，广岛 AI 进程页面。框架于 2025 年 2 月推出，机构自愿提交报告。",
+          "OECD Hiroshima AI Process page. The voluntary reporting framework launched in February 2025."
+        ]
+      },
+      {
+        "label": [
+          "经合组织 · 首批报告分析",
+          "OECD analysis of initial reports"
+        ],
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/09/how-are-ai-developers-managing-risks_fbaeb3ad/658c2ad6-en.pdf",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "经合组织《人工智能论文》第 45 号，2025 年 9 月。摘要说明初步分析涵盖 20 家机构的自报材料。",
+          "OECD Artificial Intelligence Papers No. 45, September 2025. The abstract describes an initial analysis of 20 organizations’ self-reports."
+        ]
       }
     ]
   },
@@ -610,14 +901,30 @@
           "CHI 论文与调查方法",
           "CHI paper and survey methods"
         ],
-        "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+        "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Lee 等，CHI 2025。微软研究院收录的摘要列出 319 名工作者、936 个案例及自报关联。",
+          "Lee et al., CHI 2025. Microsoft Research hosts the abstract reporting 319 workers, 936 examples and self-reported associations."
+        ],
+        "group": "chi-thinking"
       },
       {
         "label": [
           "CHI · 会议论文",
           "CHI · paper"
         ],
-        "url": "https://doi.org/10.1145/3706598.3713778"
+        "url": "https://doi.org/10.1145/3706598.3713778",
+        "type": "paper",
+        "role": "both",
+        "access": "metadata",
+        "note": [
+          "ACM 会议论文 DOI，指向同一调查。样本与结论依据作者机构公开的摘要。",
+          "ACM proceedings DOI for the same survey. Sample and findings were checked in the authors’ institutional abstract."
+        ],
+        "group": "chi-thinking"
       }
     ],
     "potentialTopics": [
@@ -648,14 +955,45 @@
           "研究团队首次公开的论文",
           "Authors’ initial paper"
         ],
-        "url": "https://arxiv.org/abs/2504.18412"
+        "url": "https://arxiv.org/abs/2504.18412v1",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Moore 等，2025-04-25 预印本。摘要描述对语言模型和聊天工具的测试。",
+          "Moore et al., preprint of 25 April 2025. The abstract describes tests of language models and chatbots."
+        ],
+        "group": "therapy-tests"
       },
       {
         "label": [
           "斯坦福大学对五款聊天机器人的测试",
           "Stanford’s account of the five-chatbot evaluation"
         ],
-        "url": "https://hai.stanford.edu/news/exploring-the-dangers-of-ai-in-mental-health-care"
+        "url": "https://hai.stanford.edu/news/exploring-the-dangers-of-ai-in-mental-health-care",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "斯坦福大学以人为本人工智能研究院对模拟情境和五种工具的说明，未测真实就医结果。",
+          "Stanford HAI describes simulated scenarios and five tools. The tests did not measure actual care outcomes."
+        ],
+        "group": "therapy-tests"
+      },
+      {
+        "label": [
+          "ACM · 正式会议论文",
+          "ACM proceedings"
+        ],
+        "url": "https://doi.org/10.1145/3715275.3732039",
+        "type": "paper",
+        "role": "event",
+        "access": "metadata",
+        "note": [
+          "ACM FAccT 2025 正式会议记录。预印本列出的对应 DOI，未据题录推断临床影响。",
+          "ACM FAccT 2025 publication linked from the preprint. The proceedings record establishes publication only."
+        ],
+        "group": "therapy-tests"
       }
     ],
     "potentialTopics": [
@@ -689,14 +1027,28 @@
           "亚马逊部署规模与岗位需求",
           "Amazon deployment and staffing report"
         ],
-        "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+        "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "亚马逊，2025-06-30。第 100 万台机器人的交付地点和 DeepFleet 发布记录。",
+          "Amazon, 30 June 2025. The announcement identifies the destination of robot one million and introduces DeepFleet."
+        ]
       },
       {
         "label": [
           "亚马逊科学团队模型说明",
           "Amazon Science model overview"
         ],
-        "url": "https://www.amazon.science/blog/amazon-builds-first-foundation-model-for-multirobot-coordination"
+        "url": "https://www.amazon.science/blog/amazon-builds-first-foundation-model-for-multirobot-coordination",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "亚马逊科学团队，2025-08-11。文中 10% 描述机器人调度效率，未给出员工工时变化。",
+          "Amazon Science, 11 August 2025. The 10% measure covers robot deployment efficiency. Employee hours were not measured here."
+        ]
       }
     ]
   },
@@ -730,14 +1082,28 @@
           "2026 年发射记录",
           "2026 launch report"
         ],
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/"
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌研究团队，2026-07-07。后续三颗卫星的发射及传感器说明。",
+          "Google Research, 7 July 2026. Launch of three further satellites and description of their sensors."
+        ]
       },
       {
         "label": [
           "试验星首批影像",
           "First pilot satellite images"
         ],
-        "url": "https://blog.google/innovation-and-ai/technology/research/first-firesat-images/"
+        "url": "https://blog.google/innovation-and-ai/technology/research/first-firesat-images/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "谷歌研究团队，2025 年 7 月。梅德福附近火点的图注和项目方对其他卫星的比较。",
+          "Google Research, July 2025. See the Medford image caption and the project team’s comparison with other satellites."
+        ]
       }
     ],
     "potentialTopics": [
@@ -770,7 +1136,28 @@
           "美国联邦贸易委员会调查令与说明",
           "FTC orders and explanation"
         ],
-        "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions"
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国联邦贸易委员会，2025-09-11。列明七家收件企业及调查范围。",
+          "FTC, 11 September 2025. The announcement names the seven recipients and the scope of inquiry."
+        ]
+      },
+      {
+        "label": [
+          "FTC · 调查令随函",
+          "FTC order cover letter"
+        ],
+        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/AICompanioChatbot%206%28b%29CoverLetter3.pdf",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "美国联邦贸易委员会，2025-09-10。调查令随函模板列明要求提交材料的法律依据。次日公开宣布。",
+          "FTC, 10 September 2025. The cover letter for the reporting order explains the authority for the request, announced the following day."
+        ]
       }
     ]
   },
@@ -790,8 +1177,8 @@
       "Before a car body can be welded, workers or machines must place sheet metal parts precisely in fixtures that hold them still. At BMW’s Spartanburg plant in the US, a Figure humanoid repeatedly picked up parts, moved them and set them into the fixtures. In November 2025 Figure released results from 11 months of factory operation."
     ],
     "now": [
-      "据 Figure 报告，机器人累计运行超过 1,250 小时，装载超过 9 万件零件，参与了 3 万多辆 X3 的生产。硬件最常出故障的地方是前臂，团队据此修改了下一代机器人的腕部设计。车辆数字反映参与过这道工序的产量，整车仍由多道工序共同完成。\n\n1961 年，[通用汽车的机械臂](#unimate)接手取放高温铸件的工作。后来，[亚马逊的仓储机器人](#kiva)让拣货员少走了路。宝马记录了机器搬了多少零件，要算出工人省了多少力，还得知道他们原来每天搬多少次、搬多远。",
-      "Figure reported over 1,250 operating hours and more than 90,000 parts loaded, contributing to production of over 30,000 X3 vehicles. The forearm was the most frequent hardware failure point, informing the next model’s wrist design. The vehicle count covers cars that passed through this step in a much longer production process.\n\nIn 1961 a [robot arm at General Motors](#unimate) took over the handling of hot castings. Later, [Amazon’s warehouse robots](#kiva) saved pickers trips through the aisles. At BMW, gauging the physical effort saved would still require knowing how often workers had moved parts each day and how far."
+      "Figure 报告，机器人运行超过 1,250 小时，装载逾 9 万件零件，参与了 3 万多辆 X3 的生产。2026 年 2 月，宝马也报告了相近的工时和产量。Figure 写的是 11 个月的部署，宝马写的是 10 个月内的生产记录。两家公司参与了同一项目，车辆数不能用来推算节省了多少人工。\n\n1961 年，[通用汽车的机械臂](#unimate)接手取放高温铸件的工作。后来，[亚马逊的仓储机器人](#kiva)让拣货员少走了路。宝马记录了机器搬了多少零件，要算出工人省了多少力，还得知道他们原来每天搬多少次、搬多远。",
+      "Figure reported over 1,250 hours of operation and more than 90,000 parts loaded for over 30,000 X3 vehicles. In February 2026 BMW reported similar hours and output. Figure described an 11-month deployment, while BMW reported production over ten months. The two firms were partners in one project. Vehicle counts cannot establish how many hours of human labor were saved.\n\nIn 1961 a [robot arm at General Motors](#unimate) took over the handling of hot castings. Later, [Amazon’s warehouse robots](#kiva) saved pickers trips through the aisles. At BMW, gauging the physical effort saved would still require knowing how often workers had moved parts each day and how far."
     ],
     "future": [
       "如果其他工厂也能稳定运行这类设备，工人可能少做重复搬运，转而处理停机和异常。比较换线前后的工伤、维修工时和岗位培训，才能看清负担转移到了哪里。",
@@ -803,7 +1190,30 @@
           "Figure 工厂运行记录",
           "Figure deployment report"
         ],
-        "url": "https://www.figure.ai/news/production-at-bmw"
+        "url": "https://www.figure.ai/news/production-at-bmw",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Figure，2025-11-19。部署摘要列出工时、装载量和车辆数。另见前臂故障说明。",
+          "Figure, 19 November 2025. Deployment highlights give hours, parts and vehicles. See also the forearm failure account."
+        ],
+        "group": "bmw-pilot"
+      },
+      {
+        "label": [
+          "宝马集团 · 工厂回顾",
+          "BMW Group plant report"
+        ],
+        "url": "https://newsroom.bmwgroup.com/global/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "宝马集团，2026-02-27。斯帕坦堡段落回顾同一项目。合作方口径为十个月，不能当作独立测评。",
+          "BMW Group, 27 February 2026, Spartanburg section. The project partner reports a ten-month period for this pilot. This is not an independent evaluation."
+        ],
+        "group": "bmw-pilot"
       }
     ],
     "potentialTopics": [
@@ -841,14 +1251,28 @@
           "分批调整安排",
           "Rollout schedule"
         ],
-        "url": "https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/"
+        "url": "https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Character.AI，2025-11-21。文末列出美国从 11 月 24 日开始调整的计划及过渡期时限。",
+          "Character.AI, 21 November 2025. The rollout section identifies the US start on 24 November and the transition limits."
+        ]
       },
       {
         "label": [
           "2026 年平台回顾",
           "Platform’s 2026 update"
         ],
-        "url": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/"
+        "url": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Character.AI，2026-09-03。平台回顾已取消的功能，未对用户心理健康做独立评估。",
+          "Character.AI, 3 September 2026. The company describes feature removal. No independent mental health evaluation is presented."
+        ]
       }
     ],
     "potentialTopics": [

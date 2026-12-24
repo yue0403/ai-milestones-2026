@@ -8,7 +8,7 @@
 
 | 时间 | 事件 |
 | :--- | :--- |
-| <a name="meteo"></a>1977-03 | [加拿大让机器协助翻译天气预报](../../zh-CN.md#meteo) |
+| <a name="meteo"></a>1977-05-25 | [METEO 开始翻译加拿大两地的天气预报](../../zh-CN.md#meteo) |
 | <a name="data-centre-cooling"></a>2016-07-20 | [机器学习为数据中心调节制冷](../../zh-CN.md#data-centre-cooling) |
 | <a name="fishing-vessels"></a>2024-01-03 | [卫星图像揭示工业捕鱼的监测盲区](../../zh-CN.md#fishing-vessels) |
 | <a name="floods"></a>2024-03-20 | [缺少水文站的河流接入洪水预报](../../zh-CN.md#floods) |

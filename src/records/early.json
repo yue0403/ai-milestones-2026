@@ -24,28 +24,56 @@
           "麦卡洛克与皮茨 · 原始论文",
           "McCulloch and Pitts · Original paper"
         ],
-        "url": "https://link.springer.com/article/10.1007/BF02478259"
+        "url": "https://link.springer.com/article/10.1007/BF02478259",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "麦卡洛克与皮茨（1943），第 115–133 页。摘要用命题逻辑描述神经元的两种状态。",
+          "McCulloch and Pitts (1943), pp. 115–133. The abstract explains the all-or-none model in propositional logic."
+        ]
       },
       {
         "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "博物馆年表 1943 年条目说明这篇论文在神经网络研究中的地位。",
+          "The museum’s 1943 entry places the paper in the history of neural networks."
+        ]
       },
       {
         "label": [
           "瑞典皇家科学院 · 神经网络与物理学",
           "Royal Swedish Academy of Sciences · Neural networks and physics"
         ],
-        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/"
+        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院（2024）回顾从神经连接到计算机模拟的历程，未单独评估该论文的影响。",
+          "The Academy’s 2024 overview traces the shift from neural connections to computer models without isolating this paper’s impact."
+        ]
       },
       {
         "label": [
           "瑞典皇家科学院 · 2024 年物理学奖科学背景",
           "Royal Swedish Academy of Sciences · 2024 physics background"
         ],
-        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf"
+        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "诺奖物理学委员会（2024），文献 [1] 附近解释二值输入、加权求和和输出。",
+          "The Nobel Committee for Physics (2024) explains binary signals and weighted sums around reference [1]."
+        ]
       }
     ]
   },
@@ -74,14 +102,28 @@
           "麻省理工学院出版社 · 《控制论》",
           "MIT Press · Cybernetics"
         ],
-        "url": "https://mitpress.mit.edu/9780262537841/cybernetics/"
+        "url": "https://mitpress.mit.edu/9780262537841/cybernetics/",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "MIT 出版社在再版说明中确认 1948 年初版，介绍生物与机械系统的反馈。",
+          "MIT Press dates the first edition to 1948 and explains feedback in biological and mechanical systems in its reissue description."
+        ]
       },
       {
         "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "博物馆年表 1948 年条目概述本书对控制系统和早期人工智能研究的影响。",
+          "The museum’s 1948 entry describes the book’s influence on research in AI and control systems."
+        ]
       }
     ]
   },
@@ -111,21 +153,42 @@
           "赫布 · 《行为的组织》",
           "Hebb · The Organization of Behavior"
         ],
-        "url": "https://www.routledge.com/The-Organization-of-Behavior-A-Neuropsychological-Theory/Hebb/p/book/9780805843002"
+        "url": "https://www.routledge.com/The-Organization-of-Behavior-A-Neuropsychological-Theory/Hebb/p/book/9780805843002",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Routledge 再版简介确认赫布原著出版于 1949 年。",
+          "Routledge’s description of the reissue dates Hebb’s original book to 1949."
+        ]
       },
       {
         "label": [
           "瑞典皇家科学院 · 神经网络与物理学",
           "Royal Swedish Academy of Sciences · Neural networks and physics"
         ],
-        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/"
+        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院（2024）从赫布假说讲到人工神经网络中的联想记忆。",
+          "The Academy’s 2024 overview connects Hebb’s hypothesis with associative memory in artificial networks."
+        ]
       },
       {
         "label": [
           "瑞典皇家科学院 · 2024 年物理学奖科学背景",
           "Royal Swedish Academy of Sciences · 2024 physics background"
         ],
-        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf"
+        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "诺奖物理学委员会（2024），文献 [2] 附近解释反复共同激活如何增强连接。",
+          "The Nobel Committee for Physics (2024) describes repeated activation and stronger connections around reference [2]."
+        ]
       }
     ]
   },
@@ -152,10 +215,31 @@
     "sources": [
       {
         "label": [
+          "阿西莫夫 · 三定律（再版书页）",
+          "Asimov · Three Laws in the reissue"
+        ],
+        "url": "https://www.penguinrandomhouse.com/books/5681/i-robot-by-isaac-asimov/",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "企鹅兰登书屋再版页面逐条列出三定律。初版年份与篇数另据书目回顾。",
+          "Penguin Random House reproduces the three laws on the reissue page. The first edition’s date and story count come from the historical account."
+        ]
+      },
+      {
+        "label": [
           "大英百科全书 · 《我，机器人》",
           "Britannica · I, Robot"
         ],
-        "url": "https://www.britannica.com/topic/I-Robot"
+        "url": "https://www.britannica.com/topic/I-Robot",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "洛恩与鲍尔撰写的正文概述《罗比》情节，影响一节追溯三定律在小说和电影中的传播。",
+          "Lowne and Bauer summarize “Robbie” in the main article. The Influence section traces the three laws in fiction and film."
+        ]
       }
     ]
   },
@@ -183,17 +267,45 @@
     "sources": [
       {
         "label": [
+          "图灵 · 《计算机器与智能》",
+          "Turing · Computing Machinery and Intelligence"
+        ],
+        "url": "https://courses.cs.umbc.edu/471/papers/turing.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "1950 年论文第 1 节先让一男一女参加游戏，再讨论机器替代其中一人。正文介绍后来常见的版本。",
+          "Section 1 of Turing’s 1950 paper starts with a man and a woman, then substitutes a machine for one player. The entry describes the later common version."
+        ]
+      },
+      {
+        "label": [
           "斯坦福哲学百科 · 图灵测试",
           "Stanford Encyclopedia of Philosophy · The Turing test"
         ],
-        "url": "https://plato.stanford.edu/entries/turing-test/"
+        "url": "https://plato.stanford.edu/entries/turing-test/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "《斯坦福哲学百科》梳理模仿游戏的不同读法与勒布纳奖的比赛记录。",
+          "The Stanford Encyclopedia of Philosophy reviews interpretations of the imitation game and the Loebner Prize competitions."
+        ]
       },
       {
         "label": [
           "斯坦福大学 · 人工智能简史",
           "Stanford · A short history of AI"
         ],
-        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai"
+        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "斯坦福 AI100（2016）附录一，注 [147] 附近回顾图灵论文在研究史中的位置。",
+          "Stanford AI100 (2016), Appendix I, places Turing’s essay in historical context near note [147]."
+        ]
       }
     ]
   },
@@ -223,7 +335,14 @@
           "哈钦斯 · 1954 年演示史料",
           "John Hutchins · The 1954 demonstration"
         ],
-        "url": "https://hutchinsweb.me.uk/GU-IBM-2005.pdf"
+        "url": "https://hutchinsweb.me.uk/GU-IBM-2005.pdf",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "哈钦斯 2006 年 3 月修订稿，摘要、第 1 节及脚注 1 可查词汇量、报道与版本。公众预期来自作者的历史分析。",
+          "Hutchins, March 2006 revision. The abstract, §1 and note 1 document vocabulary, press coverage and version. The interpretation of public expectations is his."
+        ]
       }
     ]
   },
@@ -250,17 +369,45 @@
     "sources": [
       {
         "label": [
+          "纽厄尔与西蒙 · RAND P-868",
+          "Newell and Simon · RAND P-868"
+        ],
+        "url": "https://www.rand.org/pubs/papers/P868.html",
+        "type": "archive",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "1956 年报告摘要介绍启发式搜索的设计。程序完成和证明数量另据研究史。",
+          "The 1956 report abstract describes heuristic search in the design. Later histories document implementation and the theorem count."
+        ]
+      },
+      {
+        "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "博物馆年表 1955 年条目区分开始研制的时间和后来证明的 38 条定理。",
+          "The museum’s 1955 entry distinguishes work starting on the program from the 38 theorems it eventually proved."
+        ]
       },
       {
         "label": [
           "斯坦福大学 · 人工智能简史",
           "Stanford · A short history of AI"
         ],
-        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai"
+        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "斯坦福 AI100（2016）附录一，注 [149] 附近追溯启发式搜索从定理证明向通用解题的发展。",
+          "Stanford AI100 (2016), Appendix I, traces heuristic search from theorem proving to the General Problem Solver near note [149]."
+        ]
       }
     ]
   },
@@ -286,24 +433,61 @@
     "sources": [
       {
         "label": [
+          "麦卡锡等 · 提案全文",
+          "McCarthy et al. · Full proposal"
+        ],
+        "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "斯坦福存档的 1955 年 8 月 31 日提案首段列出语言、抽象和自我改进等目标。重印摘要与此同源。",
+          "Stanford’s transcription of 31 August 1955 lists language, abstraction and self-improvement in the opening paragraph. The reprint describes this same proposal."
+        ],
+        "group": "dartmouth-proposal"
+      },
+      {
+        "label": [
           "1955 年提案原文",
           "1955 proposal"
         ],
-        "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1904"
+        "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1904",
+        "type": "archive",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "麦卡锡等人 1955 年 8 月 31 日提案的重印页。摘要确认署名和日期，原文另列。",
+          "Reprint of the proposal dated 31 August 1955. The abstract identifies the four authors. See the separate transcription for the text."
+        ],
+        "group": "dartmouth-proposal"
       },
       {
         "label": [
           "AI Magazine · 会议回顾",
           "AI Magazine · retrospective"
         ],
-        "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1911"
+        "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1911",
+        "type": "history",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "穆尔（2006）介绍五十周年纪念会，说明 1956 年项目后来如何被纪念。",
+          "Moor (2006) describes the fiftieth anniversary meeting and how it commemorated the 1956 project."
+        ]
       },
       {
         "label": [
           "斯坦福大学 · 人工智能简史",
           "Stanford · A short history of AI"
         ],
-        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai"
+        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "斯坦福 AI100（2016）附录一列出与会者，回顾共同学科名称的形成。",
+          "Stanford AI100 (2016), Appendix I, identifies participants and discusses the formation of a shared research identity."
+        ]
       }
     ]
   },
@@ -320,8 +504,8 @@
       "Lisp turns programs into data"
     ],
     "what": [
-      "编写推理程序时，研究者需要让机器处理符号，还要让它检查或改写一条规则。麦卡锡在麻省理工学院设计了 Lisp，把数据和程序指令都写成用括号组织的列表。这样，一段程序本身也可以成为另一段程序处理的材料。",
-      "A researcher writing a reasoning program might want the machine to inspect or modify a rule. At MIT, John McCarthy designed Lisp to represent both data and program instructions as lists enclosed in parentheses. A program could then take another program as input and work on its structure."
+      "编写推理程序时，研究者需要让机器处理符号，还要让它检查或改写一条规则。麦卡锡从 1958 年秋开始在麻省理工学院把 Lisp 的设想做成可运行的语言，把数据和程序指令都写成用括号组织的列表。这样，一段程序本身也可以成为另一段程序处理的材料。",
+      "A researcher writing a reasoning program might want the machine to inspect or modify a rule. John McCarthy began implementing Lisp at MIT in the autumn of 1958 to represent both data and program instructions as lists enclosed in parentheses. A program could then take another program as input and work on its structure."
     ],
     "now": [
       "Lisp 成了人工智能实验室常用的编程语言。研究者拿它做符号处理时，也遇到了当时通用计算机运行这类程序慢、费用高的问题。到 1986 年，LMI 已推出 Lambda 工作站，专门为加快 Lisp 程序的运行而设计。",
@@ -330,17 +514,59 @@
     "sources": [
       {
         "label": [
+          "麦卡锡 · 1960 年论文",
+          "McCarthy · 1960 paper"
+        ],
+        "url": "https://www-formal.stanford.edu/jmc/recursive/node4.html",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "“The LISP Programming System”一节介绍 IBM 704 如何处理符号，并列出证明检查等用途。",
+          "The LISP Programming System section covers symbolic computation on the IBM 704 and lists proof checking as an application."
+        ]
+      },
+      {
+        "label": [
+          "麦卡锡 · Lisp 发展回忆",
+          "McCarthy · History of Lisp"
+        ],
+        "url": "https://www-formal.stanford.edu/jmc/history/lisp/node1.html",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "麦卡锡在引言中区分构思和实现，后者从 1958 年秋延续到 1962 年。",
+          "McCarthy’s introduction distinguishes the initial ideas from implementation between autumn 1958 and 1962."
+        ]
+      },
+      {
+        "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "博物馆年表分别记载 1958 年的 Lisp 设计和 1986 年的 Lambda 工作站。",
+          "The museum timeline covers the design of Lisp under 1958 and the Lambda workstation under 1986."
+        ]
       },
       {
         "label": [
           "大英百科全书 · Lisp",
           "Britannica · Lisp"
         ],
-        "url": "https://www.britannica.com/technology/LISP-computer-language"
+        "url": "https://www.britannica.com/technology/LISP-computer-language",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "《大英百科全书》介绍递归和列表处理，将开发时间概括为 1960 年前后。",
+          "Britannica describes recursion and list processing, dating development approximately to 1960."
+        ]
       }
     ]
   },
@@ -367,10 +593,31 @@
     "sources": [
       {
         "label": [
+          "罗森布拉特 · 感知机论文",
+          "Rosenblatt · Perceptron paper"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/13602029/",
+        "type": "paper",
+        "role": "event",
+        "access": "metadata",
+        "note": [
+          "《心理学评论》题录为 1958 年 11 月第 386–408 页。7 月演示细节另据康奈尔的报道。",
+          "Psychological Review lists the paper in November 1958, pp. 386–408. Cornell’s account dates the demonstration to July."
+        ]
+      },
+      {
+        "label": [
           "康奈尔大学 · 感知机的兴衰",
           "Cornell University · The perceptron’s reception"
         ],
-        "url": "https://news.cornell.edu/stories/2019/09/professors-perceptron-paved-way-ai-60-years-too-soon"
+        "url": "https://news.cornell.edu/stories/2019/09/professors-perceptron-paved-way-ai-60-years-too-soon",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "莱夫科维茨（2019）回顾 1958 年 7 月卡片演示和次年康奈尔的研究工作。50 次练习只涉及这一任务。",
+          "Lefkowitz (2019) recounts the July 1958 card demonstration and subsequent work at Cornell. The 50 trials concern that task only."
+        ]
       }
     ]
   },
@@ -397,17 +644,45 @@
     "sources": [
       {
         "label": [
+          "塞缪尔 · 1959 年论文",
+          "Samuel · 1959 paper"
+        ],
+        "url": "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel%3A1959.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "IBM Journal（1959 年 7 月）图 1 及相邻段落解释如何向前推演并为局面打分。",
+          "Figure 1 and the surrounding text in the July 1959 IBM Journal paper explain look-ahead and board scoring."
+        ]
+      },
+      {
+        "label": [
           "斯坦福大学 · 人工智能简史",
           "Stanford · A short history of AI"
         ],
-        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai"
+        "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "斯坦福 AI100（2016）附录一注 [153] 指向塞缪尔 1959 年论文，正文说明自我对弈。",
+          "Stanford AI100 (2016), Appendix I, describes self-play and cites Samuel’s 1959 paper in note [153]."
+        ]
       },
       {
         "label": [
           "IBM · 从跳棋到西洋双陆棋",
           "IBM · From checkers to backgammon"
         ],
-        "url": "https://www.ibm.com/history/early-games"
+        "url": "https://www.ibm.com/history/early-games",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "IBM 回顾程序如何选择走法、利用旧棋局，以及 1962 年的对局和后续战绩。",
+          "IBM’s retrospective describes move selection, learning from past games, the 1962 match and later results."
+        ]
       }
     ]
   },
@@ -437,7 +712,14 @@
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "博物馆年表 1961 年条目记载通用汽车、磁鼓指令和取放高温铸件的工序。没有全厂就业数据。",
+          "The museum’s 1961 entry documents GM’s use of drum instructions to handle hot castings. It gives no plant-wide employment figures."
+        ]
       }
     ]
   },
@@ -467,14 +749,28 @@
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "博物馆年表 1965 年条目注明斯坦福研究团队及其化学分析任务。",
+          "The museum’s 1965 entry identifies the Stanford team and its chemical analysis task."
+        ]
       },
       {
         "label": [
           "美国国家研究委员会 · 人工智能研究史，第九章",
           "US National Research Council · AI research, chapter 9"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999）第九章 DENDRAL 段落记述论文发表与 GENOA 商业授权。",
+          "National Research Council (1999), chapter 9, discusses publications and commercial licensing of GENOA in its DENDRAL account."
+        ]
       }
     ]
   },
@@ -501,17 +797,47 @@
     "sources": [
       {
         "label": [
+          "美国国家科学院 · ALPAC 报告全文",
+          "US National Academy of Sciences · ALPAC report"
+        ],
+        "url": "https://nap.nationalacademies.org/resource/alpac_lm/ARC000005.pdf",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "1966 年报告第 32 页讨论通用科技文章翻译。委员会的判断针对当时技术，未否定一切辅助翻译。",
+          "The 1966 report, p. 32, assesses general scientific text using contemporary technology. It leaves room for translation aids."
+        ],
+        "group": "alpac-report"
+      },
+      {
+        "label": [
           "美国国家研究委员会 · 机器翻译现状",
           "National Research Council · The state of machine translation"
         ],
-        "url": "https://www.nationalacademies.org/read/9547/chapter/13"
+        "url": "https://www.nationalacademies.org/read/9547/chapter/13",
+        "type": "official",
+        "role": "event",
+        "access": "metadata",
+        "note": [
+          "美国国家研究委员会（1966），《语言与机器》第 19 页起。此处核对章节及页码，正文参见同一报告的完整版本。",
+          "National Research Council (1966), Language and Machines, p. 19 onward. This listing confirms pagination. The full report is linked separately."
+        ],
+        "group": "alpac-report"
       },
       {
         "label": [
           "哈钦斯 · ALPAC 报告三十年回顾",
           "Hutchins · ALPAC after thirty years"
         ],
-        "url": "https://hutchinsweb.me.uk/ALPAC-1996.pdf"
+        "url": "https://hutchinsweb.me.uk/ALPAC-1996.pdf",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "哈钦斯（1996），第 9–12 页。乔治敦项目的资助在报告前已停止，文中另有术语表案例。",
+          "Hutchins (1996), pp. 9–12, documents funding cuts at Georgetown before the report and the committee’s interest in glossaries."
+        ]
       }
     ]
   },
@@ -541,14 +867,28 @@
           "SRI · Shakey 项目档案",
           "SRI · Shakey project history"
         ],
-        "url": "https://www.sri.com/hoi/shakey-the-robot/"
+        "url": "https://www.sri.com/hoi/shakey-the-robot/",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "SRI 项目回顾给出 1966–1972 年研究期，记录路径规划、搬动物体和《生活》杂志的报道。",
+          "SRI’s project account gives the 1966–72 research period and describes route planning, moving objects and coverage in Life."
+        ]
       },
       {
         "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "博物馆年表 1970 年条目记录演示能力和移动速度。该年代表项目进展。",
+          "The museum’s 1970 entry documents demonstrated capabilities and speed during the project."
+        ]
       }
     ]
   },
@@ -578,14 +918,28 @@
           "魏岑鲍姆 · ELIZA 原始论文",
           "Weizenbaum · Original ELIZA paper"
         ],
-        "url": "https://www.cse.buffalo.edu/~rapaport/572/S02/weizenbaum.eliza.1966.pdf"
+        "url": "https://www.cse.buffalo.edu/~rapaport/572/S02/weizenbaum.eliza.1966.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "魏岑鲍姆（1966 年 1 月）论文开头的对话展示了怎样把陈述变成追问。",
+          "The opening dialogue in Weizenbaum’s January 1966 paper illustrates how statements became prompts."
+        ]
       },
       {
         "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "博物馆年表 1966 年条目说明部分用户对 DOCTOR 的反应，没有统计比例。",
+          "The museum’s 1966 entry describes reactions to DOCTOR among some users without estimating their prevalence."
+        ]
       }
     ]
   },
@@ -602,8 +956,8 @@
       "The US ties defence research funds to military needs"
     ],
     "what": [
-      "越南战争期间，美国公众对军方在大学科研中的影响产生了疑虑。当时国防部是人工智能基础研究的重要资助者。国会通过曼斯菲尔德修正案，要求国防部支持的基础研究必须与具体军事任务有直接、明显的联系。",
-      "During the Vietnam War, concern grew in the US about military influence over university science. The Department of Defense was an important funder of basic AI research. Congress passed the Mansfield Amendment, requiring the basic research the department supported to have a direct and apparent connection to specific military functions."
+      "越南战争期间，美国公众对军方在大学科研中的影响产生了疑虑。当时国防部是人工智能基础研究的重要资助者。国会通过曼斯菲尔德修正案，规定凡使用该法授权拨款的研究，都要与具体军事职能或行动有直接、明显的联系。",
+      "During the Vietnam War, concern grew in the US about military influence over university science. The Department of Defense was an important funder of basic AI research. Under the Mansfield Amendment, research using funds authorized by that Act had to bear a direct and apparent relationship to a specific military function or operation."
     ],
     "now": [
       "以往，研究团队可以用一笔经费探索多个问题，具体用途留待以后再找。修正案通过后，项目主管必须向军方解释研究近期能派上什么用场。美国国家研究委员会回顾发现，部分基础研究的经费很快减少，工作转向了应用项目。",
@@ -612,10 +966,31 @@
     "sources": [
       {
         "label": [
+          "美国公法 91-121 第 203 条",
+          "US Public Law 91-121, §203"
+        ],
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-83/pdf/STATUTE-83-Pg204.pdf",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "1969 年 11 月 19 日法令第 203 条明确，限制适用于这部法律授权拨付的经费。",
+          "Section 203 of the Act of 19 November 1969 applies to funds authorized for appropriation by that Act."
+        ]
+      },
+      {
+        "label": [
           "美国国家研究委员会 · 人工智能研究史，第九章",
           "US National Research Council · AI research, chapter 9"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999），第 212–213 页。回顾军方资助变化，不能据此推断所有基础研究都受影响。",
+          "National Research Council (1999), pp. 212–213, traces shifts in military support for some basic research programs."
+        ]
       }
     ]
   },
@@ -644,14 +1019,28 @@
           "首届 IJCAI 论文集",
           "First IJCAI proceedings"
         ],
-        "url": "https://ijcai.org/proceedings/1969/"
+        "url": "https://ijcai.org/proceedings/1969/",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "IJCAI 1969 年论文集首页列明华盛顿、5 月 7–9 日及 62 篇论文，目录可核题目。",
+          "The IJCAI 1969 proceedings list Washington, DC, 7–9 May, 62 papers and their titles."
+        ]
       },
       {
         "label": [
           "IJCAI · 会议沿革",
           "IJCAI · Conference history"
         ],
-        "url": "https://www.ijcai.org/"
+        "url": "https://www.ijcai.org/",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "IJCAI 组织介绍说明 1969 年起隔年举办，2015 年起改为年会。",
+          "IJCAI’s institutional account dates the change from biennial to annual meetings to 2015."
+        ]
       }
     ]
   },
@@ -680,7 +1069,14 @@
           "美国国家研究委员会 · 人工智能研究史，第九章",
           "US National Research Council · AI research, chapter 9"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999），第九章语音研究部分。检索 HARPY 及 1984 年新一轮评测。",
+          "National Research Council (1999), chapter 9. The speech research section covers HARPY and the evaluation program that resumed in 1984."
+        ]
       }
     ]
   },
@@ -701,8 +1097,8 @@
       "Doctors treating infections use symptoms and test results to identify a likely cause and choose antimicrobial drugs. A Stanford team gave MYCIN rules drawn from specialists’ judgments. It stored these rules separately from the program that applied them, allowing researchers to examine the medical knowledge and the reasoning process separately."
     ],
     "now": [
-      "1979 年，八名专家在不知道建议来自谁的情况下，评阅了十份脑膜炎测试病例的用药方案。MYCIN 的方案获 65% 的认可率，五名专科医生各为 42.5% 至 62.5%。这个比较测的是专家是否接受方案，患者的康复情况并未纳入研究。",
-      "In 1979 eight experts judged treatment proposals for ten test cases of meningitis without knowing who had made each recommendation. They rated MYCIN’s regimens acceptable 65% of the time. Individual ratings for five specialists ranged from 42.5% to 62.5%. The study measured expert acceptance and did not track patients’ recovery."
+      "1979 年，八名专家对十份脑膜炎测试病例进行盲评，比较 MYCIN 和九名开具处方的人的用药方案。MYCIN 的方案获 65% 的认可率，其中五名专科医生的认可率在 42.5% 至 62.5% 之间。这个比较测的是专家是否接受方案，患者的康复情况并未纳入研究。",
+      "In 1979 eight experts conducted a blinded comparison of MYCIN and nine human prescribers on ten test cases of meningitis. They rated MYCIN’s regimens acceptable 65% of the time. Ratings for the five faculty specialists among the nine prescribers ranged from 42.5% to 62.5%. The study measured expert acceptance and did not track patients’ recovery."
     ],
     "sources": [
       {
@@ -710,21 +1106,59 @@
           "美国国家研究委员会 · 人工智能研究史，第九章",
           "US National Research Council · AI research, chapter 9"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999）第九章记载 MYCIN 的起止年份和规则与推理程序的分离。",
+          "National Research Council (1999), chapter 9, dates the MYCIN project and describes separating rules from the inference engine."
+        ]
+      },
+      {
+        "label": [
+          "Yu 等 · 盲评全文（作者存档）",
+          "Yu et al. · Blinded evaluation, author copy"
+        ],
+        "url": "https://billclancey.name/Antimicrobial_Selection_by_a_Computer_Evaluation-JAMA1979.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "group": "mycin-evaluation",
+        "note": [
+          "JAMA（1979），第 1281 页表格第一列。65% 的分母是 8 名专家对 10 份病例作出的 80 次评判。",
+          "JAMA (1979), p. 1281, table, first column. The denominator for 65% is 80 ratings from eight experts judging ten cases."
+        ]
       },
       {
         "label": [
           "JAMA · 1979 年盲评",
           "JAMA · 1979 blinded evaluation"
         ],
-        "url": "https://doi.org/10.1001/jama.1979.03300120033020"
+        "url": "https://doi.org/10.1001/jama.1979.03300120033020",
+        "type": "paper",
+        "role": "effect",
+        "access": "metadata",
+        "note": [
+          "Yu 等人（1979），JAMA 第 242 卷，第 1279–1282 页。题录与下列医学数据库记录对应。",
+          "Yu et al. (1979), JAMA 242, pp. 1279–1282. The journal citation matches the medical database record below."
+        ],
+        "group": "mycin-evaluation"
       },
       {
         "label": [
           "PubMed · 论文摘要",
           "PubMed · abstract"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/480542/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/480542/",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "经 Europe PMC 核对同一论文的摘要（PMID 480542）。8 名评审、10 份病例和认可率均来自摘要，研究未测患者结局。",
+          "The same abstract, checked through Europe PMC (PMID 480542), reports eight judges, ten cases and acceptability ratings. It did not measure patient outcomes."
+        ],
+        "group": "mycin-evaluation"
       }
     ]
   },
@@ -754,7 +1188,14 @@
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "博物馆年表 1972 年条目记载 BBN 的 LUNAR 系统如何帮助地质学家查询阿波罗 11 号样本。",
+          "The museum’s 1972 entry describes how BBN’s LUNAR helped geologists query Apollo 11 sample data."
+        ]
       }
     ]
   },
@@ -784,14 +1225,28 @@
           "爱丁堡大学 · 人工智能研究史",
           "University of Edinburgh · History of AI"
         ],
-        "url": "https://www.inf.ed.ac.uk/about/AIhistory.html"
+        "url": "https://www.inf.ed.ac.uk/about/AIhistory.html",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "爱丁堡大学校史按 1973 年报告分期，记述该校研究人员所经历的信心危机。",
+          "Edinburgh’s history treats the 1973 report as a turning point and describes the loss of confidence at the university."
+        ]
       },
       {
         "label": [
           "美国国家研究委员会 · 人工智能研究史，第九章",
           "US National Research Council · AI research, chapter 9"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999）第九章记述报告对机器人研究的批评和美国国防部后续评审。",
+          "National Research Council (1999), chapter 9, covers the critique of robotics and the subsequent US Defense Department review."
+        ]
       }
     ]
   },
@@ -821,13 +1276,20 @@
           "美国发明家名人堂 · 库兹韦尔阅读机",
           "National Inventors Hall of Fame · Kurzweil reading machine"
         ],
-        "url": "https://www.invent.org/inductees/raymond-kurzweil"
+        "url": "https://www.invent.org/inductees/raymond-kurzweil",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国发明家名人堂库兹韦尔条目记载 1976 年阅读机及其功能，未统计使用人数。",
+          "The National Inventors Hall of Fame dates the reading machine to 1976 and describes its functions without measuring uptake."
+        ]
       }
     ]
   },
   {
     "id": "meteo",
-    "date": "1977-03",
+    "date": "1977-05-25",
     "kind": 2,
     "topics": [
       7,
@@ -835,12 +1297,12 @@
       15
     ],
     "title": [
-      "加拿大让机器协助翻译天气预报",
-      "Canada puts machine translation to work on forecasts"
+      "METEO 开始翻译加拿大两地的天气预报",
+      "METEO starts translating forecasts from two Canadian offices"
     ],
     "what": [
-      "加拿大的天气预报要及时提供英语和法语两种版本。风向、温度、降水等说法经常重复，地名和数值却不断变化。开发者针对这种文体设计了 METEO 翻译系统。据他们回顾，系统从 1977 年 3 月开始承担日常翻译工作。",
-      "Canadian weather forecasts had to reach the public promptly in both English and French. Expressions for wind, temperature and precipitation recurred, while place names and numbers changed constantly. Developers designed METEO specifically for these reports. They date its entry into routine translation work to March 1977."
+      "加拿大的天气预报要及时提供英语和法语两种版本。风向、温度、降水等说法经常重复，地名和数值却不断变化。开发者针对这种文体设计了 METEO 系统。参与项目的图安记载，系统从这一天开始翻译哈利法克斯和多伦多两地办事处的预报，1978 年 6 月推广至全国。",
+      "Canadian weather forecasts had to reach the public promptly in English and French. Terms for wind, temperature and precipitation recurred while place names and numbers kept changing. Developers designed METEO for these reports. Project participant Benoît Thouin dates its use for Halifax and Toronto to this day and nationwide coverage to June 1978."
     ],
     "now": [
       "据团队 1991 年的报告，系统的日处理量从最初约 7,000 词增至约 4.5 万词。译员转而复核机器输出，并处理机器未能翻译的内容。听众和观众通过广播、电视以及海岸警卫队的服务接收双语天气信息。\n\n从[1954 年的公开演示](#georgetown-ibm)到[1966 年的美国评估报告](#alpac)，争论一直围绕机器能否译好任意文章。加拿大的天气预报把任务限定在一种文体里。对译员来说，最先改变的是每天要亲自翻译哪些句子。",
@@ -849,17 +1311,45 @@
     "sources": [
       {
         "label": [
+          "图安 · METEO 系统",
+          "Thouin · The METEO System"
+        ],
+        "url": "https://aclanthology.org/www.mt-archive.info/Aslib-1981-Thouin.pdf",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "图安（1982）第 40 页区分 1977 年 5 月 25 日两地启用和 1978 年 6 月全国覆盖。",
+          "Thouin (1982), p. 40, distinguishes the two-office launch on 25 May 1977 from the nationwide rollout in June 1978."
+        ]
+      },
+      {
+        "label": [
           "开发者回顾 · 生产起点",
           "Developer retrospective · Production date"
         ],
-        "url": "https://aclanthology.org/1996.amta-1.21.pdf"
+        "url": "https://aclanthology.org/1996.amta-1.21.pdf",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "尚迪乌与格里迈拉（1996）第 2 节把投产时间记作 1977 年 3 月。年表采用图安记录的两地实际使用日期。",
+          "Chandioux and Grimaila (1996), §2, date production to March 1977. The timeline uses Thouin’s date for service to two offices."
+        ]
       },
       {
         "label": [
           "机器翻译峰会 · 第 123 页",
           "MT Summit · Page 123"
         ],
-        "url": "https://aclanthology.org/1991.mtsummit-panels.1.pdf"
+        "url": "https://aclanthology.org/1991.mtsummit-panels.1.pdf",
+        "type": "archive",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "1991 年峰会第 123 页比较每日处理量，将英译法服务起点记作 1978 年。该页未细分地区。",
+          "The 1991 panel, p. 123, compares daily output and dates English-to-French operation to 1978 without distinguishing regions."
+        ]
       }
     ]
   },
@@ -889,7 +1379,14 @@
           "惠特尼博物馆 · 科恩与 AARON 展览及图录",
           "Whitney Museum · Harold Cohen and AARON"
         ],
-        "url": "https://whitney.org/exhibitions/harold-cohen-aaron"
+        "url": "https://whitney.org/exhibitions/harold-cohen-aaron",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "惠特尼博物馆 2024 年展览现场照片图注明列 1978 年无题作品和正在运行的绘图机。",
+          "The Whitney’s 2024 installation caption identifies the untitled 1978 work and the active plotters."
+        ]
       }
     ]
   },
@@ -915,17 +1412,47 @@
     "sources": [
       {
         "label": [
+          "莫拉维克 · 行车测试全文",
+          "Moravec · Cart trials"
+        ],
+        "url": "https://frc.ri.cmu.edu/~hpm/talks/Cart.1979/ieee83.mss.html",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "莫拉维克记述小车首次室内长距离行驶绕过椅子等障碍，也记录了未能通过的场景。",
+          "Moravec describes the first long indoor run around a chair and other obstacles, as well as trials in which navigation failed."
+        ],
+        "group": "cart-rover"
+      },
+      {
+        "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "博物馆年表 1979 年条目记录小车绕过椅子以及摄像机滑轨。",
+          "The museum’s 1979 entry describes the cart navigating around a chair and the camera rail."
+        ]
       },
       {
         "label": [
           "莫拉维克 · 斯坦福小车与卡内基梅隆漫游车",
           "Moravec · The Stanford Cart and the CMU Rover"
         ],
-        "url": "https://www.ri.cmu.edu/publications/the-stanford-cart-and-the-cmu-rover/"
+        "url": "https://www.ri.cmu.edu/publications/the-stanford-cart-and-the-cmu-rover/",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "莫拉维克（1990）回顾实验。摘要给出行进间隔、20 米路线用时及失败记录。",
+          "Moravec’s 1990 account reports intervals between moves, times over 20-metre courses and failed trials in its abstract."
+        ],
+        "group": "cart-rover"
       }
     ]
   },
@@ -952,10 +1479,31 @@
     "sources": [
       {
         "label": [
+          "塞尔 · 《心、脑与程序》",
+          "Searle · Minds, brains, and programs"
+        ],
+        "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/minds-brains-and-programs/DC644B47A4299C637C89772FACC2706A",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "1980 年 9 月，Behavioral and Brain Sciences 第 417–424 页。摘要概述塞尔质疑程序能否产生理解的论证。",
+          "Behavioral and Brain Sciences, September 1980, pp. 417–424. The abstract outlines Searle’s challenge to program-based accounts of understanding."
+        ]
+      },
+      {
+        "label": [
           "斯坦福哲学百科 · 中文房间论证",
           "Stanford Encyclopedia of Philosophy · The Chinese room argument"
         ],
-        "url": "https://plato.stanford.edu/entries/chinese-room/"
+        "url": "https://plato.stanford.edu/entries/chinese-room/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "《斯坦福哲学百科》第 3 节介绍思想实验，第 4.1 节讨论“系统反驳”。",
+          "The Stanford Encyclopedia of Philosophy presents the argument in §3 and the systems reply in §4.1."
+        ]
       }
     ]
   },
@@ -986,14 +1534,28 @@
           "麦克德莫特 · R1 项目报告",
           "John McDermott · R1 project report"
         ],
-        "url": "https://cdn.aaai.org/AAAI/1980/AAAI80-076.pdf"
+        "url": "https://cdn.aaai.org/AAAI/1980/AAAI80-076.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "麦克德莫特（AAAI 1980）分别报告规则库有 772 条规则、自 1 月起配置了 500 多份订单。",
+          "McDermott (AAAI 1980) reports 772 rules in the knowledge base and over 500 orders configured since January."
+        ]
       },
       {
         "label": [
           "美国国家研究委员会 · 人工智能研究史，第九章",
           "US National Research Council · AI research, chapter 9"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999）第九章说明 XCON 用于配置 VAX 系统及后来的行业借鉴。",
+          "National Research Council (1999), chapter 9, describes XCON’s role in configuring VAX systems and its influence on later firms."
+        ]
       }
     ]
   },
@@ -1025,14 +1587,28 @@
           "日本信息处理学会 · 第五代计算机计划",
           "Information Processing Society of Japan · Fifth Generation project"
         ],
-        "url": "https://museum.ipsj.or.jp/en/computer/other/0002.html"
+        "url": "https://museum.ipsj.or.jp/en/computer/other/0002.html",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "日本信息处理学会博物馆的项目回顾列明 1982–1992 年、约 540 亿日元及 PIM/p 的 512 个处理器。",
+          "The IPSJ museum’s account gives the 1982–92 dates, about ¥54 billion in spending and the 512 processors in PIM/p."
+        ]
       },
       {
         "label": [
           "计算机历史博物馆 · 人工智能与机器人",
           "Computer History Museum · AI and robotics"
         ],
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/"
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "博物馆年表 1992 年条目将日本计划列为美国多家企业联合研究的原因之一。",
+          "The museum’s 1992 entry identifies the Japanese initiative as one reason US firms formed a research consortium."
+        ]
       }
     ]
   },
@@ -1059,17 +1635,45 @@
     "sources": [
       {
         "label": [
+          "霍普菲尔德 · 1982 年原始论文",
+          "Hopfield · 1982 paper"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "PNAS 论文摘要明确了从部分线索恢复完整记忆的条件。",
+          "The PNAS abstract describes retrieval from a sufficiently large part of a stored memory."
+        ]
+      },
+      {
+        "label": [
           "瑞典皇家科学院 · 神经网络与物理学",
           "Royal Swedish Academy of Sciences · Neural networks and physics"
         ],
-        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/"
+        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院（2024）用残缺图案说明联想记忆恢复图案的条件。",
+          "The Academy’s 2024 account illustrates how associative memory can recover incomplete patterns."
+        ]
       },
       {
         "label": [
           "瑞典皇家科学院 · 2024 年物理学奖科学背景",
           "Royal Swedish Academy of Sciences · 2024 physics background"
         ],
-        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf"
+        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "诺奖物理学委员会（2024）文献 [18] 和 [19] 附近介绍霍普菲尔德与坦克的优化研究。",
+          "The Nobel Committee for Physics (2024) discusses Hopfield and Tank’s optimization work near references [18] and [19]."
+        ]
       }
     ]
   },
@@ -1099,7 +1703,14 @@
           "爱丁堡大学 · 人工智能研究史",
           "University of Edinburgh · History of AI"
         ],
-        "url": "https://www.inf.ed.ac.uk/about/AIhistory.html"
+        "url": "https://www.inf.ed.ac.uk/about/AIhistory.html",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "爱丁堡大学校史第三阶段给出 1983 年启动时间及本系人数从 4 增至 15 的记录，不能代表全国。",
+          "Edinburgh’s account of its third period dates the 1983 initiative and records growth from 4 to 15 academic staff in one department."
+        ]
       }
     ]
   },
@@ -1125,17 +1736,45 @@
     "sources": [
       {
         "label": [
+          "阿克利、辛顿与谢诺夫斯基 · 1985 年原始论文",
+          "Ackley, Hinton and Sejnowski · 1985 paper"
+        ],
+        "url": "https://www.cs.toronto.edu/~hinton/absps/cogscibm.pdf",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Cognitive Science 第 147–169 页介绍可见单元和隐藏单元在训练过程中的不同作用。",
+          "Cognitive Science, pp. 147–169, explains the roles of visible and hidden units during learning."
+        ]
+      },
+      {
+        "label": [
           "瑞典皇家科学院 · 神经网络与物理学",
           "Royal Swedish Academy of Sciences · Neural networks and physics"
         ],
-        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/"
+        "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院（2024）以图解说明可见单元、隐藏单元和生成新图案。",
+          "The Academy’s 2024 diagrams explain visible and hidden units and the generation of new patterns."
+        ]
       },
       {
         "label": [
           "瑞典皇家科学院 · 2024 年物理学奖科学背景",
           "Royal Swedish Academy of Sciences · 2024 physics background"
         ],
-        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf"
+        "url": "https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "诺奖物理学委员会（2024）文献 [24] 和 [33] 将 1985 年算法与 2006 年逐层预训练区分开来。",
+          "The Nobel Committee for Physics (2024), references [24] and [33], distinguishes the 1985 algorithm from layer-by-layer pretraining in 2006."
+        ]
       }
     ]
   },
@@ -1164,21 +1803,42 @@
           "Nature · 1986 年论文",
           "Nature · 1986 paper"
         ],
-        "url": "https://www.nature.com/articles/323533a0"
+        "url": "https://www.nature.com/articles/323533a0",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "鲁梅尔哈特、辛顿、威廉斯（1986 年 10 月 9 日），Nature 第 533–536 页。摘要说明按误差调整连接权重。",
+          "Rumelhart, Hinton and Williams, Nature, 9 October 1986, pp. 533–536. The abstract describes weight changes driven by error."
+        ]
       },
       {
         "label": [
           "杨立昆等 · 手写数字识别",
           "LeCun et al. · Handwritten digits"
         ],
-        "url": "https://proceedings.neurips.cc/paper/1989/hash/53c3bce66e43be4f209556518c2fcb54-Abstract.html"
+        "url": "https://proceedings.neurips.cc/paper/1989/hash/53c3bce66e43be4f209556518c2fcb54-Abstract.html",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "杨立昆等人（NIPS 1989）摘要报告美国邮政单个数字的误读率为 1%，拒读率约 9%。",
+          "LeCun et al. (NIPS 1989) report a 1% error rate and about 9% rejections for individual postal digits in the abstract."
+        ]
       },
       {
         "label": [
           "Nature · 深度学习综述",
           "Nature · deep learning review"
         ],
-        "url": "https://www.nature.com/articles/nature14539"
+        "url": "https://www.nature.com/articles/nature14539",
+        "type": "history",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "杨立昆、宾吉奥和辛顿（2015）综述摘要概括反向传播在深度学习中的作用。",
+          "LeCun, Bengio and Hinton’s 2015 review abstract summarizes the role of backpropagation in deep learning."
+        ]
       }
     ]
   },
@@ -1199,8 +1859,8 @@
       "St George’s Hospital Medical School in London used a computer to screen applicants by reproducing earlier reviewers’ decisions about whom to interview. In 1986 two lecturers alerted Britain’s Commission for Racial Equality that the process disadvantaged women and applicants whose names sounded non-European."
     ],
     "now": [
-      "1988 年，《英国医学杂志》报道，委员会认定校方存在种族和性别歧视。据当时估计，每年约 2,000 名申请者中，可能有多达 60 人仅因性别或族裔失去面试机会。程序越忠实地照搬旧判断，旧判断中的偏见也就越容易延续。",
-      "In 1988 the BMJ reported that the commission had found racial and sex discrimination. Of about 2,000 applicants a year, as many as 60 may have been denied interviews solely because of sex or ethnic origin. Close agreement with earlier decisions had carried earlier prejudice into a new screening process."
+      "1988 年，《英国医学杂志》报道，委员会认定校方存在种族和性别歧视。据当时估计，每年约 2,000 名申请者中，可能有多达 60 人仅因性别或族裔失去面试机会。报道还记载，校方已向三名此前落选的申请人提供入学名额。",
+      "In 1988 the BMJ reported that the commission had found racial and sex discrimination. Of about 2,000 applicants a year, as many as 60 may have been denied interviews solely because of sex or ethnic origin. The journal also reported that the school had offered places to three previously unsuccessful applicants."
     ],
     "sources": [
       {
@@ -1208,7 +1868,14 @@
           "英国医学杂志 · 1988 年招生调查评述",
           "BMJ · A blot on the profession, 1988"
         ],
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2545288/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2545288/",
+        "type": "media",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "洛里和麦克弗森（1988），BMJ 第 657–658 页。首段的每年最多 60 人为当时估算值。",
+          "Lowry and Macpherson, BMJ (1988), pp. 657–658. The opening paragraph estimates that up to 60 applicants a year may have been affected."
+        ]
       }
     ]
   },
@@ -1237,7 +1904,14 @@
           "美国国家研究委员会 · 语音识别，专栏 9.2",
           "National Research Council · Speech recognition, Box 9.2"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999），专栏 9.2，第 208–209 页。记述 30K 的使用者和逐词停顿的限制。",
+          "National Research Council (1999), Box 9.2, pp. 208–209. The account describes who used 30K and the need to pause between words."
+        ]
       }
     ]
   },
@@ -1267,14 +1941,28 @@
           "布朗等 · 统计机器翻译论文",
           "Brown et al. · Statistical machine translation"
         ],
-        "url": "https://aclanthology.org/J90-2002.pdf"
+        "url": "https://aclanthology.org/J90-2002.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "布朗等人（1990），检索 Hansards。约三百万指配对的英法句子数量。",
+          "Brown et al. (1990), passage on Hansards. The figure of about three million counts matched English–French sentence pairs."
+        ]
       },
       {
         "label": [
           "谷歌研究 · 2006 年服务上线",
           "Google Research · 2006 launch"
         ],
-        "url": "https://research.google/blog/statistical-machine-translation-live/"
+        "url": "https://research.google/blog/statistical-machine-translation-live/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "谷歌研究员弗朗茨·奥赫（2006 年 4 月 28 日）说明语种和文体差异，属于开发者对服务的描述。",
+          "Google’s Franz Och, 28 April 2006, describes the languages and differences across genres from the developer’s perspective."
+        ]
       }
     ]
   },
@@ -1304,21 +1992,42 @@
           "Symbolics · 1996 年 8-K 报告及法院文件",
           "Symbolics · 1996 Form 8-K and court exhibits"
         ],
-        "url": "https://www.sec.gov/Archives/edgar/data/745664/0000922409-96-000035.txt"
+        "url": "https://www.sec.gov/Archives/edgar/data/745664/0000922409-96-000035.txt",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Symbolics（1996），8-K 第 2 项与附件 99.1、99.2。可查申请日期、出售对价及法院分配令。",
+          "Symbolics (1996), Form 8-K, Item 2 and Exhibits 99.1 and 99.2, covering the filing date, sale price and court order."
+        ]
       },
       {
         "label": [
           "Symbolics Lisp 机器博物馆 · 产品用途",
           "Symbolics Lisp Machine Museum · Applications"
         ],
-        "url": "https://smbx.org/"
+        "url": "https://smbx.org/",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Symbolics 机器博物馆首页列明公司与 MIT 的关系和产品用途。破产经过见法院文件。",
+          "The museum’s account identifies the MIT connection and product uses. The court records document the bankruptcy."
+        ]
       },
       {
         "label": [
           "美国国家研究委员会 · 人工智能研究史，第九章",
           "US National Research Council · AI research, chapter 9"
         ],
-        "url": "https://www.nationalacademies.org/read/6323/chapter/11"
+        "url": "https://www.nationalacademies.org/read/6323/chapter/11",
+        "type": "history",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "美国国家研究委员会（1999），第九章，第 214–215 页。说明 Sun 工作站对行业的冲击，未单独分析这家公司的破产原因。",
+          "National Research Council (1999), chapter 9, pp. 214–215, discusses competition from Sun workstations across the industry without isolating the cause of this firm’s bankruptcy."
+        ]
       }
     ]
   },
@@ -1348,14 +2057,28 @@
           "明尼苏达大学 · GroupLens 论文目录，1994 年",
           "University of Minnesota · GroupLens publications, 1994"
         ],
-        "url": "https://grouplens.org/publications/"
+        "url": "https://grouplens.org/publications/",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "雷斯尼克等人（CSCW 1994），第 175–186 页。目录内的论文摘要解释如何用评分推荐新闻组文章。",
+          "Resnick et al., CSCW 1994, pp. 175–186. The abstract in the publication list describes recommendations based on readers’ ratings."
+        ]
       },
       {
         "label": [
           "哈珀与康斯坦 · MovieLens 数据集的历史",
           "Harper and Konstan · MovieLens dataset history"
         ],
-        "url": "https://files.grouplens.org/papers/harper-tiis2015.pdf"
+        "url": "https://files.grouplens.org/papers/harper-tiis2015.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "哈珀与康斯坦的 MovieLens 回顾，摘要及引言。2014 年超过 14 万次是下载次数，不等于独立用户数。",
+          "Harper and Konstan’s MovieLens history, abstract and introduction. The 2014 figure of over 140,000 counts downloads, not unique users."
+        ]
       }
     ]
   },
@@ -1384,14 +2107,30 @@
           "卡内基梅隆大学 · 横穿美国项目",
           "Carnegie Mellon · No Hands Across America"
         ],
-        "url": "https://www.cs.cmu.edu/~tjochem/nhaa/nhaa_home_page.html"
+        "url": "https://www.cs.cmu.edu/~tjochem/nhaa/nhaa_home_page.html",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "卡内基梅隆大学项目主页列明 2,797 和 2,849 英里，注明油门和刹车由人控制。",
+          "CMU’s project page reports 2,797 of 2,849 miles and assigns throttle and braking to the researchers."
+        ],
+        "group": "navlab-trip"
       },
       {
         "label": [
           "研究团队 · 1995 年行车日志",
           "Research team · 1995 trip journal"
         ],
-        "url": "https://www.cs.cmu.edu/~tjochem/nhaa/Journal.html"
+        "url": "https://www.cs.cmu.edu/~tjochem/nhaa/Journal.html",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "1995 年 7 月 23 日首篇日志记录出发，后续逐日记载转向和路况。与项目主页出自同一团队。",
+          "The first log entry dates departure to 23 July 1995. Daily reports cover steering and road conditions. The same team wrote the project summary."
+        ],
+        "group": "navlab-trip"
       }
     ]
   },
@@ -1421,14 +2160,28 @@
           "科尔特斯与瓦普尼克 · 原始论文",
           "Cortes and Vapnik · Support-vector networks"
         ],
-        "url": "https://link.springer.com/article/10.1007/BF00994018"
+        "url": "https://link.springer.com/article/10.1007/BF00994018",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "科尔特斯与瓦普尼克（1995），摘要说明分类方法如何扩展到不能完全分开的训练样本。",
+          "Cortes and Vapnik (1995) describe the extension to non-separable training data in their abstract."
+        ]
       },
       {
         "label": [
           "约阿希姆斯 · 文本分类实验",
           "Thorsten Joachims · Text categorisation experiments"
         ],
-        "url": "https://www.cs.cornell.edu/people/tj/publications/joachims_98a.pdf"
+        "url": "https://www.cs.cornell.edu/people/tj/publications/joachims_98a.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "约阿希姆斯（1998），第 5 节。路透社与 OHSUMED 是测试语料，不能据此认定机构已经采用该系统。",
+          "Joachims (1998), §5. Reuters and OHSUMED were test collections. These experiments do not establish institutional adoption."
+        ]
       }
     ]
   },
@@ -1449,8 +2202,8 @@
       "Banks had to enter the amounts written on paper checks into their systems. On business checks the printed numerals were often clear but appeared in different positions. On personal checks the field was easier to find, but handwriting varied. Several US banks began using an NCR system with neural networks to read numerical amounts."
     ],
     "now": [
-      "到 1998 年，研究团队已经报告系统处理了数百万张商业和个人支票。客户仍然可以照常用纸笔开票，变化发生在银行后台。过去需要工作人员看着票面输入的一串数字，现在有一部分可以由机器从扫描图像中直接读出。",
-      "By 1998 the research team reported that the system had processed millions of business and personal checks. Customers could still write checks on paper as usual. The change occurred in the bank’s back office, where software could now read some amounts directly from scans and take over part of the manual data entry."
+      "研究团队在 1998 年报告，这套系统每天读取数百万张支票，能处理商业支票和个人支票。客户仍然可以照常用纸笔开票，变化发生在银行后台。过去需要工作人员看着票面输入的一串数字，现在有一部分可以由机器从扫描图像中直接读出。",
+      "The research team reported in 1998 that the system read several million checks a day and handled both business and personal checks. Customers could still write checks on paper as usual. The change occurred in the bank’s back office, where software could now read some amounts directly from scans and take over part of the manual data entry."
     ],
     "sources": [
       {
@@ -1458,7 +2211,14 @@
           "IEEE · 支票识别，第十节",
           "IEEE · Cheque recognition, section X"
         ],
-        "url": "https://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf"
+        "url": "https://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "杨立昆等人（1998），第十节末和摘要。1996 年 6 月是银行部署时间，每日数百万张是团队报告的处理规模。",
+          "LeCun et al. (1998), end of §X and abstract. The team dates deployment to June 1996 and reports millions of checks per day."
+        ]
       }
     ]
   }

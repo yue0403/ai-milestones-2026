@@ -16,8 +16,8 @@
       "When several friends post, a platform can show the newest item first or lead with the one it predicts you will want to see. During the US election, researchers randomly switched some consenting Facebook and Instagram users to newest-first feeds. Others kept the usual recommendation system."
     ],
     "now": [
-      "2023 年发表的结果显示，按时间浏览的用户在平台上花的时间更短、活动更少，却在两个平台上都看到了更多政治内容和来源不可靠的内容。三个月里，研究者没有测出他们的政治知识或政治立场分化程度发生显著变化。",
-      "Results published in 2023 showed that people using chronological feeds spent less time on the platforms and were less active. Yet on both platforms they saw more political content and more material from unreliable sources. Over three months, tests found no significant change in political knowledge or polarization."
+      "2023 年发表的结果显示，按时间浏览的用户在平台上花的时间更短、活动更少，却在两个平台上都看到了更多政治内容和来源不可靠的内容。三个月里，研究者没有测出他们的政治知识或政治立场分化程度发生显著变化。《科学》在 2024 年 12 月和 2026 年 3 月两次刊登勘误。上述概述依据可查的论文摘要，两次更正涉及的具体指标仍待逐项核对。",
+      "Results published in 2023 showed that people using chronological feeds spent less time on the platforms and were less active. Yet on both platforms they saw more political content and more material from unreliable sources. Over three months, tests found no significant change in political knowledge or polarization. Science published corrections in December 2024 and March 2026. This summary follows the available abstract. The measures affected by the corrections still need to be checked individually."
     ],
     "sources": [
       {
@@ -25,14 +25,60 @@
           "Science · 2020 年美国大选实验",
           "Science · US election experiment"
         ],
-        "url": "https://doi.org/10.1126/science.abp9364"
+        "url": "https://doi.org/10.1126/science.abp9364",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Guess 等，2023。《科学》摘要比较两种排序下的浏览行为与政治态度。",
+          "Guess et al. (2023), Science abstract. Compares browsing behavior and political attitudes under two feed rankings."
+        ],
+        "group": "guess-feeds"
       },
       {
         "label": [
           "PubMed · 论文摘要",
           "PubMed · abstract"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37498999/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37498999/",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "PMID 37498999，收录同一研究的摘要。观察期为三个月。",
+          "PMID 37498999 reproduces the same abstract. The study lasted three months."
+        ],
+        "group": "guess-feeds"
+      },
+      {
+        "label": [
+          "《科学》勘误 · 2024-12",
+          "Science correction · 2024-12"
+        ],
+        "url": "https://doi.org/10.1126/science.adu8261",
+        "role": "update",
+        "access": "metadata",
+        "type": "paper",
+        "group": "guess-feeds",
+        "note": [
+          "PMID 39637002。已核对该勘误与原文的关联，未据题录推断结论有无变化。",
+          "PMID 39637002. The link to the original article was checked. The record alone cannot establish whether the conclusions changed."
+        ]
+      },
+      {
+        "label": [
+          "《科学》勘误 · 2026-03",
+          "Science correction · 2026-03"
+        ],
+        "url": "https://doi.org/10.1126/science.aeh2575",
+        "role": "update",
+        "access": "metadata",
+        "type": "paper",
+        "group": "guess-feeds",
+        "note": [
+          "PMID 41855352。已核对该勘误与原文的关联，未据题录推断结论有无变化。",
+          "PMID 41855352. The link to the original article was checked. The record alone cannot establish whether the conclusions changed."
+        ]
       }
     ],
     "season": [
@@ -63,24 +109,61 @@
     "sources": [
       {
         "label": [
+          "NeurIPS · 正式论文",
+          "NeurIPS · proceedings"
+        ],
+        "url": "https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "同一论文的 NeurIPS 2020 会议版。摘要说明用文本示例指定任务，无须更新模型参数。",
+          "NeurIPS 2020 version of the same paper. Its abstract explains how examples specify a task without updating model parameters."
+        ],
+        "group": "gpt-three"
+      },
+      {
+        "label": [
           "GPT-3 原始论文",
           "GPT-3 paper"
         ],
-        "url": "https://arxiv.org/abs/2005.14165"
+        "url": "https://arxiv.org/abs/2005.14165v4",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Brown 等，2020。5 月 28 日首发，所核摘要为第 4 版，举例说明少样本翻译。",
+          "Brown et al. (2020). First posted May 28. The v4 abstract describes few-shot translation."
+        ],
+        "group": "gpt-three"
       },
       {
         "label": [
           "OpenAI · 接口发布",
           "OpenAI · API launch"
         ],
-        "url": "https://openai.com/index/openai-api/"
+        "url": "https://openai.com/index/openai-api/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "OpenAI，2020 年 6 月 11 日。接口发布公告说明怎样申请试用。",
+          "OpenAI, June 11, 2020. The API announcement describes access by application."
+        ]
       },
       {
         "label": [
           "OpenAI · 2021 年应用数据",
           "OpenAI · adoption in 2021"
         ],
-        "url": "https://openai.com/index/gpt-3-apps/"
+        "url": "https://openai.com/index/gpt-3-apps/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "OpenAI，2021 年 3 月。开头统计应用数，Algolia 案例介绍如何定位答案。",
+          "OpenAI, March 2021. The opening count covers apps. The Algolia example describes answer retrieval."
+        ]
       }
     ]
   },
@@ -97,27 +180,58 @@
       "A company pilots an AI assistant for support staff"
     ],
     "what": [
-      "软件客服遇到陌生问题时，既要查找技术文档，又要让客户听懂解决办法。一家软件企业从小规模试验开始，分批为客服人员配备生成式助手。助手根据对话内容推荐内部资料和回复草稿，客服人员仍可改写建议或完全不用。",
-      "When an unfamiliar problem comes in, a support agent needs to find the right technical document and explain the solution to a customer. A software company began with a small pilot and gradually introduced an assistant that suggested internal references and replies based on the conversation. Agents could edit or ignore the suggestions."
+      "软件客服遇到陌生问题时，既要查技术文档，又要让客户听懂解决办法。一家软件企业先让约 50 名客服参加试验，约一半人可以使用生成式助手。随后，公司分批向更多员工开放。助手根据对话内容推荐内部资料和回复草稿，客服人员可以改写建议，也可以完全不用。",
+      "When an unfamiliar problem comes in, a support agent needs to find the right technical document and explain the solution to a customer. A software company began with a pilot involving about 50 agents, roughly half of whom were given access. It then gradually introduced an assistant that suggested internal references and replies based on the conversation. Agents could edit or ignore the suggestions."
     ],
     "now": [
-      "2025 年发表的研究分析了 5,172 名客服的记录。获得助手后，平均每小时解决的问题增加 15%。经验较少的员工答得更快，质量也有提高。经验最丰富、技能最强的一组只快了一点，回答质量略有下降。这里统计的是解决问题的效率，无法据此推算工资涨幅。\n\n另一项研究把[丹麦员工使用聊天机器人的调查](#danish-pay)与工资记录相连。到 2024 年底，研究者未测出平均收入或登记工时有显著变化。两项研究追踪的人群不同，也说明要弄清效率提高后谁能受益，还得看工时和工资怎么变。",
-      "A study published in 2025 analyzed records from 5,172 agents. Access to the assistant raised the average number of issues resolved per hour by 15%. Less experienced staff improved both speed and quality. The most experienced, highly skilled agents gained a little speed and lost a little quality. These measures tell us about service performance, leaving changes in pay unresolved.\n\nA [Danish study of chatbot use and payroll records](#danish-pay) detected no significant change in average earnings or recorded hours through 2024. It followed a different workforce. To see who benefits from a productivity gain, researchers also need to track how hours and pay change."
+      "2025 年正式发表的研究分析了分批推广期间 5,172 名客服的记录。获得助手后，平均每小时解决的问题增加 15%。经验较少的员工答得更快，质量也有提高。经验最丰富、技能最强的一组只快了一点，回答质量略有下降。这里统计的是解决问题的效率，无法据此推算工资涨幅。\n\n另一项研究把[丹麦员工使用聊天机器人的调查](#danish-pay)与工资记录相连。到 2024 年底，研究者未测出平均收入或登记工时有显著变化。两项研究追踪的人群不同，也说明要弄清效率提高后谁能受益，还得看工时和工资怎么变。",
+      "The study published in 2025 drew on records from 5,172 agents during the wider rollout. Access to the assistant raised the average number of issues resolved per hour by 15%. Less experienced staff improved both speed and quality. The most experienced, highly skilled agents gained a little speed and lost a little quality. These measures tell us about service performance, leaving changes in pay unresolved.\n\nA [Danish study of chatbot use and payroll records](#danish-pay) detected no significant change in average earnings or recorded hours through 2024. It followed a different workforce. To see who benefits from a productivity gain, researchers also need to track how hours and pay change."
     ],
     "sources": [
-      {
-        "label": [
-          "研究工作稿 §3、§4",
-          "Working paper §§3–4"
-        ],
-        "url": "https://arxiv.org/pdf/2304.11771"
-      },
       {
         "label": [
           "QJE · 客服研究",
           "QJE · customer support"
         ],
-        "url": "https://doi.org/10.1093/qje/qjae044"
+        "url": "https://doi.org/10.1093/qje/qjae044",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "同一研究的 2025 年期刊版。表 I 列出 5,172 名客服，摘要报告每小时解决问题数平均提高 15%。",
+          "The 2025 journal version of the same study. Table I lists 5,172 agents. The abstract reports 15% more issues resolved per hour."
+        ],
+        "group": "genai-work"
+      },
+      {
+        "label": [
+          "研究工作稿 §3、§4",
+          "Working paper §§3–4"
+        ],
+        "url": "https://arxiv.org/pdf/2304.11771v2",
+        "type": "working",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Brynjolfsson 等，2024 年 11 月第 2 版。第 4.1.1 节记载 2020 年 8 月的小规模试验。",
+          "Brynjolfsson et al., v2, November 2024. Section 4.1.1 dates the small pilot to August 2020."
+        ],
+        "group": "genai-work"
+      },
+      {
+        "label": [
+          "NBER · 早期工作稿",
+          "NBER · earlier working paper"
+        ],
+        "url": "https://www.nber.org/papers/w31161",
+        "type": "working",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "2023 年第 31161 号工作论文摘要列出 5,179 人和 14%。正文数字以同一研究的期刊版为准。",
+          "The 2023 abstract for Working Paper 31161 gives 5,179 agents and 14%. The entry uses the journal results from the same study."
+        ],
+        "group": "genai-work"
       }
     ]
   },
@@ -147,7 +261,14 @@
           "英格兰考试监管局",
           "Ofqual"
         ],
-        "url": "https://www.gov.uk/government/news/statement-from-roger-taylor-chair-ofqual"
+        "url": "https://www.gov.uk/government/news/statement-from-roger-taylor-chair-ofqual",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Ofqual 主席 Roger Taylor，2020 年 8 月 17 日。声明写明适用考试、取较高成绩的规则及申诉负担。",
+          "Ofqual chair Roger Taylor, August 17, 2020. The statement identifies exams, the higher-grade rule and the burden of appeals."
+        ]
       }
     ]
   },
@@ -176,21 +297,42 @@
           "Nature · CASP14 评估",
           "Nature · CASP14 assessment"
         ],
-        "url": "https://www.nature.com/articles/s41586-021-03819-2"
+        "url": "https://www.nature.com/articles/s41586-021-03819-2",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Jumper 等，2021。《自然》论文的 CASP14 结果比较模型预测与实验测得的结构。",
+          "Jumper et al. (2021), Nature. The CASP14 results compare predictions with experimental structures."
+        ]
       },
       {
         "label": [
           "数据库论文 · 2024",
           "Database paper · 2024"
         ],
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Varadi 等，2024 年卷。图 1 及正文回顾 2021 年 7 月首批结构公开。",
+          "Varadi et al., 2024 issue. Figure 1 and the accompanying text trace the July 2021 database launch."
+        ]
       },
       {
         "label": [
           "诺贝尔化学奖 · 背景材料",
           "Nobel Prize in Chemistry · background"
         ],
-        "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/"
+        "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院，2024 年 10 月。以国家数和使用人数说明传播范围。",
+          "Royal Swedish Academy of Sciences, October 2024. Reports reach in countries and users."
+        ]
       }
     ]
   },
@@ -211,8 +353,8 @@
       "An image search retrieves pictures that someone has already made and uploaded. OpenAI trained DALL·E on images paired with captions so that it could generate pictures from a new description. The team showed how to give objects human traits and bring together things rarely seen in the same scene."
     ],
     "now": [
-      "到 2022 年 9 月，OpenAI 取消了 DALL·E 的试用等候名单。据公司统计，当时逾 150 万名用户每天合计生成超过 200 万张图片，使用者包括艺术指导、作家和建筑师。这些数字记录了创作尝试的规模，无法说明有多少图片进入了出版物或商业项目。",
-      "By September 2022 OpenAI had removed the DALL·E waiting list. The company reported more than 1.5 million users generating over two million images a day, among them art directors, authors and architects. Those counts document experimentation at scale. They cannot tell us how many images made it into publications or commercial projects."
+      "到 2022 年 9 月，OpenAI 取消了后续版本 DALL·E 2 的试用等候名单。据公司统计，当时逾 150 万名用户每天合计生成超过 200 万张图片，使用者包括艺术指导、作家和建筑师。这些数字记录了创作尝试的规模，无法说明有多少图片进入了出版物或商业项目。",
+      "By September 2022 OpenAI had removed the waiting list for the successor, DALL·E 2. The company reported more than 1.5 million users generating over two million images a day, among them art directors, authors and architects. Those counts document experimentation at scale. They cannot tell us how many images made it into publications or commercial projects."
     ],
     "sources": [
       {
@@ -220,14 +362,28 @@
           "OpenAI · DALL·E",
           "OpenAI · DALL·E"
         ],
-        "url": "https://openai.com/index/dall-e/"
+        "url": "https://openai.com/index/dall-e/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2021 年 1 月 5 日。示例展示如何按文字描述组合图像元素。",
+          "OpenAI, January 5, 2021. Examples illustrate how prompts combine visual elements."
+        ]
       },
       {
         "label": [
           "OpenAI · 2022 年使用量",
           "OpenAI · 2022 usage"
         ],
-        "url": "https://openai.com/index/dall-e-now-available-without-waitlist/"
+        "url": "https://openai.com/index/dall-e-now-available-without-waitlist/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "OpenAI，2022 年 9 月。取消等候名单公告列出活跃用户和每天生成的图片数。",
+          "OpenAI, September 2022. The waitlist announcement reports active users and images generated per day."
+        ]
       }
     ]
   },
@@ -257,14 +413,28 @@
           "GitHub · 技术预览",
           "GitHub · technical preview"
         ],
-        "url": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/"
+        "url": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "GitHub，2021 年 6 月 29 日。技术预览介绍整行和整段函数补全。",
+          "GitHub, June 29, 2021. The preview describes suggestions for lines and entire functions."
+        ]
       },
       {
         "label": [
           "Peng 等 · 对照实验",
           "Peng et al. · controlled experiment"
         ],
-        "url": "https://arxiv.org/abs/2302.06590"
+        "url": "https://arxiv.org/abs/2302.06590v1",
+        "type": "working",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Peng 等，2023 年 2 月。摘要中的 55.8% 针对用 JavaScript 编写 HTTP 服务器的限时任务。",
+          "Peng et al., February 2023. The 55.8% figure in the abstract concerns a timed JavaScript HTTP server task."
+        ]
       }
     ]
   },
@@ -293,14 +463,28 @@
           "数据库论文 · 2024",
           "Database paper · 2024"
         ],
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Varadi 等，2023 年在线发表，收入 2024 年卷。图 1 记录数据库扩展，正文介绍 UniProt 整合。",
+          "Varadi et al., online in 2023, 2024 issue. Figure 1 traces database growth. The text describes UniProt integration."
+        ]
       },
       {
         "label": [
           "诺贝尔化学奖 · 背景材料",
           "Nobel Prize in Chemistry · background"
         ],
-        "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/"
+        "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院，2024 年。介绍 AlphaFold2 的预测用途与局限，使用人数是模型的统计。",
+          "Royal Swedish Academy of Sciences (2024). Explains uses and limitations. Its user count refers to AlphaFold2."
+        ]
       }
     ],
     "potentialTopics": [
@@ -337,14 +521,45 @@
           "OpenAI · InstructGPT",
           "OpenAI · InstructGPT"
         ],
-        "url": "https://openai.com/index/instruction-following/"
+        "url": "https://openai.com/index/instruction-following/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "OpenAI，2022 年 1 月 27 日。发布说明记载训练步骤和接口默认模型的变化。",
+          "OpenAI, January 27, 2022. Describes training and the change to the API default."
+        ],
+        "group": "instructgpt"
       },
       {
         "label": [
           "Ouyang 等 · 人类反馈",
           "Ouyang et al. · human feedback"
         ],
-        "url": "https://arxiv.org/abs/2203.02155"
+        "url": "https://arxiv.org/abs/2203.02155v1",
+        "type": "working",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Ouyang 等，2022 年 3 月。同一团队的论文摘要比较评审者对 13 亿和 1,750 亿参数模型的偏好。",
+          "Ouyang et al., March 2022. The team's abstract compares human preferences for 1.3B and 175B models."
+        ],
+        "group": "instructgpt"
+      },
+      {
+        "label": [
+          "NeurIPS · 正式论文",
+          "NeurIPS · proceedings"
+        ],
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "同一研究的 NeurIPS 2022 会议版。摘要说明标注员示范和人工偏好比较。",
+          "NeurIPS 2022 version of the same study. The abstract covers labeler demonstrations and preference comparisons."
+        ],
+        "group": "instructgpt"
       }
     ]
   },
@@ -375,7 +590,14 @@
           "国家网信办等 · 第十七条",
           "CAC et al. · Article 17"
         ],
-        "url": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm"
+        "url": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "国家网信办等，2022 年施行。第十六条规定告知义务，第十七条规定关闭推荐和管理标签的权利。",
+          "CAC and partner agencies, effective 2022. Article 16 covers notice. Article 17 addresses opting out and managing tags."
+        ]
       }
     ]
   },
@@ -405,21 +627,45 @@
           "NLLB · 原始论文",
           "NLLB · first paper"
         ],
-        "url": "https://arxiv.org/abs/2207.04672"
+        "url": "https://arxiv.org/abs/2207.04672v3",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "NLLB 团队，2022 年 7 月首发。第 3 版摘要介绍低资源语言翻译及评测方法。",
+          "NLLB Team, first posted July 2022. The v3 abstract describes low-resource translation and evaluation."
+        ],
+        "group": "nllb"
       },
       {
         "label": [
           "Meta · NLLB-200",
           "Meta · NLLB-200"
         ],
-        "url": "https://ai.meta.com/blog/nllb-200-high-quality-machine-translation/"
+        "url": "https://ai.meta.com/blog/nllb-200-high-quality-machine-translation/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Meta，2022 年。发布清单列出模型与评测材料，维基百科案例说明此前缺少翻译工具的 10 种语言。",
+          "Meta (2022). Lists released resources and identifies ten languages previously lacking machine translation on Wikipedia."
+        ],
+        "group": "nllb"
       },
       {
         "label": [
           "Nature · 维基百科采用情况",
           "Nature · Wikipedia adoption"
         ],
-        "url": "https://www.nature.com/articles/s41586-024-07335-x"
+        "url": "https://www.nature.com/articles/s41586-024-07335-x",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "NLLB 团队，2024。《自然》正文检索 Wikipedia 可找到译文份额 3.8% 的统计口径。",
+          "NLLB Team (2024), Nature. The 3.8% figure in the Wikipedia discussion refers to translations published through the tool."
+        ],
+        "group": "nllb"
       }
     ]
   },
@@ -448,14 +694,28 @@
           "Stability AI · 发布公告",
           "Stability AI · announcement"
         ],
-        "url": "https://stability.ai/news-updates/stable-diffusion-public-release"
+        "url": "https://stability.ai/news-updates/stable-diffusion-public-release",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Stability AI，2022 年 8 月。发布公告提供权重、代码及许可说明。",
+          "Stability AI, August 2022. The release links model weights, code and licensing terms."
+        ]
       },
       {
         "label": [
           "PNAS Nexus · 创作平台研究",
           "PNAS Nexus · art platform study"
         ],
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10914360/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10914360/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Zhou 和 Lee，2024。研究以每月发帖数和视觉新颖度衡量变化，样本涵盖多种文生图工具。",
+          "Zhou and Lee (2024). Monthly posts and visual novelty are measured across multiple image generators."
+        ]
       }
     ]
   },
@@ -485,14 +745,28 @@
           "OpenAI · Whisper",
           "OpenAI · Whisper"
         ],
-        "url": "https://openai.com/index/whisper/"
+        "url": "https://openai.com/index/whisper/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2022 年 9 月。公告列出训练数据时长、开源范围及翻译功能。",
+          "OpenAI, September 2022. Reports training hours, released resources and translation features."
+        ]
       },
       {
         "label": [
           "Careless Whisper · 转写分析",
           "Careless Whisper · transcription audit"
         ],
-        "url": "https://arxiv.org/abs/2402.08021"
+        "url": "https://arxiv.org/abs/2402.08021v2",
+        "type": "working",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Koenecke 等，2024 年 5 月第 2 版。摘要报告约 1% 的样本含虚构语句，并讨论停顿差异。",
+          "Koenecke et al., v2, May 2024. The abstract reports invented speech in about 1% of samples and discusses pauses."
+        ]
       }
     ]
   },
@@ -522,14 +796,30 @@
           "美国商务部 · 管制公告",
           "US Commerce Department · controls"
         ],
-        "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+        "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "美国商务部，2022 年 10 月 7 日。公告列出管制对象与分阶段实施安排。",
+          "US Department of Commerce, October 7, 2022. Identifies controlled items and phases of implementation."
+        ],
+        "group": "chip-controls"
       },
       {
         "label": [
           "美国联邦公报 · 2022 年规则",
           "Federal Register · 2022 rule"
         ],
-        "url": "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor"
+        "url": "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "2022 年原规则。生效日期见 Dates，境外生产产品的适用范围见第 734.9 条。",
+          "Original 2022 rule. See Dates for implementation and §734.9 for foreign-produced items."
+        ],
+        "group": "chip-controls"
       }
     ]
   },
@@ -560,14 +850,28 @@
           "OpenAI · 发布记录",
           "OpenAI · launch"
         ],
-        "url": "https://openai.com/index/chatgpt/"
+        "url": "https://openai.com/index/chatgpt/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2022 年 11 月 30 日。研究预览公告说明免费开放及多轮对话。",
+          "OpenAI, November 30, 2022. The research preview covers free access and follow-up questions."
+        ]
       },
       {
         "label": [
           "Management Science · 自由职业平台",
           "Management Science · freelance postings"
         ],
-        "url": "https://doi.org/10.1287/mnsc.2024.05420"
+        "url": "https://doi.org/10.1287/mnsc.2024.05420",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Demirci 等，2025 年卷。摘要中的 21% 比较单一平台上两类任务的发帖量，观察期八个月。",
+          "Demirci et al., 2025 issue. The abstract's 21% compares two categories of job postings on one platform across eight months."
+        ]
       }
     ]
   },
@@ -597,7 +901,14 @@
           "PNAS · 课堂随机试验",
           "PNAS · classroom trial"
         ],
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Bastani 等，2025。方法部分交代 2023 年秋季的分组。表 1 区分有辅助练习和无辅助考试。",
+          "Bastani et al. (2025). Methods document the fall 2023 groups. Table 1 separates assisted practice and unaided exams."
+        ]
       }
     ],
     "season": [
@@ -636,10 +947,33 @@
     "sources": [
       {
         "label": [
+          "深度合成规定 · 原文",
+          "Deep synthesis rules · full text"
+        ],
+        "url": "https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "国家网信办等，第十六至十八条规定添加标识、显著提示和禁止删除篡改。",
+          "CAC and partner agencies, Articles 16–18. Cover labeling, prominent notice and the prohibition on removing or altering labels."
+        ],
+        "group": "china-synthesis"
+      },
+      {
+        "label": [
           "国家网信办等 · 深度合成规定",
           "CAC et al. · deep synthesis"
         ],
-        "url": "https://www.cac.gov.cn/2022-12/11/c_1672221949318230.htm"
+        "url": "https://www.cac.gov.cn/2022-12/11/c_1672221949318230.htm",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "国家网信办等，2022 年 12 月。发布说明载明 2023 年 1 月 10 日施行。",
+          "CAC and partner agencies, December 2022. The announcement gives January 10, 2023 as the effective date."
+        ],
+        "group": "china-synthesis"
       }
     ]
   },
@@ -670,14 +1004,28 @@
           "美国版权局 · 个案决定",
           "US Copyright Office · decision"
         ],
-        "url": "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf"
+        "url": "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国版权局，2023 年 2 月 21 日。决定书首页区分文字、编排与单幅 Midjourney 图片。",
+          "US Copyright Office, February 21, 2023. Page 1 distinguishes text, arrangement and individual Midjourney images."
+        ]
       },
       {
         "label": [
           "美国联邦公报 · 登记指南",
           "Federal Register · guidance"
         ],
-        "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-16/html/2023-05321.htm"
+        "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-16/html/2023-05321.htm",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "美国版权局，2023 年 3 月 16 日。《联邦公报》登记指引以 de minimis 为披露界限。",
+          "US Copyright Office, March 16, 2023. The Federal Register guidance explains how to exclude more than de minimis AI material."
+        ]
       }
     ],
     "potentialTopics": [
@@ -705,8 +1053,8 @@
       "When OpenAI introduced GPT-4, it demonstrated how the model could consider an image together with a written question. To illustrate the difficulty of tasks it could handle, the team also administered simulated exams, including a US bar exam. Readers could compare the model’s scores with those of people taking similar tests."
     ],
     "now": [
-      "GPT-4 在模拟美国律师资格考试中的分数约处于前 10%。技术报告也记录了它编造事实和推理出错的情况。同年秋季，[土耳其一所高中](#math-tutors)把 GPT-4 用于数学辅导。研究人员改用学生独立考试的表现来衡量效果，考查模型能答对多少题之外的另一个问题。",
-      "GPT-4 scored around the top 10% on the simulated US bar exam. The technical report also documented invented facts and reasoning errors. That autumn, [a Turkish high school](#math-tutors) used GPT-4 in math tutoring. Researchers assessed students on a later test taken without assistance, shifting attention from how many questions the model could answer to what learners retained."
+      "据 OpenAI 的技术报告，GPT-4 在模拟美国统一律师资格考试中得到 298 分（满分 400 分），按团队的估算约处于前 10%。报告也记录了它编造事实和推理出错的情况。同年秋季，[土耳其一所高中](#math-tutors)把 GPT-4 用于数学辅导。研究人员改用学生独立考试的表现来衡量效果，考查模型能答对多少题之外的另一个问题。",
+      "OpenAI reported a score of 298 out of 400 on a simulated US Uniform Bar Exam, placing GPT-4 in roughly the top 10% by the team’s estimate. The technical report also documented invented facts and reasoning errors. That autumn, [a Turkish high school](#math-tutors) used GPT-4 in math tutoring. Researchers assessed students on a later test taken without assistance, shifting attention from how many questions the model could answer to what learners retained."
     ],
     "sources": [
       {
@@ -714,21 +1062,44 @@
           "OpenAI · GPT-4 发布",
           "OpenAI · GPT-4 launch"
         ],
-        "url": "https://openai.com/index/gpt-4-research/"
+        "url": "https://openai.com/index/gpt-4-research/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2023 年 3 月 14 日。公告说明图文输入及模拟考试。",
+          "OpenAI, March 14, 2023. Announcement of image and text inputs and simulated exams."
+        ],
+        "group": "gpt-four"
       },
       {
         "label": [
           "GPT-4 技术报告",
           "GPT-4 technical report"
         ],
-        "url": "https://arxiv.org/pdf/2303.08774"
+        "url": "https://arxiv.org/pdf/2303.08774v6",
+        "type": "working",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "OpenAI，2024 年 3 月第 6 版。表 1 给出统一律师资格考试成绩 298/400 分，排名约第 90 百分位。",
+          "OpenAI, v6, March 2024. Table 1 gives 298/400 on the Uniform Bar Exam, roughly the 90th percentile."
+        ],
+        "group": "gpt-four"
       },
       {
         "label": [
           "PNAS · 课堂随机试验",
           "PNAS · classroom trial"
         ],
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Bastani 等，2025。土耳其课堂试验的方法与表 1 说明怎样检验学生离开工具后的表现。",
+          "Bastani et al. (2025). Methods and Table 1 describe the unaided student assessment in Türkiye."
+        ]
       }
     ]
   },
@@ -758,14 +1129,30 @@
           "纽约市 · 执法公告",
           "NYC · enforcement"
         ],
-        "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+        "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "纽约市消费者和劳工保护局。执行公告明确日期为 2023 年 7 月 5 日。",
+          "NYC Department of Consumer and Worker Protection. The enforcement notice gives July 5, 2023."
+        ],
+        "group": "nyc-hiring"
       },
       {
         "label": [
           "纽约市 · 适用范围",
           "NYC · scope"
         ],
-        "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf"
+        "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "纽约市主管部门问答。参见偏差审计、独立审计员及提前十个工作日通知的条款。",
+          "NYC agency FAQ. See bias audit requirements, independent auditors and notice ten business days in advance."
+        ],
+        "group": "nyc-hiring"
       }
     ],
     "potentialTopics": [
@@ -802,14 +1189,30 @@
           "Science · Noy 与 Zhang",
           "Science · Noy and Zhang"
         ],
-        "url": "https://doi.org/10.1126/science.adh2586"
+        "url": "https://doi.org/10.1126/science.adh2586",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Noy 和 Zhang，2023。《科学》摘要报告 453 人的实验结果，计时与质量评分分别计算。",
+          "Noy and Zhang (2023), Science. The abstract reports time and quality scores separately in a 453-person experiment."
+        ],
+        "group": "writing"
       },
       {
         "label": [
           "PubMed · 论文摘要",
           "PubMed · abstract"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37440646/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37440646/",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "PMID 37440646，收录同一研究的摘要。两个月回访依靠参与者自述。",
+          "PMID 37440646 reproduces the same study abstract. The two-month follow-up relied on self-reports."
+        ],
+        "group": "writing"
       }
     ]
   },
@@ -838,7 +1241,14 @@
           "Meta · Llama 2",
           "Meta · Llama 2"
         ],
-        "url": "https://about.fb.com/news/2023/07/llama-2/"
+        "url": "https://about.fb.com/news/2023/07/llama-2/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Meta，2023 年 7 月。公告说明商业用途以及 Azure、Windows 和其他平台的部署选项。",
+          "Meta, July 2023. Describes commercial use and deployment on Azure, Windows and other platforms."
+        ]
       }
     ]
   },
@@ -868,7 +1278,14 @@
           "国家网信办等 · 第二、十五条",
           "CAC et al. · Articles 2 and 15"
         ],
-        "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
+        "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "国家网信办等，2023 年施行。第二条界定服务范围，第十五条和第十八条涉及投诉举报。",
+          "CAC and partner agencies, effective 2023. Article 2 defines scope. Articles 15 and 18 cover complaints and reporting."
+        ]
       }
     ]
   },
@@ -899,7 +1316,14 @@
           "美国版权局 · 复审决定",
           "US Copyright Office · review"
         ],
-        "url": "https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf"
+        "url": "https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国版权局复审委员会，2023 年 9 月 5 日。案情部分的 624 次来自申请人，结论针对申请范围。",
+          "US Copyright Office Review Board, September 5, 2023. The 624 iterations are the applicant's account. The decision concerns the scope of the claim."
+        ]
       }
     ]
   },
@@ -928,17 +1352,48 @@
     "sources": [
       {
         "label": [
+          "协议原文 · 第 72 条",
+          "Agreement · Article 72"
+        ],
+        "url": "https://www.wga.org/uploadedfiles/contracts/2023_MBA_MOA.pdf",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "2023 年协议备忘录第 25 项增订第 72 条。参见 B、C 款关于作者资格、披露、报酬和署名的约定。",
+          "The 2023 memorandum, item 25, adds Article 72. Parts B and C address writer status, disclosure, compensation and credit."
+        ],
+        "group": "wga-2023"
+      },
+      {
+        "label": [
           "编剧工会 · 2023 年协议",
           "WGA · 2023 agreement"
         ],
-        "url": "https://www.wgacontract2023.org/the-campaign/summary-of-the-2023-wga-mba"
+        "url": "https://www.wgacontract2023.org/the-campaign/summary-of-the-2023-wga-mba",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "美国编剧工会，2023 年协议摘要。第 1 项列期限，第 5 项概述 AI 条款。",
+          "Writers Guild of America (2023). Item 1 of the summary gives the term and item 5 covers AI."
+        ],
+        "group": "wga-2023"
       },
       {
         "label": [
           "美国编剧工会 · 权利说明",
           "WGA · rights overview"
         ],
-        "url": "https://www.wga.org/contracts/know-your-rights/artificial-intelligence"
+        "url": "https://www.wga.org/contracts/know-your-rights/artificial-intelligence",
+        "type": "archive",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "编剧工会的权利说明以首位编剧与改稿费为例，解释同一份协议的计酬办法。",
+          "The guild's guide to the same agreement explains first-writer treatment and rewrite fees."
+        ],
+        "group": "wga-2023"
       }
     ]
   },
@@ -969,14 +1424,28 @@
           "美国联邦贸易委员会 · 起诉说明",
           "FTC · allegations"
         ],
-        "url": "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国联邦贸易委员会，2023 年 12 月。误报及顾客受损的描述来自起诉方。",
+          "US Federal Trade Commission, December 2023. Accounts of false matches and harm to customers are allegations."
+        ]
       },
       {
         "label": [
           "联邦法院 · 和解令与附件 A",
           "Federal court · order and Attachment A"
         ],
-        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/DE019-StipulatedOrderforPermanentInjunctionandOtherRelief.pdf"
+        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/DE019-StipulatedOrderforPermanentInjunctionandOtherRelief.pdf",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "美国联邦法院，2024 年 2 月 26 日。和解令第 5 项及附件 A 说明未承认指控和五年禁令。",
+          "US federal court, February 26, 2024. Paragraph 5 and Attachment A cover non-admission and the five-year restriction."
+        ]
       }
     ]
   },
@@ -1007,14 +1476,30 @@
           "香港特区政府 · 立法会答复（中文）",
           "Hong Kong government · reply in Chinese"
         ],
-        "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600193.htm"
+        "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600193.htm",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "香港特区政府，2024 年 6 月 26 日。立法会第九题答复中一月个案的金额和调查判断。",
+          "Hong Kong government, June 26, 2024. The answer to question 9 gives the loss and police assessment for the January case."
+        ],
+        "group": "hk-video"
       },
       {
         "label": [
           "立法会答复（英文）",
           "Legislative Council reply in English"
         ],
-        "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
+        "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "同一份立法会答复的英文版。警方当时认为会议是预录的，调查尚未结束。",
+          "English version of the same reply. Police believed the meeting had been prerecorded. Their investigation was ongoing."
+        ],
+        "group": "hk-video"
       }
     ],
     "potentialTopics": [
@@ -1050,7 +1535,14 @@
           "Nature Communications · ACCESS 试验",
           "Nature Communications · ACCESS trial"
         ],
-        "url": "https://www.nature.com/articles/s41467-023-44676-z"
+        "url": "https://www.nature.com/articles/s41467-023-44676-z",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Wolf 等，2024。ACCESS 试验的结果部分分别统计完成筛查的人数与异常后就诊的人数。",
+          "Wolf et al. (2024). The ACCESS results distinguish screening completion from follow-up after an abnormal result."
+        ]
       }
     ]
   },
@@ -1072,16 +1564,39 @@
       "Two days before the New Hampshire Democratic presidential primary, voters received prerecorded calls in a voice imitating then US President Joe Biden. The message discouraged them from voting in the primary. The calls also displayed a falsified number, so both the voice and the caller identification on the phone were misleading."
     ],
     "now": [
-      "美国联邦通信委员会记录了 9,581 通这类电话。2024 年 8 月，运营商 Lingo Telecom 就来电号码认证问题达成和解，同意支付 100 万美元并实施合规计划。监管记录可以说明电话的传播规模和运营商承担的责任，无法计算有多少人因此放弃投票。",
-      "The Federal Communications Commission documented 9,581 calls. In August 2024 carrier Lingo Telecom settled an investigation into its handling of caller ID authentication, agreeing to pay $1 million and implement a compliance plan. The record establishes the scale of the calls and the carrier’s obligations. It cannot tell us how many people stayed home as a result."
+      "美国联邦通信委员会记录了 9,581 通这类电话，其中 3,978 通由 Lingo Telecom 接通。2024 年 8 月，这家运营商 就来电号码认证问题达成和解，同意支付 100 万美元并实施合规计划。监管记录可以说明电话的传播规模和运营商承担的责任，无法计算有多少人因此放弃投票。",
+      "The Federal Communications Commission documented 9,581 calls, of which Lingo Telecom completed 3,978. In August 2024 carrier Lingo Telecom settled an investigation into its handling of caller ID authentication, agreeing to pay $1 million and implement a compliance plan. The record establishes the scale of the calls and the carrier’s obligations. It cannot tell us how many people stayed home as a result."
     ],
     "sources": [
+      {
+        "label": [
+          "美国联邦通信委员会 · 原件",
+          "FCC · original order"
+        ],
+        "url": "https://docs.fcc.gov/public/attachments/DA-24-790A1_Rcd.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "2024 年 8 月 21 日第 DA 24-790 号令。所附和解协议第 6 段记载全案电话数。",
+          "Order DA 24-790 of August 21, 2024. Paragraph 6 of the attached consent decree records the overall call count."
+        ],
+        "group": "fcc-lingo"
+      },
       {
         "label": [
           "美国联邦通信委员会 · 和解令",
           "FCC · consent decree"
         ],
-        "url": "https://www.lwv.org/sites/default/files/2024-10/nhd-1_2024-cv-00073-00091-001.pdf"
+        "url": "https://www.lwv.org/sites/default/files/2024-10/nhd-1_2024-cv-00073-00091-001.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国联邦通信委员会 DA 24-790，2024 年 8 月 21 日，法院卷宗副本。和解令第 6 段记载来电数。",
+          "FCC DA 24-790, August 21, 2024, court filing copy. Consent decree paragraph 6 reports call volume."
+        ],
+        "group": "fcc-lingo"
       }
     ]
   },
@@ -1112,7 +1627,14 @@
           "Nature · 全球洪水预测研究",
           "Nature · global flood forecasting study"
         ],
-        "url": "https://www.nature.com/articles/s41586-024-07145-1"
+        "url": "https://www.nature.com/articles/s41586-024-07145-1",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Nearing 等，2024。论文比较无测站流域的预报提前量，另说明实时系统覆盖范围。",
+          "Nearing et al. (2024). Compares forecast lead times in ungauged basins and documents operational coverage."
+        ]
       }
     ]
   },
@@ -1132,8 +1654,8 @@
       "Knowing the shape of a protein leaves another question about how it works inside a cell. Many processes depend on which nucleic acid or small molecule binds to a protein and where it attaches. AlphaFold 3 brought these molecules into one model to predict the three-dimensional structure of the resulting complex."
     ],
     "now": [
-      "论文发表时，研究团队为非商业研究提供了在线预测服务。在论文所用测试中，模型判断小分子如何与蛋白质结合的准确度高于所比较的专用工具。研究者因此多了一种选择实验对象的依据。结构预测本身还不能说明一种候选药物对患者是否有效。",
-      "The team offered a prediction service for noncommercial research. In the paper’s tests, the model predicted how small molecules bind to proteins more accurately than the specialized tools used for comparison. Researchers gained another way to choose what to test. A structural prediction alone cannot establish whether a candidate medicine works in patients."
+      "论文发表时，研究团队为非商业研究提供了在线预测服务。同年 11 月，《自然》的补遗又记录了模型推理代码的发布。在论文所用测试中，模型判断小分子如何与蛋白质结合的准确度高于所比较的专用工具。研究者因此多了一种选择实验对象的依据。结构预测本身还不能说明一种候选药物对患者是否有效。",
+      "The team offered a prediction service for noncommercial research. A November addendum in Nature documented the later release of inference code. In the paper’s tests, the model predicted how small molecules bind to proteins more accurately than the specialized tools used for comparison. Researchers gained another way to choose what to test. A structural prediction alone cannot establish whether a candidate medicine works in patients."
     ],
     "future": [
       "如果实验能反复验证这些预测，研究团队或可在早期排除一部分不合适的候选分子，减少后续筛选的时间和成本。",
@@ -1145,7 +1667,30 @@
           "Nature · AlphaFold 3",
           "Nature · AlphaFold 3"
         ],
-        "url": "https://www.nature.com/articles/s41586-024-07487-w"
+        "url": "https://www.nature.com/articles/s41586-024-07487-w",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Abramson 等，2024。见蛋白质与配体的测试结果及文末在线服务使用条件。",
+          "Abramson et al. (2024). See protein–ligand benchmarks and availability terms for the prediction server."
+        ],
+        "group": "alphafold-3"
+      },
+      {
+        "label": [
+          "《自然》补遗 · 代码发布",
+          "Nature addendum on code availability"
+        ],
+        "url": "https://www.nature.com/articles/s41586-024-08416-7",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "2024-11-27。补遗说明模型推理代码的发布情况，和 5 月的在线服务分属两个时间点。",
+          "27 November 2024. The addendum documents the subsequent release of inference code, separate from the online service offered in May."
+        ],
+        "group": "alphafold-3"
       }
     ],
     "potentialTopics": [
@@ -1181,7 +1726,14 @@
           "OpenAI · GPT-4o",
           "OpenAI · GPT-4o"
         ],
-        "url": "https://openai.com/index/hello-gpt-4o/"
+        "url": "https://openai.com/index/hello-gpt-4o/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "OpenAI，2024 年 5 月。发布时可用的文字与图像功能和语音测试计划分开说明。",
+          "OpenAI, May 2024. Distinguishes text and image access at launch from the planned voice trial."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1217,14 +1769,28 @@
           "Google · AI 摘要上线",
           "Google · AI Overviews"
         ],
-        "url": "https://blog.google/products/search/generative-ai-google-search-may-2024/"
+        "url": "https://blog.google/products/search/generative-ai-google-search-may-2024/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Google，2024 年 5 月 14 日。公告载明美国用户开始分批获得 AI 摘要。",
+          "Google, May 14, 2024. Announces the start of the US rollout of AI Overviews."
+        ]
       },
       {
         "label": [
           "皮尤研究中心 · 浏览记录",
           "Pew Research Center · browsing records"
         ],
-        "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+        "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "皮尤研究中心，2025 年 7 月。方法与点击率比较涵盖 900 名美国成年人，未随机分配页面。",
+          "Pew Research Center, July 2025. Click comparisons use browsing records of 900 US adults without random assignment."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1255,17 +1821,47 @@
     "sources": [
       {
         "label": [
+          "欧盟公报 · 法规原文",
+          "Official Journal · regulation"
+        ],
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "欧盟第 2024/1689 号法规。第 5 条涉及情绪推断禁令和例外，附件三第 4 项列出招聘筛选。",
+          "Regulation (EU) 2024/1689. Article 5 covers the emotion inference ban and exceptions. Annex III, point 4 lists recruitment screening."
+        ],
+        "group": "eu-act"
+      },
+      {
+        "label": [
           "欧盟委员会 · 实施时间表",
           "European Commission · timeline"
         ],
-        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "欧盟委员会的实施时间表列明生效日期、首批禁令和通用模型义务的适用日期。",
+          "European Commission, Application timeline. Dates entry into force, first prohibitions and general-purpose model duties."
+        ],
+        "group": "eu-act"
       },
       {
         "label": [
           "2026 年修法与延期",
           "2026 amendment and deferrals"
         ],
-        "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "欧盟委员会，2026 年 7 月 27 日。延期部分区分附件三所列用途与附件一产品。",
+          "European Commission, July 27, 2026. The updated timetable distinguishes Annex III uses from Annex I products."
+        ]
       }
     ]
   },
@@ -1292,14 +1888,30 @@
           "OpenAI · o1 评估",
           "OpenAI · o1 evaluations"
         ],
-        "url": "https://openai.com/index/learning-to-reason-with-llms/"
+        "url": "https://openai.com/index/learning-to-reason-with-llms/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2024 年 9 月。图表比较答题时的计算量与测试表现。",
+          "OpenAI, September 2024. Plots test performance against computation at inference."
+        ],
+        "group": "o1"
       },
       {
         "label": [
           "OpenAI · o1 预览",
           "OpenAI · o1 preview"
         ],
-        "url": "https://openai.com/index/introducing-openai-o1-preview/"
+        "url": "https://openai.com/index/introducing-openai-o1-preview/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2024 年 9 月 12 日。首发说明区分 o1-preview 和 o1-mini。",
+          "OpenAI, September 12, 2024. Launch notice distinguishes o1-preview and o1-mini."
+        ],
+        "group": "o1"
       }
     ],
     "potentialTopics": [
@@ -1331,7 +1943,14 @@
           "诺贝尔物理学奖委员会",
           "Nobel Prize in Physics"
         ],
-        "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/"
+        "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院，2024 年 10 月 8 日。获奖理由及评委会主席对材料研究的说明。",
+          "Royal Swedish Academy of Sciences, October 8, 2024. Prize citation and the committee chair's example of materials research."
+        ]
       }
     ]
   },
@@ -1360,14 +1979,30 @@
           "诺贝尔化学奖委员会 · 使用范围",
           "Nobel Prize in Chemistry · reach"
         ],
-        "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "瑞典皇家科学院，2024 年 10 月 9 日。公告列出奖项分配及 AlphaFold2 使用人数。",
+          "Royal Swedish Academy of Sciences, October 9, 2024. Announces the prize allocation and reports AlphaFold2 user counts."
+        ],
+        "group": "chemistry-2024"
       },
       {
         "label": [
           "诺贝尔化学奖 · 背景材料",
           "Nobel Prize in Chemistry · background"
         ],
-        "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/"
+        "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "同届诺奖的科普材料。图 3 介绍 Top7，后文说明预测结果的可信度。",
+          "Background to the same prize. Figure 3 illustrates Top7 and the text explains prediction confidence."
+        ],
+        "group": "chemistry-2024"
       }
     ]
   },
@@ -1396,7 +2031,14 @@
           "苹果 · 首批功能",
           "Apple · initial release"
         ],
-        "url": "https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/"
+        "url": "https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "苹果，2024 年 10 月 28 日。邮件功能和文末可用性说明列出首批系统版本及语言条件。",
+          "Apple, October 28, 2024. See Mail features and Availability for system versions and language requirements."
+        ]
       }
     ]
   },
@@ -1430,21 +2072,58 @@
           "DeepSeek · 模型与许可",
           "DeepSeek · weights and licence"
         ],
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "DeepSeek 的 R1 模型卡。许可部分区分原版模型与依托其他模型的蒸馏版本。",
+          "DeepSeek R1 model card. The license section distinguishes original weights from variants distilled onto other models."
+        ],
+        "group": "deepseek-r1"
       },
       {
         "label": [
           "微软 · 上线记录",
           "Microsoft · availability"
         ],
-        "url": "https://azure.microsoft.com/en-us/blog/deepseek-r1-is-now-available-on-azure-ai-foundry-and-github/"
+        "url": "https://azure.microsoft.com/en-us/blog/deepseek-r1-is-now-available-on-azure-ai-foundry-and-github/",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "微软，2025 年 1 月 29 日。上线公告列出 Azure AI Foundry 和 GitHub 的使用渠道。",
+          "Microsoft, January 29, 2025. Announces access through Azure AI Foundry and GitHub."
+        ]
       },
       {
         "label": [
           "英伟达 · 训练数据说明",
           "NVIDIA · training data"
         ],
-        "url": "https://huggingface.co/nvidia/OpenReasoning-Nemotron-32B"
+        "url": "https://huggingface.co/nvidia/OpenReasoning-Nemotron-32B",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "英伟达 OpenReasoning-Nemotron-32B 模型卡。训练数据栏记录来自 R1-0528 的 500 万条回答。",
+          "NVIDIA OpenReasoning-Nemotron-32B model card. Training data list five million responses from R1-0528."
+        ]
+      },
+      {
+        "label": [
+          "DeepSeek · 发布日志",
+          "DeepSeek · change log"
+        ],
+        "url": "https://api-docs.deepseek.com/updates/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "DeepSeek，2025 年 1 月 20 日的 deepseek-reasoner 记录说明 R1 上线。",
+          "DeepSeek’s January 20, 2025 entry for deepseek-reasoner records the launch of R1."
+        ],
+        "group": "deepseek-r1"
       }
     ],
     "potentialTopics": [
@@ -1477,7 +2156,14 @@
           "德国常规筛查对照研究",
           "German routine screening study"
         ],
-        "url": "https://www.nature.com/articles/s41591-024-03408-6"
+        "url": "https://www.nature.com/articles/s41591-024-03408-6",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Eisemann 等，2025。PRAIM 的 119 名医生自选是否用 AI。文中分别报告检出率与复查率。",
+          "Eisemann et al. (2025). PRAIM reports detection and recall separately. Its 119 radiologists chose whether to use AI."
+        ]
       }
     ]
   },
@@ -1504,7 +2190,14 @@
           "OpenAI · Deep research",
           "OpenAI · Deep research"
         ],
-        "url": "https://openai.com/index/introducing-deep-research/"
+        "url": "https://openai.com/index/introducing-deep-research/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2025 年 2 月 2 日。指定检索网站的功能见 2026 年 2 月 10 日更新。",
+          "OpenAI, February 2, 2025. The February 10, 2026 update documents site selection."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1525,8 +2218,8 @@
       "Sweden’s MASAI trial reports detection and reading workload"
     ],
     "what": [
-      "在瑞典的常规乳腺癌筛查中，同一份乳房影像由两名医生分别判读。MASAI 随机试验改变了这道流程。AI 先把影像的可疑程度分为十级，最高一级仍由两名医生判读，其余由一名医生判读。系统还可以在图上标出值得复查的位置。",
-      "Swedish breast screening typically had two radiologists read each mammogram independently. The MASAI randomized trial tested a different workflow. An AI system scored each exam on a ten-point scale. Two doctors still read the highest-scoring exams, while one read the others. The system could also mark areas for closer inspection."
+      "在瑞典南部斯科讷地区，常规乳腺癌筛查由两名医生先后阅片，第二位医生可以看到第一位的判断。MASAI 随机试验改变了这道流程。AI 先把影像的可疑程度分为十级，最高一级仍由两名医生判读，其余由一名医生判读。系统还可以在图上标出值得复查的位置。",
+      "In the Skåne region of southern Sweden, routine breast screening involved two readers. The second radiologist could see the first reader’s assessment. The MASAI randomized trial tested a different workflow. An AI system scored each exam on a ten-point scale. Two doctors still read the highest-scoring exams, while one read the others. The system could also mark areas for closer inspection."
     ],
     "now": [
       "AI 辅助组每筛查一千人检出 6.4 例乳腺癌，常规组为 5.0 例。由于许多影像省去了第二次判读，阅片总次数减少了 44.2%。这个数字只计算医生读了多少份影像，没有把后续检查、确诊和治疗花费的时间算进去。\n\n少读了片子，会不会漏掉更多病例？[2026 年公布的随访](#screening)追踪了两轮筛查之间确诊的患者。结果达到了试验事先规定的安全标准，仍不足以证明这类病例减少了。",
@@ -1538,14 +2231,45 @@
           "柳叶刀数字健康 · 2025 年筛查结果",
           "Lancet Digital Health · 2025 screening results"
         ],
-        "url": "https://doi.org/10.1016/S2589-7500%2824%2900267-X"
+        "url": "https://doi.org/10.1016/S2589-7500%2824%2900267-X",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Hernström 等，2025，e175–e183。摘要报告每千人检出 6.4 例与 5.0 例，阅片次数减少 44.2%。",
+          "Hernström et al. (2025), e175–e183. The abstract reports 6.4 versus 5.0 detections per 1,000 and 44.2% fewer readings."
+        ],
+        "group": "masai"
       },
       {
         "label": [
           "PubMed · 论文摘要",
           "PubMed · abstract"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/39904652/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39904652/",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "PMID 39904652。同一篇论文的摘要，结果部分给出两组阅片次数 61,248 和 109,692。",
+          "PMID 39904652. The same abstract gives 61,248 and 109,692 image readings in the two groups."
+        ],
+        "group": "masai"
+      },
+      {
+        "label": [
+          "柳叶刀肿瘤学 · 2023 年试验方法",
+          "Lancet Oncology · 2023 trial methods"
+        ],
+        "url": "https://www.sciencedirect.com/science/article/pii/S147020452300298X",
+        "type": "paper",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Lång 等，2023。试验早期报告的方法与图 1 说明评分分流和双人阅片流程，本文的效果数字取自 2025 年报告。",
+          "Lång et al. (2023). Methods and Figure 1 in the earlier trial report describe triage and double reading. Outcome numbers here come from the 2025 report."
+        ],
+        "group": "masai"
       }
     ]
   },
@@ -1574,21 +2298,44 @@
           "欧洲中期天气预报中心 · 业务公告",
           "ECMWF · operational launch"
         ],
-        "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational"
+        "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "欧洲中期天气预报中心，2025 年 2 月 25 日。业务公告说明 AIFS 与 IFS 并行及六小时更新周期。",
+          "ECMWF, February 25, 2025. The operational notice describes AIFS running alongside IFS and its six-hour update cycle."
+        ]
       },
       {
         "label": [
           "芝加哥大学 · 预报项目",
           "University of Chicago · project"
         ],
-        "url": "https://humancenteredforecasts.climate.uchicago.edu/forecasting-the-onset-of-the-indian-monsoon/"
+        "url": "https://humancenteredforecasts.climate.uchicago.edu/forecasting-the-onset-of-the-indian-monsoon/",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "芝加哥大学项目说明。合作方分别介绍 AIFS 与 NeuralGCM 在印度季风预报中的应用。",
+          "University of Chicago project account. Partners describe how AIFS and NeuralGCM contributed to India's monsoon forecasts."
+        ],
+        "group": "monsoon-2025"
       },
       {
         "label": [
           "印度农业部 · 短信与回访",
           "Indian agriculture ministry · outreach and survey"
         ],
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201004&reg=3&lang=1"
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201004&reg=3&lang=1",
+        "type": "official",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "印度农业部，2025 年 12 月 9 日。正文列出 125 年降雨资料、模型名称及短信覆盖范围。",
+          "India's agriculture ministry, December 9, 2025. Lists 125 years of rainfall data, forecast models and SMS reach."
+        ],
+        "group": "monsoon-2025"
       }
     ]
   },
@@ -1621,14 +2368,28 @@
           "GitHub · 智能体发布记录",
           "GitHub · agent launch"
         ],
-        "url": "https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/"
+        "url": "https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "GitHub，2025 年 5 月 19 日，23 日更新。公告演示从任务指派到提交修改、接受审查的流程。",
+          "GitHub, May 19, 2025, updated May 23. Demonstrates issue assignment, proposed changes and review."
+        ]
       },
       {
         "label": [
           "AIDev · 跨仓库数据集",
           "AIDev · cross-repository dataset"
         ],
-        "url": "https://arxiv.org/abs/2602.09185"
+        "url": "https://arxiv.org/abs/2602.09185v1",
+        "type": "working",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Li 等，2026 年 2 月。AIDev 摘要列出采集的五种智能体，包括 GitHub Copilot。",
+          "Li et al., February 2026. The AIDev abstract lists GitHub Copilot among five agents studied."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1658,7 +2419,14 @@
           "国际劳工组织 · 职业暴露指数",
           "ILO · occupational exposure index"
         ],
-        "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+        "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "国际劳工组织工作论文第 140 号，2025 年。摘要的 3.3% 指职业暴露最高一档的就业占比。",
+          "ILO Working Paper 140 (2025). The abstract's 3.3% is the employment share in the highest exposure category."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1692,14 +2460,30 @@
           "METR · 研究说明",
           "METR · study design"
         ],
-        "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+        "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "METR，2025 年 7 月 10 日。对照实验说明分别列出实际用时和参与者事后估计。",
+          "METR, July 10, 2025. The study report distinguishes recorded task times from participants' retrospective estimates."
+        ],
+        "group": "metr-2025"
       },
       {
         "label": [
           "Becker 等 · 随机试验",
           "Becker et al. · randomized trial"
         ],
-        "url": "https://arxiv.org/abs/2507.09089"
+        "url": "https://arxiv.org/abs/2507.09089v2",
+        "type": "working",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Becker 等，2025 年 7 月第 2 版摘要。同一项随机试验涉及 16 名开发者和 246 个任务。",
+          "Becker et al., v2 abstract, July 2025. The same randomized study involved 16 developers and 246 tasks."
+        ],
+        "group": "metr-2025"
       }
     ]
   },
@@ -1730,7 +2514,14 @@
           "行为准则与签署方",
           "Code and signatories"
         ],
-        "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "欧盟委员会。2025 年 7 月 10 日公布的自愿准则，页面列出三章内容、模型表格及签署方。",
+          "European Commission. The page for the voluntary code published July 10, 2025 lists chapters, documentation form and signatories."
+        ]
       }
     ]
   },
@@ -1757,7 +2548,14 @@
           "OpenAI · ChatGPT agent",
           "OpenAI · ChatGPT agent"
         ],
-        "url": "https://openai.com/index/introducing-chatgpt-agent/"
+        "url": "https://openai.com/index/introducing-chatgpt-agent/",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenAI，2025 年 7 月 17 日。产品说明列出网页操作、文档交付和需用户确认的情形。",
+          "OpenAI, July 17, 2025. Describes web tasks, document delivery and when user confirmation is required."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1796,7 +2594,14 @@
           "国家网信办等四部门 · 第三至六条、第十及十四条",
           "Chinese authorities · Articles 3–6, 10 and 14"
         ],
-        "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+        "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "国家网信办等，2025 年。第三至六条规定标识和核验，第十条规定用户声明，第十四条规定施行日期。",
+          "CAC and partner agencies (2025). Articles 3–6 cover labeling and verification, Article 10 user declarations and Article 14 commencement."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1820,16 +2625,39 @@
       "Why do people open ChatGPT? Researchers used privacy-preserving methods to classify 1.5 million consumer conversations. They asked whether each conversation concerned paid work and what kind of help the user wanted. The categories can overlap. Writing might mean drafting an office memo or a letter to a relative."
     ],
     "now": [
-      "样本中约七成使用与工作无关。按用途看，实用指导、查找信息和写作合计约占四分之三，写作是工作场景里最常见的任务。两组比例回答的是不同问题。对话记录能显示用户把什么事情交给系统，无法说明建议有多准确或最终帮了多少忙。",
-      "About 70% of consumer use was outside work. By purpose, practical guidance, information seeking and writing together accounted for about three quarters of conversations. Writing led among work tasks. These figures measure different things. The records show what people asked for but cannot establish how accurate or useful the answers were."
+      "在截至 2025 年 7 月的研究期内，消费版样本中与工作无关的消息占比从 53% 升至七成以上。按用途看，实用指导、查找信息和写作合计约占四分之三，写作是工作场景里最常见的任务。两组比例回答的是不同问题。对话记录能显示用户把什么事情交给系统，无法说明建议有多准确或最终帮了多少忙。",
+      "Over the study period ending in July 2025, the share of consumer messages unrelated to work rose from 53% to over 70%. By purpose, practical guidance, information seeking and writing together accounted for about three quarters of conversations. Writing led among work tasks. These figures measure different things. The records show what people asked for but cannot establish how accurate or useful the answers were."
     ],
     "sources": [
+      {
+        "label": [
+          "NBER · 使用调查工作论文",
+          "NBER · usage study"
+        ],
+        "url": "https://www.nber.org/papers/w34255",
+        "type": "working",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "Chatterji 等，2025 年 9 月，第 34255 号工作论文。同一研究的摘要说明消费版消息分类与非工作用途占比的变化。",
+          "Chatterji et al., September 2025, Working Paper 34255. The same study’s abstract describes classification and changes in the nonwork share of consumer messages."
+        ],
+        "group": "chatgpt-usage"
+      },
       {
         "label": [
           "OpenAI · 使用研究",
           "OpenAI · usage study"
         ],
-        "url": "https://openai.com/index/how-people-are-using-chatgpt/"
+        "url": "https://openai.com/index/how-people-are-using-chatgpt/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "OpenAI，2025 年 9 月。项目介绍列出 150 万段对话样本及工作和非工作用途的比例。",
+          "OpenAI, September 2025. The study summary reports the 1.5 million conversations and work versus nonwork shares."
+        ],
+        "group": "chatgpt-usage"
       }
     ]
   },
@@ -1863,14 +2691,30 @@
           "芝加哥大学 · 预报项目",
           "University of Chicago · project"
         ],
-        "url": "https://humancenteredforecasts.climate.uchicago.edu/forecasting-the-onset-of-the-indian-monsoon/"
+        "url": "https://humancenteredforecasts.climate.uchicago.edu/forecasting-the-onset-of-the-indian-monsoon/",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "芝加哥大学项目说明。合作方回顾季风到来日期的预报与短信发送。",
+          "University of Chicago project account. Partners describe local monsoon onset forecasts and text messages."
+        ],
+        "group": "monsoon-2025"
       },
       {
         "label": [
           "印度农业部 · 短信与回访",
           "Indian agriculture ministry · outreach and survey"
         ],
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201004&reg=3&lang=1"
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201004&reg=3&lang=1",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "印度农业部，2025 年 12 月 9 日。短信覆盖 13 个邦，电话回访仅涉及中央邦与比哈尔邦。",
+          "India's agriculture ministry, December 9, 2025. Messages reached 13 states. Telephone feedback came from Madhya Pradesh and Bihar."
+        ],
+        "group": "monsoon-2025"
       }
     ],
     "potentialTopics": [
@@ -1903,21 +2747,45 @@
           "柳叶刀数字健康 · 2025 年筛查结果",
           "Lancet Digital Health · 2025 screening results"
         ],
-        "url": "https://doi.org/10.1016/S2589-7500%2824%2900267-X"
+        "url": "https://doi.org/10.1016/S2589-7500%2824%2900267-X",
+        "type": "paper",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "2025 年 MASAI 论文的结果摘要，PMID 39904652。每千人检出数及阅片量属于上一轮分析。",
+          "MASAI, 2025, Findings in PMID 39904652. Cancers detected per 1,000 and readings saved came from the earlier analysis."
+        ],
+        "group": "masai"
       },
       {
         "label": [
           "柳叶刀 · 2026 年随访",
           "The Lancet · 2026 follow-up"
         ],
-        "url": "https://doi.org/10.1016/S0140-6736%2825%2902464-X"
+        "url": "https://doi.org/10.1016/S0140-6736%2825%2902464-X",
+        "type": "paper",
+        "role": "both",
+        "access": "abstract",
+        "note": [
+          "2026 年《柳叶刀》随访摘要。间期癌率比为 0.88，95% 置信区间为 0.65 至 1.18。",
+          "The Lancet, 2026 follow-up abstract. Interval cancer rate ratio 0.88, 95% confidence interval 0.65 to 1.18."
+        ],
+        "group": "masai"
       },
       {
         "label": [
           "PubMed · 论文摘要",
           "PubMed · abstract"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41620232/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41620232/",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "PMID 41620232。与 2026 年期刊论文相同，结果部分报告了排除 19 人后的组间比较。",
+          "PMID 41620232 indexes the same 2026 paper. Findings describe the comparison after 19 exclusions."
+        ],
+        "group": "masai"
       }
     ],
     "potentialTopics": [
@@ -1951,7 +2819,14 @@
           "AIDev · 跨仓库数据集",
           "AIDev · cross-repository dataset"
         ],
-        "url": "https://arxiv.org/abs/2602.09185"
+        "url": "https://arxiv.org/abs/2602.09185v1",
+        "type": "working",
+        "role": "event",
+        "access": "abstract",
+        "note": [
+          "Li、Zhang 和 Hassan，2026-02-09 第 1 版。摘要的统计单位是合并请求，非合并成功次数。",
+          "Li, Zhang and Hassan, version 1, 9 February 2026. The abstract counts pull requests submitted, regardless of acceptance."
+        ]
       }
     ],
     "potentialTopics": [
@@ -1976,8 +2851,8 @@
       "On X, people can read posts from accounts they follow in time order or see a selection ranked by predicted interest. During a seven-week US experiment in summer 2023, researchers randomly assigned participants to different feeds, measured activity on the platform and surveyed political attitudes. The results appeared in 2026."
     ],
     "now": [
-      "从时间排序改看推荐内容后，用户互动增加，对部分政治议题的看法向保守方向移动，包括对乌克兰战争的看法。研究没有测出受访者自报的党派认同发生显著变化。人对具体政策的判断和他自认属于哪个政治阵营，变化可以不同步。\n\n[2020 年美国大选期间](#meta-feeds)，脸书和 Instagram 用户改看时间排序后，看到更多政治内容，三个月内却未测出政治立场分化程度有显著变化。看到多少政治消息、赞成哪项政策、与另一阵营相距多远，是三个不同的问题。",
-      "Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same.\n\nIn [an experiment during the 2020 US election](#meta-feeds), Facebook and Instagram users who switched to chronological feeds saw more political content. Researchers detected no significant change in polarization over three months. How much political news people see, which policies they support and how far apart the two sides stand are three distinct questions."
+      "从时间排序改看推荐内容后，用户互动增加，对部分政治议题的看法向保守方向移动，包括对乌克兰战争的看法。研究没有测出受访者自报的党派认同发生显著变化。人对具体政策的判断和他自认属于哪个政治阵营，变化可以不同步。\n\n[2020 年美国大选期间](#meta-feeds)，据该研究摘要，Facebook 和 Instagram 用户改看时间排序后，看到更多政治内容，三个月内却未测出政治立场分化程度有显著变化。看到多少政治消息、赞成哪项政策、与另一阵营相距多远，是三个不同的问题。",
+      "Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same.\n\nThe abstract of [a separate experiment during the 2020 US election](#meta-feeds) reports that Facebook and Instagram users who switched to chronological feeds saw more political content. Researchers detected no significant change in polarization over three months. How much political news people see, which policies they support and how far apart the two sides stand are three distinct questions."
     ],
     "sources": [
       {
@@ -1985,7 +2860,14 @@
           "Nature · X 平台实验",
           "Nature · X feed experiment"
         ],
-        "url": "https://www.nature.com/articles/s41586-026-10098-2"
+        "url": "https://www.nature.com/articles/s41586-026-10098-2",
+        "type": "paper",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Gauthier 等，《自然》，2026-02-18。方法及结果区分 2023 年的两种排序切换方向和各项态度指标。",
+          "Gauthier et al., Nature, 18 February 2026. Methods and results distinguish directions of feed switching and political measures in the 2023 experiment."
+        ]
       }
     ]
   },
@@ -2016,7 +2898,14 @@
           "Humlum 与 Vestergaard · 丹麦研究",
           "Humlum and Vestergaard · Denmark"
         ],
-        "url": "https://www.andershumlum.com/s/chatbots_260313.pdf"
+        "url": "https://www.andershumlum.com/s/chatbots_260313.pdf",
+        "type": "working",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Humlum 与 Vestergaard，2026-03-13 稿，摘要及引言。工资和登记工时数据截至 2024 年 12 月。",
+          "Humlum and Vestergaard, draft of 13 March 2026, abstract and introduction. Earnings and hours end in December 2024."
+        ]
       }
     ]
   },
@@ -2050,14 +2939,30 @@
           "国际能源署 · 2026 年能源与 AI 报告",
           "IEA · Key Questions on Energy and AI, 2026"
         ],
-        "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+        "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "国际能源署，2026 年执行摘要。检索“AI-focused data centres”，两项增速均比较 2025 年与 2024 年。",
+          "IEA executive summary, 2026. See “AI-focused data centres”. Both growth rates compare 2025 with 2024."
+        ],
+        "group": "iea-energy"
       },
       {
         "label": [
           "国际能源署 · 报告日期",
           "IEA · publication record"
         ],
-        "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+        "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "国际能源署报告目录，发布时间为 2026-04-16，和执行摘要属于同一份报告。",
+          "IEA report landing page dated 16 April 2026. Its executive summary is part of the same publication."
+        ],
+        "group": "iea-energy"
       }
     ],
     "potentialTopics": [
@@ -2083,8 +2988,8 @@
       "The 2023 Writers Guild of America deal addressed credit and pay when AI material entered the writing process. The new agreement also covered a different transaction. Even a writer who never used AI might see a company license a script or the production based on it to train a commercial generative system."
     ],
     "now": [
-      "对于符合条款的训练授权，公司须向工会发出书面通知。工会可以要求与公司讨论授权安排，包括编剧能否获得报酬。这让工会有权知道一笔授权何时发生，并就收入分配提出问题。合同没有为每位编剧约定自动到账的分成。\n\n同一份剧本可能牵涉两笔收入。[2023 年的协议](#writers)规定，在特定情形下，接手 AI 草稿的编剧有权拿初稿费。三年后，如果公司再把成稿授权给模型开发者，编剧能否从这第二笔交易中拿到钱，仍要另谈。",
-      "For covered training licenses the company must notify the guild in writing. The guild can request discussions about the license, including compensation for writers. This gives it notice of the transaction and a way to raise payment questions. The agreement guarantees no automatic royalty for each writer.\n\nA single script could generate two payments. Under the [2023 agreement](#writers), a writer handed an AI draft could qualify for a first-draft fee. Three years later, if the studio licenses the finished work to a model developer, the writer’s share of that second transaction is still open to negotiation."
+      "协议从 2026 年 5 月 2 日起生效。公司把协议覆盖的文字材料有偿授权给非关联第三方，用于训练面向公众、可商用且能生成新内容的系统时，须书面通知工会。工会可以要求就该授权与公司会谈，包括讨论编剧有无报酬。条款没有规定每位编剧自动获得分成。\n\n同一份剧本可能牵涉两笔收入。[2023 年的协议](#writers)规定，在特定情形下，接手 AI 草稿的编剧有权拿初稿费。三年后，如果公司再把成稿授权给模型开发者，编剧能否从这第二笔交易中拿到钱，仍要另谈。",
+      "The agreement took effect on 2 May 2026. The company must give written notice when it licenses covered literary material for compensation to an unaffiliated third party to train a public-facing commercial generative system to create new outputs. The guild may request a meeting to discuss the license, including any remuneration. The clause guarantees no automatic royalty to each writer.\n\nA single script could generate two payments. Under the [2023 agreement](#writers), a writer handed an AI draft could qualify for a first-draft fee. Three years later, if the studio licenses the finished work to a model developer, the writer’s share of that second transaction is still open to negotiation."
     ],
     "future": [
       "授权记录积累后，工会可能更容易了解作品被重复使用的规模。编剧能否多一项收入，还得看后续谈判是否明确哪些人有资格、如何计价和何时支付。",
@@ -2096,7 +3001,30 @@
           "2026 年协议摘要",
           "2026 agreement summary"
         ],
-        "url": "https://www.wga.org/contracts/contracts/mba/summary-of-the-2026-wga-mba"
+        "url": "https://www.wga.org/contracts/contracts/mba/summary-of-the-2026-wga-mba",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "美国编剧工会摘要，第 1 和第 4 项说明协议期限和生成式 AI 授权通知。具体条件见协议备忘录。",
+          "WGA summary, items 1 and 4, for the term and notice provisions. The memorandum gives the exact conditions."
+        ],
+        "group": "wga-2026"
+      },
+      {
+        "label": [
+          "WGA · 协议备忘录第 30 页",
+          "WGA memorandum, p. 30"
+        ],
+        "url": "https://www.wga.org/uploadedfiles/contracts/2026_mba_moa.pdf#page=30",
+        "type": "archive",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "2026-04-04 协议备忘录第 30 页第 15 项，修改基本协议第 72 条 G.2 款。通知条件和协商权见原文。",
+          "Memorandum dated 4 April 2026, p. 30, item 15, amending Article 72.G.2. See the conditions for notice and discussion."
+        ],
+        "group": "wga-2026"
       }
     ],
     "potentialTopics": [
@@ -2127,14 +3055,45 @@
           "2026 年修法与延期",
           "2026 amendment and deferrals"
         ],
-        "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "欧盟委员会 2026-07-27 公告，列出生效日以及两类系统的适用日期。",
+          "European Commission notice, 27 July 2026. It distinguishes entry into force from the two application dates."
+        ],
+        "group": "eu-omnibus"
       },
       {
         "label": [
           "欧盟委员会 · 实施时间表",
           "European Commission · timeline"
         ],
-        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "欧委会实施时间表，高风险系统的过渡安排。确切适用范围以公报条文为准。",
+          "Commission implementation timeline for high-risk systems. The Official Journal defines the scope."
+        ],
+        "group": "eu-omnibus"
+      },
+      {
+        "label": [
+          "欧盟条例 2026/1744 · 第 35 页",
+          "EU Regulation 2026/1744, p. 35"
+        ],
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=35",
+        "type": "official",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "《欧盟官方公报》，条例 2026/1744 第 35 页第 40 项。修订第 113 条，对第三章第 1 至 3 节另定日期，第 6 条第 5 款除外。",
+          "Official Journal, Regulation 2026/1744, p. 35, point 40. Amended Article 113 reschedules Chapter III, Sections 1–3, except Article 6(5)."
+        ],
+        "group": "eu-omnibus"
       }
     ],
     "potentialTopics": [
@@ -2172,7 +3131,14 @@
           "斯坦福大学 · 美国工资记录",
           "Stanford · US payroll records"
         ],
-        "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+        "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+        "type": "working",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "Brynjolfsson、Chandar 与 Chen，2026 年 8 月稿。图 1 及相邻正文对比美国 ADP 样本五组，摘要第 4 点讨论入职。",
+          "Brynjolfsson, Chandar and Chen, August 2026 draft. Figure 1 and accompanying text compare five groups in US ADP data. Abstract point 4 addresses hiring."
+        ]
       }
     ],
     "potentialTopics": [
@@ -2203,7 +3169,14 @@
           "OpenRouter · 2026 年流量",
           "OpenRouter · 2026 traffic"
         ],
-        "url": "https://openrouter.ai/state-of-ai/2026"
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "type": "company",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "OpenRouter《State of AI 2026》。检索“week of November 23”，平台按词元和支出分别统计，不能代表全球份额。",
+          "OpenRouter, State of AI 2026. See “week of November 23”. Token and spending shares cover this platform alone."
+        ]
       }
     ],
     "potentialTopics": [

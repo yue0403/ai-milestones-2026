@@ -12,7 +12,7 @@
 | <a name="alpac"></a>1966 | [A US review questions automatic translation](../../en.md#alpac) |
 | <a name="lunar"></a>1972 | [LUNAR takes questions about Moon rocks in English](../../en.md#lunar) |
 | <a name="kurzweil-reader"></a>1976 | [A reading machine gives printed pages a voice](../../en.md#kurzweil-reader) |
-| <a name="meteo"></a>1977-03 | [Canada puts machine translation to work on forecasts](../../en.md#meteo) |
+| <a name="meteo"></a>1977-05-25 | [METEO starts translating forecasts from two Canadian offices](../../en.md#meteo) |
 | <a name="statistical-translation"></a>1990-06 | [Parliamentary records become translation training data](../../en.md#statistical-translation) |
 | <a name="grouplens"></a>1994 | [GroupLens recommends articles using readers’ ratings](../../en.md#grouplens) |
 | <a name="support-vector-networks"></a>1995-09 | [Support vector machines tackle overlapping examples](../../en.md#support-vector-networks) |

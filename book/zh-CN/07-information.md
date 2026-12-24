@@ -12,7 +12,7 @@
 | <a name="alpac"></a>1966 | [美国评审机构质疑自动翻译的前景](../../zh-CN.md#alpac) |
 | <a name="lunar"></a>1972 | [LUNAR 让地质学家用英语查询月岩数据](../../zh-CN.md#lunar) |
 | <a name="kurzweil-reader"></a>1976 | [阅读机把印刷页读给盲人听](../../zh-CN.md#kurzweil-reader) |
-| <a name="meteo"></a>1977-03 | [加拿大让机器协助翻译天气预报](../../zh-CN.md#meteo) |
+| <a name="meteo"></a>1977-05-25 | [METEO 开始翻译加拿大两地的天气预报](../../zh-CN.md#meteo) |
 | <a name="statistical-translation"></a>1990-06 | [双语议会记录成为机器翻译教材](../../zh-CN.md#statistical-translation) |
 | <a name="grouplens"></a>1994 | [GroupLens 用读者的评分推荐文章](../../zh-CN.md#grouplens) |
 | <a name="support-vector-networks"></a>1995-09 | [支持向量机处理难以分开的样本](../../zh-CN.md#support-vector-networks) |

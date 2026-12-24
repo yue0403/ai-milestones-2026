@@ -8,7 +8,7 @@
 
 | Date | Event |
 | :--- | :--- |
-| <a name="meteo"></a>1977-03 | [Canada puts machine translation to work on forecasts](../../en.md#meteo) |
+| <a name="meteo"></a>1977-05-25 | [METEO starts translating forecasts from two Canadian offices](../../en.md#meteo) |
 | <a name="data-centre-cooling"></a>2016-07-20 | [Machine learning tunes data centre cooling](../../en.md#data-centre-cooling) |
 | <a name="fishing-vessels"></a>2024-01-03 | [Satellite images expose gaps in public fishing records](../../en.md#fishing-vessels) |
 | <a name="floods"></a>2024-03-20 | [Flood forecasts reach rivers without gauges](../../en.md#floods) |

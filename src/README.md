@@ -24,6 +24,38 @@ Include model releases, influential papers, technical advances, applications, pu
 - **Potential effects** are optional. Include a conditional claim only when there is a specific outcome to track. Update the original event when evidence arrives. Give a consequential follow-up its own entry. Git history preserves earlier editions.
 - **Sources** are counted by distinct URL. A journal page and a public abstract may cover the same study. Some publications require a subscription. The offline reader includes the text and citations. External sources require internet access.
 
+## 如何查证一条记录 · Reading the sources
+
+展开事件下的“来源与核对说明”。“事件经过”用来核对当时发生了什么，“后续影响”用来核对哪些变化已被观察到。“出版记录”提示读者回看论文勘误。比较几项研究的文字标作“编者对照”，未来的推断另列。
+
+- **已核对相关段落**　比对过与条目相关的正文、表格、条款或档案记录。没有据此声称逐页通读或复算原始数据。
+- **仅核对摘要**　限于公开摘要能确认的结果和范围。未按摘要推断研究没有披露的细节。
+- **仅核对题录**　只用来确认作者、版本、日期或出版关系。题录不能单独支持效果数字。
+- **同源组**　同一条目内标有相同编号的链接来自同一研究、档案或项目。编号只在本条内有效。没有分组也不能据此认定资料互相独立。
+- **企业披露**　企业可以直接作证自己何时推出了产品。涉及工时、收入或健康等结果，优先查找独立研究。若影响部分仅查到企业披露，条目会直接提示。
+
+[客服助手](../zh-CN.md#support)的早期工作稿报告 5,179 人、14%，期刊版报告 5,172 人、15%。年表采用期刊版，不将两个数字平均。[宝马工厂](../zh-CN.md#bmw-humanoid)的厂商与使用方分别报告了 11 个月的部署与 10 个月的生产记录。两家公司参与了同一项目。
+
+Open **Sources and checks** under an event. A reference can document the event, its effects, both, or a subsequent publication notice. Editorial comparisons and possible future effects are labeled separately.
+
+- **Relevant passages checked** means the pertinent section, table, clause or archival record was compared with the entry. It makes no claim of a cover-to-cover review or replication.
+- **Abstract checked only** limits the account to findings and scope reported in the abstract.
+- **Bibliographic details only** confirms identification or publication history. Such a record cannot establish an effect size.
+- **Source group** numbers are local to an entry. Matching numbers identify related versions, documents or project accounts. The absence of a group does not establish independence.
+- **Company accounts** can document releases. For effects on work, earnings and health, seek independent evidence. A notice flags entries whose direct evidence of impact comes only from companies.
+
+The [support assistant study](../en.md#support) first reported 5,179 workers and a 14% change. The timeline uses the journal version’s 5,172 workers and 15%. At the [BMW plant](../en.md#bmw-humanoid) the vendor described an 11-month deployment and the manufacturer a ten-month production period. Both accounts concern one project.
+
+### 2026-12-24 复核记录 · Review log
+
+事件收录截至 2026-12-23。次日复核中英文共用的 163 条事件和 354 个引用位置，网址去重后为 310 个。283 处核对了有关段落，62 处仅核对摘要，9 处仅核对题录。资料可能来自已保存的原文、公开副本或索引，同一网址用于不同条目时分别核对。27 条的直接影响资料只来自企业，12 条的影响资料只核到了摘要。
+
+[社交平台排序实验](../zh-CN.md#meta-feeds)的两份勘误、[阴谋论信念实验](../zh-CN.md#debunkbot)的十月勘误只核到题录。前者的指标变化和后者更正后的估计幅度仍待核实。后续更新应优先回看勘误正文。
+
+The timeline covers events through 23 December 2026. The next day’s review covered 163 shared bilingual records and 354 citation placements at 310 distinct URLs. The review reached relevant passages for 283 placements, abstracts for 62 and bibliographic records for nine. The checks used original documents, saved copies, public versions and indexes. Direct evidence for effects came only from companies in 27 entries and only from abstracts in 12.
+
+The two corrections to the [feed-order study](../en.md#meta-feeds) and the October erratum for the [conspiracy-belief study](../en.md#debunkbot) were verified at the bibliographic level. The measures affected in the first case and the corrected estimate in the second still require review of the notices.
+
 ## 怎样判断“待观察” · When evidence is pending
 
 事件是否发生、结果是否已知，分开判断。按每个影响领域分别归类。同一年内的事件也可能有不同的证据状况。
@@ -62,3 +94,24 @@ The overview defines periods, event categories and topics. Each record pairs Chi
 python3 src/build.py
 python3 src/check.py
 ```
+
+## 检查公开信源 · Checking public references
+
+每个出处在 `sources` 中保存 `url`、双语 `label`、资料类别 `type`、用途 `role`、核对范围 `access` 和双语说明 `note`。同一研究的相关版本用相同的 `group`。注记尽可能注明作者、资料版本、表号或条文。arXiv 网址固定到实际核过的版本。新资料推翻旧判断时，注明新旧版本日期和发生变化的结论，保留可追溯的原记录。
+
+Each source has a URL, bilingual label, type, role, review scope (`access`) and bilingual note. Use a shared `group` for related materials. Give the author, version and table or clause where available. Pin arXiv links to the version checked. If evidence changes, record the dates and identify which conclusion changed.
+
+[检查程序](source_check.py)只向年表列出的网址及其重定向发出有限请求。加 `--crossref` 会为可识别的 DOI 查询 Crossref。检查单个事件或全部来源时，在仓库根目录执行相应命令。
+
+The [checker](source_check.py) requests listed URLs and follows a limited number of redirects. With `--crossref` it also looks up supported DOI records. Run a focused check or a full check from the repository root.
+
+```sh
+python3 src/source_check.py --event support --crossref > support-check.json
+python3 src/source_check.py --crossref > source-check.json
+```
+
+- `review` 提醒复查页面。限流、订阅限制、跳转、需要浏览器验证或网页缺标题都可能触发提示。接到 HTTP 429 后，本轮暂停访问该主机，后续请求标为 `RateLimited`。程序不绕过访问限制。
+- `check_publication_history` 提示查看 `updated-by` 和 `update-to`，辨别勘误、补遗等与原文的关系。同一通知可能有多个登记来源，按 DOI 核对。
+- `crossref_error` 表示未能完成这次题录查询。没有更新提示也不能保证没有勘误。核查程序不修改正文，不判断研究结论是否成立。
+
+A `review` flag calls for checking access or page identity. Rate limits, subscription barriers, redirects, browser challenges and missing titles can trigger it. On HTTP 429 the checker pauses that host for this run and marks subsequent requests `RateLimited`. It does not bypass access controls. Inspect `updated-by` and `update-to` for notices flagged with `check_publication_history`. Match by DOI to avoid counting the same notice twice. A `crossref_error` means the metadata lookup failed. Records may be incomplete even when a query succeeds. The tool leaves the timeline unchanged and cannot establish whether a claim is true.

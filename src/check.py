@@ -34,6 +34,12 @@ records = {e["id"]: e for f in (ROOT / "src/records").glob("*.json")
 assert len(data["events"]) == len(records)
 for e in data["events"]:
     assert {k: v for k, v in e.items() if k != "period"} == records[e["id"]]
+    assert any(r["role"] in ("both", "event") and r["access"] in ("text", "abstract")
+               for r in e["sources"]), f"Missing evidence for event {e['id']}"
+    if "now" in e:
+        assert any(r["role"] in ("both", "effect") and r["access"] in ("text", "abstract")
+                   for r in e["sources"]), f"Missing evidence for effects of {e['id']}"
+        assert e["now"][0].count("\n\n") == e["now"][1].count("\n\n"), e["id"]
 assert set(e["period"] for e in data["events"]) == {p["id"] for p in data["periods"]}
 for l, lang in enumerate(("zh-CN", "en")):
     path = ROOT / f"{lang}.md"
@@ -42,14 +48,21 @@ for l, lang in enumerate(("zh-CN", "en")):
         section = pages[path].split(f'<a name="{event["id"]}"></a>', 1)[1].split('<a name=', 1)[0]
         assert event["what"][l] in section
         assert pages[path].count(event["what"][l]) == 1
+        assert section.count("<details>") == section.count("</details>") == 1
         for source in event["sources"]:
+            assert source["note"][l] in section, event["id"]
+            for field in ("type", "role", "access"):
+                assert data["evidence"][field][source[field]][l] in section, event["id"]
             url = source["url"].replace("(", "%28").replace(")", "%29")
             assert f'[{source["label"][l]}]({url})' in section, (path, event["id"], url)
         for field, label in (("now", ("已经发生的影响", "Observed effects")),
-                             ("future", ("潜在影响", "Potential effects"))):
+                             ("future", data["evidence"]["forecast"])):
             assert (field in event) == (f"**{label[l]}**" in section), event["id"]
             if field in event:
-                assert event[field][l] in section, event["id"]
+                parts = event[field][l].split("\n\n")
+                assert all(p in section for p in parts), event["id"]
+                if field == "now":
+                    assert section.count("**" + data["evidence"]["comparison"][l] + "**") == len(parts) - 1
     for theme in data["themes"]:
         n, k = theme["number"], theme["id"]
         f = ROOT / f"book/{lang}/{n:02}-{k}.md"

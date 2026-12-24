@@ -47,6 +47,14 @@ def read_data():
     d = load(SRC / "overview.json")
     d["events"] = sorted((e for p in sorted((SRC / "records").glob("*.json"))
                           for e in load(p)), key=chronological_key)
+    evidence = d["evidence"]
+    date.fromisoformat(evidence["reviewDate"])
+    for field, value in evidence.items():
+        if field in ("type", "access", "role"):
+            for translation in value.values():
+                pair(translation)
+        elif field != "reviewDate":
+            pair(value)
     ids = set()
     for item in d["themes"] + d["periods"] + d["events"]:
         key = item["id"]
@@ -78,8 +86,18 @@ def read_data():
                 raise ValueError(f"{field} and {link_key} must agree for {k}")
             if len(set(topics)) != len(topics) or not all(1 <= t <= len(d["themes"]) for t in topics):
                 raise ValueError(f"Invalid {link_key}: {k}")
+        if len({r["url"] for r in e["sources"]}) != len(e["sources"]):
+            raise ValueError(f"Duplicate URL: {k}")
         for r in e["sources"]:
             pair(r["label"])
+            pair(r["note"])
+            for key in ("type", "access", "role"):
+                if r[key] not in evidence[key]:
+                    raise ValueError(f"Unknown {key}: {k} {r[key]}")
+            if r["url"].startswith("https://arxiv.org/") and not re.search(r"v[0-9]+$", r["url"]):
+                raise ValueError(f"Pin the reviewed arXiv version for {k}")
+            if "group" in r and not re.fullmatch(r"[a-z0-9-]+", r["group"]):
+                raise ValueError(f"Bad work identifier: {k}")
             u = urlsplit(r["url"])
             if u.scheme != "https" or not u.netloc or re.search(r'[\s<>]', r["url"]):
                 raise ValueError(f"Invalid source: {k} {r}")
@@ -102,6 +120,7 @@ def read_data():
 bookmarks = load(SRC / "bookmarks.json")
 data = read_data()
 themes, periods, events = data["themes"], data["periods"], data["events"]
+evidence = data["evidence"]
 sources = {r["url"] for e in events for r in e["sources"]}
 by_id = {e["id"]: e for e in events}
 groups = {p["id"]: [e for e in events if e["period"] == p["id"]] for p in periods}
@@ -126,8 +145,33 @@ def filename(t):
     return f"{t['number']:02}-{t['id']}.md"
 
 
+def evidence_flags(e):
+    if "now" not in e:
+        return []
+    primary = [r for r in e["sources"] if r["role"] in ("effect", "both")
+               and r["access"] in ("text", "abstract")]
+    if not primary:
+        return ["pending"]
+    flags = []
+    if all(r["type"] == "company" for r in primary):
+        flags.append("corporate")
+    if all(r["access"] == "abstract" for r in primary):
+        flags.append("limited")
+    return flags
+
+
 def refs(e, l):
-    return join(md(r["label"][l], r["url"].replace("(", "%28").replace(")", "%29")) for r in e["sources"])
+    flags = [evidence[k][l] for k in evidence_flags(e)]
+    summary = join([evidence["summary"][l] + f" ({len(e['sources'])})"] + flags)
+    lines = [f"<details>\n<summary>{summary}</summary>"]
+    groups = [r.get("group") for r in e["sources"]]
+    for r in e["sources"]:
+        label = md(r["label"][l], r["url"].replace("(", "%28").replace(")", "%29"))
+        tags = [evidence[key][r[key]][l] for key in ("role", "type", "access")]
+        if r.get("group") and groups.count(r["group"]) > 1:
+            tags.append(evidence["shared"][l] + " " + str(1 + groups.index(r["group"])))
+        lines.append(f"- {label}　{join(tags)}<br>\n  " + r["note"][l])
+    return "\n\n".join(lines + ["</details>"])
 
 
 def table(columns, rows):
@@ -167,7 +211,10 @@ def home():
                      md(p["title"][1], "en.md#" + p["id"]), str(len(groups[p["id"]]))] for p in periods)),
              "“待观察”表示该领域的影响仍缺少证据。离线版支持同时按时期、影响领域和关键词筛选。",
              "“Pending evidence” marks an outcome that remains unverified in that field. Open the downloaded HTML in a browser to filter by period, impact and keyword together.",
-             md("编写与来源说明 · Editorial notes", "src/README.md")]
+             f"信源复核于 {evidence['reviewDate']}。每条事件下可展开核对说明。链接按网址去重，同一论文的摘要、工作稿和期刊版可能对应多个网址。",
+             f"Sources reviewed on {evidence['reviewDate']}. Expand the notes under each event to see what was checked. Different URLs may refer to the same study.",
+             join([md("编写与来源说明 · Editorial notes", "src/README.md"),
+                   md("信源检查工具 · Source checker", "src/source_check.py")])]
     save("README.md", "\n\n".join(lines))
 
 
@@ -201,9 +248,12 @@ def entry(l, e):
     lines = [prefix + a(e["id"]) + f"### {stamp(e, l)}　{e['title'][l]}",
              f"*{kind}*　{e['what'][l]}"]
     if "now" in e:
-        lines.append("**" + ["已经发生的影响", "Observed effects"][l] + "**　" + e["now"][l])
+        first, *comparison = e["now"][l].split("\n\n")
+        lines.append("**" + ["已经发生的影响", "Observed effects"][l] + "**　" + first)
+        for note in comparison:
+            lines.append("**" + evidence["comparison"][l] + "**　" + note)
     if "future" in e:
-        lines.append("**" + ["潜在影响", "Potential effects"][l] + "**　" + e["future"][l])
+        lines.append("**" + evidence["forecast"][l] + "**　" + e["future"][l])
     links = []
     for n in topic_ids(e):
         topic = themes[n-1]
@@ -212,7 +262,7 @@ def entry(l, e):
             title += ["（待观察）", " (pending evidence)"][l]
         links.append(md(title, topic_path(l, topic) + "#" + e["id"]))
     lines.append("**" + ["影响领域", "Topics"][l] + "**　" + join(links))
-    lines.append("**" + ["来源", "Sources"][l] + "**　" + refs(e, l))
+    lines.append(refs(e, l))
     return "\n\n".join(lines)
 
 
