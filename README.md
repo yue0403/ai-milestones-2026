@@ -4,9 +4,13 @@
 
 1943–2026　｜　164 件大事 · 18 个影响领域 · 347 个来源链接　｜　截至 2026 年 12 月 23 日
 
-一家软件公司在 2020 年让[客服试用 AI 助手](zh-CN.md#support)。2023 年研究者报告，每小时解决的问题平均增加 14%。2024 年修订稿把数字改为 15%，2025 年期刊版沿用了这个数字。年表把后来查明的影响写回原条目。
+从 AI 技术取得突破，到它的社会影响逐渐显现，往往有一段时间差。用 AI 写一份报告省了多少时间，当天就能算出来。它会怎样影响一个行业的就业和收入，可能要几年后才看得清。
 
-A software company began testing [an AI assistant for support staff](en.md#support) in 2020. In 2023 researchers reported a 14% rise in issues resolved per hour. Their 2024 revision put it at 15%, the figure published in 2025. This timeline pairs each of its 164 events with what we learned afterward, through 23 December 2026.
+这个网站记录 AI 发展史上的重要事件，持续追踪它们对普通人生活的影响。我们希望帮助今天的读者理解自己正在经历的变化，也为后人留下一份有据可查的历史记录。
+
+Years can pass between an AI breakthrough and the moment its effects on society become clear. You can measure the time AI saves you on a report that same day. It can take much longer to see how it affects jobs and pay across an industry.
+
+This site records milestones in AI history and follows their effects on everyday life. We want to help readers today understand the changes they are living through and give future readers a record they can check against the sources.
 
 <a name="questions"></a>
 
@@ -31,9 +35,9 @@ A software company began testing [an AI assistant for support staff](en.md#suppo
 | 2024–2025.05 | [多模态与推理模型发展](zh-CN.md#period-11) | [Multimodal and reasoning models](en.md#period-11) | 28 |
 | 2025.05–2026 | [AI 智能体与工作流程变革](zh-CN.md#period-12) | [AI agents and changing workflows](en.md#period-12) | 23 |
 
-离线版可按时期、领域和关键词筛选。选择“证据截至”年份，可回看 31 条事件的历年资料选编，比较当时已能查到什么。试读[仓库机器人与工伤](zh-CN.md#kiva)或[乳腺癌筛查](zh-CN.md#masai-detection)。“待观察”表示该领域仍缺少结果证据。
+离线版可按时期、领域和关键词筛选。选择“证据截至”年份，可回看 31 条事件的历年资料选编，比较当时已能查到什么。试读[客服助手与工作效率](zh-CN.md#support)、[仓库机器人与工伤](zh-CN.md#kiva)或[乳腺癌筛查](zh-CN.md#masai-detection)。“待观察”表示该领域仍缺少结果证据。
 
-Filter the downloaded reader by period, topic and keyword. Choose an evidence year for a selection of dated sources across 31 entries. Try [warehouse injuries](en.md#kiva) or [breast screening](en.md#masai-detection). “Pending evidence” marks an outcome still unverified in that field.
+Filter the downloaded reader by period, topic and keyword. Choose an evidence year for a selection of dated sources across 31 entries. Try [AI assistants in customer support](en.md#support), [warehouse injuries](en.md#kiva) or [breast screening](en.md#masai-detection). “Pending evidence” marks an outcome still unverified in that field.
 
 信源复核于 2026-12-24。每条事件下可展开核对说明。链接按网址去重，同一论文的摘要、工作稿和期刊版可能对应多个网址。
 

@@ -4,7 +4,9 @@
 
 **164 milestones · 18 areas of impact**　Through 23 December 2026
 
-Can AI help new hires learn faster while making a first job harder to find? Can students solve a problem once the hints disappear? Follow the timeline or choose a topic to see how each event changed daily life.
+Years can pass between an AI breakthrough and the moment its effects on society become clear. You can measure the time AI saves you on a report that same day. It can take much longer to see how it affects jobs and pay across an industry.
+
+This site records milestones in AI history and follows their effects on everyday life. We want to help readers today understand the changes they are living through and give future readers a record they can check against the sources.
 
 Entries follow event dates. “Evidence over time” dates selected materials by when they became public. Expand the sources to see the scope of each check. “Pending evidence” marks an outcome still unverified in that field.
 
