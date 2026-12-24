@@ -10,11 +10,11 @@ One employer started a pilot in 2020. An early paper reported a 14% increase in 
 
 [GitHub Actions 的 Evidence watch](https://github.com/yue0403/ai-milestones-2026/actions/workflows/evidence.yml) 每天计划于北京时间 09:17 采集一次，周日及手动运行时另查 Crossref。点一次运行看摘要，在 Artifacts 下载 `evidence-review`，打开 `leads.md`。清单保留 30 天，未审核的内容不会写入年表。GitHub 可能延迟调度，也可能在公共仓库长期无活动时暂停定时运行。
 
-2026 年 12 月 24 日的[常规运行](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504438501)成功读取 18 个入口。美国联邦贸易委员会和劳工统计局对 GitHub 运行环境返回 HTTP 403。同日工作区测试能读取全部 20 个入口。运行成功只表示程序生成了清单，覆盖范围请看摘要和失败列表。
+2026 年 12 月 24 日的[常规运行](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504438501)成功读取 18 个入口。美国联邦贸易委员会和劳工统计局对 GitHub 运行环境返回 HTTP 403。同日工作区测试能读取全部 20 个入口。[包含出版记录检查的运行](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504511802)完成 43 个 DOI 查询，列出 152 条待审线索。运行成功只表示程序生成了清单，覆盖范围请看摘要和失败列表。
 
 [Evidence watch](https://github.com/yue0403/ai-milestones-2026/actions/workflows/evidence.yml) is scheduled daily at 01:17 UTC. Sunday and manual runs also check Crossref. Open a run, download `evidence-review` under Artifacts and read `leads.md`. Review packets are retained for 30 days. The workflow has read-only repository permissions. GitHub may delay scheduled runs or suspend schedules after prolonged public repository inactivity.
 
-The [regular run on 24 December 2026](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504438501) read 18 of 20 feeds. US FTC and BLS returned HTTP 403 on the hosted runner. All 20 were readable in a separate workspace check that day. Review coverage and failures even on a successful run.
+The [regular run on 24 December 2026](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504438501) read 18 of 20 feeds. US FTC and BLS returned HTTP 403 on the hosted runner. All 20 were readable in a separate workspace check that day. A [full run](https://github.com/yue0403/ai-milestones-2026/actions/runs/51504511802) checked 43 DOIs and returned 152 leads. Review coverage and failures even on a successful run.
 
 ## 先收线索 · Intake
 
