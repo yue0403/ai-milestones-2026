@@ -9,7 +9,7 @@ import monitor as m
 class IntakeTests(unittest.TestCase):
     def test_registry(self):
         self.assertEqual(set(m.LABELS), set(m.TOPICS))
-        self.assertTrue(set(m.ALIASES) <= set(build.by_id))
+        self.assertEqual(set(m.ALIASES), set(build.by_id))
         self.assertEqual(len(m.FEEDS), len({s["url"] for s in m.FEEDS}))
         for feed in m.FEEDS:
             self.assertIn(feed["role"], m.ROLES)

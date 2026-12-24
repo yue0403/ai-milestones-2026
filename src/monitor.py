@@ -404,6 +404,8 @@ def main():
     (args.out / "leads.json").write_text(json.dumps(packet, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (args.out / "leads.md").write_text(report(packet), encoding="utf-8")
     print(f"{len(feeds)} feeds, {packet['doi_checks']} DOI checks, {len(packet['leads'])} leads, {len(errors)} failures.")
+    for issue in errors:
+        print("Review needed: " + issue, file=sys.stderr)
     if args.crossref and audit and not any("crossref" in r for r in audit):
         sys.exit("All Crossref requests failed. Review errors in leads.json.")
     if feeds and not any(stat["read"] for stat in stats):

@@ -32,6 +32,27 @@ jobs:
             args+=(--crossref)
           fi
           python3 -B src/monitor.py --out review "${args[@]}"
+      - name: Summarize coverage and failures
+        if: always()
+        shell: bash
+        run: |
+          if test -f review/leads.json; then
+            python3 - >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import collections, json
+          with open("review/leads.json", encoding="utf-8") as handle:
+              packet = json.load(handle)
+          feeds = packet["feeds"]
+          counts = collections.Counter(row["category"] for row in packet["leads"])
+          print("### 待审清单 · Evidence review")
+          print(sum(bool(f["read"]) for f in feeds), "/", len(feeds), "入口可读 / readable feeds")
+          print()
+          print(" · ".join(f"{name} {n}" for name, n in counts.items()))
+          print()
+          print("请下载 `evidence-review` 查看详情。Download `evidence-review` for the full list.")
+          for issue in packet["errors"]:
+              print("- `" + issue.replace("`", "") + "`")
+          PY
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
