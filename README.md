@@ -6,17 +6,13 @@
 
 1943–2026　｜　164 件大事 · 18 个影响领域 · 347 个来源链接　｜　截至 2026 年 12 月 23 日
 
-技术走进日常生活需要时间。2012 年，[AlexNet 在图像识别大赛中夺冠](zh-CN.md#imagenet)。四年后，Facebook 用深度学习为照片生成文字描述，视障用户可以用读屏软件听到朋友分享的照片里有什么。
+从 AI 技术取得突破，到它的社会影响逐渐显现，往往有一段时间差。用 AI 写一份报告省了多少时间，当天就能算出来。它会怎样影响一个行业的就业和收入，可能要几年后才看得清。
 
-看清技术的影响也需要时间。2020 年，一家软件公司的[客服开始试用 AI 助手](zh-CN.md#support)。三年后，研究人员公布了初步结果，发现新手的工作效率提升更明显。
+这个网站记录 AI 发展史上的重要事件，持续追踪它们对普通人生活的影响。我们希望帮助今天的读者理解自己正在经历的变化，也为后人留下一份有据可查的历史记录。
 
-这份大事记追踪 AI 如何改变普通人的工作、学习和生活。我们把后来的发现补回当年的条目，帮助今天的读者理解身边的变化，也让后人看到当时有哪些证据，哪些问题还没有答案。
+Years can pass between an AI breakthrough and the moment its effects on society become clear. You can measure the time AI saves you on a report that same day. It can take much longer to see how it affects jobs and pay across an industry.
 
-It takes time for a breakthrough to reach everyday life. In 2012, [AlexNet won an image recognition contest](en.md#imagenet). Four years later, blind Facebook users could hear AI-generated descriptions of photos their friends shared.
-
-It also takes time to see who benefits. In 2020, a software company [tested an AI assistant with its support staff](en.md#support). Three years later, researchers reported that less experienced staff saw larger productivity gains.
-
-This timeline traces how AI changes the way we work, learn and live. We add new findings to earlier entries to help readers make sense of changes in their own lives. Future readers can see what people knew at the time and which questions remained open.
+This site records milestones in AI history and follows their effects on everyday life. We want to help readers today understand the changes they are living through and give future readers a record they can check against the sources.
 
 <a name="questions"></a>
 
