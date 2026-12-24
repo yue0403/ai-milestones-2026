@@ -1,0 +1,41 @@
+name: Evidence watch
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/evidence.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check sources and editions
+        run: |
+          python3 -B src/test_monitor.py
+          python3 -B src/build.py
+          python3 -B src/check.py
+          git diff --exit-code --quiet
+      - name: Collect leads and check DOI notices on Sundays or manual runs
+        shell: bash
+        run: |
+          args=()
+          if [[ "$(date -u +%u)" == "7" || "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+            args+=(--crossref)
+          fi
+          python3 -B src/monitor.py --out review "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-review
+          path: review/
+          retention-days: 30
+          if-no-files-found: error
