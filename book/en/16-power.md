@@ -4,7 +4,7 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/16-power.md)
 
-33 milestones. Select an event to read what happened, its effects and the sources.
+36 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
@@ -23,6 +23,7 @@
 | <a name="oecd-principles"></a>2019-05-22 | [The OECD adopts its AI Principles](../../en.md#oecd-principles) |
 | <a name="health-cost-bias"></a>2019-10-25 | [Using medical spending as a proxy for illness reveals racial bias](../../en.md#health-cost-bias) |
 | <a name="ofqual"></a>2020-08-17 | [England reverses course on exam grades](../../en.md#ofqual) |
+| <a name="dalle"></a>2021-01-05 | [DALL·E turns descriptions into pictures](../../en.md#dalle) |
 | <a name="autonomous-weapons"></a>2021-05-12 | [The ICRC calls for limits on autonomous weapons](../../en.md#autonomous-weapons) |
 | <a name="unesco-ethics"></a>2021-11-23 | [UNESCO adopts a global recommendation on AI ethics](../../en.md#unesco-ethics) |
 | <a name="recommendation-law"></a>2022-03-01 | [China’s algorithmic recommendation rules take effect](../../en.md#recommendation-law) |
@@ -41,7 +42,9 @@
 | <a name="gpai-code"></a>2025-07-10 | [EU publishes a general-purpose AI code of practice](../../en.md#gpai-code) |
 | <a name="labels"></a>2025-09-01 | [China’s generated content labeling measures take effect](../../en.md#labels) |
 | <a name="companion-inquiry"></a>2025-09-11 | [US regulators open an inquiry into AI companions](../../en.md#companion-inquiry) |
+| <a name="character-teens"></a>2025-11-24 | [Character.AI begins ending open-ended chat for minors](../../en.md#character-teens) |
 | <a name="wga-license"></a>2026-05-02 | [US writers secure notice of AI training licenses](../../en.md#wga-license) |
 | <a name="eu-amendment"></a>2026-07-27 | [EU amendment shifts high-risk AI deadlines](../../en.md#eu-amendment) · *Pending evidence* |
+| <a name="gemini-children"></a>2026-12-16 | [US regulators sue Google over default Gemini access for children](../../en.md#gemini-children) |
 
 [Browse by impact](../../en.md#themes)　·　23 December 2026

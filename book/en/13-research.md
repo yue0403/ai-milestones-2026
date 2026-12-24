@@ -4,7 +4,7 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/13-research.md)
 
-58 milestones. Select an event to read what happened, its effects and the sources.
+59 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
@@ -54,6 +54,7 @@
 | <a name="resnet"></a>2015-12-10 | [Residual networks make much deeper models trainable](../../en.md#resnet) |
 | <a name="transformer"></a>2017-06-12 | [The Transformer changes language model design](../../en.md#transformer) |
 | <a name="china-ai-plan"></a>2017-07-20 | [China publishes its national AI development plan](../../en.md#china-ai-plan) |
+| <a name="bert"></a>2018-10-11 | [BERT reads context on both sides of a word](../../en.md#bert) |
 | <a name="gpt-2"></a>2019-02 | [GPT-2 is released in stages](../../en.md#gpt-2) |
 | <a name="gpt-3"></a>2020-05-28 | [GPT-3 demonstrates few-shot learning](../../en.md#gpt-3) |
 | <a name="alphafold"></a>2020-11 | [AlphaFold2 leads the CASP14 blind assessment](../../en.md#alphafold) |

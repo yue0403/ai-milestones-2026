@@ -22,7 +22,7 @@
 | <a name="gpt-4"></a>2023-03-14 | [GPT-4 puts professional exams in the spotlight](../../en.md#gpt-4) |
 | <a name="math-tutors"></a>Autumn 2023 | [A Turkish high school tests two GPT-4 math tutors](../../en.md#math-tutors) |
 | <a name="o1"></a>2024-09-12 | [The o1 preview spends more computing time on answers](../../en.md#o1) · *Pending evidence* |
-| <a name="debunkbot"></a>2024-09-13 | [Personalized conversations can weaken conspiracy beliefs](../../en.md#debunkbot) |
+| <a name="debunkbot"></a>2024-09-13 | [Researchers test whether AI dialogue changes conspiracy beliefs](../../en.md#debunkbot) |
 | <a name="deep-research"></a>2025-02-02 | [ChatGPT introduces deep research](../../en.md#deep-research) · *Pending evidence* |
 | <a name="critical-thinking"></a>2025-04 | [Workers who trust AI more report questioning it less](../../en.md#critical-thinking) |
 | <a name="chatgpt-use"></a>2025-09-15 | [A study maps 1.5 million ChatGPT conversations](../../en.md#chatgpt-use) |

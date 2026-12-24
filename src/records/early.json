@@ -638,8 +638,8 @@
       "In checkers, playing every possible line out to the end is prohibitively expensive. Arthur Samuel described how his program looked several moves ahead and scored the likely positions. It could also use experience from previous games to improve its judgments about which positions were promising."
     ],
     "now": [
-      "经过数千局自我对弈，程序在 1962 年战胜了棋手罗伯特·尼利，后来与其他人交手则有胜有负。棋盘上的规则和输赢标准固定，研究人员得以反复观察一套程序积累经验后下法怎样改变，也能看到它遇到不同对手时的局限。",
-      "After thousands of games against itself, the program beat Robert Nealey in 1962. Its record against other human opponents was mixed. Fixed rules and clear outcomes gave researchers a repeatable way to examine how the program’s play changed with experience and where it struggled against different opponents."
+      "1962 年，程序赢了罗伯特·尼利一局。研究者后来回顾，当时的报道让人误以为电脑已经能打败所有棋手。次年双方再战，尼利一局未负。程序后来又分别与两位争夺世界冠军的棋手下了四局，八局全败。",
+      "In 1962 the program won a single game against Robert Nealey. Later researchers traced a widespread impression that computers could beat anyone at checkers to coverage of this win. Nealey won the rematch a year later without losing a game. The program also played four games apiece against two contenders for the world title and lost all eight."
     ],
     "sources": [
       {
@@ -682,6 +682,20 @@
         "note": [
           "IBM 回顾程序如何选择走法、利用旧棋局，以及 1962 年的对局和后续战绩。",
           "IBM’s retrospective describes move selection, learning from past games, the 1962 match and later results."
+        ]
+      },
+      {
+        "label": [
+          "Schaeffer 与 Lake · 赛果与舆论",
+          "Schaeffer and Lake · results and public reaction"
+        ],
+        "url": "https://library.slmath.org/books/Book29/files/schaeffer.pdf",
+        "type": "history",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "《Solving the Game of Checkers》（1996）第 120–121 页，追溯 1962 年胜局、次年再战、与两位顶尖棋手的八局以及媒体对棋力的夸大。文中姓氏拼作 Nealy。",
+          "Solving the Game of Checkers (1996), pp. 120–121, traces the 1962 win, the rematch, eight games against top players and exaggerated accounts of playing strength. The authors spell the surname Nealy."
         ]
       }
     ]

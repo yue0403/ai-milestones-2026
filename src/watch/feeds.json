@@ -1,0 +1,22 @@
+[
+  {"name":"NBER","role":"working","url":"https://www.nber.org/rss/new.xml"},
+  {"name":"arXiv · Computers and Society","role":"working","url":"https://rss.arxiv.org/rss/cs.CY"},
+  {"name":"Nature","role":"journal","url":"https://www.nature.com/nature.rss"},
+  {"name":"Nature Human Behaviour","role":"journal","url":"https://www.nature.com/nathumbehav.rss"},
+  {"name":"Nature Medicine","role":"journal","url":"https://www.nature.com/nm.rss"},
+  {"name":"Nature Machine Intelligence","role":"journal","url":"https://www.nature.com/natmachintell.rss","specialist":true},
+  {"name":"Pew Research Center","role":"survey","url":"https://www.pewresearch.org/feed/"},
+  {"name":"中国国家互联网信息办公室","role":"official","url":"https://www.cac.gov.cn/","format":"cac"},
+  {"name":"European Commission · Digital Strategy","role":"official","url":"https://digital-strategy.ec.europa.eu/en/rss.xml"},
+  {"name":"European Data Protection Board","role":"official","url":"https://www.edpb.europa.eu/feed/news_en"},
+  {"name":"European Parliament","role":"official","url":"https://www.europarl.europa.eu/rss/doc/press-releases/en.xml"},
+  {"name":"US FTC","role":"official","url":"https://www.ftc.gov/feeds/press-release.xml"},
+  {"name":"US FDA","role":"official","url":"https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"},
+  {"name":"US BLS · Employment Situation","role":"context","url":"https://www.bls.gov/feed/empsit.rss"},
+  {"name":"OpenAI","role":"company","url":"https://openai.com/news/rss.xml","specialist":true},
+  {"name":"Google AI","role":"company","url":"https://blog.google/technology/ai/rss/","specialist":true},
+  {"name":"36氪","role":"media","url":"https://www.36kr.com/feed"},
+  {"name":"BBC Technology","role":"media","url":"https://feeds.bbci.co.uk/news/technology/rss.xml"},
+  {"name":"The Guardian · AI","role":"media","url":"https://www.theguardian.com/technology/artificialintelligenceai/rss","specialist":true},
+  {"name":"MIT Technology Review","role":"media","url":"https://www.technologyreview.com/feed/"}
+]

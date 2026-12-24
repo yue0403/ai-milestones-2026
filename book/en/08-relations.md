@@ -4,7 +4,7 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/08-relations.md)
 
-11 milestones. Select an event to read what happened, its effects and the sources.
+12 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
@@ -12,6 +12,7 @@
 | :--- | :--- |
 | <a name="eliza"></a>1966-01 | [ELIZA imitates a listener](../../en.md#eliza) |
 | <a name="google-translate"></a>2006-04 | [Google Translate launches](../../en.md#google-translate) |
+| <a name="kiva"></a>2012-03-19 | [Amazon agrees to buy warehouse robot maker Kiva](../../en.md#kiva) |
 | <a name="tay"></a>2016-03-23 | [The Tay chatbot posts discriminatory messages](../../en.md#tay) |
 | <a name="translation"></a>2016-11-15 | [Neural translation reaches a mass audience](../../en.md#translation) |
 | <a name="live-transcribe"></a>2020-05-21 | [Live captions learn people’s names](../../en.md#live-transcribe) |

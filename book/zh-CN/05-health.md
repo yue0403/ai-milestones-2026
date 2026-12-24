@@ -4,13 +4,17 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/05-health.md)
 
-共 11 件大事。点击事件标题，查看经过、影响和来源。
+共 15 件大事。点击事件标题，查看经过、影响和来源。
 
 “待观察”表示该事件对本主题的影响尚待验证。
 
 | 时间 | 事件 |
 | :--- | :--- |
 | <a name="mycin"></a>1972 | [MYCIN 进入医学决策研究](../../zh-CN.md#mycin) |
+| <a name="lstm"></a>1997-11 | [长短期记忆网络学会保留线索](../../zh-CN.md#lstm) |
+| <a name="google-translate"></a>2006-04 | [谷歌翻译上线](../../zh-CN.md#google-translate) |
+| <a name="kiva"></a>2012-03-19 | [亚马逊宣布收购仓储机器人公司 Kiva](../../zh-CN.md#kiva) |
+| <a name="translation"></a>2016-11-15 | [神经机器翻译进入大众服务](../../zh-CN.md#translation) |
 | <a name="idx-dr"></a>2018-04-11 | [美国准许自主筛查糖尿病眼病](../../zh-CN.md#idx-dr) |
 | <a name="health-cost-bias"></a>2019-10-25 | [用医疗开支估计病情暴露种族偏差](../../zh-CN.md#health-cost-bias) |
 | <a name="live-transcribe"></a>2020-05-21 | [手机实时字幕能认出人名了](../../zh-CN.md#live-transcribe) |

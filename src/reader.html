@@ -286,6 +286,30 @@ dialog h2 { font-size: 22px }
  .year time { display:inline; margin-left:8px }
  #toc span { font-size:13px }
 }
+#horizon { margin-bottom: 10px }
+#asOfNote { margin: 0 0 21px; padding: 12px 16px; background: var(--soft); border-left: 2px solid var(--teal); font-size: 14px; line-height: 1.7 }
+.history { margin-top: 14px; padding-top: 7px; border-top: 1px solid var(--rule); font: 14px/1.65 var(--sans) }
+.history summary { font-size: 14px }
+.history + .references { margin-top: 4px }
+.trail { margin: 10px 0; padding: 0; list-style: none; font: 15px/1.7 var(--sans) }
+.trail li { padding: 4px 0 14px 16px; border-left: 1px solid #aac7bb; position: relative }
+.trail li::before { content: ""; background: var(--teal); width: 7px; height: 7px; position: absolute; left: -4px; top: 13px; border-radius: 50% }
+.trail li:last-child { padding-bottom: 4px }
+.trail time { display: block; font-weight: 650; color: var(--accent); font-variant-numeric: tabular-nums }
+.trail a { display: inline-block; color: var(--teal); font-size: 13px; margin-right: 12px; text-underline-offset: 3px; text-decoration-color: #88aaa0 }
+.full { font-weight: 600; font-size: 14px; color: var(--teal); text-underline-offset: 4px }
+@media (max-width:935px) {
+  #horizon { grid-column: 1 / -1; grid-row: 3; margin: 0 }
+  #methodBox { grid-row: 4 }
+}
+@media (max-width:360px) {
+  #horizon { grid-row: 4 }
+  #methodBox { grid-row: 5 }
+}
+@media print {
+  .trail { font-size: 9pt }
+  .full { display: none }
+}
 </style>
 </head>
 <body id="top">
@@ -335,6 +359,7 @@ dialog h2 { font-size: 22px }
         <span id="searchHelp" class="sr"></span>
         <button id="clear" hidden><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m4 4 12 12m0-12L4 16"/></svg></button>
       </div>
+      <select id="horizon" aria-controls="entries" aria-describedby="asOfNote"></select>
       <select id="impact" aria-controls="entries"></select>
       <div class="small" id="filterTitle"></div>
       <div id="themes" role="group" aria-labelledby="filterTitle"></div>
@@ -344,6 +369,7 @@ dialog h2 { font-size: 22px }
     <div>
       <div class="sr" id="status" role="status" aria-atomic="true"></div>
       <div id="results" hidden><span id="matchText"></span><button id="reset" class="reset"></button></div>
+      <p id="asOfNote" hidden></p>
       <div id="entries" tabindex="-1"></div>
     </div>
   </div>
@@ -391,6 +417,7 @@ function sources(event) {
   const flag = k => summary.append(el("span",""," · "+t(evidence[k])));
   if (event.now && !substantiated.length) flag("pending");
   if (event.now && substantiated.length && substantiated.every(r => r.type === "company")) flag("corporate");
+  else if (event.now && substantiated.length && substantiated.every(r => r.type === "company" || r.participant)) flag("involved");
   if (event.now && substantiated.length && substantiated.every(r => r.access === "abstract")) flag("limited");
   const list = el("ol");
   const groups = links.map(r => r.group);
@@ -402,6 +429,7 @@ function sources(event) {
     a.target = "_blank";
     a.append(el("span","sr", t(["（在新标签页打开）"," (opens in a new tab)"])));
     const tags = ["role","type","access"].map(k => t(evidence[k][source[k]]));
+    if (source.participant) tags.push(t(evidence.participant));
     if (source.group && groups.indexOf(source.group) !== groups.lastIndexOf(source.group))
       tags.push(t(evidence.shared)+" "+(groups.indexOf(source.group)+1));
     item.append(a,el("small","",tags.join(" · ")),el("div","",t(source.note)));
@@ -453,11 +481,48 @@ const topicIds = e => [...new Set([...e.topics, ...(e.potentialTopics || [])])];
 const byTopic = new Map(themes.map(th => [th.id, events.filter(e => topicIds(e).includes(th.number))]));
 const fold = s => s.normalize("NFKC").toLowerCase().replace(/[‐‑–—]/gu, "-");
 const index = new Map(events.map(e => [e.id, fold(JSON.stringify([
-  e.date, e.title, e.what, e.now, e.future, e.sources.map(r => [r.label,r.url,r.note,evidence.type[r.type],evidence.access[r.access]]), kinds[e.kind-1],
+  e.date, e.title, e.what, e.now, e.future, e.trail, e.sources.map(r => [r.label,r.url,r.note,evidence.type[r.type],evidence.access[r.access]]), kinds[e.kind-1],
   topicIds(e).map(i => [themes[i-1].short, themes[i-1].title]),
   e.potentialTopics?.some(i => !e.topics.includes(i)) ? data.pending : []
 ]))]));
-let periodId = "", topicId = "";
+let periodId = "", topicId = "", horizon = "";
+const tracked = events.filter(e => e.trail);
+const earliest = Math.min(...tracked.map(e => Number(e.trail[0].date.slice(0,4))));
+const latest = Number(evidence.reviewDate.slice(0,4));
+const dated = e => (e.trail || []).filter(step => !horizon || step.date.slice(0,4) <= horizon);
+const eligible = e => !horizon || dated(e).length > 0;
+const openTrails = new Set();
+function timeLine(e) {
+  const list = el("ol","trail");
+  for (const step of dated(e)) {
+    const item = el("li");
+    const date = el("time","",step.date);
+    date.dateTime = step.date;
+    item.append(date,el("div","",t(step.text)));
+    for (const url of step.refs) {
+      const ref = e.sources.find(r => r.url === url);
+      const a = el("a","",t(ref.label));
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.append(el("span","sr",t(["（在新标签页打开）"," (opens in a new tab)"])));
+      item.append(a);
+    }
+    list.append(item);
+  }
+  if (horizon) return list;
+  const box = el("details","history");
+  const span = e.trail[0].date.slice(0,4) + "–" + e.trail[e.trail.length-1].date.slice(0,4);
+  box.open = openTrails.has(e.id);
+  box.ontoggle = () => {
+    if (!box.isConnected) return;
+    if (box.open) openTrails.add(e.id);
+    else openTrails.delete(e.id);
+    progress();
+  };
+  box.append(el("summary","",t(evidence.trail)+" · "+span),list);
+  return box;
+}
 function link(id, text, cls = "") {
   const a = el("a",cls,text);
   a.href = "#" + id;
@@ -488,6 +553,17 @@ function labels() {
   $("langText").lang = langTag[1-lang];
   $("search").placeholder = t(["中英文搜索","Search both languages"]);
   label("mobile", t(words.filterTitle));
+  label("horizon",t(["按资料公开年份阅读选编","Read selected evidence by year"]));
+  if (horizon) {
+    const through = t(["证据截至 " + horizon + " 年","Evidence through " + horizon]);
+    set("asOfNote",through+t(["。仅显示选编中当时已有的资料，日期按材料公开时间排列。标题旁为事件发生时间。早期数字可能后来有修订。",
+      ". Only selected materials available by then appear here. The heading dates the event. Each note dates a source. Earlier estimates may since have changed."]));
+    set("cutoff", through);
+    set("total",counts(events.filter(eligible).length));
+    set("intro",t(["一项技术问世时，我们已经知道它会怎样改变生活吗？选择不同年份，比较当时能查到的材料。","What was known when a technology first appeared? Change the evidence year to compare the available accounts."]));
+    set("searchHelp",t(["只在选编标题和截至所选年份的资料中搜索。","Search selected titles and evidence through the chosen year."]));
+  }
+  $("asOfNote").hidden = !horizon;
   label("impact",t(["影响领域","Area of impact"]));
   label("utility",t(["阅读工具","Tools"]));
   label("panel",t(["阅读选项","Reading options"]));
@@ -516,6 +592,12 @@ function article(e, first, last) {
   const headline = el("h3","headline",t(e.title));
   headline.id = "title-"+e.id;
   a.setAttribute("aria-labelledby",headline.id);
+  if (horizon) {
+    text.append(el("div","small kicker",t(evidence.trail)),headline,timeLine(e),
+        link(e.id,t(["回到完整条目，查看后续 →","Read the full entry and later evidence →"]),"full"));
+    a.append(year,text);
+    return a;
+  }
   const refs = sources(e);
   const topics = el("div","sources related");
   topics.append(el("span","small",t(["影响领域","Topics"])));
@@ -537,7 +619,9 @@ function article(e, first, last) {
     for (const note of rest) text.append(paragraph("context",note,t(evidence.comparison)));
   }
   if (e.future) text.append(paragraph("future",t(e.future),t(evidence.forecast)));
-  text.append(topics,refs);
+  text.append(topics);
+  if (e.trail) text.append(timeLine(e));
+  text.append(refs);
   a.append(year,text);
   return a;
 }
@@ -549,10 +633,17 @@ function group(item, text) {
   return box;
 }
 function choose(period, topic) {
-  go([period,topic].filter(Boolean).join("/") || "timeline");
+  go([horizon,period,topic].filter(Boolean).join("/") || "timeline");
 }
 function menu() {
   const all = t(["全部时期","All periods"]);
+  $("horizon").replaceChildren(new Option(t(["回看全文 · 所有事件","Full timeline · All events"]),""));
+  const years = el("optgroup");
+  years.label = t(["历年资料选编 · "+tracked.length+" 条","Selected evidence · "+tracked.length+" entries"]);
+  for (let year=latest; year>=earliest; year--)
+    years.append(new Option(t(["证据截至 "+year+" 年","Evidence through "+year]),String(year)));
+  $("horizon").append(years);
+  $("horizon").value = horizon;
   $("mobile").replaceChildren(new Option(all,""));
   $("impact").replaceChildren(new Option(t(["全部影响领域","All topics"]),""));
   for (const th of themes) {
@@ -590,15 +681,24 @@ function contents() {
     toc.append(li);
   }
   line("timeline",t(["全部","All"]),t(["完整年表","Full timeline"]),true);
-  for (const p of periods) line(p.id,p.span,t(p.title));
-  line("themes",t(["筛选","Filter"]),t(["按影响领域查阅","Browse by impact"]),true);
-  for (const th of themes) line(th.id,counts(byTopic.get(th.id).length),t(th.title));
+  const path = id => horizon ? horizon+"/"+id : id;
+  for (const p of periods) {
+    if (!horizon || events.some(e => e.period === p.id && eligible(e))) line(path(p.id),p.span,t(p.title));
+  }
+  line(path("themes"),t(["筛选","Filter"]),t(["按影响领域查阅","Browse by impact"]),true);
+  for (const th of themes) {
+    const n = byTopic.get(th.id).filter(eligible).length;
+    if (n) line(path(th.id),counts(n),t(th.title));
+  }
 }
 function renderBody() {
   const terms = fold($("search").value).trim().split(/\s+/).filter(Boolean);
   const th = themes.find(q => q.id === topicId);
-  const matches = (th ? byTopic.get(th.id) : events).filter(e =>
-    terms.every(term => index.get(e.id).includes(term)));
+  const matches = (th ? byTopic.get(th.id) : events).filter(e => {
+    if (!eligible(e)) return false;
+    const text = horizon ? fold(JSON.stringify([e.date,e.title,dated(e)])) : index.get(e.id);
+    return terms.every(term => text.includes(term));
+  });
   const out = document.createDocumentFragment();
   let count = 0;
   for (const btn of $("themes").children) {
@@ -609,18 +709,18 @@ function renderBody() {
     const p = periods.find(item => item.id === id);
     count += items.length;
     const section = group(p,p.span + "　/　" + counts(items.length));
-    if (!th && !terms.length) section.append(el("p","answer",t(p.intro)));
+    if (!th && !terms.length && !horizon) section.append(el("p","answer",t(p.intro)));
     out.append(section);
     items.forEach((e,i) => out.append(article(e,i === 0,i === items.length-1)));
   }
   const result = [th ? t(th.title) : "",counts(count)].filter(Boolean).join(" · ");
   if (!count) {
     const box = el("section","empty");
-    box.append(el("h2","",t(["未找到相关条目","No matches"])),el("p","",t(["试试其他年份、影响领域或关键词。","Try a different period, topic or keyword."])));
+    box.append(el("h2","",t(["未找到相关条目","No matches"])),el("p","",t(["试试其他年份、领域或关键词，也可以清除筛选。","Try a different period, topic or keyword."])));
     out.append(box);
   }
   $("entries").replaceChildren(out);
-  $("results").hidden = !terms.length && !periodId && !th;
+  $("results").hidden = !terms.length && !periodId && !th && !horizon;
   $("clear").hidden = !terms.length;
   set("matchText",result);
   set("status",result);
@@ -642,9 +742,10 @@ function route(id, scroll = true) {
   if (id === "science") id = "health";
   const e = eventMap.get(id);
   const filters = id.split("/");
+  horizon = filters.find(f => /^\d{4}$/.test(f) && Number(f)>=earliest && Number(f)<=latest) || "";
   const th = themes.find(q => filters.includes(q.id));
   const p = periods.find(p => filters.includes(p.id));
-  const legacy = id === "themes" || id === "questions";
+  const legacy = filters.includes("themes") || id === "questions";
   topicId = th?.id || "";
   periodId = p?.id || e?.period || "";
   if (e || legacy || !id) $("search").value = "";
@@ -660,6 +761,7 @@ function go(id) {
   if (location.hash === "#"+id) route(id);
   else location.hash = id;
 }
+$("horizon").onchange = e => { horizon = e.target.value; choose(periodId,topicId); };
 $("impact").onchange = e => choose(periodId,e.target.value);
 $("mobile").onchange = e => choose(e.target.value,topicId);
 $("contents").onclick = () => { $("index").showModal(); $("index").scrollTop = 0; };
@@ -697,7 +799,7 @@ $("lang").onclick = () => {
 };
 let closedForPrint = [];
 window.addEventListener("beforeprint", () => {
-  closedForPrint = [...document.querySelectorAll(".references:not([open])")];
+  closedForPrint = [...document.querySelectorAll(".references:not([open]), .history:not([open])")];
   for (const node of closedForPrint) node.open = true;
 });
 window.addEventListener("afterprint", () => {

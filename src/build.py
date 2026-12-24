@@ -101,6 +101,21 @@ def read_data():
             u = urlsplit(r["url"])
             if u.scheme != "https" or not u.netloc or re.search(r'[\s<>]', r["url"]):
                 raise ValueError(f"Invalid source: {k} {r}")
+        dates = []
+        cited_urls = {r["url"] for r in e["sources"]}
+        for step in e.get("trail", []):
+            pair(step["text"])
+            stamp = step["date"]
+            if not re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", stamp):
+                raise ValueError(f"Invalid evidence date for {k}")
+            date.fromisoformat(stamp + {4: "-01-01", 7: "-01", 10: ""}[len(stamp)])
+            if stamp > evidence["reviewDate"] or stamp[:4] < day[:4]:
+                raise ValueError(f"Evidence outside the review window for {k}")
+            if not step["refs"] or not set(step["refs"]) <= cited_urls:
+                raise ValueError(f"Unlinked evidence in {k} at {stamp}")
+            dates.append(stamp)
+        if "trail" in e and (dates != sorted(set(dates)) or len(dates) < 2):
+            raise ValueError(f"Check evidence timeline for {k}")
     for n, t in enumerate(d["themes"], 1):
         if t["number"] != n or not any(n in topic_ids(e) for e in d["events"]):
             raise ValueError(f"Invalid or unused topic: {t['id']}")
@@ -155,6 +170,8 @@ def evidence_flags(e):
     flags = []
     if all(r["type"] == "company" for r in primary):
         flags.append("corporate")
+    elif all(r["type"] == "company" or r.get("participant") for r in primary):
+        flags.append("involved")
     if all(r["access"] == "abstract" for r in primary):
         flags.append("limited")
     return flags
@@ -168,9 +185,23 @@ def refs(e, l):
     for r in e["sources"]:
         label = md(r["label"][l], r["url"].replace("(", "%28").replace(")", "%29"))
         tags = [evidence[key][r[key]][l] for key in ("role", "type", "access")]
+        if r.get("participant"):
+            tags.append(evidence["participant"][l])
         if r.get("group") and groups.count(r["group"]) > 1:
             tags.append(evidence["shared"][l] + " " + str(1 + groups.index(r["group"])))
         lines.append(f"- {label}　{join(tags)}<br>\n  " + r["note"][l])
+    return "\n\n".join(lines + ["</details>"])
+
+
+def history(e, l):
+    steps = e["trail"]
+    by_url = {r["url"]: r for r in e["sources"]}
+    span = steps[0]["date"][:4] + "–" + steps[-1]["date"][:4]
+    lines = [f"<details>\n<summary>{evidence['trail'][l]} · {span}</summary>"]
+    for step in steps:
+        citations = join(md(by_url[url]["label"][l], url.replace("(", "%28").replace(")", "%29"))
+                         for url in step["refs"])
+        lines.append(f"- **{step['date']}**　{step['text'][l]}　{citations}")
     return "\n\n".join(lines + ["</details>"])
 
 
@@ -197,24 +228,51 @@ def topic_links(l, bookmarks=False):
     return join(links)
 
 
+def review_index():
+    batch = load(SRC / "watch" / "review-2026-12-24.json")
+    for key, row in batch.items():
+        pair(row["notes"])
+        if not set(row["added"]) <= {r["url"] for r in by_id[key]["sources"]}:
+            raise ValueError("Unlinked review reference: " + key)
+    for lang, code in enumerate(LANGS):
+        lines = [["# 27 条企业披露的复核记录", "# Reviewing 27 company-based accounts"][lang],
+                 join([md(["年表", "Timeline"][lang], "../" + code + ".md"),
+                       md(["English", "中文"][lang], "review-" + LANGS[1-lang] + ".md"),
+                       md(["采集与审核", "Collection and review"][lang], "watch/README.md")]),
+                 ["2026-12-24　这 27 条原先只有企业资料支持影响。点击标题查看原条目和出处。新增研究有时测的是另一种结果，不能替企业数字作证。下表保留这次复核的判断。",
+                  "24 December 2026. These 27 entries originally relied on companies alone for evidence of effects. Follow a title for the entry and citations. Additional research sometimes measures a different outcome and cannot verify company figures. This table records the review at that date."][lang]]
+        for heading, keys in [
+                (["仍只有企业披露", "Company accounts only"], [k for k in batch if not batch[k]["added"]]),
+                (["新增材料有项目方参与", "Additional material involving project participants"],
+                 [k for k in batch if k in ("firesat", "industrial-copilot")]),
+                (["补入其他观察、实验或档案", "Other observations, experiments and records added"],
+                 [k for k in batch if batch[k]["added"] and k not in ("firesat", "industrial-copilot")])]:
+            rows = [[md(by_id[k]["title"][lang], f"../{code}.md#{k}"), batch[k]["notes"][lang]] for k in keys]
+            lines += [f"## {heading[lang]} · {len(keys)}",
+                      table([["事件", "Event"][lang], ["核实到哪一步，还缺什么", "Findings and open questions"][lang]], rows)]
+        save(f"src/review-{code}.md", "\n\n".join(lines))
+
+
 def home():
+    tracked = sum(bool(e.get("trail")) for e in events)
     lines = ["# 人工智能大事记 · AI & Human Society",
              "**" + join([md("中文全文", "zh-CN.md"), md("English edition", "en.md"),
                             md("下载离线版 · Offline reader", OFFLINE)]) + "**",
              f"{years}　｜　{len(events)} 件大事 · {len(themes)} 个影响领域 · {len(sources)} 个来源链接　｜　截至 {data['cutoff'][0]}",
-             "一家软件公司在 2020 年让[客服试用 AI 助手](zh-CN.md#support)。直到 2025 年，覆盖 5,172 名员工的研究才正式发表。年表按事件发生的时间排列，把后来查明的影响写回原条目。",
-             f"A software company began testing [an AI assistant for support staff](en.md#support) in 2020. The study of 5,172 workers appeared in 2025. This timeline pairs each of its {len(events)} events with what we learned afterward, through {data['cutoff'][1]}.",
+             "一家软件公司在 2020 年让[客服试用 AI 助手](zh-CN.md#support)。2023 年研究者报告，每小时解决的问题平均增加 14%。2024 年修订稿把数字改为 15%，2025 年期刊版沿用了这个数字。年表把后来查明的影响写回原条目。",
+             f"A software company began testing [an AI assistant for support staff](en.md#support) in 2020. In 2023 researchers reported a 14% rise in issues resolved per hour. Their 2024 revision put it at 15%, the figure published in 2025. This timeline pairs each of its {len(events)} events with what we learned afterward, through {data['cutoff'][1]}.",
              a("questions") + "**按影响领域查阅**　" + topic_links(0),
              "**Browse by impact**　" + topic_links(1),
              a("timeline") + table(["时期 · Period", "中文版", "English", "事件 · Events"],
                    ([p["span"], md(p["title"][0], "zh-CN.md#" + p["id"]),
                      md(p["title"][1], "en.md#" + p["id"]), str(len(groups[p["id"]]))] for p in periods)),
-             "“待观察”表示该领域的影响仍缺少证据。离线版支持同时按时期、影响领域和关键词筛选。",
-             "“Pending evidence” marks an outcome that remains unverified in that field. Open the downloaded HTML in a browser to filter by period, impact and keyword together.",
+             f"离线版可按时期、领域和关键词筛选。选择“证据截至”年份，可回看 {tracked} 条事件的历年资料选编，比较当时已能查到什么。试读[仓库机器人与工伤](zh-CN.md#kiva)或[乳腺癌筛查](zh-CN.md#masai-detection)。“待观察”表示该领域仍缺少结果证据。",
+             f"Filter the downloaded reader by period, topic and keyword. Choose an evidence year for a selection of dated sources across {tracked} entries. Try [warehouse injuries](en.md#kiva) or [breast screening](en.md#masai-detection). “Pending evidence” marks an outcome still unverified in that field.",
              f"信源复核于 {evidence['reviewDate']}。每条事件下可展开核对说明。链接按网址去重，同一论文的摘要、工作稿和期刊版可能对应多个网址。",
              f"Sources reviewed on {evidence['reviewDate']}. Expand the notes under each event to see what was checked. Different URLs may refer to the same study.",
              join([md("编写与来源说明 · Editorial notes", "src/README.md"),
-                   md("信源检查工具 · Source checker", "src/source_check.py")])]
+                   md("27 条复核记录", "src/review-zh-CN.md"), md("Review of 27 entries", "src/review-en.md"),
+                   md("采集与追踪 · Monitor", "src/watch/README.md"), md("信源检查工具 · Source checker", "src/source_check.py")])]
     save("README.md", "\n\n".join(lines))
 
 
@@ -262,6 +320,8 @@ def entry(l, e):
             title += ["（待观察）", " (pending evidence)"][l]
         links.append(md(title, topic_path(l, topic) + "#" + e["id"]))
     lines.append("**" + ["影响领域", "Topics"][l] + "**　" + join(links))
+    if e.get("trail"):
+        lines.append(history(e, l))
     lines.append(refs(e, l))
     return "\n\n".join(lines)
 
@@ -307,6 +367,7 @@ def edition(l):
 
 def build():
     home()
+    review_index()
     for l in (0, 1):
         edition(l)
     html = (SRC / "reader.html").read_text(encoding="utf-8")

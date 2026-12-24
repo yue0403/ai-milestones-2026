@@ -48,7 +48,9 @@ for l, lang in enumerate(("zh-CN", "en")):
         section = pages[path].split(f'<a name="{event["id"]}"></a>', 1)[1].split('<a name=', 1)[0]
         assert event["what"][l] in section
         assert pages[path].count(event["what"][l]) == 1
-        assert section.count("<details>") == section.count("</details>") == 1
+        assert section.count("<details>") == section.count("</details>") == 1 + int("trail" in event)
+        for step in event.get("trail", []):
+            assert step["text"][l] in section and f"**{step['date']}**" in section, event["id"]
         for source in event["sources"]:
             assert source["note"][l] in section, event["id"]
             for field in ("type", "role", "access"):

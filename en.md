@@ -2,11 +2,11 @@
 
 [Home](README.md) · [Timeline](#timeline) · [Browse by impact](#themes) · [简体中文](zh-CN.md) · [Offline reader](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
-**163 milestones · 18 areas of impact**　Through 23 December 2026
+**164 milestones · 18 areas of impact**　Through 23 December 2026
 
 Can AI help new hires learn faster while making a first job harder to find? Can students solve a problem once the hints disappear? Follow the timeline or choose a topic to see how each event changed daily life.
 
-Entries are dated by event. Later findings appear alongside them. Open “Sources and checks” for the role, edition and review scope of each reference. “Pending evidence” marks unverified outcomes. Editorial comparisons and possible effects are labeled separately.
+Entries follow event dates. “Evidence over time” dates selected materials by when they became public. Expand the sources to see the scope of each check. “Pending evidence” marks an outcome still unverified in that field.
 
 <a name="themes"></a>
 
@@ -285,12 +285,12 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 *Technical breakthrough*　In checkers, playing every possible line out to the end is prohibitively expensive. Arthur Samuel described how his program looked several moves ahead and scored the likely positions. It could also use experience from previous games to improve its judgments about which positions were promising.
 
-**Observed effects**　After thousands of games against itself, the program beat Robert Nealey in 1962. Its record against other human opponents was mixed. Fixed rules and clear outcomes gave researchers a repeatable way to examine how the program’s play changed with experience and where it struggled against different opponents.
+**Observed effects**　In 1962 the program won a single game against Robert Nealey. Later researchers traced a widespread impression that computers could beat anyone at checkers to coverage of this win. Nealey won the rematch a year later without losing a game. The program also played four games apiece against two contenders for the world title and lost all eight.
 
 **Topics**　[Research](book/en/13-research.md#samuel-checkers) · [Human worth](book/en/18-meaning.md#samuel-checkers)
 
 <details>
-<summary>Sources and checks (3) · Effects reported by companies only</summary>
+<summary>Sources and checks (4)</summary>
 
 - [Samuel · 1959 paper](https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel%3A1959.pdf)　Event · Research paper · Relevant passages checked<br>
   Figure 1 and the surrounding text in the July 1959 IBM Journal paper explain look-ahead and board scoring.
@@ -300,6 +300,9 @@ The Dartmouth project gave the field a name. Researchers taught machines to play
 
 - [IBM · From checkers to backgammon](https://www.ibm.com/history/early-games)　Event and effects · Company account · Relevant passages checked<br>
   IBM’s retrospective describes move selection, learning from past games, the 1962 match and later results.
+
+- [Schaeffer and Lake · results and public reaction](https://library.slmath.org/books/Book29/files/schaeffer.pdf)　Effects · Retrospective or commentary · Relevant passages checked<br>
+  Solving the Game of Checkers (1996), pp. 120–121, traces the 1962 win, the rematch, eight games against top players and exaggerated accounts of playing strength. The authors spell the surname Nealy.
 
 </details>
 
@@ -975,18 +978,21 @@ A chess match captured public attention while rankings and recommendations quiet
 
 *Ideas and culture*　IBM’s Deep Blue won the opening game against world chess champion Garry Kasparov in 1996 but lost the match. They met again the following year. An upgraded Deep Blue could evaluate about 200 million positions a second, exploring the consequences of different moves before choosing one.
 
-**Observed effects**　Deep Blue won 3½–2½ over six games. It was the first computer to defeat a reigning world champion in a match under standard time controls. The press framed the contest as a challenge to human intelligence. Players also used computers as training partners. In 2010 Veselin Topalov prepared for the world championship with a supercomputer.
+**Observed effects**　Deep Blue won 3½–2½ over six games, the first time a computer beat a reigning world champion in a match under standard time controls. Players also used computers to prepare. In 2010 Veselin Topalov had access to a supercomputer for the world title match. His opponent, Viswanathan Anand, later described borrowing a powerful machine to check critical lines and avoiding openings his rival could analyze thoroughly by computer.
 
 **Topics**　[Human worth](book/en/18-meaning.md#deep-blue) · [Thinking](book/en/04-thinking.md#deep-blue) · [Education](book/en/03-expertise.md#deep-blue)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Sources and checks (3)</summary>
 
 - [Computer History Museum · final game](https://www.computerhistory.org/chess/defeating-the-world-chess-champion/)　Event · Retrospective or commentary · Relevant passages checked<br>
   The Computer History Museum’s chess exhibition dates the final game to 11 May 1997.
 
 - [IBM history · the match and later training](https://www.ibm.com/history/deep-blue)　Event and effects · Company account · Relevant passages checked<br>
   IBM’s history covers both matches, 200 million positions a second and Topalov’s training in 2010.
+
+- [ChessBase · post-match interview with Anand](https://en.chessbase.com/post/anand-s-helpers-in-sofia-part-two)　Effects · News report · Relevant passages checked<br>
+  Part two, 20 May 2010. The introduction describes Topalov’s hardware. Anand explains how his team borrowed a computer and adjusted its choice of openings.
 
 </details>
 
@@ -996,18 +1002,32 @@ A chess match captured public attention while rankings and recommendations quiet
 
 *Technical breakthrough*　Sounds run together in speech. To recognize a sound, a listener draws on what came before it. Early neural networks struggled to learn which cues still mattered many steps later. Sepp Hochreiter and Jürgen Schmidhuber designed long short-term memory networks (LSTMs) that learn when to write and read information in memory cells.
 
-**Observed effects**　By 2015 Google used LSTMs for mobile voice searches and Android dictation. Its engineers illustrated the problem with the word “museum.” Where one sound blends into another, earlier sounds help the system interpret the ambiguous stretch. Google reported faster, more accurate recognition, particularly with background noise.
+**Observed effects**　In 2015 Google reported that using LSTMs for mobile voice searches and Android dictation improved recognition in noisy surroundings. In 2021 another team used LSTMs to soften sudden noises such as a closing door in speech recordings. Ten listeners with normal hearing and ten with mild to moderate hearing loss compared versions. Both groups rated the processed speech easier to follow and more comfortable than speech without noise reduction. The study did not test how many words listeners identified correctly.
 
-**Topics**　[Information and trust](book/en/07-information.md#lstm) · [Research](book/en/13-research.md#lstm)
+**Topics**　[Information and trust](book/en/07-information.md#lstm) · [Research](book/en/13-research.md#lstm) · [Health and longevity](book/en/05-health.md#lstm)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 1997–2021</summary>
+
+- **1997-11**　A paper proposed a way for networks to retain selected information over long sequences.　[Neural Computation paper](https://doi.org/10.1162/neco.1997.9.8.1735)
+
+- **2015**　Google reported better recognition in noisy conditions for mobile voice search and dictation.　[Google speech team rollout](https://research.google/blog/google-voice-search-faster-and-more-accurate/)
+
+- **2021**　In a different application, 20 listeners compared recordings and preferred speech with sudden noises softened.　[Trends in Hearing · listening through sudden noises](https://doi.org/10.1177/23312165211041475)
+
+</details>
+
+<details>
+<summary>Sources and checks (3)</summary>
 
 - [Neural Computation paper](https://doi.org/10.1162/neco.1997.9.8.1735)　Event · Research paper · Abstract checked only<br>
   Hochreiter and Schmidhuber, Neural Computation 9(8), 1997. The abstract on PubMed describes the memory mechanism.
 
 - [Google speech team rollout](https://research.google/blog/google-voice-search-faster-and-more-accurate/)　Effects · Company account · Relevant passages checked<br>
   Google’s speech team, September 2015. The “museum” example illustrates LSTM. Performance is self-reported.
+
+- [Trends in Hearing · listening through sudden noises](https://doi.org/10.1177/23312165211041475)　Effects · Research paper · Relevant passages checked<br>
+  Keshavarzi et al. (2021), Table 3, RNN Algorithm and conclusions. Twenty listeners compared recordings processed with two LSTM layers against alternatives. This was a separate application from Google’s speech recognition.
 
 </details>
 
@@ -1017,12 +1037,21 @@ A chess match captured public attention while rankings and recommendations quiet
 
 *Technical breakthrough*　When thousands of pages contain the same search words, which should come first? Sergey Brin and Larry Page described an early version of Google. Its PageRank method treated links between pages as citations. The weight of each citation depended in turn on the standing of the page that linked to it.
 
-**Observed effects**　The prototype indexed at least 24 million pages. Even when two pages matched the same search terms, links from other sites could influence which one a reader saw first. Google added other ways to judge relevance over the years and still lists an evolved form of PageRank among its core ranking systems.
+**Observed effects**　The prototype indexed at least 24 million pages. Links from other sites could influence which of two pages matching the same search terms appeared first. Position mattered for what readers opened. In a study published in 2005, researchers swapped the top two Google results. Students still tended to click the first result even when the second summary was more relevant. The experiment measured the effect of position and could not isolate PageRank’s contribution.
 
 **Topics**　[Information and trust](book/en/07-information.md#pagerank)
 
 <details>
-<summary>Sources and checks (3) · Effects reported by companies only</summary>
+<summary>Evidence over time · 1998–2005</summary>
+
+- **1998**　The prototype paper described how links could affect the order of search results.　[Google prototype paper](https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/)
+
+- **2005**　When researchers swapped two results, students still favored the first. The small experiment could not isolate PageRank’s contribution.　[Cornell · search result order experiment](https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [Google prototype paper](https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/)　Event · Research paper · Abstract checked only · Source group 1<br>
   Brin and Page, Computer Networks, 1998. The abstract gives the size of the prototype’s index.
@@ -1032,6 +1061,9 @@ A chess match captured public attention while rankings and recommendations quiet
 
 - [Stanford archive · full paper](https://web.stanford.edu/class/archive/cs/cs240/cs240.1046/readings/google.pdf)　Event · Research paper · Relevant passages checked · Source group 1<br>
   Brin and Page, 1998, §2.1, on how links between pages inform PageRank.
+
+- [Cornell · search result order experiment](https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf)　Effects · Research paper · Relevant passages checked<br>
+  Joachims et al. (SIGIR 2005), §§3.1 and 5.2.1, Table 3. Phase II had usable eye-tracking data from 16 students, five in the swapped condition. The small study did not isolate individual ranking algorithms.
 
 </details>
 
@@ -1175,12 +1207,21 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 *Application*　Google launched an online translation service with two languages. For a phrase with several possible translations, statistical translation software looked at large collections of earlier translations to estimate which phrases often corresponded. It also assessed how likely the resulting sentence was in the target language.
 
-**Observed effects**　By April 2016 Google reported support for 103 languages and more than 500 million users. Translation had moved beyond a text box on a website. For supported languages, travelers could point a phone camera at a sign or menu and see a translation even offline, avoiding the need to type unfamiliar characters.
+**Observed effects**　Doctors at a British children’s hospital once used an online translation tool to speak with parents when no interpreter was available. In a study published in 2014, they used Google Translate to render ten medical statements in 26 languages and asked native speakers to translate them back into English. Of 260 back-translations, 150 preserved the meaning. The result applies to those phrases and the version tested. By April 2016 Google reported more than 500 million users and support for 103 languages. Google later [introduced neural translation](#translation) for several language pairs.
 
-**Topics**　[Information and trust](book/en/07-information.md#google-translate) · [Relationships](book/en/08-relations.md#google-translate)
+**Topics**　[Information and trust](book/en/07-information.md#google-translate) · [Relationships](book/en/08-relations.md#google-translate) · [Health and longevity](book/en/05-health.md#google-translate)
 
 <details>
-<summary>Sources and checks (3) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2014–2016</summary>
+
+- **2014**　A hospital tested ten statements in 26 languages. Of 260 back-translations, 150 retained the original meaning.　[The BMJ · medical phrase back-translation](https://doi.org/10.1136/bmj.g7392)
+
+- **2016-04**　Ten years after launch, Google reported over 500 million users. This count could not establish accuracy in any language.　[Ten years of Google Translate](https://blog.google/products/translate/ten-years-of-google-translate/)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [Ten years of Google Translate](https://blog.google/products/translate/ten-years-of-google-translate/)　Event and effects · Company account · Relevant passages checked<br>
   Google Translate’s April 2016 retrospective reports languages, users and offline camera translation.
@@ -1191,6 +1232,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 - [Statistical phrase-based translation](https://aclanthology.org/N03-1017.pdf)　Event · Research paper · Relevant passages checked<br>
   Koehn et al., 2003, pp. 1–2. The translation and language models explain the technical background.
 
+- [The BMJ · medical phrase back-translation](https://doi.org/10.1136/bmj.g7392)　Effects · Research paper · Relevant passages checked<br>
+  Patil and Davies (2014), p. 1, clinical context, methods and results. The 150 of 260 figure is based on back-translation. The study did not measure patient comprehension.
+
 </details>
 
 <a name="deep-belief-nets"></a>
@@ -1199,18 +1243,32 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 *Technical breakthrough*　How could a network with many layers learn to recognize handwritten digits? Training all the layers from scratch often gave poor results. Geoffrey Hinton and colleagues trained the bottom layer to find patterns in the images, then trained another to find patterns in those results. They finally fine-tuned the layers together.
 
-**Observed effects**　The idea of learning patterns before tackling a particular task also reached speech recognition. In 2012 Google deployed pretrained deep networks in voice services on Android phones. The company reported a relative reduction of over 20% in recognition errors. Spoken search queries were less likely to be transcribed incorrectly.
+**Observed effects**　In 2009 a research team at the University of Montreal tested several networks on the same 10,000 images of handwritten digits. One network pretrained layer by layer misread 1.2% of the images. A network of the same depth trained without pretraining misread 2.4%. Pretraining also reached speech recognition. In 2012 Google deployed pretrained deep networks in Android voice services and reported a relative reduction of over 20% in recognition errors.
 
 **Topics**　[Research](book/en/13-research.md#deep-belief-nets) · [Information and trust](book/en/07-information.md#deep-belief-nets)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2006–2012</summary>
+
+- **2006-07**　Researchers described a way to train deep networks layer by layer.　[Deep belief networks paper](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)
+
+- **2009**　A pretrained network misread 1.2% of handwritten digits, compared with 2.4% for one of the same depth without pretraining.　[JMLR · handwritten digit recognition experiment](https://www.jmlr.org/papers/volume10/larochelle09a/larochelle09a.pdf)
+
+- **2012**　Google reported a relative reduction of over 20% in recognition errors after using pretrained networks for Android voice services.　[Google on Android speech recognition](https://research.google/blog/speech-recognition-and-deep-learning/)
+
+</details>
+
+<details>
+<summary>Sources and checks (3)</summary>
 
 - [Deep belief networks paper](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)　Event · Research paper · Relevant passages checked<br>
   Hinton, Osindero and Teh, author manuscript for Neural Computation, 2006. Layerwise training and digit experiments.
 
 - [Google on Android speech recognition](https://research.google/blog/speech-recognition-and-deep-learning/)　Effects · Company account · Relevant passages checked<br>
   Google’s speech team, August 2012. Its rollout report and reference 3 cover pretraining and the reduction in errors.
+
+- [JMLR · handwritten digit recognition experiment](https://www.jmlr.org/papers/volume10/larochelle09a/larochelle09a.pdf)　Effects · Research paper · Relevant passages checked<br>
+  Larochelle et al. (2009), §6.1.4 and Table 1. MNIST test errors for the SRBM and the deep network without pretraining. Both had three hidden layers and separate model selection on validation data. The Android speech metric is distinct.
 
 </details>
 
@@ -1286,18 +1344,21 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 *Ideas and culture*　Clues on the TV quiz show Jeopardy! often involved wordplay. Contestants also had to decide when to risk buzzing in. IBM’s Watson read a clue, proposed many possible answers and searched for evidence in several ways. The computer buzzed only when its confidence passed a threshold.
 
-**Observed effects**　Millions watched Watson defeat champions Ken Jennings and Brad Rutter. The broadcast gave viewers a look at how a machine weighed competing answers to questions in everyday language. IBM later applied technologies from the Watson family in customer service centers to help staff find information for answering callers’ questions.
+**Observed effects**　Watson defeated champions Ken Jennings and Brad Rutter. Viewers saw a computer weigh competing answers and sometimes get them wrong. According to Nielsen, US household ratings for Jeopardy! reached a four-year high in the week the match aired. IBM later used technology from the Watson family to help customer service staff look up answers. The ratings document public attention. Service quality needs a separate assessment.
 
 **Topics**　[Human worth](book/en/18-meaning.md#watson) · [Thinking](book/en/04-thinking.md#watson) · [Jobs](book/en/01-work.md#watson) · [Business](book/en/11-business.md#watson)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Sources and checks (3)</summary>
 
 - [IBM history of Watson](https://www.ibm.com/history/watson-jeopardy)　Event and effects · Company account · Relevant passages checked<br>
   IBM’s Watson history covers the 2011 match, confidence thresholds and customer service use. It gives no independent assessment of service outcomes.
 
 - [The Guardian · match result](https://www.theguardian.com/technology/2011/feb/17/ibm-computer-watson-wins-jeopardy)　Event · News report · Relevant passages checked<br>
   The Guardian, 17 February 2011. The match report names both opponents and gives the final scores.
+
+- [Broadcasting & Cable · Nielsen ratings](https://www.nexttv.com/news/watson-wins-jeopardy-and-ratings-111667)　Effects · News report · Relevant passages checked<br>
+  Albiniak, 2 March 2011, reporting Nielsen’s national household ratings for the week ending 20 February. The four-year high concerns the weekly average, which differs from the three match episodes alone.
 
 </details>
 
@@ -1307,12 +1368,25 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 *Application*　Apple demonstrated Siri on the iPhone 4S with a request to be reminded to call Mom on getting home. With permission, the phone could connect names from the address book with a location and a reminder. One sentence could describe a task that previously involved several apps.
 
-**Observed effects**　By 2017 devices could recognize the wake phrase locally. What happened to requests after activation became a privacy issue. In 2019 users raised concerns about people listening to recordings during quality checks. Apple announced it would no longer keep request audio by default and would ask users to opt in to sharing samples.
+**Observed effects**　By 2017 devices could detect the wake phrase locally. But a false activation could still lead to someone hearing a private conversation. In July 2019 a contractor who evaluated Siri told The Guardian about hearing doctor-patient conversations recorded by mistake. In August Apple announced that it would no longer retain Siri request audio by default and that users could choose whether to share recordings.
 
 **Topics**　[Privacy and safety](book/en/10-trust.md#siri)
 
 <details>
-<summary>Sources and checks (3) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2011–2019</summary>
+
+- **2011-10**　Apple demonstrated asking a phone for a reminder to make a call on getting home.　[Apple launch announcement](https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/)
+
+- **2017-10**　Apple described how devices detected the wake phrase locally.　[On-device wake word detection](https://machinelearning.apple.com/research/hey-siri)
+
+- **2019-07**　A contractor told The Guardian about private conversations recorded after false activations.　[The Guardian · testimony from a Siri reviewer](https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings)
+
+- **2019-08**　Apple announced an opt-in policy for retaining audio samples.　[Apple’s privacy changes](https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [Apple launch announcement](https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/)　Event · Company account · Relevant passages checked<br>
   Apple’s iPhone 4S announcement, 4 October 2011. The Siri example uses a location-based reminder to call home.
@@ -1322,6 +1396,9 @@ Graphics chips, labeled data and competitions advanced recognition. A recommenda
 
 - [Apple’s privacy changes](https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/)　Effects · Company account · Relevant passages checked<br>
   Apple’s 28 August 2019 statement covers the review pause, default audio settings and opt-in arrangements.
+
+- [The Guardian · testimony from a Siri reviewer](https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings)　Effects · News report · Relevant passages checked<br>
+  Hern, 26 July 2019. The report distinguishes an anonymous contractor’s account of unintended recordings from Apple’s response. One account cannot establish the overall frequency.
 
 </details>
 
@@ -1366,12 +1443,25 @@ From image recognition to translation and Go, deep networks changed expectations
 
 *Economic change*　Items in one order may sit on shelves far apart in a warehouse. Amazon announced a deal to acquire Kiva Systems for about $775 million. Kiva robots could slip beneath a mobile shelving unit, lift it, bring it to a picker and carry it away when the picker had finished.
 
-**Observed effects**　In warehouses with this layout, workers could stay at stations to pick, check and stow goods while robots moved shelves across the building. In June 2025 Amazon reported deploying its millionth robot worldwide. That total covered several kinds of machines and gives no direct measure of how many jobs changed.
+**Observed effects**　In 2014 CBS reported that pickers in Tracy, California, waited at stations for robots to bring shelves to them. One worker said he got things done faster and had fewer chances to talk to coworkers. A study published in 2025 examined injury records from 141 US Amazon warehouses over 2017–2020. After accounting for differences including staffing and hours worked, robotic warehouses had fewer injuries requiring time off and more requiring temporary reassignment. The difference in total injuries was not statistically significant. The comparison could not isolate the effect of any one robot model. Amazon announced its millionth robot in 2025. That count spans multiple types of machines and cannot establish how many jobs were displaced.
 
-**Topics**　[Jobs](book/en/01-work.md#kiva) · [Physical work](book/en/14-labor.md#kiva) · [Business](book/en/11-business.md#kiva)
+**Topics**　[Jobs](book/en/01-work.md#kiva) · [Physical work](book/en/14-labor.md#kiva) · [Business](book/en/11-business.md#kiva) · [Health and longevity](book/en/05-health.md#kiva) · [Relationships](book/en/08-relations.md#kiva)
 
 <details>
-<summary>Sources and checks (3) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2012–2025</summary>
+
+- **2012-03**　Amazon announced the Kiva acquisition. Its robots could bring shelves to pickers.　[Amazon acquisition announcement](https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc)
+
+- **2014-12**　A warehouse worker told CBS that picking was faster and opportunities to talk to coworkers were rarer.　[CBS · visit to the Tracy warehouse](https://www.cbsnews.com/news/robots-help-amazon-fill-its-holiday-orders/)
+
+- **2025-04**　A comparison of 141 warehouses in 2017–2020 found fewer injuries requiring days off and more involving reassignment at robotic sites. The difference in total injuries was not statistically significant.　[ILR Review · injuries at Amazon warehouses](https://doi.org/10.1177/00197939251333754)
+
+- **2025-06**　Amazon announced its millionth robot. Robot counts cannot establish jobs lost.　[Robot deployments in 2025](https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model)
+
+</details>
+
+<details>
+<summary>Sources and checks (5)</summary>
 
 - [Amazon acquisition announcement](https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc)　Event · Company account · Relevant passages checked<br>
   Amazon’s 19 March 2012 acquisition announcement gives the agreement’s approximate value of $775 million.
@@ -1381,6 +1471,12 @@ From image recognition to translation and Go, deep networks changed expectations
 
 - [Robot deployments in 2025](https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model)　Effects · Company account · Relevant passages checked<br>
   Amazon Robotics, 30 June 2025. The fleet count covers multiple robot types and cannot establish job losses.
+
+- [CBS · visit to the Tracy warehouse](https://www.cbsnews.com/news/robots-help-amazon-fill-its-holiday-orders/)　Effects · News report · Relevant passages checked<br>
+  CBS News, 1 December 2014. The report describes Kiva units moving shelves and quotes employee Rejinaldo Rosales during an Amazon-organized press visit.
+
+- [ILR Review · injuries at Amazon warehouses](https://doi.org/10.1177/00197939251333754)　Effects · Research paper · Relevant passages checked<br>
+  Burtch et al. (2025), p. 594 and Table 4. The 141 warehouses did not all report every year. Models adjust annual counts for staffing, hours, warehouse type, state and year. The abstract and discussion of Table 5 give different increases for transfers. Only the direction is reported here.
 
 </details>
 
@@ -1411,18 +1507,32 @@ From image recognition to translation and Go, deep networks changed expectations
 
 *Technical breakthrough*　Ian Goodfellow and colleagues proposed generative adversarial networks (GANs), in which two models learn through competition. In a portrait example, one model produces new faces while another tries to distinguish generated pictures from real paintings. The first model adjusts its output in response to the second, which must keep learning to spot new flaws.
 
-**Observed effects**　The French collective Obvious trained such a system on around 15,000 portraits to produce Edmond de Belamy. In October 2018 the work sold at Christie’s in New York for $432,500. A mathematical formula occupied the usual place of the artist’s signature, and the auction house explained to buyers how the two models contributed to the picture.
+**Observed effects**　The French collective Obvious said it trained a system on about 15,000 portraits to produce Edmond de Belamy. Signed with a formula, the portrait sold for $432,500 at Christie’s in New York in October 2018. Who deserved credit? In an experiment published in 2020, participants read one of two fictional accounts of making art. Those told that AI made its own decisions assigned smaller rewards or fines to the artist and larger ones to the developer than those told that the artist directed the software.
 
-**Topics**　[Art and copyright](book/en/06-creation.md#gan) · [Business](book/en/11-business.md#gan)
+**Topics**　[Art and copyright](book/en/06-creation.md#gan) · [Business](book/en/11-business.md#gan) · [Human worth](book/en/18-meaning.md#gan)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2014–2020</summary>
+
+- **2014-06**　The researchers described how two models could learn by generating and judging images.　[GAN paper](https://arxiv.org/abs/1406.2661v1)
+
+- **2018-10**　A portrait made with this approach sold for $432,500 at Christie’s.　[Christie’s sale report](https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1)
+
+- **2020**　In a study, accounts of the software’s role changed how readers assigned rewards and penalties to artists and developers.　[iScience · Who gets credit for AI art?](https://pmc.ncbi.nlm.nih.gov/articles/PMC7492988/)
+
+</details>
+
+<details>
+<summary>Sources and checks (3)</summary>
 
 - [GAN paper](https://arxiv.org/abs/1406.2661v1)　Event · Research paper · Abstract checked only<br>
   Goodfellow et al., author manuscript of 10 June 2014. The abstract explains training a generator against a discriminator.
 
 - [Christie’s sale report](https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1)　Effects · Company account · Relevant passages checked<br>
   Christie’s 2018 sale account and artist interview. The auction house reports the price and the artists describe their training collection.
+
+- [iScience · Who gets credit for AI art?](https://pmc.ncbi.nlm.nih.gov/articles/PMC7492988/)　Effects · Research paper · Relevant passages checked<br>
+  Epstein et al. (2020), introduction and study 2, figures 5–6. Participants assigned responsibility and hypothetical rewards or fines. They had no role in distributing auction proceeds.
 
 </details>
 
@@ -1453,18 +1563,30 @@ From image recognition to translation and Go, deep networks changed expectations
 
 *Technical breakthrough*　Training a neural network involves repeatedly measuring its errors and adjusting its internal settings. Google opened the source code for TensorFlow, software for carrying out these calculations. Outside developers could inspect and modify it and experiment with models without first writing the underlying numerical routines themselves.
 
-**Observed effects**　Google’s announcement used photo search as an everyday example of machine learning. The payment service PayPal used TensorFlow to train models to recognize changing patterns of fraudulent transactions. According to the project’s case study, PayPal became more accurate at identifying which fraudulent payments to decline.
+**Observed effects**　PayPal used TensorFlow to train models to recognize changing patterns of fraud. The TensorFlow project reported that PayPal became more accurate at identifying fraudulent payments to decline. Astronomers used the same software. In 2022, researchers at the National Astronomical Observatories of the Chinese Academy of Sciences and partner institutions reported using TensorFlow and Keras to locate and classify radio sources simultaneously in simulated telescope images.
 
 **Topics**　[Research](book/en/13-research.md#tensorflow) · [Business](book/en/11-business.md#tensorflow) · [Privacy and safety](book/en/10-trust.md#tensorflow)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2015–2022</summary>
+
+- **2015-11**　Google released its machine learning software.　[Google release announcement](https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/)
+
+- **2022**　Astronomers used the software to locate and classify objects in simulated radio images.　[MNRAS · Finding sources in simulated radio images](https://doi.org/10.1093/mnras/stac281)
+
+</details>
+
+<details>
+<summary>Sources and checks (3)</summary>
 
 - [Google release announcement](https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/)　Event and effects · Company account · Relevant passages checked<br>
   Google’s November 2015 open-source announcement includes photo search among its examples.
 
 - [TensorFlow case studies](https://www.tensorflow.org/about/case-studies)　Effects · Company account · Relevant passages checked<br>
   The PayPal entry in TensorFlow’s case studies reports improved fraud detection without an independent evaluation.
+
+- [MNRAS · Finding sources in simulated radio images](https://doi.org/10.1093/mnras/stac281)　Effects · Research paper · Relevant passages checked<br>
+  Yu et al. (2022). Section 2 describes simulated images from the Square Kilometre Array data challenge. Section 4 documents the Keras implementation with a TensorFlow backend.
 
 </details>
 
@@ -1571,6 +1693,15 @@ From image recognition to translation and Go, deep networks changed expectations
 **Topics**　[Farming, energy and environment](book/en/15-climate.md#data-centre-cooling) · [Business](book/en/11-business.md#data-centre-cooling)
 
 <details>
+<summary>Evidence over time · 2016–2018</summary>
+
+- **2016-07**　The team reported savings of up to 40% in the electricity used for cooling alone.　[DeepMind field test](https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/)
+
+- **2018-08**　The team reported direct control of cooling equipment under staff supervision at some sites.　[DeepMind · 2018 deployment](https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/)
+
+</details>
+
+<details>
 <summary>Sources and checks (2) · Effects reported by companies only</summary>
 
 - [DeepMind field test](https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/)　Event and effects · Company account · Relevant passages checked<br>
@@ -1587,18 +1718,32 @@ From image recognition to translation and Go, deep networks changed expectations
 
 *Application*　Two people opening YouTube at the same time often see different videos. The platform’s researchers described two steps behind that difference. One neural network uses cues such as viewing history to select a small pool from the full catalog. A second network scores those candidates to decide which appear first.
 
-**Observed effects**　By 2021 YouTube reported that recommendations drove more viewing than channel subscriptions or search. Creators could reach people who had never subscribed to their channels. YouTube also surveyed viewers about their satisfaction after watching, making the number of clicks just one consideration in deciding what to recommend next.
+**Observed effects**　By 2021 YouTube said recommendations drove more viewing than subscriptions or search. Where did those recommendations lead? A study published in 2023 examined desktop browsing by 1,181 US participants in the second half of 2020. An estimated 7.3% followed a recommendation to a video from a channel the researchers classified as “alternative” or “extremist.” Such clicks accounted for 0.17% of all video visits. The study missed mobile viewing, and clicks could not show whether viewers changed their minds.
 
 **Topics**　[Information and trust](book/en/07-information.md#feeds) · [Business](book/en/11-business.md#feeds)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2016–2023</summary>
+
+- **2016-09**　YouTube described how it selected candidate videos and ranked them for viewers.　[YouTube · system paper](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)
+
+- **2021**　YouTube said recommendations generated more viewing than subscriptions or search.　[YouTube · viewing sources](https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/)
+
+- **2023**　Analyzing 2020 desktop activity, researchers estimated that 7.3% of participants had followed recommendations to videos on channels classified as alternative or extremist.　[Science Advances · What viewers watched after a recommendation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121/)
+
+</details>
+
+<details>
+<summary>Sources and checks (3)</summary>
 
 - [YouTube · system paper](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)　Event · Research paper · Abstract checked only<br>
   Covington et al., RecSys 2016. The abstract distinguishes candidate generation from ranking.
 
 - [YouTube · viewing sources](https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/)　Effects · Company account · Relevant passages checked<br>
   YouTube’s 2021 account compares referrals from recommendations, subscriptions and searches and describes satisfaction surveys.
+
+- [Science Advances · What viewers watched after a recommendation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121/)　Effects · Research paper · Relevant passages checked<br>
+  Chen et al. (2023), results, first of four successive criteria. Weighted shares of people and video visits include subscribers. Channel categories follow the authors’ definitions. The study ran from 21 July to 31 December 2020.
 
 </details>
 
@@ -1608,18 +1753,32 @@ From image recognition to translation and Go, deep networks changed expectations
 
 *Application*　A word with several meanings can be hard to translate until the whole sentence is clear. Google switched translation in both directions between English and eight languages, including Chinese and French, to neural networks. Using the context of a whole sentence helped the system choose meanings and reduce the awkward phrasing that resulted from piecing together shorter fragments.
 
-**Observed effects**　The initial language pairs covered more than 35% of Google Translate requests at the time. Google later introduced other language models. In 2024 it added 110 languages in one release, including Cantonese and Wolof, enabling more people to read foreign material in their own language. Accuracy still needed to be assessed for each language.
+**Observed effects**　Google said the first language pairs covered more than 35% of requests. Accuracy varied by language. In a study published in 2019, researchers used [Google Translate](#google-translate) on 100 sets of emergency department discharge instructions in English. After translators rendered the translations back into English, clinicians assessed 647 sentences and judged 92% accurate in Spanish and 81% in Chinese. In 2024 Google added 110 languages at once, including Cantonese and Wolof. The earlier test tells us little about accuracy in these newer languages.
 
-**Topics**　[Information and trust](book/en/07-information.md#translation) · [Relationships](book/en/08-relations.md#translation)
+**Topics**　[Information and trust](book/en/07-information.md#translation) · [Relationships](book/en/08-relations.md#translation) · [Health and longevity](book/en/05-health.md#translation)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2016–2024</summary>
+
+- **2016-11**　Google said the first language pairs to switch accounted for over 35% of requests.　[Google · 2016 rollout](https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/)
+
+- **2019-02**　A study of 647 sentences from emergency department discharge instructions judged 92% accurate in Spanish and 81% in Chinese.　[JAMA Internal Medicine · Translating emergency discharge instructions](https://pmc.ncbi.nlm.nih.gov/articles/PMC6450297/)
+
+- **2024-06**　Google added 110 languages. The earlier hospital study could not establish accuracy in the added languages.　[Google · 2024 expansion](https://blog.google/products/translate/google-translate-new-languages-2024/)
+
+</details>
+
+<details>
+<summary>Sources and checks (3)</summary>
 
 - [Google · 2016 rollout](https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/)　Event and effects · Company account · Relevant passages checked<br>
   Google’s 15 November 2016 announcement says the eight language pairs accounted for over 35% of requests.
 
 - [Google · 2024 expansion](https://blog.google/products/translate/google-translate-new-languages-2024/)　Effects · Company account · Relevant passages checked<br>
   Google Translate, 27 June 2024. The announcement gives examples of the 110 new languages without evaluating quality for each.
+
+- [JAMA Internal Medicine · Translating emergency discharge instructions](https://pmc.ncbi.nlm.nih.gov/articles/PMC6450297/)　Effects · Research paper · Relevant passages checked<br>
+  Khoong et al. (25 February 2019), methods and table 1. Clinicians assessed meaning after back-translation. They judged 594 Spanish and 522 Chinese sentences accurate. Sampling favored medication changes and common complaints.
 
 </details>
 
@@ -1785,6 +1944,15 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 **Topics**　[Privacy and safety](book/en/10-trust.md#gdpr-decisions) · [Law and fairness](book/en/16-power.md#gdpr-decisions)
 
 <details>
+<summary>Evidence over time · 2018–2023</summary>
+
+- **2018-05**　EU rules became applicable, restricting certain consequential decisions based solely on automated processing.　[Official Journal of the EU · Article 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) · [European Commission timeline](https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en)
+
+- **2023-12**　The EU court held that producing a credit score may itself fall under those rules if a bank gives it a determining role.　[EU court on credit scoring](https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230186en.pdf)
+
+</details>
+
+<details>
 <summary>Sources and checks (4)</summary>
 
 - [Official Journal of the EU · Article 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)　Event and effects · Official record or statistics · Relevant passages checked · Source group 1<br>
@@ -1807,12 +1975,21 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 *Technical breakthrough*　The word “bank” can mean different things in “the bank approved a loan” and “the river bank flooded.” Google researchers introduced BERT, trained in part through a fill-in-the-blank exercise. They hid some words in a sentence and had the model use clues on both sides of each gap to predict what was missing.
 
-**Observed effects**　In 2019 Google illustrated the change with a query about a Brazilian traveler needing a visa for the US. The older system had returned information for Americans visiting Brazil. BERT used the preposition “to” to interpret the direction of travel and return information about the right destination. By 2020 Google said BERT assisted nearly all English searches.
+**Observed effects**　In 2019 Google illustrated the change with a query about a Brazilian traveling to the US. The old system returned information for Americans visiting Brazil. BERT used the preposition “to” to identify the direction of travel and return information about the right destination. In 2020 Google said BERT assisted nearly all English searches. That year the Neural Covidex team used BioBERT, a version further trained on biomedical literature, to highlight sentences for readers searching COVID-19 papers.
 
-**Topics**　[Information and trust](book/en/07-information.md#bert)
+**Topics**　[Information and trust](book/en/07-information.md#bert) · [Research](book/en/13-research.md#bert)
 
 <details>
-<summary>Sources and checks (3) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2019–2020</summary>
+
+- **2019**　Google showed a search that identified the correct direction of travel in a visa query.　[Google visa query example](https://blog.google/products/search/search-language-understanding-bert/)
+
+- **2020**　Google reported using BERT for almost every English query. Another team used BioBERT to highlight relevant sentences in COVID-19 papers.　[Google deployment in 2020](https://blog.google/products/search/search-on/) · [ACL · Searching COVID-19 papers with Neural Covidex](https://aclanthology.org/2020.nlpcovid19-acl.2.pdf)
+
+</details>
+
+<details>
+<summary>Sources and checks (5)</summary>
 
 - [BERT paper](https://arxiv.org/abs/1810.04805v2)　Event · Research paper · Abstract checked only<br>
   Devlin et al., first posted 11 October 2018. The 2019 v2 abstract explains the use of both left and right contexts.
@@ -1822,6 +1999,12 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 - [Google deployment in 2020](https://blog.google/products/search/search-on/)　Effects · Company account · Relevant passages checked<br>
   Google’s 2020 search announcement measures the extent of BERT use in English queries.
+
+- [Bioinformatics · From BERT to BioBERT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703786/)　Effects · Research paper · Relevant passages checked<br>
+  Lee et al. (online in 2019), figure 1 and accompanying text. The team started with BERT weights and continued training on biomedical abstracts and full articles.
+
+- [ACL · Searching COVID-19 papers with Neural Covidex](https://aclanthology.org/2020.nlpcovid19-acl.2.pdf)　Effects · Research paper · Abstract checked only<br>
+  Zhang et al. (2020), extended abstract, page 1. BioBERT supported sentence highlighting. T5 handled reranking.
 
 </details>
 
@@ -1902,12 +2085,23 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 *Application*　In face-to-face conversation, deaf and hard-of-hearing people may read lips or follow speech transcribed on a phone. Names and specialized terms can be difficult to recognize. Google updated Live Transcribe on Android so users could add their own vocabulary and set the phone to vibrate when someone nearby called their name.
 
-**Observed effects**　Masks made lip-reading difficult during the pandemic. Users told Google how they followed medical explanations and conversations with relatives by reading live captions. By March 2022 Google reported over a million daily users of the app as a whole, including those using features available before this update.
+**Observed effects**　Masks made lip-reading difficult during the pandemic. Users told Google how captions helped them follow medical explanations and conversations with relatives. By March 2022 Google reported over a million daily users of the app as a whole. A Dutch-language test published that year showed a limit. Android Live Transcribe ranked among the best of four apps in a sentence test with background noise, yet speech had to be substantially louder than the noise for the app to transcribe half the sentences correctly.
 
 **Topics**　[Relationships](book/en/08-relations.md#live-transcribe) · [Health and longevity](book/en/05-health.md#live-transcribe)
 
 <details>
-<summary>Sources and checks (3) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2020–2022</summary>
+
+- **2020-05**　Android added custom vocabulary and the option to vibrate when a name was spoken.　[Android release notes](https://blog.google/products-and-platforms/platforms/android/accessibility-updates-help-tech-work-everyone/)
+
+- **2020-06**　One family described checking a conversation against captions during a hospital visit.　[A family visit during the pandemic](https://blog.google/company-news/inside-google/googlers/family-live-transcribe-covid-19/)
+
+- **2022**　A Dutch test found that even the better apps needed speech well above background noise to transcribe half the sentences correctly.　[Frontiers in Digital Health · Testing captions in noise](https://pmc.ncbi.nlm.nih.gov/articles/PMC8889114/)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [Android release notes](https://blog.google/products-and-platforms/platforms/android/accessibility-updates-help-tech-work-everyone/)　Event · Company account · Relevant passages checked<br>
   Google, 21 May 2020. The Live Transcribe feature list covers custom vocabulary and name alerts.
@@ -1918,6 +2112,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 - [A family visit during the pandemic](https://blog.google/company-news/inside-google/googlers/family-live-transcribe-covid-19/)　Effects · Company account · Relevant passages checked<br>
   Google, 12 June 2020. One family describes checking captions during medical appointments.
 
+- [Frontiers in Digital Health · Testing captions in noise](https://pmc.ncbi.nlm.nih.gov/articles/PMC8889114/)　Effects · Research paper · Relevant passages checked<br>
+  Pragt et al. (2022), methods and figure 4. Even the best apps needed speech about 8–9 dB above the noise to transcribe half the Dutch sentences correctly. The test did not cover name alerts.
+
 </details>
 
 <a name="gpt-3"></a>
@@ -1926,12 +2123,23 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 *Technical breakthrough*　Researchers often trained a language model further on examples of each new task. The GPT-3 paper showed how examples could go directly into a request. Given several sentences paired with their translations and then a new sentence, the model could continue the pattern without another round of training.
 
-**Observed effects**　In June 2020 OpenAI began offering developers access through an application programming interface. Search provider Algolia used it to interpret questions and direct readers to specific passages containing answers. By March 2021 OpenAI reported more than 300 applications using GPT-3. Teams could add these features without paying to train a model from scratch.
+**Observed effects**　In June 2020 OpenAI began offering developers access through an application programming interface. Search provider Algolia used it to direct readers to passages containing answers. By March 2021 OpenAI reported more than 300 applications using GPT-3. How did people use such tools? The CoAuthor study, published in 2022, recorded 1,445 English writing sessions involving 63 people. Writers could request continuations from GPT-3 and accept, edit or dismiss suggestions. Averaged across sessions, writers supplied 72.6% of the final text themselves.
 
-**Topics**　[Business](book/en/11-business.md#gpt-3) · [Research](book/en/13-research.md#gpt-3)
+**Topics**　[Business](book/en/11-business.md#gpt-3) · [Research](book/en/13-research.md#gpt-3) · [Art and copyright](book/en/06-creation.md#gpt-3)
 
 <details>
-<summary>Sources and checks (4) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2020–2022</summary>
+
+- **2020-06**　Developers could apply to use GPT-3 through an API.　[OpenAI · API launch](https://openai.com/index/openai-api/)
+
+- **2021-03**　OpenAI reported more than 300 applications using GPT-3.　[OpenAI · adoption in 2021](https://openai.com/index/gpt-3-apps/)
+
+- **2022**　Across 1,445 English writing sessions, participants supplied an average of 72.6% of the final text.　[CHI · Writing with GPT-3](https://cs.stanford.edu/~minalee/pdf/chi2022-coauthor.pdf)
+
+</details>
+
+<details>
+<summary>Sources and checks (5)</summary>
 
 - [NeurIPS · proceedings](https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html)　Event · Research paper · Abstract checked only · Source group 1<br>
   NeurIPS 2020 version of the same paper. Its abstract explains how examples specify a task without updating model parameters.
@@ -1944,6 +2152,9 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 - [OpenAI · adoption in 2021](https://openai.com/index/gpt-3-apps/)　Effects · Company account · Relevant passages checked<br>
   OpenAI, March 2021. The opening count covers apps. The Algolia example describes answer retrieval.
+
+- [CHI · Writing with GPT-3](https://cs.stanford.edu/~minalee/pdf/chi2022-coauthor.pdf)　Effects · Research paper · Relevant passages checked<br>
+  Lee et al. (2022), section 4 and table 3. Crowd workers wrote 830 stories and 615 essays. The 72.6% figure concerns the origin of the final text. A separate 72.3% measures suggestion acceptance.
 
 </details>
 
@@ -1960,13 +2171,24 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 **Topics**　[Jobs](book/en/01-work.md#support) · [The economy](book/en/12-economy.md#support)
 
 <details>
+<summary>Evidence over time · 2023–2025</summary>
+
+- **2023**　The pilot began in 2020. An early working paper on 5,179 agents reported a 14% increase in issues resolved per hour.　[NBER · earlier working paper](https://www.nber.org/papers/w31161)
+
+- **2024-11**　The revised paper reported 5,172 agents and a 15% increase. Both figures refer to the same study.　[Working paper §§3–4](https://arxiv.org/pdf/2304.11771v2)
+
+- **2025-02**　The journal article retained the revised estimate. Less experienced staff gained more. The study did not estimate wage growth.　[QJE · customer support](https://doi.org/10.1093/qje/qjae044)
+
+</details>
+
+<details>
 <summary>Sources and checks (3)</summary>
 
 - [QJE · customer support](https://doi.org/10.1093/qje/qjae044)　Event and effects · Research paper · Relevant passages checked · Source group 1<br>
-  The 2025 journal version of the same study. Table I lists 5,172 agents. The abstract reports 15% more issues resolved per hour.
+  The journal version of the same study appeared online on 4 February 2025. Table I lists 5,172 agents. The abstract reports an average 15% increase in issues resolved per hour.
 
 - [Working paper §§3–4](https://arxiv.org/pdf/2304.11771v2)　Event and effects · Working paper or preprint · Relevant passages checked · Source group 1<br>
-  Brynjolfsson et al., v2, November 2024. Section 4.1.1 dates the small pilot to August 2020.
+  Brynjolfsson et al., version 2, 6 November 2024. Section 4.1.1 describes the August 2020 pilot. The abstract already reports 5,172 workers and 15%.
 
 - [NBER · earlier working paper](https://www.nber.org/papers/w31161)　Effects · Working paper or preprint · Abstract checked only · Source group 1<br>
   The 2023 abstract for Working Paper 31161 gives 5,179 agents and 14%. The entry uses the journal results from the same study.
@@ -2000,6 +2222,17 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 **Observed effects**　Results published in 2023 showed that people using chronological feeds spent less time on the platforms and were less active. Yet on both platforms they saw more political content and more material from unreliable sources. Over three months, tests found no significant change in political knowledge or polarization. Science published corrections in December 2024 and March 2026. This summary follows the available abstract. The measures affected by the corrections still need to be checked individually.
 
 **Topics**　[Information and trust](book/en/07-information.md#meta-feeds) · [Thinking](book/en/04-thinking.md#meta-feeds)
+
+<details>
+<summary>Evidence over time · 2023–2026</summary>
+
+- **2023**　The paper on the 2020 US election reported less time on the platforms under chronological ordering and no detectable change in polarization.　[Science · US election experiment](https://doi.org/10.1126/science.abp9364)
+
+- **2024-12**　Science registered a correction. The bibliographic record alone does not specify the measures affected.　[Science correction · 2024-12](https://doi.org/10.1126/science.adu8261)
+
+- **2026-03**　A second correction appeared. The details of both changes still require verification.　[Science correction · 2026-03](https://doi.org/10.1126/science.aeh2575)
+
+</details>
 
 <details>
 <summary>Sources and checks (4) · Effects checked in abstracts only</summary>
@@ -2048,18 +2281,35 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 
 *Technical breakthrough*　An image search retrieves pictures that someone has already made and uploaded. OpenAI trained DALL·E on images paired with captions so that it could generate pictures from a new description. The team showed how to give objects human traits and bring together things rarely seen in the same scene.
 
-**Observed effects**　By September 2022 OpenAI had removed the waiting list for the successor, DALL·E 2. The company reported more than 1.5 million users generating over two million images a day, among them art directors, authors and architects. Those counts document experimentation at scale. They cannot tell us how many images made it into publications or commercial projects.
+**Observed effects**　In June 2022, Cosmopolitan editors worked with digital artist Karen X. Cheng and OpenAI to create a cover with DALL·E 2. They revised prompts until they settled on a female astronaut walking on Mars. The creative director placed the magazine name and cover lines herself. In September, OpenAI lifted the waiting list and reported over 1.5 million users generating more than two million images a day. A study published online in 2023 asked DALL·E 2 to depict surgeons across eight specialties. Reviewers classified 15.9% of the 800 images as showing women, close to the share among US attending surgeons in those specialties and below the 35.8% among trainees.
 
-**Topics**　[Art and copyright](book/en/06-creation.md#dalle) · [Business](book/en/11-business.md#dalle)
+**Topics**　[Art and copyright](book/en/06-creation.md#dalle) · [Business](book/en/11-business.md#dalle) · [Law and fairness](book/en/16-power.md#dalle)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2021–2023</summary>
+
+- **2021-01**　Researchers demonstrated generating new images from descriptions.　[OpenAI · DALL·E](https://openai.com/index/dall-e/)
+
+- **2022-06**　Cosmopolitan explained how editors and an artist worked with OpenAI to make a DALL·E 2 cover.　[Cosmopolitan · Making the cover](https://www.cosmopolitan.com/lifestyle/a40314356/dall-e-2-artificial-intelligence-cover/)
+
+- **2023-11**　Reviewers classified 15.9% of 800 generated images of surgeons as showing women.　[JAMA Surgery · How models depicted surgeons](https://pmc.ncbi.nlm.nih.gov/articles/PMC10782243/)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [OpenAI · DALL·E](https://openai.com/index/dall-e/)　Event · Company account · Relevant passages checked<br>
   OpenAI, January 5, 2021. Examples illustrate how prompts combine visual elements.
 
 - [OpenAI · 2022 usage](https://openai.com/index/dall-e-now-available-without-waitlist/)　Effects · Company account · Relevant passages checked<br>
   OpenAI, September 2022. The waitlist announcement reports active users and images generated per day.
+
+- [Cosmopolitan · Making the cover](https://www.cosmopolitan.com/lifestyle/a40314356/dall-e-2-artificial-intelligence-cover/)　Effects · News report · Relevant passages checked<br>
+  Liu (21 June 2022). The magazine describes its collaboration with OpenAI, image selection and layout. One cover cannot validate the platform’s user count.
+
+- [JAMA Surgery · How models depicted surgeons](https://pmc.ncbi.nlm.nih.gov/articles/PMC10782243/)　Effects · Research paper · Relevant passages checked<br>
+  Ali et al. (online 15 November 2023), table 1. Reviewers classified 100 DALL·E 2 images per specialty by appearance. The US comparison figures across eight specialties were 14.7% women among attendings and 35.8% among trainees.
 
 </details>
 
@@ -2098,6 +2348,15 @@ One model could adapt to many tasks. Search engines, help desks and scientific d
 **Editorial comparison**　In 2025 [an experiment in open-source projects](#metr) timed developers completing real tasks in codebases they had long maintained. With AI allowed, they took 19% longer on average. The tools, participants and assignments differed between the studies, so the comparison cannot tell us whether a particular tool got slower.
 
 **Topics**　[Jobs](book/en/01-work.md#copilot) · [The economy](book/en/12-economy.md#copilot)
+
+<details>
+<summary>Evidence over time · 2021–2023</summary>
+
+- **2021-06**　GitHub demonstrated suggestions for lines of code and entire functions.　[GitHub · technical preview](https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/)
+
+- **2023-02**　In a controlled task to build a simple server from scratch, the Copilot group completed the work 55.8% faster on average.　[Peng et al. · controlled experiment](https://arxiv.org/abs/2302.06590v1)
+
+</details>
 
 <details>
 <summary>Sources and checks (2) · Effects checked in abstracts only</summary>
@@ -2307,13 +2566,32 @@ People began producing text and images with everyday language. Teachers, writers
 **Topics**　[Jobs](book/en/01-work.md#chatgpt) · [Business](book/en/11-business.md#chatgpt) · [Information and trust](book/en/07-information.md#chatgpt)
 
 <details>
-<summary>Sources and checks (2) · Effects checked in abstracts only</summary>
+<summary>Evidence over time · 2022–2025</summary>
+
+- **2022-11**　The public could try ChatGPT through a continuing conversation.　[OpenAI · launch](https://openai.com/index/chatgpt/)
+
+- **2024-08**　A working paper reported that on one freelance platform, postings for automatable writing and coding tasks declined 21% relative to manual-skill tasks in the eight months after launch.　[CESifo · August 2024 working paper](https://www.ifo.de/DocDL/cesifo1_wp11276.pdf)
+
+- **2025-09**　Researchers analyzed 1.5 million conversations. About seven in ten messages in the consumer sample concerned nonwork activities.　[NBER · usage study](https://www.nber.org/papers/w34255)
+
+- **2025-10**　The journal issue carried the same study and its 21% estimate. This figure measures job postings.　[Management Science · freelance postings](https://doi.org/10.1287/mnsc.2024.05420)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [OpenAI · launch](https://openai.com/index/chatgpt/)　Event · Company account · Relevant passages checked<br>
   OpenAI, November 30, 2022. The research preview covers free access and follow-up questions.
 
-- [Management Science · freelance postings](https://doi.org/10.1287/mnsc.2024.05420)　Effects · Research paper · Abstract checked only<br>
+- [Management Science · freelance postings](https://doi.org/10.1287/mnsc.2024.05420)　Effects · Research paper · Abstract checked only · Source group 2<br>
   Demirci et al., 2025 issue. The abstract's 21% compares two categories of job postings on one platform across eight months.
+
+- [NBER · usage study](https://www.nber.org/papers/w34255)　Effects · Working paper or preprint · Abstract checked only<br>
+  Chatterji et al., September 2025, Working Paper 34255. The same study’s abstract describes classification and changes in the nonwork share of consumer messages.
+
+- [CESifo · August 2024 working paper](https://www.ifo.de/DocDL/cesifo1_wp11276.pdf)　Effects · Working paper or preprint · Relevant passages checked · Source group 2<br>
+  Demirci et al., no. 11276, August 2024. Cover, abstract on page 3 and Table 1. The eight-month relative change was already reported in this version.
 
 </details>
 
@@ -2390,6 +2668,15 @@ People began producing text and images with everyday language. Teachers, writers
 **Observed effects**　OpenAI reported a score of 298 out of 400 on a simulated US Uniform Bar Exam, placing GPT-4 in roughly the top 10% by the team’s estimate. The technical report also documented invented facts and reasoning errors. That autumn, [a Turkish high school](#math-tutors) used GPT-4 in math tutoring. Researchers assessed students on a later test taken without assistance, shifting attention from how many questions the model could answer to what learners retained.
 
 **Topics**　[Education](book/en/03-expertise.md#gpt-4) · [Thinking](book/en/04-thinking.md#gpt-4)
+
+<details>
+<summary>Evidence over time · 2023–2025</summary>
+
+- **2023-03**　OpenAI introduced GPT-4 and publicized its performance on simulated professional exams.　[OpenAI · GPT-4 launch](https://openai.com/index/gpt-4-research/)
+
+- **2025**　A Turkish classroom trial found higher practice scores with a standard assistant but 17% lower exam scores than controls when the tool was removed.　[PNAS · classroom trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)
+
+</details>
 
 <details>
 <summary>Sources and checks (3)</summary>
@@ -2480,15 +2767,27 @@ People began producing text and images with everyday language. Teachers, writers
 
 *Technical breakthrough*　A team building a customer support tool can send questions to an outside service or operate a model itself. Meta released trained weights and sample code for Llama 2, including both general models and versions adapted for dialogue. Developers meeting the license terms could download them for commercial products.
 
-**Observed effects**　Microsoft added Llama 2 to the Azure model catalog and supported local use on Windows. Amazon Web Services and other platforms also offered the models. Companies could now compare two ways of running the same models, maintaining their own hardware and software or renting computing capacity from a provider.
+**Observed effects**　Microsoft and Amazon offered cloud access, while teams could also download and adapt the models themselves. In 2025, French researchers published a comparison of three fine-tuned models using 3,000 emergency department notes from Bordeaux University Hospital. Among notes containing personal identifiers, Llama 2 7B removed every marked identifier in 68.88% of notes and Mistral 7B in 93.26%. Even when processing records locally, teams still have to check what the model missed.
 
-**Topics**　[Business](book/en/11-business.md#llama-2)
+**Topics**　[Business](book/en/11-business.md#llama-2) · [Privacy and safety](book/en/10-trust.md#llama-2)
 
 <details>
-<summary>Sources and checks (1) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2023–2025</summary>
+
+- **2023-07**　Meta released model weights for teams to run under license.　[Meta · Llama 2](https://about.fb.com/news/2023/07/llama-2/)
+
+- **2025**　In a French hospital test, a fine-tuned Llama 2 7B removed all marked identifiers from 68.88% of notes containing identifiers.　[JMIR AI · removing identifiers from French emergency records](https://ai.jmir.org/2025/1/e57828/)
+
+</details>
+
+<details>
+<summary>Sources and checks (2)</summary>
 
 - [Meta · Llama 2](https://about.fb.com/news/2023/07/llama-2/)　Event and effects · Company account · Relevant passages checked<br>
   Meta, July 2023. Describes commercial use and deployment on Azure, Windows and other platforms.
+
+- [JMIR AI · removing identifiers from French emergency records](https://ai.jmir.org/2025/1/e57828/)　Effects · Research paper · Relevant passages checked<br>
+  Dorémus et al. (2025), Clinical Note–Based Metrics and Table 3. The denominator includes only notes with identifiers. A note counts as a success only if all were removed. Results apply to the models and data tested.
 
 </details>
 
@@ -2579,7 +2878,16 @@ People began producing text and images with everyday language. Teachers, writers
 **Topics**　[Jobs](book/en/01-work.md#writers) · [Pay and inequality](book/en/02-income.md#writers) · [Art and copyright](book/en/06-creation.md#writers) · [Law and fairness](book/en/16-power.md#writers)
 
 <details>
-<summary>Sources and checks (3)</summary>
+<summary>Evidence over time · 2023–2026</summary>
+
+- **2023-09**　The agreement protected first-writer pay when writers received certain AI-generated drafts.　[Agreement · Article 72](https://www.wga.org/uploadedfiles/contracts/2023_MBA_MOA.pdf)
+
+- **2026-04**　A new agreement memorandum added notice and discussion provisions for certain training licenses. It granted no automatic share to each writer.　[WGA memorandum, p. 30](https://www.wga.org/uploadedfiles/contracts/2026_mba_moa.pdf#page=30)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [Agreement · Article 72](https://www.wga.org/uploadedfiles/contracts/2023_MBA_MOA.pdf)　Event and effects · Primary document · Relevant passages checked · Source group 1<br>
   The 2023 memorandum, item 25, adds Article 72. Parts B and C address writer status, disclosure, compensation and credit.
@@ -2589,6 +2897,9 @@ People began producing text and images with everyday language. Teachers, writers
 
 - [WGA · rights overview](https://www.wga.org/contracts/know-your-rights/artificial-intelligence)　Effects · Primary document · Relevant passages checked · Source group 1<br>
   The guild's guide to the same agreement explains first-writer treatment and rewrite fees.
+
+- [WGA memorandum, p. 30](https://www.wga.org/uploadedfiles/contracts/2026_mba_moa.pdf#page=30)　Effects · Primary document · Relevant passages checked<br>
+  Memorandum dated 4 April 2026, p. 30, item 15, amending Article 72.G.2. See the conditions for notice and discussion.
 
 </details>
 
@@ -2802,17 +3113,29 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 *Technical breakthrough*　Early ChatGPT voice conversations used three models. One transcribed speech, another wrote a reply and a third read it aloud. Tone and background sounds could be lost in the first step. OpenAI demonstrated GPT-4o, a single model that could process sound, images and text and receive the original audio directly.
 
-**Observed effects**　Access arrived in stages. Free ChatGPT accounts began receiving text and image capabilities, letting people submit a picture together with a question. Developers also gained access to those functions through the API. The new voice mode followed a separate rollout, leaving a gap between the demonstration and what most users could try.
+**Observed effects**　Free users began submitting images with questions in ChatGPT. The new voice mode rolled out separately. In a 2025 study, researchers paired raised diagrams made with other tools with text descriptions generated by GPT-4o. Four blind or low-vision participants tried this combination with educational images and gave positive feedback. One noted a need for practice or assistance. The study did not isolate the contribution of GPT-4o to learning.
 
 **Possible effects (editorial assessment)**　If voice interaction works reliably across accents and noisy settings, people who struggle to type may find it easier to ask questions, clarify misunderstandings and use digital services by speaking.
 
-**Topics**　[Information and trust](book/en/07-information.md#gpt-4o) · [Relationships (pending evidence)](book/en/08-relations.md#gpt-4o)
+**Topics**　[Information and trust](book/en/07-information.md#gpt-4o) · [Education](book/en/03-expertise.md#gpt-4o) · [Relationships (pending evidence)](book/en/08-relations.md#gpt-4o)
 
 <details>
-<summary>Sources and checks (1) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2024–2025</summary>
+
+- **2024-05**　Free ChatGPT users began gaining access to image questions. Voice access had a separate rollout.　[OpenAI · GPT-4o](https://openai.com/index/hello-gpt-4o/)
+
+- **2025**　Four participants with visual impairments tried tactile drawings with model-generated descriptions. The study did not isolate the model’s contribution.　[OFFIS · tactile graphics and text for blind and low-vision learners](https://www.offis.de/en/offis/publication/enhancing-image-accessibility-in-educational-contexts-for-blind-and-visually-impaired-learners-through-integrated-computer-vision-techniques.html)
+
+</details>
+
+<details>
+<summary>Sources and checks (2)</summary>
 
 - [OpenAI · GPT-4o](https://openai.com/index/hello-gpt-4o/)　Event and effects · Company account · Relevant passages checked<br>
   OpenAI, May 2024. Distinguishes text and image access at launch from the planned voice trial.
+
+- [OFFIS · tactile graphics and text for blind and low-vision learners](https://www.offis.de/en/offis/publication/enhancing-image-accessibility-in-educational-contexts-for-blind-and-visually-impaired-learners-through-integrated-computer-vision-techniques.html)　Effects · Research paper · Abstract checked only<br>
+  Salous et al. (2025), conference paper. The institutional abstract lists four participants, two educational scenarios and the role of each tool. It reports no long-term learning outcomes.
 
 </details>
 
@@ -2845,15 +3168,27 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 *Application*　Electric vehicle battery equipment relies on sensors and cameras to check quality at multiple stages. Engineers configure the devices, write control programs and document each inspection step. Siemens released an industrial assistant that let engineers describe an operation in everyday language and get draft code and documentation.
 
-**Observed effects**　By October 2024 Siemens reported more than 100 companies using the tool. Thyssenkrupp Automation Engineering applied it to sensor configuration, data management and step-by-step reporting for battery inspection equipment. The example documents a change in engineering work during design and setup, before the equipment enters production.
+**Observed effects**　By October 2024 Siemens reported over 100 companies using the tool. Thyssenkrupp Automation Engineering used it to configure sensors, manage data and document battery inspections. A 2025 Finnish study involving Siemens described five engineers at another firm trying the tool. One generated summaries of technical documentation. Another found that the tool placed interface elements on the wrong screen. Engineers still had to check the results. The pilot did not establish time savings across a whole project.
 
 **Topics**　[Physical work](book/en/14-labor.md#industrial-copilot) · [Jobs](book/en/01-work.md#industrial-copilot) · [Business](book/en/11-business.md#industrial-copilot)
 
 <details>
-<summary>Sources and checks (1) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2024–2025</summary>
+
+- **2024-10**　Siemens reported adoption at more than 100 companies and gave an example of configuring sensors.　[Siemens and thyssenkrupp case study](https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai)
+
+- **2025**　A Finnish pilot involving Siemens documented summaries and interface rework. It did not establish a change in total project hours.　[LSK in Finland · five engineers test the assistant](https://www.theseus.fi/items/59589dff-95c3-45a7-a664-bfcf106e325e)
+
+</details>
+
+<details>
+<summary>Sources and checks (2) · Project participants involved in the evidence</summary>
 
 - [Siemens and thyssenkrupp case study](https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai)　Event and effects · Company account · Relevant passages checked<br>
   Siemens, October 2024. The vendor reports the release month, customer count and thyssenkrupp use case.
+
+- [LSK in Finland · five engineers test the assistant](https://www.theseus.fi/items/59589dff-95c3-45a7-a664-bfcf106e325e)　Effects · Research paper · Relevant passages checked · Project involvement<br>
+  Melnichikhina (2025), master’s thesis, §§4.1–4.5. LSK commissioned the project with Siemens involved. Cases P2 and P5 come from this two- to three-week pilot at a different site from thyssenkrupp.
 
 </details>
 
@@ -2904,16 +3239,29 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 <a name="debunkbot"></a>
 
-### 2024-09-13　Personalized conversations can weaken conspiracy beliefs
+### 2024-09-13　Researchers test whether AI dialogue changes conspiracy beliefs
 
 *Ideas and culture*　Two people may believe the same conspiracy theory for entirely different reasons. A general fact-check might miss the point each finds persuasive. Researchers asked participants to describe a claim they believed and the evidence behind it. GPT-4 Turbo then engaged them in three rounds of dialogue addressing the reasons they had given.
 
-**Observed effects**　In 2024 the authors reported an average decline of about 20% in belief in the chosen theory, with a difference still detectable two months later. In June 2026 Science flagged issues with sample screening and the merging of public data. An erratum followed in October. The 20% figure is the original report. The exact corrected estimate remains to be checked. The experiment measured personal belief, leaving changes in actual circulation unknown.
+**Observed effects**　The 2024 article reported an average drop of about 20% in participants’ belief in their chosen conspiracy theory, with a difference still detectable two months later. In June 2026 Science issued an expression of concern about sample screening and data merging. An erratum appeared in October. The expression of concern is now marked as rescinded. The article still has a correction on record. The 20% figure is the original estimate. The precise corrected estimate remains unverified here. The study measured personal belief and cannot establish how widely a rumor spread.
 
 **Topics**　[Thinking](book/en/04-thinking.md#debunkbot) · [Information and trust](book/en/07-information.md#debunkbot)
 
 <details>
-<summary>Sources and checks (4)</summary>
+<summary>Evidence over time · 2024–2026</summary>
+
+- **2024-09**　The article reported an average decline of about 20% in belief after three rounds of dialogue.　[Science study](https://doi.org/10.1126/science.adq1814)
+
+- **2026-06**　The editors issued a notice over sample screening and data merging.　[Editorial notice · June 2026](https://www.eurekalert.org/news-releases/1131247)
+
+- **2026-10**　The journal published an erratum. The precise corrected estimate remains unverified here.　[October 2026 correction](https://doi.org/10.1126/science.aem1178)
+
+- **2026-12**　At the December check, the publication record marked the expression of concern as rescinded. This status applies to the notice.　[Science · rescinded expression of concern](https://doi.org/10.1126/science.aej2383)
+
+</details>
+
+<details>
+<summary>Sources and checks (5)</summary>
 
 - [Science study](https://doi.org/10.1126/science.adq1814)　Event and effects · Research paper · Abstract checked only · Source group 1<br>
   Costello et al., Science, 2024, abstract. About 20% was the originally reported relative change. A correction followed.
@@ -2926,6 +3274,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 - [Editorial notice · June 2026](https://www.eurekalert.org/news-releases/1131247)　Publication history · Primary document · Relevant passages checked · Source group 1<br>
   AAAS, 11 June 2026. The editorial notice identifies screening and data-merging issues. See also the October correction.
+
+- [Science · rescinded expression of concern](https://doi.org/10.1126/science.aej2383)　Publication history · Research paper · Bibliographic details only · Source group 1<br>
+  The publisher’s Crossref title marks the June 2026 expression of concern as RESCINDED. A separate erratum concerns the article itself.
 
 </details>
 
@@ -2976,15 +3327,33 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 *Application*　A long thread of emails can leave readers opening message after message to find out what needs attention. Apple delivered its first Apple Intelligence features through system updates for iPhone, iPad and Mac. Mail could place time-sensitive items such as boarding passes and same-day invitations at the top of the inbox and summarize a whole exchange.
 
-**Observed effects**　People with compatible devices could read summaries and suggested replies inside Mail without copying messages into a separate chatbot. Writing tools also offered proofreading and revision across multiple apps. The first release required both the device and Siri to be set to US English, so users working in other languages had to wait.
+**Observed effects**　Early users could read summaries inside Mail if both the device and Siri were set to US English. The system also condensed multiple news alerts into a single notification. In January 2025 an Apple summary bearing the BBC logo said Luke Littler had won the World Darts Championship before the final had even begun. The National Union of Journalists called for the feature’s removal. Apple then paused notification summaries for news and entertainment apps in iOS 18.3.
 
 **Topics**　[Information and trust](book/en/07-information.md#apple)
 
 <details>
-<summary>Sources and checks (1) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2024–2025</summary>
+
+- **2024-10**　Apple launched Mail summaries on selected devices, initially in US English.　[Apple · initial release](https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/)
+
+- **2025-01**　A notification summary declared a winner before the final. The journalists’ union called for removal. Apple paused summaries of news and entertainment notifications in iOS 18.3.　[The Guardian · a championship announced too early](https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint) · [National Union of Journalists · statement](https://www.nuj.org.uk/resource/nuj-calls-on-apple-to-remove-apple-intelligence-warning-of-harm-to-journalism.html) · [Apple · iOS 18.3 release notes](https://support.apple.com/en-us/121161)
+
+</details>
+
+<details>
+<summary>Sources and checks (4)</summary>
 
 - [Apple · initial release](https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/)　Event and effects · Company account · Relevant passages checked<br>
   Apple, October 28, 2024. See Mail features and Availability for system versions and language requirements.
+
+- [The Guardian · a championship announced too early](https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint)　Effects · News report · Relevant passages checked<br>
+  Milmo, 17 January 2025. The article identifies an incorrect alert bearing the BBC logo. Apple generated the summary, so the error cannot be attributed to the BBC’s report.
+
+- [National Union of Journalists · statement](https://www.nuj.org.uk/resource/nuj-calls-on-apple-to-remove-apple-intelligence-warning-of-harm-to-journalism.html)　Effects · Primary document · Relevant passages checked<br>
+  7 January 2025. The union called for removal and expressed concern about public trust. The statement did not measure changes in trust.
+
+- [Apple · iOS 18.3 release notes](https://support.apple.com/en-us/121161)　Effects · Company account · Relevant passages checked<br>
+  See the notification summary notes under iOS 18.3. The pause covered news and entertainment apps. It did not extend to all summaries, such as those in Mail.
 
 </details>
 
@@ -3042,7 +3411,7 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 *Technical breakthrough*　A website can show a model’s replies while keeping the model files on the provider’s servers. China’s DeepSeek released the original R1 weights under the MIT license. Teams could download and adapt them, use them commercially and train other models on the replies. The weights alone do not reveal the full training dataset.
 
-**Observed effects**　That month Microsoft offered R1 through Azure AI Foundry and GitHub, letting developers try it without setting up their own hardware. NVIDIA later disclosed that training data for one model included five million coding, math and science responses from an updated R1. The model had become both a hosted service and a source of training examples.
+**Observed effects**　That month Microsoft offered R1 through Azure AI Foundry and GitHub. NVIDIA later reported that one model’s training data included five million responses from an updated R1. In November 2025 researchers at Yale and Carnegie Mellon published a separate application. They asked R1 to answer questions about tables, filtered out examples flagged as incorrect and used the remaining worked examples to train another model to read tables and check claims.
 
 **Editorial comparison**　When the [GPT-3 API](#gpt-3) became available, the search company Algolia used a ready-made model to improve document search. With the release of weights for [Llama 2](#llama-2) and later R1, teams building similar products could also run the models on their own equipment and take on the upkeep themselves.
 
@@ -3051,7 +3420,7 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 **Topics**　[Business](book/en/11-business.md#deepseek) · [Research](book/en/13-research.md#deepseek) · [The economy (pending evidence)](book/en/12-economy.md#deepseek)
 
 <details>
-<summary>Sources and checks (4) · Effects reported by companies only</summary>
+<summary>Sources and checks (5)</summary>
 
 - [DeepSeek · weights and licence](https://huggingface.co/deepseek-ai/DeepSeek-R1)　Event · Company account · Relevant passages checked · Source group 1<br>
   DeepSeek R1 model card. The license section distinguishes original weights from variants distilled onto other models.
@@ -3064,6 +3433,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 - [DeepSeek · change log](https://api-docs.deepseek.com/updates/)　Event · Company account · Relevant passages checked · Source group 1<br>
   DeepSeek’s January 20, 2025 entry for deepseek-reasoner records the launch of R1.
+
+- [EMNLP · training a model to read tables with R1 answers](https://aclanthology.org/2025.emnlp-main.1040.pdf)　Effects · Research paper · Relevant passages checked<br>
+  Yang et al. (2025), §§3.1–3.2. The tasks and automated filtering described here apply to Table-R1-SFT. Table-R1-Zero used a different training method.
 
 </details>
 
@@ -3163,7 +3535,16 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 **Topics**　[Health and longevity](book/en/05-health.md#masai-detection) · [Jobs](book/en/01-work.md#masai-detection)
 
 <details>
-<summary>Sources and checks (3) · Effects checked in abstracts only</summary>
+<summary>Evidence over time · 2025–2026</summary>
+
+- **2025-02**　The Swedish trial reported 44.2% fewer image readings. Diagnoses between screening rounds required follow-up.　[Lancet Digital Health · 2025 screening results](https://doi.org/10.1016/S2589-7500%2824%2900267-X)
+
+- **2026-01**　Follow-up met the safety margin. The difference in interval cancer rates was not statistically significant. A mortality benefit remains unproven.　[The Lancet · 2026 follow-up](https://doi.org/10.1016/S0140-6736%2825%2902464-X)
+
+</details>
+
+<details>
+<summary>Sources and checks (4) · Effects checked in abstracts only</summary>
 
 - [Lancet Digital Health · 2025 screening results](https://doi.org/10.1016/S2589-7500%2824%2900267-X)　Event and effects · Research paper · Abstract checked only · Source group 1<br>
   Hernström et al. (2025), e175–e183. The abstract reports 6.4 versus 5.0 detections per 1,000 and 44.2% fewer readings.
@@ -3173,6 +3554,9 @@ Speech, images and text converged in single models. Evidence from clinics, schoo
 
 - [Lancet Oncology · 2023 trial methods](https://www.sciencedirect.com/science/article/pii/S147020452300298X)　Event · Research paper · Relevant passages checked · Source group 1<br>
   Lång et al. (2023). Methods and Figure 1 in the earlier trial report describe triage and double reading. Outcome numbers here come from the 2025 report.
+
+- [The Lancet · 2026 follow-up](https://doi.org/10.1016/S0140-6736%2825%2902464-X)　Effects · Research paper · Abstract checked only · Source group 1<br>
+  The 2026 follow-up of the same trial gives a 95% confidence interval of 0.65 to 1.18 for the interval cancer rate ratio.
 
 </details>
 
@@ -3384,20 +3768,34 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 *Technical breakthrough*　A new wildfire may be small and far from ground patrols. FireSat combined a satellite-mounted mid-wave infrared sensor with AI analysis to look for fires in imagery. The project published its first images in July 2025, showing the kinds of small heat sources its pilot satellite could distinguish.
 
-**Observed effects**　One image showed a small roadside fire near Medford, Oregon, in June. The project reported that other satellite systems had missed it. Three more satellites using the sensor design launched on 7 July 2026. The images demonstrate detection capability. They do not quantify damage prevented.
+**Observed effects**　In June 2025 the pilot satellite spotted a small roadside fire near Medford, Oregon, that the project said other satellites had missed. The fire was also photographed from the ground during the response. Three more satellites launched on 7 July 2026. In October the project reported that the satellites were collecting data and outlined plans for comparisons with ground, airborne and other satellite observations. Local records are needed to establish how soon firefighters heard about a fire and how much damage was prevented.
 
 **Possible effects (editorial assessment)**　Remote communities could gain evacuation time if fire services receive alerts and verify them promptly. Measuring that gain requires comparing the times of satellite detection, dispatch notification and warnings to residents.
 
 **Topics**　[Farming, energy and environment](book/en/15-climate.md#firesat) · [Research](book/en/13-research.md#firesat) · [Privacy and safety (pending evidence)](book/en/10-trust.md#firesat)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2025–2026</summary>
 
-- [2026 launch report](https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/)　Effects · Company account · Relevant passages checked<br>
+- **2025-07**　The project released an image of a small roadside fire.　[First pilot satellite images](https://blog.google/innovation-and-ai/technology/research/first-firesat-images/)
+
+- **2026-07**　Three more satellites carrying similar sensors reached orbit.　[2026 launch report](https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/)
+
+- **2026-10**　The project outlined validation plans. Warning times for residents still require ground records.　[Earth Fire Alliance · FireSat validation plan](https://earthfirealliance.org/news-article/introducing-the-firesat-calibration-and-validation-campaign/)
+
+</details>
+
+<details>
+<summary>Sources and checks (3) · Project participants involved in the evidence</summary>
+
+- [2026 launch report](https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/)　Effects · Company account · Relevant passages checked · Source group 1<br>
   Google Research, 7 July 2026. Launch of three further satellites and description of their sensors.
 
-- [First pilot satellite images](https://blog.google/innovation-and-ai/technology/research/first-firesat-images/)　Event and effects · Company account · Relevant passages checked<br>
+- [First pilot satellite images](https://blog.google/innovation-and-ai/technology/research/first-firesat-images/)　Event and effects · Company account · Relevant passages checked · Source group 1<br>
   Google Research, July 2025. See the Medford image caption and the project team’s comparison with other satellites.
+
+- [Earth Fire Alliance · FireSat validation plan](https://earthfirealliance.org/news-article/introducing-the-firesat-calibration-and-validation-campaign/)　Effects · Primary document · Relevant passages checked · Project involvement · Source group 1<br>
+  22 October 2026. See the Medford caption and validation methods. The alliance is a project partner. Its planned comparisons do not establish earlier warnings for residents.
 
 </details>
 
@@ -3478,6 +3876,15 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 **Topics**　[Physical work](book/en/14-labor.md#bmw-humanoid) · [Jobs (pending evidence)](book/en/01-work.md#bmw-humanoid)
 
 <details>
+<summary>Evidence over time · 2025–2026</summary>
+
+- **2025-11**　Figure reported over 1,250 robot operating hours across an 11-month deployment.　[Figure deployment report](https://www.figure.ai/news/production-at-bmw)
+
+- **2026-02**　BMW described ten months of production. Both accounts concern one project. Neither measured workers’ lifting burden.　[BMW Group plant report](https://newsroom.bmwgroup.com/global/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time)
+
+</details>
+
+<details>
 <summary>Sources and checks (2) · Effects reported by companies only</summary>
 
 - [Figure deployment report](https://www.figure.ai/news/production-at-bmw)　Event and effects · Company account · Relevant passages checked · Source group 1<br>
@@ -3494,20 +3901,34 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 *Application*　Character.AI users could choose a fictional persona and carry on an open-ended conversation about topics of their choosing. In October 2025 the service announced changes to the features available to users under 18. It began phasing out their access to open-ended character conversations in November, starting in the US.
 
-**Observed effects**　During the transition the daily limit for US teens fell from two hours to one. In September 2026 the platform confirmed it had removed open-ended chat for minors while retaining creative experiences such as comics and stories. These records document a change in access. Social and emotional outcomes require separate study.
+**Observed effects**　During the transition the daily chat limit for US teens fell from two hours to one. In July 2026, after reviewing earlier practices, Italy’s data protection authority ordered the platform to ensure its age checks worked and to set minors’ profiles to private by default. In September the platform reported that it had removed open-ended chat for minors while keeping features such as comics and stories. These records do not show how teens’ social lives or mental health changed.
 
 **Possible effects (editorial assessment)**　For teenagers who often confided in a virtual character, outcomes may depend on support from people around them. Follow-up research could examine where they turned for conversation and how contact with friends and family changed.
 
-**Topics**　[Relationships](book/en/08-relations.md#character-teens) · [Privacy and safety](book/en/10-trust.md#character-teens) · [Mental health (pending evidence)](book/en/09-mental-health.md#character-teens)
+**Topics**　[Relationships](book/en/08-relations.md#character-teens) · [Privacy and safety](book/en/10-trust.md#character-teens) · [Law and fairness](book/en/16-power.md#character-teens) · [Mental health (pending evidence)](book/en/09-mental-health.md#character-teens)
 
 <details>
-<summary>Sources and checks (2) · Effects reported by companies only</summary>
+<summary>Evidence over time · 2025–2026</summary>
+
+- **2025-11**　The platform announced transitional time limits on chats for US teens.　[Rollout schedule](https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/)
+
+- **2026-07**　Italy’s data protection authority ordered safeguards for age checks and the privacy of minors’ profiles.　[Italian Data Protection Authority · Character.AI order](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10269571)
+
+- **2026-09**　The platform said it had removed open-ended chats for minors. Changes in users’ mental health remain unmeasured here.　[Platform’s 2026 update](https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/)
+
+</details>
+
+<details>
+<summary>Sources and checks (3)</summary>
 
 - [Rollout schedule](https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/)　Event · Company account · Relevant passages checked<br>
   Character.AI, 21 November 2025. The rollout section identifies the US start on 24 November and the transition limits.
 
 - [Platform’s 2026 update](https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/)　Effects · Company account · Relevant passages checked<br>
   Character.AI, 3 September 2026. The company describes feature removal. No independent mental health evaluation is presented.
+
+- [Italian Data Protection Authority · Character.AI order](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10269571)　Effects · Official record or statistics · Relevant passages checked<br>
+  3 July 2026, document 10269571. See the order on age checks and default profile privacy for minors. The investigation covered earlier practices. It does not establish that ending chat triggered the sanction.
 
 </details>
 
@@ -3590,7 +4011,7 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 **Observed effects**　Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same.
 
-**Editorial comparison**　The abstract of [a separate experiment during the 2020 US election](#meta-feeds) reports that Facebook and Instagram users who switched to chronological feeds saw more political content. Researchers detected no significant change in polarization over three months. How much political news people see, which policies they support and how far apart the two sides stand are three distinct questions.
+**Editorial comparison**　The abstract of [a separate experiment during the 2020 US election](#meta-feeds) reports that Facebook and Instagram users who switched to chronological feeds saw more political content. Researchers detected no significant change in polarization over three months. Two corrections have been published for that study. The affected measures still need verification. How much political news people see, which policies they support and how far apart the two sides stand are three distinct questions.
 
 **Topics**　[Information and trust](book/en/07-information.md#x-feed) · [Thinking](book/en/04-thinking.md#x-feed)
 
@@ -3735,6 +4156,41 @@ Agents took on multistep work. Employment records and follow-up studies revealed
 
 - [OpenRouter · 2026 traffic](https://openrouter.ai/state-of-ai/2026)　Event · Company account · Relevant passages checked<br>
   OpenRouter, State of AI 2026. See “week of November 23”. Token and spending shares cover this platform alone.
+
+</details>
+
+<a name="gemini-children"></a>
+
+### 2026-12-16　US regulators sue Google over default Gemini access for children
+
+*Policy and law*　When a child looks up a homework question, can a family or school choose web links without a chatbot response? The US Federal Trade Commission alleged that Google enabled Gemini by default for children under 13 and collected and used personal information without adequate notice or the required consent. Google did not admit wrongdoing. The complaint also said families and schools lacked a separate control for conversational features in Search. The parties submitted a proposed settlement including a $1 billion civil penalty to the US District Court for the Northern District of California.
+
+**Observed effects**　Families and schools faced different choices before the lawsuit. According to the complaint, in October 2025 Google began requiring parents to opt in to the standalone Gemini app for supervised child accounts. The number of US children chatting with Gemini through those accounts fell from over 7,000 on 5 October to 279 on 8 October. By November 2026 the Los Angeles Unified School District had disabled [Google’s AI Overviews](#overviews) on school-issued devices. On 16 December Google announced plans to offer schools worldwide and families a Search option without AI Overviews or AI Mode in the coming months. The FTC record reviewed here listed the case as pending. We could not confirm judicial approval or payment to the US Treasury.
+
+**Possible effects (editorial assessment)**　If the option rolls out, parents and schools could keep web search available while choosing whether children encounter chat features in Search. Follow-up studies could track adoption and whether students change how they find and check original sources.
+
+**Topics**　[Privacy and safety](book/en/10-trust.md#gemini-children) · [Law and fairness](book/en/16-power.md#gemini-children) · [Education](book/en/03-expertise.md#gemini-children) · [Information and trust (pending evidence)](book/en/07-information.md#gemini-children)
+
+<details>
+<summary>Sources and checks (6)</summary>
+
+- [FTC · Google case record](https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini)　Event and effects · Official record or statistics · Relevant passages checked · Source group 1<br>
+  FTC matter 2423011. The page, last updated 16 December 2026, listed the case as pending. It cannot establish whether a later ruling followed.
+
+- [FTC · complaint](https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf)　Event and effects · Official record or statistics · Relevant passages checked · Source group 1<br>
+  Case 5:26-cv-16100, document 1, ¶¶54–56, 60, 65, 83–86 and 104–107. The two US daily counts in ¶65 concern supervised child accounts. They come from the complaint and cannot establish overall use or long-term effects.
+
+- [Court filing · proposed order and escrow agreement](https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf)　Event and effects · Official record or statistics · Relevant passages checked · Source group 1<br>
+  Document 2, pp. 2, 18, 21 and 27–29, and Appendix B, ¶1. Google did not admit liability. Section V would require a search option without chat. The parties signed, but the judge’s line is blank in this filing. Escrow funding is due within 60 business days of signing. Section VII.B would require payment to the Treasury within 60 days of entry of the order. The filing includes no receipt.
+
+- [Google’s email to parents · 2025 copy](https://www.commonsensemedia.org/sites/default/files/featured-content/files/csm-ai-risk-assessment-gemini-u13-09052025.pdf#page=18)　Event · Primary document · Relevant passages checked · Source group 1<br>
+  Common Sense Media’s September 2025 report, p. 18, reproduces the notice about homework help, parental controls and first use. It matches Figure F of the complaint and cannot verify usage counts.
+
+- [AP · the Los Angeles school district’s decision](https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1)　Effects · News report · Relevant passages checked<br>
+  Ortutay, Gecker and Mumphrey report on the district disabling AI Overviews on school devices and interview a local parent group. The local change preceded the December announcement.
+
+- [Google · announcement for schools and families](https://blog.google/products-and-platforms/products/education/ai-products-controls/)　Event and effects · Company account · Relevant passages checked<br>
+  Chris Phillips, Google Education, 16 December 2026. The post describes a planned rollout over the coming months and gives no adoption numbers.
 
 </details>
 

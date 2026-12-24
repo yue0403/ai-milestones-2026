@@ -22,7 +22,7 @@
 | <a name="gpt-4"></a>2023-03-14 | [GPT-4 发布，专业考试成为能力测试](../../zh-CN.md#gpt-4) |
 | <a name="math-tutors"></a>2023 年秋 | [土耳其高中试验两种 GPT-4 数学辅导方式](../../zh-CN.md#math-tutors) |
 | <a name="o1"></a>2024-09-12 | [o1 预览版增加答题时的计算量](../../zh-CN.md#o1) · *待观察* |
-| <a name="debunkbot"></a>2024-09-13 | [针对个人疑问的对话能改变阴谋论信念](../../zh-CN.md#debunkbot) |
+| <a name="debunkbot"></a>2024-09-13 | [研究者测试与 AI 对话能否改变阴谋论信念](../../zh-CN.md#debunkbot) |
 | <a name="deep-research"></a>2025-02-02 | [ChatGPT 推出深度研究功能](../../zh-CN.md#deep-research) · *待观察* |
 | <a name="critical-thinking"></a>2025-04 | [职场调查发现，越信任 AI 的人越少主动质疑](../../zh-CN.md#critical-thinking) |
 | <a name="chatgpt-use"></a>2025-09-15 | [150 万段对话显示人们怎样用 ChatGPT](../../zh-CN.md#chatgpt-use) |

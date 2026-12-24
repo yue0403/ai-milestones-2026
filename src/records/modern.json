@@ -84,6 +84,38 @@
     "season": [
       "秋",
       "Autumn"
+    ],
+    "trail": [
+      {
+        "date": "2023",
+        "text": [
+          "2020 年美国大选实验的论文报告，改用时间排序后用户在平台上的时间缩短，政治立场分化未测出显著变化。",
+          "The paper on the 2020 US election reported less time on the platforms under chronological ordering and no detectable change in polarization."
+        ],
+        "refs": [
+          "https://doi.org/10.1126/science.abp9364"
+        ]
+      },
+      {
+        "date": "2024-12",
+        "text": [
+          "《科学》登记了第一份勘误。题录没有说明哪些指标受影响。",
+          "Science registered a correction. The bibliographic record alone does not specify the measures affected."
+        ],
+        "refs": [
+          "https://doi.org/10.1126/science.adu8261"
+        ]
+      },
+      {
+        "date": "2026-03",
+        "text": [
+          "期刊再发勘误。两次更正的具体内容仍待核对。",
+          "A second correction appeared. The details of both changes still require verification."
+        ],
+        "refs": [
+          "https://doi.org/10.1126/science.aeh2575"
+        ]
+      }
     ]
   },
   {
@@ -92,7 +124,8 @@
     "kind": 1,
     "topics": [
       11,
-      13
+      13,
+      6
     ],
     "title": [
       "GPT-3 展示少样本学习",
@@ -103,8 +136,8 @@
       "Researchers often trained a language model further on examples of each new task. The GPT-3 paper showed how examples could go directly into a request. Given several sentences paired with their translations and then a new sentence, the model could continue the pattern without another round of training."
     ],
     "now": [
-      "2020 年 6 月，OpenAI 开始向开发者提供调用模型的接口。搜索服务商 Algolia 用它理解提问，把读者引到回答问题的具体段落。到 2021 年 3 月，OpenAI 报告使用 GPT-3 的应用超过 300 个，团队可以把这些功能接入自己的产品，省去从头训练模型的开支。",
-      "In June 2020 OpenAI began offering developers access through an application programming interface. Search provider Algolia used it to interpret questions and direct readers to specific passages containing answers. By March 2021 OpenAI reported more than 300 applications using GPT-3. Teams could add these features without paying to train a model from scratch."
+      "2020 年 6 月，OpenAI 开始向开发者提供调用模型的接口。搜索服务商 Algolia 用它把读者引到回答问题的段落。到 2021 年 3 月，OpenAI 报告使用 GPT-3 的应用超过 300 个。人们怎样使用这类工具？2022 年公布的 CoAuthor 研究记录了 63 人的 1,445 次英文写作过程。他们可以向 GPT-3 请求续写，采纳、修改或放弃建议。按每次写作取平均，终稿中有 72.6% 的文字由参与者自己写出。",
+      "In June 2020 OpenAI began offering developers access through an application programming interface. Search provider Algolia used it to direct readers to passages containing answers. By March 2021 OpenAI reported more than 300 applications using GPT-3. How did people use such tools? The CoAuthor study, published in 2022, recorded 1,445 English writing sessions involving 63 people. Writers could request continuations from GPT-3 and accept, edit or dismiss suggestions. Averaged across sessions, writers supplied 72.6% of the final text themselves."
     ],
     "sources": [
       {
@@ -164,6 +197,52 @@
           "OpenAI，2021 年 3 月。开头统计应用数，Algolia 案例介绍如何定位答案。",
           "OpenAI, March 2021. The opening count covers apps. The Algolia example describes answer retrieval."
         ]
+      },
+      {
+        "label": [
+          "CHI · 人与 GPT-3 合写的过程",
+          "CHI · Writing with GPT-3"
+        ],
+        "url": "https://cs.stanford.edu/~minalee/pdf/chi2022-coauthor.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Lee 等，2022 年。第 4 节、表 3。通过众包平台招募的参与者写了 830 篇故事和 615 篇议论文。72.6% 衡量终稿文字来源，另一个数字 72.3% 衡量建议采纳率。",
+          "Lee et al. (2022), section 4 and table 3. Crowd workers wrote 830 stories and 615 essays. The 72.6% figure concerns the origin of the final text. A separate 72.3% measures suggestion acceptance."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2020-06",
+        "text": [
+          "开发者可以申请通过接口使用 GPT-3。",
+          "Developers could apply to use GPT-3 through an API."
+        ],
+        "refs": [
+          "https://openai.com/index/openai-api/"
+        ]
+      },
+      {
+        "date": "2021-03",
+        "text": [
+          "OpenAI 报告使用 GPT-3 的应用超过 300 个。",
+          "OpenAI reported more than 300 applications using GPT-3."
+        ],
+        "refs": [
+          "https://openai.com/index/gpt-3-apps/"
+        ]
+      },
+      {
+        "date": "2022",
+        "text": [
+          "在 1,445 次英文写作中，参与者平均自己写了终稿中 72.6% 的文字。",
+          "Across 1,445 English writing sessions, participants supplied an average of 72.6% of the final text."
+        ],
+        "refs": [
+          "https://cs.stanford.edu/~minalee/pdf/chi2022-coauthor.pdf"
+        ]
       }
     ]
   },
@@ -198,8 +277,8 @@
         "role": "both",
         "access": "text",
         "note": [
-          "同一研究的 2025 年期刊版。表 I 列出 5,172 名客服，摘要报告每小时解决问题数平均提高 15%。",
-          "The 2025 journal version of the same study. Table I lists 5,172 agents. The abstract reports 15% more issues resolved per hour."
+          "同一研究的期刊版，2025 年 2 月 4 日在线发表。表 I 列出 5,172 名客服，摘要报告每小时解决问题数平均提高 15%。",
+          "The journal version of the same study appeared online on 4 February 2025. Table I lists 5,172 agents. The abstract reports an average 15% increase in issues resolved per hour."
         ],
         "group": "genai-work"
       },
@@ -213,8 +292,8 @@
         "role": "both",
         "access": "text",
         "note": [
-          "Brynjolfsson 等，2024 年 11 月第 2 版。第 4.1.1 节记载 2020 年 8 月的小规模试验。",
-          "Brynjolfsson et al., v2, November 2024. Section 4.1.1 dates the small pilot to August 2020."
+          "Brynjolfsson 等，2024 年 11 月 6 日第 2 版。第 4.1.1 节记载 2020 年 8 月的小规模试验。摘要已报告 5,172 人和 15%。",
+          "Brynjolfsson et al., version 2, 6 November 2024. Section 4.1.1 describes the August 2020 pilot. The abstract already reports 5,172 workers and 15%."
         ],
         "group": "genai-work"
       },
@@ -232,6 +311,38 @@
           "The 2023 abstract for Working Paper 31161 gives 5,179 agents and 14%. The entry uses the journal results from the same study."
         ],
         "group": "genai-work"
+      }
+    ],
+    "trail": [
+      {
+        "date": "2023",
+        "text": [
+          "2020 年开始试用。早期工作论文分析了 5,179 名客服，报告每小时解决的问题平均增加 14%。",
+          "The pilot began in 2020. An early working paper on 5,179 agents reported a 14% increase in issues resolved per hour."
+        ],
+        "refs": [
+          "https://www.nber.org/papers/w31161"
+        ]
+      },
+      {
+        "date": "2024-11",
+        "text": [
+          "同一研究的修订稿把分析人数改为 5,172 人，估计增幅改为 15%。",
+          "The revised paper reported 5,172 agents and a 15% increase. Both figures refer to the same study."
+        ],
+        "refs": [
+          "https://arxiv.org/pdf/2304.11771v2"
+        ]
+      },
+      {
+        "date": "2025-02",
+        "text": [
+          "期刊版沿用修订值。较少经验的客服进步更明显。研究没有估计工资涨幅。",
+          "The journal article retained the revised estimate. Less experienced staff gained more. The study did not estimate wage growth."
+        ],
+        "refs": [
+          "https://doi.org/10.1093/qje/qjae044"
+        ]
       }
     ]
   },
@@ -342,7 +453,8 @@
     "kind": 1,
     "topics": [
       6,
-      11
+      11,
+      16
     ],
     "title": [
       "DALL·E 展示用文字生成图像",
@@ -353,8 +465,8 @@
       "An image search retrieves pictures that someone has already made and uploaded. OpenAI trained DALL·E on images paired with captions so that it could generate pictures from a new description. The team showed how to give objects human traits and bring together things rarely seen in the same scene."
     ],
     "now": [
-      "到 2022 年 9 月，OpenAI 取消了后续版本 DALL·E 2 的试用等候名单。据公司统计，当时逾 150 万名用户每天合计生成超过 200 万张图片，使用者包括艺术指导、作家和建筑师。这些数字记录了创作尝试的规模，无法说明有多少图片进入了出版物或商业项目。",
-      "By September 2022 OpenAI had removed the waiting list for the successor, DALL·E 2. The company reported more than 1.5 million users generating over two million images a day, among them art directors, authors and architects. Those counts document experimentation at scale. They cannot tell us how many images made it into publications or commercial projects."
+      "2022 年 6 月，《Cosmopolitan》的编辑与数字艺术家 Karen X. Cheng、OpenAI 团队一起用 DALL·E 2 制作封面。他们反复改写描述，最后选定一幅女宇航员走在火星上的画面。创意总监亲自排上刊名和标题。9 月，OpenAI 取消试用等候名单，称超过 150 万名用户每天合计生成逾 200 万张图片。一项 2023 年发表的研究则发现，要求模型描绘八个专科的外科医生时，DALL·E 2 生成的 800 张图片中，评审员判为女性的占 15.9%。这个比例接近美国相应专科的主治及以上医师群体，却低于在训医师中的女性比例（35.8%）。",
+      "In June 2022, Cosmopolitan editors worked with digital artist Karen X. Cheng and OpenAI to create a cover with DALL·E 2. They revised prompts until they settled on a female astronaut walking on Mars. The creative director placed the magazine name and cover lines herself. In September, OpenAI lifted the waiting list and reported over 1.5 million users generating more than two million images a day. A study published online in 2023 asked DALL·E 2 to depict surgeons across eight specialties. Reviewers classified 15.9% of the 800 images as showing women, close to the share among US attending surgeons in those specialties and below the 35.8% among trainees."
     ],
     "sources": [
       {
@@ -383,6 +495,66 @@
         "note": [
           "OpenAI，2022 年 9 月。取消等候名单公告列出活跃用户和每天生成的图片数。",
           "OpenAI, September 2022. The waitlist announcement reports active users and images generated per day."
+        ]
+      },
+      {
+        "label": [
+          "Cosmopolitan · 封面的制作过程",
+          "Cosmopolitan · Making the cover"
+        ],
+        "url": "https://www.cosmopolitan.com/lifestyle/a40314356/dall-e-2-artificial-intelligence-cover/",
+        "type": "media",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Liu，2022 年 6 月 21 日。杂志自述与 OpenAI 的合作，交代封面选图和版面设计。此个案无法验证平台用户总数。",
+          "Liu (21 June 2022). The magazine describes its collaboration with OpenAI, image selection and layout. One cover cannot validate the platform’s user count."
+        ]
+      },
+      {
+        "label": [
+          "JAMA Surgery · 模型画出的外科医生",
+          "JAMA Surgery · How models depicted surgeons"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782243/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Ali 等，2023 年 11 月 15 日在线发表。表 1 比较八个专科的生成图像与美国医师统计。DALL·E 2 每个专科生成 100 张图片，评审员依据外观分类。美国两组女性比例分别为 14.7% 和 35.8%。",
+          "Ali et al. (online 15 November 2023), table 1. Reviewers classified 100 DALL·E 2 images per specialty by appearance. The US comparison figures across eight specialties were 14.7% women among attendings and 35.8% among trainees."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2021-01",
+        "text": [
+          "研究团队展示了如何按文字描述组合出新画面。",
+          "Researchers demonstrated generating new images from descriptions."
+        ],
+        "refs": [
+          "https://openai.com/index/dall-e/"
+        ]
+      },
+      {
+        "date": "2022-06",
+        "text": [
+          "《Cosmopolitan》披露了编辑和艺术家怎样与 OpenAI 合作用 DALL·E 2 制作封面。",
+          "Cosmopolitan explained how editors and an artist worked with OpenAI to make a DALL·E 2 cover."
+        ],
+        "refs": [
+          "https://www.cosmopolitan.com/lifestyle/a40314356/dall-e-2-artificial-intelligence-cover/"
+        ]
+      },
+      {
+        "date": "2023-11",
+        "text": [
+          "在 800 张生成的外科医生图像中，评审判为女性的占 15.9%。",
+          "Reviewers classified 15.9% of 800 generated images of surgeons as showing women."
+        ],
+        "refs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782243/"
         ]
       }
     ]
@@ -434,6 +606,28 @@
         "note": [
           "Peng 等，2023 年 2 月。摘要中的 55.8% 针对用 JavaScript 编写 HTTP 服务器的限时任务。",
           "Peng et al., February 2023. The 55.8% figure in the abstract concerns a timed JavaScript HTTP server task."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2021-06",
+        "text": [
+          "GitHub 演示了补全整行代码和整段函数。",
+          "GitHub demonstrated suggestions for lines of code and entire functions."
+        ],
+        "refs": [
+          "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/"
+        ]
+      },
+      {
+        "date": "2023-02",
+        "text": [
+          "一项实验要求从头写一个简单服务器，使用 Copilot 的一组完成任务平均快了 55.8%。",
+          "In a controlled task to build a simple server from scratch, the Copilot group completed the work 55.8% faster on average."
+        ],
+        "refs": [
+          "https://arxiv.org/abs/2302.06590v1"
         ]
       }
     ]
@@ -871,6 +1065,79 @@
         "note": [
           "Demirci 等，2025 年卷。摘要中的 21% 比较单一平台上两类任务的发帖量，观察期八个月。",
           "Demirci et al., 2025 issue. The abstract's 21% compares two categories of job postings on one platform across eight months."
+        ],
+        "group": "freelance"
+      },
+      {
+        "label": [
+          "NBER · 使用调查工作论文",
+          "NBER · usage study"
+        ],
+        "url": "https://www.nber.org/papers/w34255",
+        "type": "working",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Chatterji 等，2025 年 9 月，第 34255 号工作论文。同一研究的摘要说明消费版消息分类与非工作用途占比的变化。",
+          "Chatterji et al., September 2025, Working Paper 34255. The same study’s abstract describes classification and changes in the nonwork share of consumer messages."
+        ],
+        "group": "chatgpt-usage"
+      },
+      {
+        "url": "https://www.ifo.de/DocDL/cesifo1_wp11276.pdf",
+        "group": "freelance",
+        "role": "effect",
+        "access": "text",
+        "type": "working",
+        "label": [
+          "CESifo · 2024 年工作论文",
+          "CESifo · August 2024 working paper"
+        ],
+        "note": [
+          "Demirci 等，2024 年 8 月第 11276 号。封面、第 3 页摘要及表 1。工作稿中已报告八个月内发帖量的相对变化。",
+          "Demirci et al., no. 11276, August 2024. Cover, abstract on page 3 and Table 1. The eight-month relative change was already reported in this version."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2022-11",
+        "text": [
+          "公众可以通过连续对话试用 ChatGPT。",
+          "The public could try ChatGPT through a continuing conversation."
+        ],
+        "refs": [
+          "https://openai.com/index/chatgpt/"
+        ]
+      },
+      {
+        "date": "2024-08",
+        "refs": [
+          "https://www.ifo.de/DocDL/cesifo1_wp11276.pdf"
+        ],
+        "text": [
+          "工作论文报告，ChatGPT 上线后八个月，某平台易自动化的写作和编程任务发帖量相对手工技能类下降 21%。",
+          "A working paper reported that on one freelance platform, postings for automatable writing and coding tasks declined 21% relative to manual-skill tasks in the eight months after launch."
+        ]
+      },
+      {
+        "date": "2025-09",
+        "text": [
+          "研究者分析 150 万段对话，发现消费版样本中约七成消息与工作无关。",
+          "Researchers analyzed 1.5 million conversations. About seven in ten messages in the consumer sample concerned nonwork activities."
+        ],
+        "refs": [
+          "https://www.nber.org/papers/w34255"
+        ]
+      },
+      {
+        "date": "2025-10",
+        "text": [
+          "同一项自由职业平台研究收入期刊，沿用了 21% 的估计。这个数字衡量的是发帖量。",
+          "The journal issue carried the same study and its 21% estimate. This figure measures job postings."
+        ],
+        "refs": [
+          "https://doi.org/10.1287/mnsc.2024.05420"
         ]
       }
     ]
@@ -1101,6 +1368,28 @@
           "Bastani et al. (2025). Methods and Table 1 describe the unaided student assessment in Türkiye."
         ]
       }
+    ],
+    "trail": [
+      {
+        "date": "2023-03",
+        "text": [
+          "OpenAI 发布 GPT-4，展示了模型在模拟专业考试中的表现。",
+          "OpenAI introduced GPT-4 and publicized its performance on simulated professional exams."
+        ],
+        "refs": [
+          "https://openai.com/index/gpt-4-research/"
+        ]
+      },
+      {
+        "date": "2025",
+        "text": [
+          "土耳其课堂试验显示，使用普通助手的学生练习得分更高，撤掉工具后考试得分却比对照组低 17%。",
+          "A Turkish classroom trial found higher practice scores with a standard assistant but 17% lower exam scores than controls when the tool was removed."
+        ],
+        "refs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
+        ]
+      }
     ]
   },
   {
@@ -1221,7 +1510,8 @@
     "date": "2023-07-18",
     "kind": 1,
     "topics": [
-      11
+      11,
+      10
     ],
     "title": [
       "Llama 2 允许在许可范围内商用",
@@ -1232,8 +1522,8 @@
       "A team building a customer support tool can send questions to an outside service or operate a model itself. Meta released trained weights and sample code for Llama 2, including both general models and versions adapted for dialogue. Developers meeting the license terms could download them for commercial products."
     ],
     "now": [
-      "微软将 Llama 2 列入 Azure 模型目录，同时支持开发者在 Windows 电脑上运行。亚马逊云服务等平台也开始提供模型。由此，同一家企业可以用同一组模型比较两种安排，自己准备设备和维护软件，或按需租用其他公司的算力。",
-      "Microsoft added Llama 2 to the Azure model catalog and supported local use on Windows. Amazon Web Services and other platforms also offered the models. Companies could now compare two ways of running the same models, maintaining their own hardware and software or renting computing capacity from a provider."
+      "微软和亚马逊都提供了云端运行渠道，团队也可以下载模型自行调试。2025 年，法国研究者发表了一项对比试验。他们用波尔多大学医院的 3,000 份急诊记录检验三种经过微调的模型。对含有身份信息的记录，只有删净全部标注的身份信息才算成功。Llama 2 7B 的成功率为 68.88%，Mistral 7B 为 93.26%。即使在本地处理病历，研究者仍要检查模型漏掉了哪些个人信息。",
+      "Microsoft and Amazon offered cloud access, while teams could also download and adapt the models themselves. In 2025, French researchers published a comparison of three fine-tuned models using 3,000 emergency department notes from Bordeaux University Hospital. Among notes containing personal identifiers, Llama 2 7B removed every marked identifier in 68.88% of notes and Mistral 7B in 93.26%. Even when processing records locally, teams still have to check what the model missed."
     ],
     "sources": [
       {
@@ -1248,6 +1538,42 @@
         "note": [
           "Meta，2023 年 7 月。公告说明商业用途以及 Azure、Windows 和其他平台的部署选项。",
           "Meta, July 2023. Describes commercial use and deployment on Azure, Windows and other platforms."
+        ]
+      },
+      {
+        "label": [
+          "JMIR AI · 法国急诊记录脱敏测试",
+          "JMIR AI · removing identifiers from French emergency records"
+        ],
+        "url": "https://ai.jmir.org/2025/1/e57828/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Dorémus 等，2025。见方法中的整份记录指标与表 3。分母为含身份信息的记录，只有全部清除才计为成功。结果限于这组模型和数据。",
+          "Dorémus et al. (2025), Clinical Note–Based Metrics and Table 3. The denominator includes only notes with identifiers. A note counts as a success only if all were removed. Results apply to the models and data tested."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2023-07",
+        "text": [
+          "Meta 开放模型权重，允许团队在许可范围内自行运行。",
+          "Meta released model weights for teams to run under license."
+        ],
+        "refs": [
+          "https://about.fb.com/news/2023/07/llama-2/"
+        ]
+      },
+      {
+        "date": "2025",
+        "text": [
+          "法国医院病历测试中，含身份信息的记录有 68.88% 被微调后的 Llama 2 7B 清除了全部标注的个人信息。",
+          "In a French hospital test, a fine-tuned Llama 2 7B removed all marked identifiers from 68.88% of notes containing identifiers."
+        ],
+        "refs": [
+          "https://ai.jmir.org/2025/1/e57828/"
         ]
       }
     ]
@@ -1394,6 +1720,43 @@
           "The guild's guide to the same agreement explains first-writer treatment and rewrite fees."
         ],
         "group": "wga-2023"
+      },
+      {
+        "label": [
+          "WGA · 协议备忘录第 30 页",
+          "WGA memorandum, p. 30"
+        ],
+        "url": "https://www.wga.org/uploadedfiles/contracts/2026_mba_moa.pdf#page=30",
+        "type": "archive",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "2026-04-04 协议备忘录第 30 页第 15 项，修改基本协议第 72 条 G.2 款。通知条件和协商权见原文。",
+          "Memorandum dated 4 April 2026, p. 30, item 15, amending Article 72.G.2. See the conditions for notice and discussion."
+        ],
+        "group": "wga-2026"
+      }
+    ],
+    "trail": [
+      {
+        "date": "2023-09",
+        "text": [
+          "协议保护接手特定 AI 初稿的编剧按首位编剧计酬。",
+          "The agreement protected first-writer pay when writers received certain AI-generated drafts."
+        ],
+        "refs": [
+          "https://www.wga.org/uploadedfiles/contracts/2023_MBA_MOA.pdf"
+        ]
+      },
+      {
+        "date": "2026-04",
+        "text": [
+          "新协议备忘录加入特定训练授权的通知和会谈条款，未自动赋予每名编剧分成。",
+          "A new agreement memorandum added notice and discussion provisions for certain training licenses. It granted no automatic share to each writer."
+        ],
+        "refs": [
+          "https://www.wga.org/uploadedfiles/contracts/2026_mba_moa.pdf#page=30"
+        ]
       }
     ]
   },
@@ -1702,7 +2065,8 @@
     "date": "2024-05-13",
     "kind": 1,
     "topics": [
-      7
+      7,
+      3
     ],
     "title": [
       "GPT-4o 把语音、图像和文字放进同一模型",
@@ -1713,8 +2077,8 @@
       "Early ChatGPT voice conversations used three models. One transcribed speech, another wrote a reply and a third read it aloud. Tone and background sounds could be lost in the first step. OpenAI demonstrated GPT-4o, a single model that could process sound, images and text and receive the original audio directly."
     ],
     "now": [
-      "实际开放分成了几步。ChatGPT 免费用户开始获得文字和图像理解功能，可以把一张图和问题一起交给模型。开发者也能通过接口调用这两种能力。发布会上展示的新语音模式另行分批推出，因此当时普通用户能用到的功能与演示有时间差。",
-      "Access arrived in stages. Free ChatGPT accounts began receiving text and image capabilities, letting people submit a picture together with a question. Developers also gained access to those functions through the API. The new voice mode followed a separate rollout, leaving a gap between the demonstration and what most users could try."
+      "免费用户开始能把图片和问题一起交给 ChatGPT，新语音模式随后分批开放。2025 年，一项教学试验用其他工具把教材插图制成能用手摸的凸线图，再用 GPT-4o 生成文字说明。四名盲人或低视力参与者试用后认可这种组合，其中一人表示还需要练习或协助。试验没有单独测出 GPT-4o 对学习的贡献。",
+      "Free users began submitting images with questions in ChatGPT. The new voice mode rolled out separately. In a 2025 study, researchers paired raised diagrams made with other tools with text descriptions generated by GPT-4o. Four blind or low-vision participants tried this combination with educational images and gave positive feedback. One noted a need for practice or assistance. The study did not isolate the contribution of GPT-4o to learning."
     ],
     "future": [
       "如果语音交互在嘈杂环境和不同口音下也能稳定工作，打字有困难的人可能更容易通过口述提问、澄清歧义和使用数字服务。",
@@ -1734,10 +2098,46 @@
           "OpenAI，2024 年 5 月。发布时可用的文字与图像功能和语音测试计划分开说明。",
           "OpenAI, May 2024. Distinguishes text and image access at launch from the planned voice trial."
         ]
+      },
+      {
+        "label": [
+          "OFFIS · 视障学习者试用触觉图和文字说明",
+          "OFFIS · tactile graphics and text for blind and low-vision learners"
+        ],
+        "url": "https://www.offis.de/en/offis/publication/enhancing-image-accessibility-in-educational-contexts-for-blind-and-visually-impaired-learners-through-integrated-computer-vision-techniques.html",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Salous 等，2025 年会议论文。机构所载摘要列明四名参与者、两种教学情境及各工具分工。摘要未报告长期学习表现。",
+          "Salous et al. (2025), conference paper. The institutional abstract lists four participants, two educational scenarios and the role of each tool. It reports no long-term learning outcomes."
+        ]
       }
     ],
     "potentialTopics": [
       8
+    ],
+    "trail": [
+      {
+        "date": "2024-05",
+        "text": [
+          "ChatGPT 免费用户开始获得图文问答。语音功能另行开放。",
+          "Free ChatGPT users began gaining access to image questions. Voice access had a separate rollout."
+        ],
+        "refs": [
+          "https://openai.com/index/hello-gpt-4o/"
+        ]
+      },
+      {
+        "date": "2025",
+        "text": [
+          "四名视障参与者试用触觉插图与模型生成的说明。研究无法分离模型的贡献。",
+          "Four participants with visual impairments tried tactile drawings with model-generated descriptions. The study did not isolate the model’s contribution."
+        ],
+        "refs": [
+          "https://www.offis.de/en/offis/publication/enhancing-image-accessibility-in-educational-contexts-for-blind-and-visually-impaired-learners-through-integrated-computer-vision-techniques.html"
+        ]
+      }
     ]
   },
   {
@@ -2022,8 +2422,8 @@
       "A long thread of emails can leave readers opening message after message to find out what needs attention. Apple delivered its first Apple Intelligence features through system updates for iPhone, iPad and Mac. Mail could place time-sensitive items such as boarding passes and same-day invitations at the top of the inbox and summarize a whole exchange."
     ],
     "now": [
-      "在支持的设备上，用户无需把邮件复制到单独的聊天软件，就能在原应用中读到摘要、查看回复建议。写作工具还可以在多款应用中校对和改写文字。首批功能要求设备和 Siri 的语言设为美式英语，其他语言的用户没有同时获得这些功能。",
-      "People with compatible devices could read summaries and suggested replies inside Mail without copying messages into a separate chatbot. Writing tools also offered proofreading and revision across multiple apps. The first release required both the device and Siri to be set to US English, so users working in other languages had to wait."
+      "首批用户可以在邮件应用里直接看摘要，设备和 Siri 当时都要设为美式英语。系统也会把多条新闻通知合成一条。2025 年 1 月，世界飞镖锦标赛决赛还没开打，一条带有 BBC 标识的苹果摘要就称卢克·利特勒已经夺冠。记者工会呼吁撤下出错的功能。苹果随后在 iOS 18.3 中暂停了新闻和娱乐类应用的通知摘要。",
+      "Early users could read summaries inside Mail if both the device and Siri were set to US English. The system also condensed multiple news alerts into a single notification. In January 2025 an Apple summary bearing the BBC logo said Luke Littler had won the World Darts Championship before the final had even begun. The National Union of Journalists called for the feature’s removal. Apple then paused notification summaries for news and entertainment apps in iOS 18.3."
     ],
     "sources": [
       {
@@ -2038,6 +2438,72 @@
         "note": [
           "苹果，2024 年 10 月 28 日。邮件功能和文末可用性说明列出首批系统版本及语言条件。",
           "Apple, October 28, 2024. See Mail features and Availability for system versions and language requirements."
+        ]
+      },
+      {
+        "label": [
+          "《卫报》· 被提前宣布的冠军",
+          "The Guardian · a championship announced too early"
+        ],
+        "url": "https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint",
+        "type": "media",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Milmo，2025 年 1 月 17 日。报道列举带有 BBC 标识的错误通知。摘要由苹果生成，不能归为 BBC 原稿的错误。",
+          "Milmo, 17 January 2025. The article identifies an incorrect alert bearing the BBC logo. Apple generated the summary, so the error cannot be attributed to the BBC’s report."
+        ]
+      },
+      {
+        "label": [
+          "全国记者工会 · 公开声明",
+          "National Union of Journalists · statement"
+        ],
+        "url": "https://www.nuj.org.uk/resource/nuj-calls-on-apple-to-remove-apple-intelligence-warning-of-harm-to-journalism.html",
+        "type": "archive",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "2025 年 1 月 7 日。工会公开要求撤下功能，表达了对公众信任的担忧。声明未测量信任变化。",
+          "7 January 2025. The union called for removal and expressed concern about public trust. The statement did not measure changes in trust."
+        ]
+      },
+      {
+        "label": [
+          "苹果 · iOS 18.3 更新记录",
+          "Apple · iOS 18.3 release notes"
+        ],
+        "url": "https://support.apple.com/en-us/121161",
+        "type": "company",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "见 iOS 18.3 的通知摘要说明。暂停限于新闻和娱乐类应用，不能推及邮件等全部摘要功能。",
+          "See the notification summary notes under iOS 18.3. The pause covered news and entertainment apps. It did not extend to all summaries, such as those in Mail."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2024-10",
+        "text": [
+          "苹果在部分设备上推出邮件摘要，首批支持美式英语。",
+          "Apple launched Mail summaries on selected devices, initially in US English."
+        ],
+        "refs": [
+          "https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/"
+        ]
+      },
+      {
+        "date": "2025-01",
+        "text": [
+          "通知摘要在决赛前就宣布了冠军。记者工会要求撤下功能，苹果在 iOS 18.3 暂停了新闻和娱乐类应用的通知摘要。",
+          "A notification summary declared a winner before the final. The journalists’ union called for removal. Apple paused summaries of news and entertainment notifications in iOS 18.3."
+        ],
+        "refs": [
+          "https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint",
+          "https://www.nuj.org.uk/resource/nuj-calls-on-apple-to-remove-apple-intelligence-warning-of-harm-to-journalism.html",
+          "https://support.apple.com/en-us/121161"
         ]
       }
     ]
@@ -2059,8 +2525,8 @@
       "A website can show a model’s replies while keeping the model files on the provider’s servers. China’s DeepSeek released the original R1 weights under the MIT license. Teams could download and adapt them, use them commercially and train other models on the replies. The weights alone do not reveal the full training dataset."
     ],
     "now": [
-      "同月，微软在 Azure AI Foundry 和 GitHub 上提供 R1，开发者不必先准备自己的运行设备。英伟达后来披露，一款模型的训练资料包含 R1 更新版生成的 500 万条回答，涉及编程、数学和科学。开放后的模型既成了可直接调用的服务，也被用于制作训练材料。\n\n早在 [GPT-3 开放接口](#gpt-3)时，搜索公司 Algolia 就能用现成模型改进文档搜索。后来，[Llama 2](#llama-2) 和 R1 开放了权重，做这类产品的团队还可以在自己的设备上运行模型，自己负责日常维护。",
-      "That month Microsoft offered R1 through Azure AI Foundry and GitHub, letting developers try it without setting up their own hardware. NVIDIA later disclosed that training data for one model included five million coding, math and science responses from an updated R1. The model had become both a hosted service and a source of training examples.\n\nWhen the [GPT-3 API](#gpt-3) became available, the search company Algolia used a ready-made model to improve document search. With the release of weights for [Llama 2](#llama-2) and later R1, teams building similar products could also run the models on their own equipment and take on the upkeep themselves."
+      "同月，微软在 Azure AI Foundry 和 GitHub 上提供 R1。英伟达后来披露，一款模型的训练资料包含 R1 更新版生成的 500 万条回答。2025 年 11 月，耶鲁大学和卡内基梅隆大学的研究者发表了另一项应用。他们让 R1 根据表格回答问题，用自动评分工具筛去判为答错的样本，再用留下的解题示例训练新模型，让它学会查表和核对说法。\n\n早在 [GPT-3 开放接口](#gpt-3)时，搜索公司 Algolia 就能用现成模型改进文档搜索。后来，[Llama 2](#llama-2) 和 R1 开放了权重，做这类产品的团队还可以在自己的设备上运行模型，自己负责日常维护。",
+      "That month Microsoft offered R1 through Azure AI Foundry and GitHub. NVIDIA later reported that one model’s training data included five million responses from an updated R1. In November 2025 researchers at Yale and Carnegie Mellon published a separate application. They asked R1 to answer questions about tables, filtered out examples flagged as incorrect and used the remaining worked examples to train another model to read tables and check claims.\n\nWhen the [GPT-3 API](#gpt-3) became available, the search company Algolia used a ready-made model to improve document search. With the release of weights for [Llama 2](#llama-2) and later R1, teams building similar products could also run the models on their own equipment and take on the upkeep themselves."
     ],
     "future": [
       "如果更多团队能自行部署和替换推理模型，小企业进入市场的成本可能下降。是否真正省钱，还要把租用算力、维护设备和重新测试模型的费用算进去。",
@@ -2124,6 +2590,20 @@
           "DeepSeek’s January 20, 2025 entry for deepseek-reasoner records the launch of R1."
         ],
         "group": "deepseek-r1"
+      },
+      {
+        "label": [
+          "EMNLP · 用 R1 的回答训练读表模型",
+          "EMNLP · training a model to read tables with R1 answers"
+        ],
+        "url": "https://aclanthology.org/2025.emnlp-main.1040.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Yang 等，2025。第 3.1 和 3.2 节说明 Table-R1-SFT 的训练任务及自动筛选方法。另一版本 Table-R1-Zero 采用不同训练方法。",
+          "Yang et al. (2025), §§3.1–3.2. The tasks and automated filtering described here apply to Table-R1-SFT. Table-R1-Zero used a different training method."
+        ]
       }
     ],
     "potentialTopics": [
@@ -2270,6 +2750,43 @@
           "Lång et al. (2023). Methods and Figure 1 in the earlier trial report describe triage and double reading. Outcome numbers here come from the 2025 report."
         ],
         "group": "masai"
+      },
+      {
+        "label": [
+          "柳叶刀 · 2026 年随访",
+          "The Lancet · 2026 follow-up"
+        ],
+        "url": "https://doi.org/10.1016/S0140-6736%2825%2902464-X",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "同一试验在 2026 年发表随访结果。间期癌率比的 95% 置信区间为 0.65 至 1.18。",
+          "The 2026 follow-up of the same trial gives a 95% confidence interval of 0.65 to 1.18 for the interval cancer rate ratio."
+        ],
+        "group": "masai"
+      }
+    ],
+    "trail": [
+      {
+        "date": "2025-02",
+        "text": [
+          "瑞典试验报告影像判读次数减少 44.2%。要判断两轮筛查之间确诊的病例数，还要等随访。",
+          "The Swedish trial reported 44.2% fewer image readings. Diagnoses between screening rounds required follow-up."
+        ],
+        "refs": [
+          "https://doi.org/10.1016/S2589-7500%2824%2900267-X"
+        ]
+      },
+      {
+        "date": "2026-01",
+        "text": [
+          "随访结果达到预设安全标准。两组间期癌率差异未达统计显著，无法断定死亡率下降。",
+          "Follow-up met the safety margin. The difference in interval cancer rates was not statistically significant. A mortality benefit remains unproven."
+        ],
+        "refs": [
+          "https://doi.org/10.1016/S0140-6736%2825%2902464-X"
+        ]
       }
     ]
   },
@@ -2851,8 +3368,8 @@
       "On X, people can read posts from accounts they follow in time order or see a selection ranked by predicted interest. During a seven-week US experiment in summer 2023, researchers randomly assigned participants to different feeds, measured activity on the platform and surveyed political attitudes. The results appeared in 2026."
     ],
     "now": [
-      "从时间排序改看推荐内容后，用户互动增加，对部分政治议题的看法向保守方向移动，包括对乌克兰战争的看法。研究没有测出受访者自报的党派认同发生显著变化。人对具体政策的判断和他自认属于哪个政治阵营，变化可以不同步。\n\n[2020 年美国大选期间](#meta-feeds)，据该研究摘要，Facebook 和 Instagram 用户改看时间排序后，看到更多政治内容，三个月内却未测出政治立场分化程度有显著变化。看到多少政治消息、赞成哪项政策、与另一阵营相距多远，是三个不同的问题。",
-      "Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same.\n\nThe abstract of [a separate experiment during the 2020 US election](#meta-feeds) reports that Facebook and Instagram users who switched to chronological feeds saw more political content. Researchers detected no significant change in polarization over three months. How much political news people see, which policies they support and how far apart the two sides stand are three distinct questions."
+      "从时间排序改看推荐内容后，用户互动增加，对部分政治议题的看法向保守方向移动，包括对乌克兰战争的看法。研究没有测出受访者自报的党派认同发生显著变化。人对具体政策的判断和他自认属于哪个政治阵营，变化可以不同步。\n\n[2020 年美国大选期间](#meta-feeds)，据该研究摘要，Facebook 和 Instagram 用户改看时间排序后，看到更多政治内容，三个月内却未测出政治立场分化程度有显著变化。这项早期研究有两份勘误，影响哪些指标仍待核查。看到多少政治消息、赞成哪项政策、与另一阵营相距多远，是三个不同的问题。",
+      "Switching from chronological to ranked posts increased engagement and shifted some views in a conservative direction, including opinions on the war in Ukraine. Researchers found no significant change in self-reported party identification. A person’s views on particular issues could move while their political affiliation stayed the same.\n\nThe abstract of [a separate experiment during the 2020 US election](#meta-feeds) reports that Facebook and Instagram users who switched to chronological feeds saw more political content. Researchers detected no significant change in polarization over three months. Two corrections have been published for that study. The affected measures still need verification. How much political news people see, which policies they support and how far apart the two sides stand are three distinct questions."
     ],
     "sources": [
       {
@@ -3182,6 +3699,126 @@
     "potentialTopics": [
       11,
       12
+    ]
+  },
+  {
+    "id": "gemini-children",
+    "date": "2026-12-16",
+    "kind": 5,
+    "topics": [
+      10,
+      16,
+      3
+    ],
+    "title": [
+      "美国就儿童账户默认启用 Gemini 提起诉讼",
+      "US regulators sue Google over default Gemini access for children"
+    ],
+    "what": [
+      "孩子上网查作业资料时，家长和学校能否让搜索引擎提供网页链接，同时关掉聊天式回答？美国联邦贸易委员会（FTC）指控谷歌在为未满 13 岁的儿童默认启用 Gemini 并收集、使用个人信息前，没有充分告知家长并取得所需同意。谷歌未承认违法。诉状还指出，家庭和学校缺少单独关闭搜索中对话功能的选项。双方当天向加州北区联邦法院提交了包含 10 亿美元民事罚款的和解方案。",
+      "When a child looks up a homework question, can a family or school choose web links without a chatbot response? The US Federal Trade Commission alleged that Google enabled Gemini by default for children under 13 and collected and used personal information without adequate notice or the required consent. Google did not admit wrongdoing. The complaint also said families and schools lacked a separate control for conversational features in Search. The parties submitted a proposed settlement including a $1 billion civil penalty to the US District Court for the Northern District of California."
+    ],
+    "now": [
+      "家庭和学校的设置在起诉前就有了变化。据诉状，2025 年 10 月，谷歌把家庭监管账户的独立 Gemini 应用改为须由家长主动开启。美国通过这类账户与 Gemini 聊天的儿童人数，从 10 月 5 日的逾 7,000 人降至 8 日的 279 人。2026 年 11 月，洛杉矶联合学区已在学校配发的设备上停用[谷歌搜索的 AI 摘要](#overviews)。12 月 16 日，谷歌宣布将在随后几个月为全球中小学和家庭提供不含 AI 摘要与 AI 模式的搜索选项。FTC 在 12 月 16 日将案件列为待决。本次复核尚未确认法院批准和解或罚款入库。",
+      "Families and schools faced different choices before the lawsuit. According to the complaint, in October 2025 Google began requiring parents to opt in to the standalone Gemini app for supervised child accounts. The number of US children chatting with Gemini through those accounts fell from over 7,000 on 5 October to 279 on 8 October. By November 2026 the Los Angeles Unified School District had disabled [Google’s AI Overviews](#overviews) on school-issued devices. On 16 December Google announced plans to offer schools worldwide and families a Search option without AI Overviews or AI Mode in the coming months. The FTC record reviewed here listed the case as pending. We could not confirm judicial approval or payment to the US Treasury."
+    ],
+    "future": [
+      "如果新选项上线，家长和学校就可以在保留网页搜索的同时，决定孩子是否接触搜索中的聊天功能。还需跟踪多少家庭和学校实际采用，以及学生查找和核对原始资料的习惯是否改变。",
+      "If the option rolls out, parents and schools could keep web search available while choosing whether children encounter chat features in Search. Follow-up studies could track adoption and whether students change how they find and check original sources."
+    ],
+    "potentialTopics": [
+      3,
+      7
+    ],
+    "sources": [
+      {
+        "label": [
+          "FTC · 谷歌案进度",
+          "FTC · Google case record"
+        ],
+        "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "FTC 案号 2423011。页面最后更新于 2026 年 12 月 16 日，状态为 Pending。此页无法证实此后法院是否已作出裁定。",
+          "FTC matter 2423011. The page, last updated 16 December 2026, listed the case as pending. It cannot establish whether a later ruling followed."
+        ],
+        "group": "ftc-gemini"
+      },
+      {
+        "label": [
+          "FTC · 起诉书",
+          "FTC · complaint"
+        ],
+        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "联邦法院案号 5:26-cv-16100，文件 1，第 54–56、60、65、83–86、104–107 段。第 65 段列出美国两个单日的使用人数，限家庭监管账户。数字取自诉状，不能据此推算所有儿童的使用量或长期影响。",
+          "Case 5:26-cv-16100, document 1, ¶¶54–56, 60, 65, 83–86 and 104–107. The two US daily counts in ¶65 concern supervised child accounts. They come from the complaint and cannot establish overall use or long-term effects."
+        ],
+        "group": "ftc-gemini"
+      },
+      {
+        "label": [
+          "法院文件 · 拟议和解令与托管协议",
+          "Court filing · proposed order and escrow agreement"
+        ],
+        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf",
+        "type": "official",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "文件 2，第 2、18、21、27–29 页及附件 B 第 1 条。谷歌未承认违法。拟议令第 V 条要求提供无对话功能的搜索选项。双方已签字，提交版本的法官签字栏为空。附件约定签约后 60 个工作日内存入托管账户，第 VII.B 条要求法院正式登记命令后 60 天内转缴国库。文件没有附到账凭证。",
+          "Document 2, pp. 2, 18, 21 and 27–29, and Appendix B, ¶1. Google did not admit liability. Section V would require a search option without chat. The parties signed, but the judge’s line is blank in this filing. Escrow funding is due within 60 business days of signing. Section VII.B would require payment to the Treasury within 60 days of entry of the order. The filing includes no receipt."
+        ],
+        "group": "ftc-gemini"
+      },
+      {
+        "label": [
+          "谷歌致家长的邮件 · 2025 年存档",
+          "Google’s email to parents · 2025 copy"
+        ],
+        "url": "https://www.commonsensemedia.org/sites/default/files/featured-content/files/csm-ai-risk-assessment-gemini-u13-09052025.pdf#page=18",
+        "type": "archive",
+        "role": "event",
+        "access": "text",
+        "note": [
+          "Common Sense Media 2025 年 9 月报告第 18 页收录通知。邮件提及作业帮助、家长设置和首次使用提醒。与诉状图 F 是同一份通知，不能独立证明实际使用人数。",
+          "Common Sense Media’s September 2025 report, p. 18, reproduces the notice about homework help, parental controls and first use. It matches Figure F of the complaint and cannot verify usage counts."
+        ],
+        "group": "ftc-gemini"
+      },
+      {
+        "label": [
+          "美联社 · 洛杉矶学校的选择",
+          "AP · the Los Angeles school district’s decision"
+        ],
+        "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+        "type": "media",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Ortutay、Gecker 与 Mumphrey 采访当地家长团体，报道洛杉矶联合学区在校发设备上停用 AI 摘要。当地行动早于 12 月和解公告。",
+          "Ortutay, Gecker and Mumphrey report on the district disabling AI Overviews on school devices and interview a local parent group. The local change preceded the December announcement."
+        ]
+      },
+      {
+        "label": [
+          "谷歌 · 致学校和家庭的公告",
+          "Google · announcement for schools and families"
+        ],
+        "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+        "type": "company",
+        "role": "both",
+        "access": "text",
+        "note": [
+          "谷歌教育部门负责人 Chris Phillips，2026 年 12 月 16 日。公告称将在随后几个月提供新选项，未公布实际采用人数。",
+          "Chris Phillips, Google Education, 16 December 2026. The post describes a planned rollout over the coming months and gives no adoption numbers."
+        ]
+      }
     ]
   }
 ]

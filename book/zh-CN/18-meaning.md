@@ -4,7 +4,7 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/18-meaning.md)
 
-共 14 件大事。点击事件标题，查看经过、影响和来源。
+共 15 件大事。点击事件标题，查看经过、影响和来源。
 
 | 时间 | 事件 |
 | :--- | :--- |
@@ -18,6 +18,7 @@
 | <a name="chinese-room"></a>1980 | [中文房间追问何为理解](../../zh-CN.md#chinese-room) |
 | <a name="deep-blue"></a>1997-05-11 | [深蓝击败卡斯帕罗夫](../../zh-CN.md#deep-blue) |
 | <a name="watson"></a>2011-02 | [沃森赢得电视知识竞赛](../../zh-CN.md#watson) |
+| <a name="gan"></a>2014-06-10 | [生成对抗网络让两个模型相互训练](../../zh-CN.md#gan) |
 | <a name="dqn"></a>2015-02-25 | [深度强化学习接受 49 款游戏检验](../../zh-CN.md#dqn) |
 | <a name="alphago"></a>2016-03-15 | [AlphaGo 战胜李世石](../../zh-CN.md#alphago) |
 | <a name="comic"></a>2023-02-21 | [美国版权局重审漫画《黎明的扎里娅》](../../zh-CN.md#comic) |

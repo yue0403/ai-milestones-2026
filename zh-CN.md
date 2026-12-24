@@ -2,11 +2,11 @@
 
 [项目首页](README.md) · [时间目录](#timeline) · [按影响领域查阅](#themes) · [English](en.md) · [下载离线版](https://github.com/yue0403/ai-milestones-2026/raw/refs/heads/main/index.html)
 
-**163 件大事 · 18 个影响领域**　截至 2026 年 12 月 23 日
+**164 件大事 · 18 个影响领域**　截至 2026 年 12 月 23 日
 
 AI 能让新人更快上手，也会让第一份工作更难找吗？学生有了提示能做对题，关掉工具后还会做吗？沿着年表读下去，或选择你关心的领域，看看每件事发生后，人们的工作和生活有了哪些变化。
 
-按事件发生时间排列，后续证据补回原条目。展开“来源与核对说明”可查资料用途、版本和核对范围。“待观察”表示该领域还缺少结果证据。编者对照和未来推断单独标出。
+按事件发生时间排列，后续证据补回原条目。“历年资料”按选取的材料公开时间排列，可与事件日期对照。展开来源可查核对范围。“待观察”表示该领域还缺少结果证据。
 
 <a name="themes"></a>
 
@@ -285,12 +285,12 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　下西洋跳棋时，计算机很难把每种走法都推演到终局。阿瑟·塞缪尔发表论文，说明他的程序如何先向前看几步，再给可能出现的局面打分。程序还能利用过去下过的棋，逐步改进对局面好坏的判断。
 
-**已经发生的影响**　经过数千局自我对弈，程序在 1962 年战胜了棋手罗伯特·尼利，后来与其他人交手则有胜有负。棋盘上的规则和输赢标准固定，研究人员得以反复观察一套程序积累经验后下法怎样改变，也能看到它遇到不同对手时的局限。
+**已经发生的影响**　1962 年，程序赢了罗伯特·尼利一局。研究者后来回顾，当时的报道让人误以为电脑已经能打败所有棋手。次年双方再战，尼利一局未负。程序后来又分别与两位争夺世界冠军的棋手下了四局，八局全败。
 
 **影响领域**　[科学研究](book/zh-CN/13-research.md#samuel-checkers) · [人的价值](book/zh-CN/18-meaning.md#samuel-checkers)
 
 <details>
-<summary>来源与核对说明 (3) · 影响仅据企业披露</summary>
+<summary>来源与核对说明 (4)</summary>
 
 - [塞缪尔 · 1959 年论文](https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel%3A1959.pdf)　事件经过 · 研究论文 · 已核对相关段落<br>
   IBM Journal（1959 年 7 月）图 1 及相邻段落解释如何向前推演并为局面打分。
@@ -300,6 +300,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [IBM · 从跳棋到西洋双陆棋](https://www.ibm.com/history/early-games)　事件与影响 · 企业披露 · 已核对相关段落<br>
   IBM 回顾程序如何选择走法、利用旧棋局，以及 1962 年的对局和后续战绩。
+
+- [Schaeffer 与 Lake · 赛果与舆论](https://library.slmath.org/books/Book29/files/schaeffer.pdf)　后续影响 · 回顾与解读 · 已核对相关段落<br>
+  《Solving the Game of Checkers》（1996）第 120–121 页，追溯 1962 年胜局、次年再战、与两位顶尖棋手的八局以及媒体对棋力的夸大。文中姓氏拼作 Nealy。
 
 </details>
 
@@ -975,18 +978,21 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *思想文化*　1996 年，IBM 的国际象棋计算机深蓝赢了与世界冠军卡斯帕罗夫的第一局，却输掉整场比赛。次年双方再战。升级后的深蓝每秒能评估约两亿个棋局，沿着不同走法向后推演，再从中选出一步。
 
-**已经发生的影响**　六局过后，深蓝以 3.5 比 2.5 获胜。计算机首次在标准用时的多局比赛中战胜在任世界冠军。媒体把对局视为对人类智力的挑战，棋手却也用计算机练棋。2010 年，托帕洛夫就用超级计算机备战世界冠军赛。
+**已经发生的影响**　深蓝以 3.5 比 2.5 赢下六局比赛。计算机首次在标准用时的多局比赛中击败在任世界冠军。棋手自己也在用计算机备战。2010 年，托帕洛夫为世界冠军赛动用了超级计算机。他的对手阿南德在赛后访谈中说，自己的团队也借来一台高性能计算机核查关键走法，还刻意避开对方容易用电脑算透的开局。
 
 **影响领域**　[人的价值](book/zh-CN/18-meaning.md#deep-blue) · [思考能力](book/zh-CN/04-thinking.md#deep-blue) · [教育与学习](book/zh-CN/03-expertise.md#deep-blue)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>来源与核对说明 (3)</summary>
 
 - [计算机历史博物馆 · 决胜局](https://www.computerhistory.org/chess/defeating-the-world-chess-champion/)　事件经过 · 回顾与解读 · 已核对相关段落<br>
   计算机历史博物馆的国际象棋展览将决胜局记为 1997 年 5 月 11 日。
 
 - [IBM 史料 · 深蓝与棋手备战](https://www.ibm.com/history/deep-blue)　事件与影响 · 企业披露 · 已核对相关段落<br>
   IBM 项目回顾，1996、1997 年赛果，每秒两亿个局面及 2010 年托帕洛夫备战。
+
+- [ChessBase · 阿南德赛后访谈](https://en.chessbase.com/post/anand-s-helpers-in-sofia-part-two)　后续影响 · 新闻报道 · 已核对相关段落<br>
+  2010 年 5 月 20 日访谈第二部分。导语交代托帕洛夫的设备，阿南德本人讲述怎样借用计算机并调整开局选择。
 
 </details>
 
@@ -996,18 +1002,32 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　人说话时，相邻的音常常连在一起。要听清眼前这个音，得记得前面几个音。早期神经网络读完一长串信号后，很难学会哪些早期线索仍然有用。霍赫赖特和施密德胡贝尔提出长短期记忆网络（LSTM），让模型学习何时写入记忆、何时读出。
 
-**已经发生的影响**　到 2015 年，谷歌把这项方法用于手机语音搜索和安卓听写。以英语 museum 为例，系统可以借助先前的发音，判断一段含混的声音属于哪个音。谷歌报告，新系统识别得更快、更准，尤其是在有背景噪声时。
+**已经发生的影响**　2015 年，谷歌报告，手机语音搜索和安卓听写采用 LSTM 后，系统在嘈杂环境下也能更准确地辨认语音。2021 年，另一组研究者用 LSTM 减弱录音中突然响起的关门声等噪声。10 名听力正常者和 10 名轻中度听损者分别比较了不同版本。两组总体上都觉得，降噪后说话声更容易听清，听起来也更舒服。实验没有测量他们实际听对了多少词。
 
-**影响领域**　[信息与真实性](book/zh-CN/07-information.md#lstm) · [科学研究](book/zh-CN/13-research.md#lstm)
+**影响领域**　[信息与真实性](book/zh-CN/07-information.md#lstm) · [科学研究](book/zh-CN/13-research.md#lstm) · [医疗与寿命](book/zh-CN/05-health.md#lstm)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 1997–2021</summary>
+
+- **1997-11**　论文提出让网络自行选择哪些信息需要长期保留。　[《神经计算》原论文](https://doi.org/10.1162/neco.1997.9.8.1735)
+
+- **2015**　谷歌报告手机语音搜索和听写在嘈杂环境下识别得更准。　[谷歌语音团队的部署记录](https://research.google/blog/google-voice-search-faster-and-more-accurate/)
+
+- **2021**　另一种应用让 20 人比较经过降噪处理的语音，参与者觉得更容易听清。　[Trends in Hearing · 突发噪声与听音实验](https://doi.org/10.1177/23312165211041475)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3)</summary>
 
 - [《神经计算》原论文](https://doi.org/10.1162/neco.1997.9.8.1735)　事件经过 · 研究论文 · 仅核对摘要<br>
   Hochreiter 与 Schmidhuber，1997 年《神经计算》第 9 卷第 8 期。经 PubMed 核对记忆机制摘要。
 
 - [谷歌语音团队的部署记录](https://research.google/blog/google-voice-search-faster-and-more-accurate/)　后续影响 · 企业披露 · 已核对相关段落<br>
   谷歌语音团队，2015 年 9 月。以 museum 的读音说明 LSTM 的作用，识别表现由团队报告。
+
+- [Trends in Hearing · 突发噪声与听音实验](https://doi.org/10.1177/23312165211041475)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Keshavarzi 等（2021），表 3、网络结构与结论。两层 LSTM 处理含突发噪声的录音，20 人比较听感。实验与谷歌的语音识别服务分属不同应用。
 
 </details>
 
@@ -1017,12 +1037,21 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　早期搜索引擎面对成千上万篇含同一关键词的网页，怎样决定哪一篇排在前面？布林和佩奇介绍了谷歌搜索原型。它的 PageRank 把网页间的链接当作引用，一条链接有多大分量，又取决于链接来自怎样的网页。
 
-**已经发生的影响**　论文介绍的原型已收录至少 2,400 万个网页。即使两篇文章都含有同一组搜索词，其他网站对它们的引用也能影响读者先看到哪一篇。后来谷歌加入了更多判断相关性的方法，仍把改进后的 PageRank 列为核心排序系统之一。
+**已经发生的影响**　谷歌原型已收录至少 2,400 万个网页。两篇网页都含有相同搜索词时，来自其他网站的链接能影响哪篇排在前面。这个顺序会影响读者点开什么。2005 年发表的一项学生实验发现，研究者把谷歌搜索前两条结果互换后，即使第二条的摘要更切题，参与者仍偏向点击第一条。实验测量的是排位的影响，无法单独算出 PageRank 的作用。
 
 **影响领域**　[信息与真实性](book/zh-CN/07-information.md#pagerank)
 
 <details>
-<summary>来源与核对说明 (3) · 影响仅据企业披露</summary>
+<summary>历年资料 · 1998–2005</summary>
+
+- **1998**　原型论文说明，链接也能参与决定搜索结果的顺序。　[谷歌搜索原型论文](https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/)
+
+- **2005**　学生实验调换前两条结果后，点击仍偏向首位。样本很小，无法单独测出 PageRank 的作用。　[康奈尔大学 · 搜索结果顺序实验](https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [谷歌搜索原型论文](https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/)　事件经过 · 研究论文 · 仅核对摘要 · 同源组 1<br>
   Brin 与 Page，1998 年。《Computer Networks》论文摘要给出原型的网页收录规模。
@@ -1032,6 +1061,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [斯坦福大学存档 · 论文全文](https://web.stanford.edu/class/archive/cs/cs240/cs240.1046/readings/google.pdf)　事件经过 · 研究论文 · 已核对相关段落 · 同源组 1<br>
   Brin 与 Page，1998 年，第 2.1 节说明怎样根据网页间的引用关系排序。
+
+- [康奈尔大学 · 搜索结果顺序实验](https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Joachims 等（SIGIR 2005），第 3.1、5.2.1 节与表 3。第二阶段可用眼动记录共 16 份，其中 5 人看到前两条互换的结果。样本小，未拆分各排序算法。
 
 </details>
 
@@ -1175,12 +1207,21 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　谷歌推出最初只支持两种语言的在线翻译服务。面对一个有多种译法的词组，统计翻译系统会参考大量已有译文，估计哪些词组常常彼此对应，再判断拼成的句子在目标语言中是否常见。
 
-**已经发生的影响**　到 2016 年 4 月，谷歌报告这项服务已支持 103 种语言，用户超过五亿。翻译也走出了网页输入框。旅客把手机相机对准路牌或菜单，在部分语言之间即使没有网络也能看到译文，省去了逐个输入陌生文字的困难。
+**已经发生的影响**　英国一家儿童医院的医生一时找不到口译员，便借助在线翻译与家长沟通。他们在 2014 年发表了一项测试，用谷歌翻译把 10 句常用医疗用语译成 26 种语言，再请母语者译回英语。260 条回译中有 150 条保留了原意。这组结果只反映当时版本在这批句子上的表现。到 2016 年 4 月，谷歌称服务已支持 103 种语言，用户超过五亿。后来，谷歌在多种语言之间[改用神经网络翻译](#translation)。
 
-**影响领域**　[信息与真实性](book/zh-CN/07-information.md#google-translate) · [人际关系](book/zh-CN/08-relations.md#google-translate)
+**影响领域**　[信息与真实性](book/zh-CN/07-information.md#google-translate) · [人际关系](book/zh-CN/08-relations.md#google-translate) · [医疗与寿命](book/zh-CN/05-health.md#google-translate)
 
 <details>
-<summary>来源与核对说明 (3) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2014–2016</summary>
+
+- **2014**　医院测试了 10 句话和 26 种语言。260 条回译中，150 条保留了原意。　[《英国医学杂志》· 医疗用语回译测试](https://doi.org/10.1136/bmj.g7392)
+
+- **2016-04**　上线十年后，谷歌报告已有逾五亿用户。使用人数无法说明每种语言的译文有多准确。　[谷歌翻译十年回顾](https://blog.google/products/translate/ten-years-of-google-translate/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [谷歌翻译十年回顾](https://blog.google/products/translate/ten-years-of-google-translate/)　事件与影响 · 企业披露 · 已核对相关段落<br>
   谷歌翻译十周年回顾，2016 年 4 月。语种、用户数及离线相机功能均为企业披露。
@@ -1191,6 +1232,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 - [统计短语翻译原理](https://aclanthology.org/N03-1017.pdf)　事件经过 · 研究论文 · 已核对相关段落<br>
   Koehn 等，2003 年。第 1–2 页介绍翻译模型和语言模型，说明技术背景。
 
+- [《英国医学杂志》· 医疗用语回译测试](https://doi.org/10.1136/bmj.g7392)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Patil 与 Davies（2014），第 1 页的就诊背景、方法与结果。150/260 指通过回译判定保留原意的比例。研究未测量患者实际理解程度。
+
 </details>
 
 <a name="deep-belief-nets"></a>
@@ -1199,18 +1243,32 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　怎样让一层接一层的神经网络学会辨认手写数字？当时，直接从头训练许多层常常效果不佳。辛顿等人提出先让最底层从图片中学习规律，下一层再学习这些规律如何组合。各层有了基础后，再一起调整整个网络。
 
-**已经发生的影响**　这种先逐层练习、再完成特定任务的思路也进入了语音识别。2012 年，谷歌把经过预训练的深度网络用于安卓手机的语音服务，报告识别错误率相对下降超过 20%。手机用户说出搜索词时，系统听错字词的机会随之减少。
+**已经发生的影响**　2009 年，蒙特利尔大学的团队让几种网络辨认同一批 1 万张手写数字图片。逐层预训练的一种网络认错了 1.2%，未经预训练的同样深度网络认错了 2.4%。这条训练思路后来也用于语音识别。2012 年，谷歌把预训练的深度网络用于安卓语音服务，报告识别错误率相对下降超过 20%。
 
 **影响领域**　[科学研究](book/zh-CN/13-research.md#deep-belief-nets) · [信息与真实性](book/zh-CN/07-information.md#deep-belief-nets)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2006–2012</summary>
+
+- **2006-07**　研究者提出逐层训练网络的方法。　[深度信念网络原论文](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)
+
+- **2009**　手写数字实验中，两种同样深度的网络分别认错 1.2% 和 2.4%，预训练的一组较少。　[JMLR · 手写数字识别对照实验](https://www.jmlr.org/papers/volume10/larochelle09a/larochelle09a.pdf)
+
+- **2012**　谷歌报告，安卓语音服务采用预训练网络后，识别错误率相对下降超过 20%。　[谷歌的安卓语音部署](https://research.google/blog/speech-recognition-and-deep-learning/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3)</summary>
 
 - [深度信念网络原论文](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)　事件经过 · 研究论文 · 已核对相关段落<br>
   Hinton、Osindero 与 Teh，2006 年《神经计算》作者稿。逐层训练及手写数字实验。
 
 - [谷歌的安卓语音部署](https://research.google/blog/speech-recognition-and-deep-learning/)　后续影响 · 企业披露 · 已核对相关段落<br>
   谷歌语音团队，2012 年 8 月。安卓部署和错误率改善来自团队报告，见该文参考资料 3。
+
+- [JMLR · 手写数字识别对照实验](https://www.jmlr.org/papers/volume10/larochelle09a/larochelle09a.pdf)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Larochelle 等（2009），第 6.1.4 节、表 1。比较 MNIST 测试集中的 SRBM 与未经预训练的三隐层网络，各自按验证集选取参数。与安卓语音的指标不同。
 
 </details>
 
@@ -1286,18 +1344,21 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *思想文化*　电视问答节目《危险边缘》的线索常有双关语，选手还得决定值不值得冒险抢答。IBM 的沃森读到线索后，先列出许多可能的答案，再用不同办法寻找支持证据。只有当系统估计把握足够大时，它才按下抢答键。
 
-**已经发生的影响**　数百万观众看到沃森击败两位名将肯·詹宁斯和布拉德·鲁特。节目把机器处理日常语言、权衡不同答案的过程带到了公众面前。后来，IBM 将沃森系列技术用于客服中心，帮助员工从资料中寻找回答顾客问题的依据。
+**已经发生的影响**　沃森击败了两位名将肯·詹宁斯和布拉德·鲁特。观众在电视上看到机器怎样权衡不同答案，有时也会犯错。据尼尔森统计，比赛播出当周，《危险边缘》在美国的家庭收视率创下四年来新高。IBM 后来把沃森系列技术用于客服中心，帮助员工查找答复顾客所需的资料。收视率能体现公众关注，客服效果还要另行检验。
 
 **影响领域**　[人的价值](book/zh-CN/18-meaning.md#watson) · [思考能力](book/zh-CN/04-thinking.md#watson) · [就业](book/zh-CN/01-work.md#watson) · [商业与创业](book/zh-CN/11-business.md#watson)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>来源与核对说明 (3)</summary>
 
 - [IBM 沃森项目史](https://www.ibm.com/history/watson-jeopardy)　事件与影响 · 企业披露 · 已核对相关段落<br>
   IBM 的 Watson 项目史记载 2011 年比赛、抢答机制和后续客服用途，未独立评估服务效果。
 
 - [《卫报》· 电视赛果](https://www.theguardian.com/technology/2011/feb/17/ibm-computer-watson-wins-jeopardy)　事件经过 · 新闻报道 · 已核对相关段落<br>
   《卫报》2011 年 2 月 17 日报道，记录两名对手及比赛最终得分。
+
+- [Broadcasting & Cable · 尼尔森收视数据](https://www.nexttv.com/news/watson-wins-jeopardy-and-ratings-111667)　后续影响 · 新闻报道 · 已核对相关段落<br>
+  Albiniak，2011 年 3 月 2 日。尼尔森统计截至 2 月 20 日当周的全美家庭收视率创四年新高。该周均值与三场比赛的均值有别。
 
 </details>
 
@@ -1307,12 +1368,25 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　苹果发布 iPhone 4S 时，用一句“到家时提醒我给妈妈打电话”展示 Siri 的用法。得到授权后，手机可以结合通讯录里的称呼、地点和提醒事项来执行请求。过去需要分别打开几个应用的事情，可以在一句话里交代。
 
-**已经发生的影响**　到 2017 年，设备能在本地辨认唤醒词。唤醒后说出的内容怎样处理，又引发隐私争议。2019 年，用户得知有人在评估服务质量时听取了部分录音。苹果随后宣布默认不保留请求录音，由用户主动选择是否提供样本。
+**已经发生的影响**　到 2017 年，设备已能在本地辨认唤醒词，但误唤醒时录下的谈话也可能被人听到。2019 年 7 月，一名为 Siri 评估服务质量的外包人员告诉《卫报》，自己听到过误录的医患对话。8 月，苹果宣布今后默认不保留 Siri 请求的录音，用户可以自行决定是否提供录音样本。
 
 **影响领域**　[隐私与公共安全](book/zh-CN/10-trust.md#siri)
 
 <details>
-<summary>来源与核对说明 (3) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2011–2019</summary>
+
+- **2011-10**　苹果展示如何用语音请手机在到家时提醒自己打电话。　[苹果发布记录](https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/)
+
+- **2017-10**　苹果介绍了设备怎样在本地辨认唤醒词。　[设备端唤醒词识别](https://machinelearning.apple.com/research/hey-siri)
+
+- **2019-07**　一名外包审核员向《卫报》讲述了因误唤醒而录下的私人谈话。　[《卫报》· Siri 录音审核员证言](https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings)
+
+- **2019-08**　苹果宣布默认不保留请求录音，用户可以主动选择提供样本。　[苹果隐私调整声明](https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [苹果发布记录](https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/)　事件经过 · 企业披露 · 已核对相关段落<br>
   苹果 2011 年 10 月 4 日的 iPhone 4S 公告，Siri 段落以回家后提醒打电话为例。
@@ -1322,6 +1396,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [苹果隐私调整声明](https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/)　后续影响 · 企业披露 · 已核对相关段落<br>
   苹果 2019 年 8 月 28 日声明，列出暂停人工评估、录音默认设置和自愿参与安排。
+
+- [《卫报》· Siri 录音审核员证言](https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings)　后续影响 · 新闻报道 · 已核对相关段落<br>
+  Hern，2019 年 7 月 26 日。报道分别记载匿名外包人员对误唤醒录音的描述和苹果回应。个人证言无法给出误录的总体比例。
 
 </details>
 
@@ -1366,12 +1443,25 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *经济变化*　仓库接到一笔订单后，几件商品可能分放在相隔很远的货架。亚马逊宣布以约 7.75 亿美元收购 Kiva Systems。它的机器人能钻进活动货架底下，把整架货物抬起来送到拣货员面前，取完货再把货架运走。
 
-**已经发生的影响**　在采用这种布局的仓库，员工可以在工位上等货架送来，负责挑选、核对和上架，机器人承担库区间的搬运。到 2025 年 6 月，亚马逊称已在全球部署第一百万台机器人。这个数字包括多种机型，无法直接折算成减少了多少岗位。
+**已经发生的影响**　2014 年，CBS 报道了加州特雷西仓库的变化。拣货员在工位等机器人把货架送来。一名员工说，干活更快了，跟同事聊天的机会也少了。2025 年发表的一项研究分析了美国 141 座亚马逊仓库在 2017 至 2020 年间的工伤记录。考虑员工人数、工时等差异后，与未使用机器人的仓库相比，使用机器人的仓库里，导致员工缺勤的工伤较少，需要临时调岗的工伤较多，工伤总数的差异没有达到统计显著。研究比较了两类仓库，无法单独判断某款机器人的作用。亚马逊 2025 年宣布部署了第 100 万台机器人。这个总数包括多种机型，无法换算成减少的岗位。
 
-**影响领域**　[就业](book/zh-CN/01-work.md#kiva) · [制造与体力劳动](book/zh-CN/14-labor.md#kiva) · [商业与创业](book/zh-CN/11-business.md#kiva)
+**影响领域**　[就业](book/zh-CN/01-work.md#kiva) · [制造与体力劳动](book/zh-CN/14-labor.md#kiva) · [商业与创业](book/zh-CN/11-business.md#kiva) · [医疗与寿命](book/zh-CN/05-health.md#kiva) · [人际关系](book/zh-CN/08-relations.md#kiva)
 
 <details>
-<summary>来源与核对说明 (3) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2012–2025</summary>
+
+- **2012-03**　亚马逊宣布收购 Kiva，机器人可以把货架搬到拣货员面前。　[亚马逊收购公告](https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc)
+
+- **2014-12**　CBS 采访的一名仓库员工说，拣货更快了，和同事聊天的机会也少了。　[CBS · 特雷西仓库探访](https://www.cbsnews.com/news/robots-help-amazon-fill-its-holiday-orders/)
+
+- **2025-04**　研究者比较 141 座仓库在 2017 至 2020 年的工伤记录。使用机器人的仓库里，需缺勤的工伤较少，需调岗的较多，工伤总数差异未达统计显著。　[ILR Review · 亚马逊仓库工伤研究](https://doi.org/10.1177/00197939251333754)
+
+- **2025-06**　亚马逊宣布已部署第 100 万台机器人。台数无法换算为裁员数。　[2025 年机器人部署数量](https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (5)</summary>
 
 - [亚马逊收购公告](https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc)　事件经过 · 企业披露 · 已核对相关段落<br>
   亚马逊 2012 年 3 月 19 日收购公告。约 7.75 亿美元为协议公布时的金额。
@@ -1381,6 +1471,12 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [2025 年机器人部署数量](https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model)　后续影响 · 企业披露 · 已核对相关段落<br>
   亚马逊机器人部门，2025 年 6 月 30 日。部署总量包含多类机器人，无法换算成裁员数。
+
+- [CBS · 特雷西仓库探访](https://www.cbsnews.com/news/robots-help-amazon-fill-its-holiday-orders/)　后续影响 · 新闻报道 · 已核对相关段落<br>
+  CBS News，2014 年 12 月 1 日。报道记录 Kiva 搬运货架的场景和员工 Rejinaldo Rosales 的个人感受，采访发生在亚马逊安排的媒体参观期间。
+
+- [ILR Review · 亚马逊仓库工伤研究](https://doi.org/10.1177/00197939251333754)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Burtch 等（2025），第 594 页与表 4。141 座仓库的报告并非每年齐全。表 4 分析每年工伤件数，控制员工人数、工时、仓库类型、州和年份。摘要与表 5 对应的正文对调岗增幅表述有差异，此处只列方向。
 
 </details>
 
@@ -1411,18 +1507,32 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　古德费洛等人提出生成对抗网络（GAN），让两个模型在反复交手中学习。以画肖像为例，一个模型试着生成新面孔，另一个拿到真实画作和生成图，练习分辨来源。前者利用后者的判断调整画法，后者也得不断寻找新的破绽。
 
-**已经发生的影响**　法国团体 Obvious 用约 1.5 万幅肖像画训练这类系统，制作了《埃德蒙·贝拉米》。2018 年 10 月，这幅作品在纽约佳士得以 43.25 万美元成交。画面右下角的签名是一段数学公式，拍卖行也向买家介绍了两个模型如何参与创作。
+**已经发生的影响**　法国团体 Obvious 称，他们用约 1.5 万幅肖像画训练系统，制作了《埃德蒙·贝拉米》。2018 年 10 月，这幅署名为数学公式的画在纽约佳士得以 43.25 万美元成交。创作的功劳该归谁？2020 年发表的一项实验让参与者读两种虚构的创作故事。一组读到艺术家指挥软件作画，另一组读到 AI 自己做决定。比起前一组，后一组给艺术家分配的奖金或罚款更少，给开发者分配的更多。
 
-**影响领域**　[艺术与版权](book/zh-CN/06-creation.md#gan) · [商业与创业](book/zh-CN/11-business.md#gan)
+**影响领域**　[艺术与版权](book/zh-CN/06-creation.md#gan) · [商业与创业](book/zh-CN/11-business.md#gan) · [人的价值](book/zh-CN/18-meaning.md#gan)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2014–2020</summary>
+
+- **2014-06**　论文介绍让生成和辨别图像的两个模型相互训练。　[生成对抗网络论文](https://arxiv.org/abs/1406.2661v1)
+
+- **2018-10**　一幅用这类方法生成的肖像在佳士得以 43.25 万美元成交。　[佳士得拍卖记录](https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1)
+
+- **2020**　实验发现，读者怎样理解软件的角色，会改变他们给艺术家和开发者分配的奖惩。　[iScience · 画作的功劳归谁](https://pmc.ncbi.nlm.nih.gov/articles/PMC7492988/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3)</summary>
 
 - [生成对抗网络论文](https://arxiv.org/abs/1406.2661v1)　事件经过 · 研究论文 · 仅核对摘要<br>
   Goodfellow 等，2014 年 6 月 10 日作者稿。摘要说明生成器与判别器的对抗训练。
 
 - [佳士得拍卖记录](https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1)　后续影响 · 企业披露 · 已核对相关段落<br>
   佳士得 2018 年拍卖回顾及创作团队访谈。成交额来自拍卖行，训练画作数量由团队自述。
+
+- [iScience · 画作的功劳归谁](https://pmc.ncbi.nlm.nih.gov/articles/PMC7492988/)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Epstein 等，2020 年。引言交代拍卖背景，实验二图 5、6 比较责任判断与奖惩分配。参与者评判的是虚构故事，未参与拍卖分账。
 
 </details>
 
@@ -1453,18 +1563,30 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　训练神经网络需要反复计算模型错了多少，再调整内部参数。谷歌把处理这类计算的 TensorFlow 软件开源，外部团队可以查看和修改代码。开发者能在这个共同基础上试验自己的模型，省下从头编写底层计算程序的工夫。
 
-**已经发生的影响**　谷歌在公告中以按画面内容搜索旧照片为例，说明机器学习的日常用途。支付平台 PayPal 则用 TensorFlow 训练模型，识别随时间变化的欺诈交易模式。据 TensorFlow 项目公布的案例，PayPal 拦截欺诈交易的准确性有所提高。
+**已经发生的影响**　支付平台 PayPal 用 TensorFlow 训练模型，识别不断变化的欺诈交易。据 TensorFlow 项目公布的案例，PayPal 拦截欺诈交易的准确性有所提高。天文学家也用上了同一套软件。2022 年，中国科学院国家天文台等机构的研究人员报告，他们用 TensorFlow 和 Keras 处理模拟的射电望远镜图像，让程序在一张图中同时找出天体的位置、判断它们的类别。
 
 **影响领域**　[科学研究](book/zh-CN/13-research.md#tensorflow) · [商业与创业](book/zh-CN/11-business.md#tensorflow) · [隐私与公共安全](book/zh-CN/10-trust.md#tensorflow)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2015–2022</summary>
+
+- **2015-11**　谷歌开放了训练机器学习模型的软件。　[谷歌开源公告](https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/)
+
+- **2022**　天文学家用它在模拟射电图像中定位天体并判断类别。　[MNRAS · 从射电望远镜模拟图像中寻找天体](https://doi.org/10.1093/mnras/stac281)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3)</summary>
 
 - [谷歌开源公告](https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/)　事件与影响 · 企业披露 · 已核对相关段落<br>
   谷歌 2015 年 11 月的开源公告，举出照片搜索等应用。
 
 - [TensorFlow 应用案例](https://www.tensorflow.org/about/case-studies)　后续影响 · 企业披露 · 已核对相关段落<br>
   TensorFlow 案例页的 PayPal 条目称欺诈识别改善，未给出独立评测。
+
+- [MNRAS · 从射电望远镜模拟图像中寻找天体](https://doi.org/10.1093/mnras/stac281)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Yu 等，2022 年。第 2 节介绍平方公里阵列望远镜数据挑战赛的模拟图像，第 4 节说明用 Keras 和 TensorFlow 实现模型。
 
 </details>
 
@@ -1571,6 +1693,15 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[农业、能源与环境](book/zh-CN/15-climate.md#data-centre-cooling) · [商业与创业](book/zh-CN/11-business.md#data-centre-cooling)
 
 <details>
+<summary>历年资料 · 2016–2018</summary>
+
+- **2016-07**　团队报告测试期间制冷用电最多下降 40%。这一数字只涉及制冷。　[DeepMind 现场测试](https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/)
+
+- **2018-08**　团队报告部分机房已由系统直接调节设备，操作员监督。　[DeepMind · 2018 年后续部署](https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/)
+
+</details>
+
+<details>
 <summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
 
 - [DeepMind 现场测试](https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/)　事件与影响 · 企业披露 · 已核对相关段落<br>
@@ -1587,18 +1718,32 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　同一时刻打开 YouTube，两位用户看到的视频往往不同。平台团队公开了其中的两步做法。第一个神经网络根据观看记录等线索，从海量视频中挑出一小批候选。第二个网络再给候选视频打分，决定哪些排在前面。
 
-**已经发生的影响**　到 2021 年，YouTube 称推荐带来的观看量已超过频道订阅或搜索。创作者由此可以接触从未订阅自己频道的观众。平台还通过问卷询问用户看完后是否满意，同一段视频吸引了多少点击只是决定它能否继续被推荐的因素之一。
+**已经发生的影响**　到 2021 年，YouTube 称推荐带来的观看量已超过频道订阅或搜索。推荐会把观众带向哪些视频？一项 2023 年发表的研究分析了 1,181 名美国参与者在 2020 年下半年的电脑浏览记录。研究者估计，7.3% 的参与者曾顺着推荐看到被研究者归为“另类”或“极端主义”频道的视频。这类点击只占全部视频访问的 0.17%。研究没有覆盖手机观看，也无法从点击判断观众的立场是否改变。
 
 **影响领域**　[信息与真实性](book/zh-CN/07-information.md#feeds) · [商业与创业](book/zh-CN/11-business.md#feeds)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2016–2023</summary>
+
+- **2016-09**　YouTube 团队介绍怎样挑出候选视频，再按预期观看情况排序。　[YouTube · 推荐系统论文](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)
+
+- **2021**　平台说，推荐带来的观看量超过订阅或搜索。　[YouTube · 观看来源](https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/)
+
+- **2023**　研究者分析 2020 年的电脑浏览记录。约 7.3% 的样本用户曾通过推荐访问被归为“另类”或“极端主义”的频道视频。　[Science Advances · 推荐之后，用户看了什么](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3)</summary>
 
 - [YouTube · 推荐系统论文](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)　事件经过 · 研究论文 · 仅核对摘要<br>
   Covington 等，RecSys 2016 摘要。团队说明候选生成和排序两阶段。
 
 - [YouTube · 观看来源](https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/)　后续影响 · 企业披露 · 已核对相关段落<br>
   YouTube，2021 年。平台自行比较推荐、订阅和搜索带来的观看量，并说明满意度调查。
+
+- [Science Advances · 推荐之后，用户看了什么](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121/)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Chen 等，2023 年。研究期为 2020 年 7 月 21 日至 12 月 31 日。结果部分逐步筛选的第一项按人数和访问次数分别计算加权比例，包含已订阅者。频道类别沿用论文定义。
 
 </details>
 
@@ -1608,18 +1753,32 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　一个词有几种意思，选哪一种往往要读完整句话。谷歌把英语与中文、法语等八种语言之间的双向翻译换成神经网络。新系统会结合整句话的语境选择译法，减少过去先把句子切成短语、再逐段拼接时出现的生硬表达。
 
-**已经发生的影响**　首批切换的语言组合已覆盖当时超过 35% 的谷歌翻译请求。此后，谷歌又引入其他语言模型。2024 年，服务一次新增粤语、沃洛夫语等 110 种语言，更多读者可以直接把外文资料译成自己的母语。不同语言的翻译质量仍需分别检验。
+**已经发生的影响**　据谷歌统计，首批切换的语言对覆盖了当时超过 35% 的请求。译文的可靠性因语言而异。2019 年发表的一项研究用[谷歌翻译](#google-translate)处理了 100 份英文急诊出院说明。译者把译文译回英语，临床人员核对了其中的 647 句话，评定西班牙语译文有 92% 准确，中文有 81% 准确。2024 年谷歌一次新增粤语、沃洛夫语等 110 种语言。早先的测试不能说明这些新语种译得怎样。
 
-**影响领域**　[信息与真实性](book/zh-CN/07-information.md#translation) · [人际关系](book/zh-CN/08-relations.md#translation)
+**影响领域**　[信息与真实性](book/zh-CN/07-information.md#translation) · [人际关系](book/zh-CN/08-relations.md#translation) · [医疗与寿命](book/zh-CN/05-health.md#translation)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2016–2024</summary>
+
+- **2016-11**　谷歌称，首批改用神经网络的语种组合已覆盖超过 35% 的翻译请求。　[谷歌 · 2016 年上线记录](https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/)
+
+- **2019-02**　一项对急诊出院说明的测试发现，647 句中西班牙语译文有 92% 准确，中文有 81% 准确。　[JAMA Internal Medicine · 急诊出院说明的翻译](https://pmc.ncbi.nlm.nih.gov/articles/PMC6450297/)
+
+- **2024-06**　谷歌新增 110 种语言。既往的急诊测试无法说明新增语种的准确度。　[谷歌 · 2024 年语种扩展](https://blog.google/products/translate/google-translate-new-languages-2024/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3)</summary>
 
 - [谷歌 · 2016 年上线记录](https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/)　事件与影响 · 企业披露 · 已核对相关段落<br>
   谷歌 2016 年 11 月 15 日上线公告。八个语言对覆盖逾 35% 的请求，比例按请求量计算。
 
 - [谷歌 · 2024 年语种扩展](https://blog.google/products/translate/google-translate-new-languages-2024/)　后续影响 · 企业披露 · 已核对相关段落<br>
   谷歌翻译团队，2024 年 6 月 27 日。新增 110 种语言的名单及举例，未逐项报告译文质量。
+
+- [JAMA Internal Medicine · 急诊出院说明的翻译](https://pmc.ncbi.nlm.nih.gov/articles/PMC6450297/)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Khoong 等，2019 年 2 月 25 日。方法及表 1。译者把译文译回英语，由临床人员核对句意。西班牙语准确 594 句，中文准确 522 句。样本特意多选了涉及用药变化和常见主诉的材料。
 
 </details>
 
@@ -1785,6 +1944,15 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[隐私与公共安全](book/zh-CN/10-trust.md#gdpr-decisions) · [法律与公平](book/zh-CN/16-power.md#gdpr-decisions)
 
 <details>
+<summary>历年资料 · 2018–2023</summary>
+
+- **2018-05**　欧盟条例开始适用，原则上限制完全自动化的重大个人决定。　[欧盟公报 · 第 22 条](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) · [欧盟委员会适用日期](https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en)
+
+- **2023-12**　欧盟法院明确，银行将信用评分当作决定性依据时，生成评分也可能受到限制。　[欧盟法院征信评分判决](https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230186en.pdf)
+
+</details>
+
+<details>
 <summary>来源与核对说明 (4)</summary>
 
 - [欧盟公报 · 第 22 条](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)　事件与影响 · 官方文件或统计 · 已核对相关段落 · 同源组 1<br>
@@ -1807,12 +1975,21 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　读到“他在银行门口等人”，人会根据前后文理解“行”字。谷歌研究者发表 BERT 论文，让模型在训练时反复做类似的填空题。遮住句中一部分词，再让它同时参考空白左右的信息猜出缺词，从中学习词与词之间的关系。
 
-**已经发生的影响**　2019 年，谷歌用一条签证查询展示这种能力。用户问的是巴西人去美国是否要签证，旧系统却返回了美国人去巴西的资料。BERT 判断出介词 to 表示的旅行方向后，搜索结果指向了正确的目的地。到 2020 年，谷歌称几乎所有英语搜索都已用到 BERT。
+**已经发生的影响**　2019 年，谷歌用一条签证查询演示搜索结果的变化。用户问巴西人去美国是否要签证，旧系统却返回了美国人去巴西的资料。BERT 借助介词 to 判断出旅行方向，返回了正确目的地的信息。到 2020 年，谷歌称几乎所有英语搜索都用上了 BERT。同年，研究人员把用医学文献继续训练的 BioBERT 用在新冠论文搜索工具 Neural Covidex 中，帮读者在搜索结果里找出值得细读的句子。
 
-**影响领域**　[信息与真实性](book/zh-CN/07-information.md#bert)
+**影响领域**　[信息与真实性](book/zh-CN/07-information.md#bert) · [科学研究](book/zh-CN/13-research.md#bert)
 
 <details>
-<summary>来源与核对说明 (3) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2019–2020</summary>
+
+- **2019**　谷歌展示了一个案例。系统能分清查询签证的旅客往哪个国家走。　[谷歌签证查询示例](https://blog.google/products/search/search-language-understanding-bert/)
+
+- **2020**　谷歌称几乎所有英语查询都已用上 BERT。另一支团队用 BioBERT 在新冠论文检索结果里标出相关句子。　[谷歌 2020 年使用范围](https://blog.google/products/search/search-on/) · [ACL · 新冠论文搜索工具 Neural Covidex](https://aclanthology.org/2020.nlpcovid19-acl.2.pdf)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (5)</summary>
 
 - [BERT 原始论文](https://arxiv.org/abs/1810.04805v2)　事件经过 · 研究论文 · 仅核对摘要<br>
   Devlin 等，2018 年 10 月 11 日首发，2019 年 v2 摘要。解释如何同时使用左右文。
@@ -1822,6 +1999,12 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [谷歌 2020 年使用范围](https://blog.google/products/search/search-on/)　后续影响 · 企业披露 · 已核对相关段落<br>
   谷歌 2020 年搜索公告，BERT 的覆盖范围按英语查询计算。
+
+- [Bioinformatics · 从 BERT 到 BioBERT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703786/)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Lee 等，2019 年在线发表。图 1 及配套说明记录团队如何从 BERT 的已有参数出发，继续用医学论文摘要和全文训练。
+
+- [ACL · 新冠论文搜索工具 Neural Covidex](https://aclanthology.org/2020.nlpcovid19-acl.2.pdf)　后续影响 · 研究论文 · 仅核对摘要<br>
+  Zhang 等，2020 年。会议长摘要第 1 页载明，BioBERT 用来突出显示句子，搜索结果的重新排序另由 T5 完成。
 
 </details>
 
@@ -1902,12 +2085,23 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　听障人士和别人面对面交谈时，可以看对方的口型，也可以看手机把语音转成的文字。人名和专业词汇常常难以准确转写。谷歌更新安卓应用“实时转写”，让用户把常用词加进词表，还能设置手机在听见有人叫自己名字时振动。
 
-**已经发生的影响**　疫情期间，口罩遮住了说话者的嘴，读唇变得困难。听障用户向谷歌讲述了自己怎样靠手机字幕听懂医生的说明、和家人交谈。谷歌报告，到 2022 年 3 月，整款应用每天已有超过一百万人使用。这个人数包含早期功能的使用者。
+**已经发生的影响**　疫情期间，口罩遮住了说话者的嘴。听障用户向谷歌讲述了怎样靠手机字幕听懂医生的说明、和家人交谈。谷歌称，到 2022 年 3 月，整款应用每天已有超过一百万人使用。同年发表的一项荷兰语测试揭示了限制。安卓“实时转写”在四款应用中表现靠前，但要让它把一半的测试句子完整转写正确，说话声必须明显盖过背景噪声。
 
 **影响领域**　[人际关系](book/zh-CN/08-relations.md#live-transcribe) · [医疗与寿命](book/zh-CN/05-health.md#live-transcribe)
 
 <details>
-<summary>来源与核对说明 (3) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2020–2022</summary>
+
+- **2020-05**　安卓增加自定义词汇和听到名字后振动的选项。　[安卓功能更新](https://blog.google/products-and-platforms/platforms/android/accessibility-updates-help-tech-work-everyone/)
+
+- **2020-06**　一个家庭讲述了在医院怎样用字幕核对谈话。　[疫情期间的家庭探访](https://blog.google/company-news/inside-google/googlers/family-live-transcribe-covid-19/)
+
+- **2022**　荷兰语实验发现，即使表现较好的应用，也需要人声显著盖过噪声才能完整转对半数句子。　[Frontiers in Digital Health · 噪声中的字幕测试](https://pmc.ncbi.nlm.nih.gov/articles/PMC8889114/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [安卓功能更新](https://blog.google/products-and-platforms/platforms/android/accessibility-updates-help-tech-work-everyone/)　事件经过 · 企业披露 · 已核对相关段落<br>
   谷歌，2020-05-21。Live Transcribe 更新清单列出自定义词表和姓名振动提醒。
@@ -1918,6 +2112,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 - [疫情期间的家庭探访](https://blog.google/company-news/inside-google/googlers/family-live-transcribe-covid-19/)　后续影响 · 企业披露 · 已核对相关段落<br>
   谷歌，2020-06-12。受访家庭讲述就医时核对字幕的经历，无法代表所有用户。
 
+- [Frontiers in Digital Health · 噪声中的字幕测试](https://pmc.ncbi.nlm.nih.gov/articles/PMC8889114/)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Pragt 等，2022 年。方法和图 4。荷兰语句子测试以一半句子转写正确为门槛，表现最好的应用也需要约 8 至 9 分贝的信噪比。未测试姓名提醒。
+
 </details>
 
 <a name="gpt-3"></a>
@@ -1926,12 +2123,23 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　过去，要让一个语言模型做好特定工作，研究者常要再用这类任务的样本训练它。GPT-3 论文展示了另一种办法。比如，先在输入中列出几组原文和译文，再写下一句新原文，同一个模型就能照着例子翻译，无须为这次任务重新训练。
 
-**已经发生的影响**　2020 年 6 月，OpenAI 开始向开发者提供调用模型的接口。搜索服务商 Algolia 用它理解提问，把读者引到回答问题的具体段落。到 2021 年 3 月，OpenAI 报告使用 GPT-3 的应用超过 300 个，团队可以把这些功能接入自己的产品，省去从头训练模型的开支。
+**已经发生的影响**　2020 年 6 月，OpenAI 开始向开发者提供调用模型的接口。搜索服务商 Algolia 用它把读者引到回答问题的段落。到 2021 年 3 月，OpenAI 报告使用 GPT-3 的应用超过 300 个。人们怎样使用这类工具？2022 年公布的 CoAuthor 研究记录了 63 人的 1,445 次英文写作过程。他们可以向 GPT-3 请求续写，采纳、修改或放弃建议。按每次写作取平均，终稿中有 72.6% 的文字由参与者自己写出。
 
-**影响领域**　[商业与创业](book/zh-CN/11-business.md#gpt-3) · [科学研究](book/zh-CN/13-research.md#gpt-3)
+**影响领域**　[商业与创业](book/zh-CN/11-business.md#gpt-3) · [科学研究](book/zh-CN/13-research.md#gpt-3) · [艺术与版权](book/zh-CN/06-creation.md#gpt-3)
 
 <details>
-<summary>来源与核对说明 (4) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2020–2022</summary>
+
+- **2020-06**　开发者可以申请通过接口使用 GPT-3。　[OpenAI · 接口发布](https://openai.com/index/openai-api/)
+
+- **2021-03**　OpenAI 报告使用 GPT-3 的应用超过 300 个。　[OpenAI · 2021 年应用数据](https://openai.com/index/gpt-3-apps/)
+
+- **2022**　在 1,445 次英文写作中，参与者平均自己写了终稿中 72.6% 的文字。　[CHI · 人与 GPT-3 合写的过程](https://cs.stanford.edu/~minalee/pdf/chi2022-coauthor.pdf)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (5)</summary>
 
 - [NeurIPS · 正式论文](https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html)　事件经过 · 研究论文 · 仅核对摘要 · 同源组 1<br>
   同一论文的 NeurIPS 2020 会议版。摘要说明用文本示例指定任务，无须更新模型参数。
@@ -1944,6 +2152,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [OpenAI · 2021 年应用数据](https://openai.com/index/gpt-3-apps/)　后续影响 · 企业披露 · 已核对相关段落<br>
   OpenAI，2021 年 3 月。开头统计应用数，Algolia 案例介绍如何定位答案。
+
+- [CHI · 人与 GPT-3 合写的过程](https://cs.stanford.edu/~minalee/pdf/chi2022-coauthor.pdf)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Lee 等，2022 年。第 4 节、表 3。通过众包平台招募的参与者写了 830 篇故事和 615 篇议论文。72.6% 衡量终稿文字来源，另一个数字 72.3% 衡量建议采纳率。
 
 </details>
 
@@ -1960,13 +2171,24 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[就业](book/zh-CN/01-work.md#support) · [经济发展](book/zh-CN/12-economy.md#support)
 
 <details>
+<summary>历年资料 · 2023–2025</summary>
+
+- **2023**　2020 年开始试用。早期工作论文分析了 5,179 名客服，报告每小时解决的问题平均增加 14%。　[NBER · 早期工作稿](https://www.nber.org/papers/w31161)
+
+- **2024-11**　同一研究的修订稿把分析人数改为 5,172 人，估计增幅改为 15%。　[研究工作稿 §3、§4](https://arxiv.org/pdf/2304.11771v2)
+
+- **2025-02**　期刊版沿用修订值。较少经验的客服进步更明显。研究没有估计工资涨幅。　[QJE · 客服研究](https://doi.org/10.1093/qje/qjae044)
+
+</details>
+
+<details>
 <summary>来源与核对说明 (3)</summary>
 
 - [QJE · 客服研究](https://doi.org/10.1093/qje/qjae044)　事件与影响 · 研究论文 · 已核对相关段落 · 同源组 1<br>
-  同一研究的 2025 年期刊版。表 I 列出 5,172 名客服，摘要报告每小时解决问题数平均提高 15%。
+  同一研究的期刊版，2025 年 2 月 4 日在线发表。表 I 列出 5,172 名客服，摘要报告每小时解决问题数平均提高 15%。
 
 - [研究工作稿 §3、§4](https://arxiv.org/pdf/2304.11771v2)　事件与影响 · 工作稿或预印本 · 已核对相关段落 · 同源组 1<br>
-  Brynjolfsson 等，2024 年 11 月第 2 版。第 4.1.1 节记载 2020 年 8 月的小规模试验。
+  Brynjolfsson 等，2024 年 11 月 6 日第 2 版。第 4.1.1 节记载 2020 年 8 月的小规模试验。摘要已报告 5,172 人和 15%。
 
 - [NBER · 早期工作稿](https://www.nber.org/papers/w31161)　后续影响 · 工作稿或预印本 · 仅核对摘要 · 同源组 1<br>
   2023 年第 31161 号工作论文摘要列出 5,179 人和 14%。正文数字以同一研究的期刊版为准。
@@ -2000,6 +2222,17 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **已经发生的影响**　2023 年发表的结果显示，按时间浏览的用户在平台上花的时间更短、活动更少，却在两个平台上都看到了更多政治内容和来源不可靠的内容。三个月里，研究者没有测出他们的政治知识或政治立场分化程度发生显著变化。《科学》在 2024 年 12 月和 2026 年 3 月两次刊登勘误。上述概述依据可查的论文摘要，两次更正涉及的具体指标仍待逐项核对。
 
 **影响领域**　[信息与真实性](book/zh-CN/07-information.md#meta-feeds) · [思考能力](book/zh-CN/04-thinking.md#meta-feeds)
+
+<details>
+<summary>历年资料 · 2023–2026</summary>
+
+- **2023**　2020 年美国大选实验的论文报告，改用时间排序后用户在平台上的时间缩短，政治立场分化未测出显著变化。　[Science · 2020 年美国大选实验](https://doi.org/10.1126/science.abp9364)
+
+- **2024-12**　《科学》登记了第一份勘误。题录没有说明哪些指标受影响。　[《科学》勘误 · 2024-12](https://doi.org/10.1126/science.adu8261)
+
+- **2026-03**　期刊再发勘误。两次更正的具体内容仍待核对。　[《科学》勘误 · 2026-03](https://doi.org/10.1126/science.aeh2575)
+
+</details>
 
 <details>
 <summary>来源与核对说明 (4) · 影响证据仅核到摘要</summary>
@@ -2048,18 +2281,35 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　用关键词搜图时，搜到的是别人已经制作并上传的图像。OpenAI 的 DALL·E 学习了大量图片和文字说明之间的对应关系，能根据一句新描述生成画面。研究团队展示了怎样让物品呈现人的神态，或把日常生活里很少同时出现的事物放进一幅图中。
 
-**已经发生的影响**　到 2022 年 9 月，OpenAI 取消了后续版本 DALL·E 2 的试用等候名单。据公司统计，当时逾 150 万名用户每天合计生成超过 200 万张图片，使用者包括艺术指导、作家和建筑师。这些数字记录了创作尝试的规模，无法说明有多少图片进入了出版物或商业项目。
+**已经发生的影响**　2022 年 6 月，《Cosmopolitan》的编辑与数字艺术家 Karen X. Cheng、OpenAI 团队一起用 DALL·E 2 制作封面。他们反复改写描述，最后选定一幅女宇航员走在火星上的画面。创意总监亲自排上刊名和标题。9 月，OpenAI 取消试用等候名单，称超过 150 万名用户每天合计生成逾 200 万张图片。一项 2023 年发表的研究则发现，要求模型描绘八个专科的外科医生时，DALL·E 2 生成的 800 张图片中，评审员判为女性的占 15.9%。这个比例接近美国相应专科的主治及以上医师群体，却低于在训医师中的女性比例（35.8%）。
 
-**影响领域**　[艺术与版权](book/zh-CN/06-creation.md#dalle) · [商业与创业](book/zh-CN/11-business.md#dalle)
+**影响领域**　[艺术与版权](book/zh-CN/06-creation.md#dalle) · [商业与创业](book/zh-CN/11-business.md#dalle) · [法律与公平](book/zh-CN/16-power.md#dalle)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2021–2023</summary>
+
+- **2021-01**　研究团队展示了如何按文字描述组合出新画面。　[OpenAI · DALL·E](https://openai.com/index/dall-e/)
+
+- **2022-06**　《Cosmopolitan》披露了编辑和艺术家怎样与 OpenAI 合作用 DALL·E 2 制作封面。　[Cosmopolitan · 封面的制作过程](https://www.cosmopolitan.com/lifestyle/a40314356/dall-e-2-artificial-intelligence-cover/)
+
+- **2023-11**　在 800 张生成的外科医生图像中，评审判为女性的占 15.9%。　[JAMA Surgery · 模型画出的外科医生](https://pmc.ncbi.nlm.nih.gov/articles/PMC10782243/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [OpenAI · DALL·E](https://openai.com/index/dall-e/)　事件经过 · 企业披露 · 已核对相关段落<br>
   OpenAI，2021 年 1 月 5 日。示例展示如何按文字描述组合图像元素。
 
 - [OpenAI · 2022 年使用量](https://openai.com/index/dall-e-now-available-without-waitlist/)　后续影响 · 企业披露 · 已核对相关段落<br>
   OpenAI，2022 年 9 月。取消等候名单公告列出活跃用户和每天生成的图片数。
+
+- [Cosmopolitan · 封面的制作过程](https://www.cosmopolitan.com/lifestyle/a40314356/dall-e-2-artificial-intelligence-cover/)　后续影响 · 新闻报道 · 已核对相关段落<br>
+  Liu，2022 年 6 月 21 日。杂志自述与 OpenAI 的合作，交代封面选图和版面设计。此个案无法验证平台用户总数。
+
+- [JAMA Surgery · 模型画出的外科医生](https://pmc.ncbi.nlm.nih.gov/articles/PMC10782243/)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Ali 等，2023 年 11 月 15 日在线发表。表 1 比较八个专科的生成图像与美国医师统计。DALL·E 2 每个专科生成 100 张图片，评审员依据外观分类。美国两组女性比例分别为 14.7% 和 35.8%。
 
 </details>
 
@@ -2098,6 +2348,15 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **编者对照**　到 2025 年，[一项开源项目实验](#metr)把计时范围扩大到开发者在自己长期维护的项目里完成真实任务的全过程。允许使用 AI 时，平均用时反而增加了 19%。两次实验的工具、人员和任务都不同，不能据此判断同一款工具变慢了。
 
 **影响领域**　[就业](book/zh-CN/01-work.md#copilot) · [经济发展](book/zh-CN/12-economy.md#copilot)
+
+<details>
+<summary>历年资料 · 2021–2023</summary>
+
+- **2021-06**　GitHub 演示了补全整行代码和整段函数。　[GitHub · 技术预览](https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/)
+
+- **2023-02**　一项实验要求从头写一个简单服务器，使用 Copilot 的一组完成任务平均快了 55.8%。　[Peng 等 · 对照实验](https://arxiv.org/abs/2302.06590v1)
+
+</details>
 
 <details>
 <summary>来源与核对说明 (2) · 影响证据仅核到摘要</summary>
@@ -2307,13 +2566,32 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[就业](book/zh-CN/01-work.md#chatgpt) · [商业与创业](book/zh-CN/11-business.md#chatgpt) · [信息与真实性](book/zh-CN/07-information.md#chatgpt)
 
 <details>
-<summary>来源与核对说明 (2) · 影响证据仅核到摘要</summary>
+<summary>历年资料 · 2022–2025</summary>
+
+- **2022-11**　公众可以通过连续对话试用 ChatGPT。　[OpenAI · 发布记录](https://openai.com/index/chatgpt/)
+
+- **2024-08**　工作论文报告，ChatGPT 上线后八个月，某平台易自动化的写作和编程任务发帖量相对手工技能类下降 21%。　[CESifo · 2024 年工作论文](https://www.ifo.de/DocDL/cesifo1_wp11276.pdf)
+
+- **2025-09**　研究者分析 150 万段对话，发现消费版样本中约七成消息与工作无关。　[NBER · 使用调查工作论文](https://www.nber.org/papers/w34255)
+
+- **2025-10**　同一项自由职业平台研究收入期刊，沿用了 21% 的估计。这个数字衡量的是发帖量。　[Management Science · 自由职业平台](https://doi.org/10.1287/mnsc.2024.05420)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [OpenAI · 发布记录](https://openai.com/index/chatgpt/)　事件经过 · 企业披露 · 已核对相关段落<br>
   OpenAI，2022 年 11 月 30 日。研究预览公告说明免费开放及多轮对话。
 
-- [Management Science · 自由职业平台](https://doi.org/10.1287/mnsc.2024.05420)　后续影响 · 研究论文 · 仅核对摘要<br>
+- [Management Science · 自由职业平台](https://doi.org/10.1287/mnsc.2024.05420)　后续影响 · 研究论文 · 仅核对摘要 · 同源组 2<br>
   Demirci 等，2025 年卷。摘要中的 21% 比较单一平台上两类任务的发帖量，观察期八个月。
+
+- [NBER · 使用调查工作论文](https://www.nber.org/papers/w34255)　后续影响 · 工作稿或预印本 · 仅核对摘要<br>
+  Chatterji 等，2025 年 9 月，第 34255 号工作论文。同一研究的摘要说明消费版消息分类与非工作用途占比的变化。
+
+- [CESifo · 2024 年工作论文](https://www.ifo.de/DocDL/cesifo1_wp11276.pdf)　后续影响 · 工作稿或预印本 · 已核对相关段落 · 同源组 2<br>
+  Demirci 等，2024 年 8 月第 11276 号。封面、第 3 页摘要及表 1。工作稿中已报告八个月内发帖量的相对变化。
 
 </details>
 
@@ -2390,6 +2668,15 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **已经发生的影响**　据 OpenAI 的技术报告，GPT-4 在模拟美国统一律师资格考试中得到 298 分（满分 400 分），按团队的估算约处于前 10%。报告也记录了它编造事实和推理出错的情况。同年秋季，[土耳其一所高中](#math-tutors)把 GPT-4 用于数学辅导。研究人员改用学生独立考试的表现来衡量效果，考查模型能答对多少题之外的另一个问题。
 
 **影响领域**　[教育与学习](book/zh-CN/03-expertise.md#gpt-4) · [思考能力](book/zh-CN/04-thinking.md#gpt-4)
+
+<details>
+<summary>历年资料 · 2023–2025</summary>
+
+- **2023-03**　OpenAI 发布 GPT-4，展示了模型在模拟专业考试中的表现。　[OpenAI · GPT-4 发布](https://openai.com/index/gpt-4-research/)
+
+- **2025**　土耳其课堂试验显示，使用普通助手的学生练习得分更高，撤掉工具后考试得分却比对照组低 17%。　[PNAS · 课堂随机试验](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)
+
+</details>
 
 <details>
 <summary>来源与核对说明 (3)</summary>
@@ -2480,15 +2767,27 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　让产品回答客户问题，开发团队可以把问题发给外部模型服务，也可以自己运行模型。Meta 公开了 Llama 2 训练后得到的模型权重和示例代码，既有通用版本，也有专为对话调整的版本。符合许可条款的团队可以下载并用于商业产品。
 
-**已经发生的影响**　微软将 Llama 2 列入 Azure 模型目录，同时支持开发者在 Windows 电脑上运行。亚马逊云服务等平台也开始提供模型。由此，同一家企业可以用同一组模型比较两种安排，自己准备设备和维护软件，或按需租用其他公司的算力。
+**已经发生的影响**　微软和亚马逊都提供了云端运行渠道，团队也可以下载模型自行调试。2025 年，法国研究者发表了一项对比试验。他们用波尔多大学医院的 3,000 份急诊记录检验三种经过微调的模型。对含有身份信息的记录，只有删净全部标注的身份信息才算成功。Llama 2 7B 的成功率为 68.88%，Mistral 7B 为 93.26%。即使在本地处理病历，研究者仍要检查模型漏掉了哪些个人信息。
 
-**影响领域**　[商业与创业](book/zh-CN/11-business.md#llama-2)
+**影响领域**　[商业与创业](book/zh-CN/11-business.md#llama-2) · [隐私与公共安全](book/zh-CN/10-trust.md#llama-2)
 
 <details>
-<summary>来源与核对说明 (1) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2023–2025</summary>
+
+- **2023-07**　Meta 开放模型权重，允许团队在许可范围内自行运行。　[Meta · Llama 2](https://about.fb.com/news/2023/07/llama-2/)
+
+- **2025**　法国医院病历测试中，含身份信息的记录有 68.88% 被微调后的 Llama 2 7B 清除了全部标注的个人信息。　[JMIR AI · 法国急诊记录脱敏测试](https://ai.jmir.org/2025/1/e57828/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (2)</summary>
 
 - [Meta · Llama 2](https://about.fb.com/news/2023/07/llama-2/)　事件与影响 · 企业披露 · 已核对相关段落<br>
   Meta，2023 年 7 月。公告说明商业用途以及 Azure、Windows 和其他平台的部署选项。
+
+- [JMIR AI · 法国急诊记录脱敏测试](https://ai.jmir.org/2025/1/e57828/)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Dorémus 等，2025。见方法中的整份记录指标与表 3。分母为含身份信息的记录，只有全部清除才计为成功。结果限于这组模型和数据。
 
 </details>
 
@@ -2579,7 +2878,16 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[就业](book/zh-CN/01-work.md#writers) · [收入与差距](book/zh-CN/02-income.md#writers) · [艺术与版权](book/zh-CN/06-creation.md#writers) · [法律与公平](book/zh-CN/16-power.md#writers)
 
 <details>
-<summary>来源与核对说明 (3)</summary>
+<summary>历年资料 · 2023–2026</summary>
+
+- **2023-09**　协议保护接手特定 AI 初稿的编剧按首位编剧计酬。　[协议原文 · 第 72 条](https://www.wga.org/uploadedfiles/contracts/2023_MBA_MOA.pdf)
+
+- **2026-04**　新协议备忘录加入特定训练授权的通知和会谈条款，未自动赋予每名编剧分成。　[WGA · 协议备忘录第 30 页](https://www.wga.org/uploadedfiles/contracts/2026_mba_moa.pdf#page=30)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [协议原文 · 第 72 条](https://www.wga.org/uploadedfiles/contracts/2023_MBA_MOA.pdf)　事件与影响 · 原始档案 · 已核对相关段落 · 同源组 1<br>
   2023 年协议备忘录第 25 项增订第 72 条。参见 B、C 款关于作者资格、披露、报酬和署名的约定。
@@ -2589,6 +2897,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [美国编剧工会 · 权利说明](https://www.wga.org/contracts/know-your-rights/artificial-intelligence)　后续影响 · 原始档案 · 已核对相关段落 · 同源组 1<br>
   编剧工会的权利说明以首位编剧与改稿费为例，解释同一份协议的计酬办法。
+
+- [WGA · 协议备忘录第 30 页](https://www.wga.org/uploadedfiles/contracts/2026_mba_moa.pdf#page=30)　后续影响 · 原始档案 · 已核对相关段落<br>
+  2026-04-04 协议备忘录第 30 页第 15 项，修改基本协议第 72 条 G.2 款。通知条件和协商权见原文。
 
 </details>
 
@@ -2802,17 +3113,29 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　早期 ChatGPT 语音对话要经过三道工序。一个模型把声音变成文字，另一个写出回答，第三个再把文字念出来。语气和背景声在第一步就容易丢失。OpenAI 展示的 GPT-4o 可以用同一个模型处理声音、图像和文字，直接接收说话时的声音信息。
 
-**已经发生的影响**　实际开放分成了几步。ChatGPT 免费用户开始获得文字和图像理解功能，可以把一张图和问题一起交给模型。开发者也能通过接口调用这两种能力。发布会上展示的新语音模式另行分批推出，因此当时普通用户能用到的功能与演示有时间差。
+**已经发生的影响**　免费用户开始能把图片和问题一起交给 ChatGPT，新语音模式随后分批开放。2025 年，一项教学试验用其他工具把教材插图制成能用手摸的凸线图，再用 GPT-4o 生成文字说明。四名盲人或低视力参与者试用后认可这种组合，其中一人表示还需要练习或协助。试验没有单独测出 GPT-4o 对学习的贡献。
 
 **潜在影响（编者推断）**　如果语音交互在嘈杂环境和不同口音下也能稳定工作，打字有困难的人可能更容易通过口述提问、澄清歧义和使用数字服务。
 
-**影响领域**　[信息与真实性](book/zh-CN/07-information.md#gpt-4o) · [人际关系（待观察）](book/zh-CN/08-relations.md#gpt-4o)
+**影响领域**　[信息与真实性](book/zh-CN/07-information.md#gpt-4o) · [教育与学习](book/zh-CN/03-expertise.md#gpt-4o) · [人际关系（待观察）](book/zh-CN/08-relations.md#gpt-4o)
 
 <details>
-<summary>来源与核对说明 (1) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2024–2025</summary>
+
+- **2024-05**　ChatGPT 免费用户开始获得图文问答。语音功能另行开放。　[OpenAI · GPT-4o](https://openai.com/index/hello-gpt-4o/)
+
+- **2025**　四名视障参与者试用触觉插图与模型生成的说明。研究无法分离模型的贡献。　[OFFIS · 视障学习者试用触觉图和文字说明](https://www.offis.de/en/offis/publication/enhancing-image-accessibility-in-educational-contexts-for-blind-and-visually-impaired-learners-through-integrated-computer-vision-techniques.html)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (2)</summary>
 
 - [OpenAI · GPT-4o](https://openai.com/index/hello-gpt-4o/)　事件与影响 · 企业披露 · 已核对相关段落<br>
   OpenAI，2024 年 5 月。发布时可用的文字与图像功能和语音测试计划分开说明。
+
+- [OFFIS · 视障学习者试用触觉图和文字说明](https://www.offis.de/en/offis/publication/enhancing-image-accessibility-in-educational-contexts-for-blind-and-visually-impaired-learners-through-integrated-computer-vision-techniques.html)　后续影响 · 研究论文 · 仅核对摘要<br>
+  Salous 等，2025 年会议论文。机构所载摘要列明四名参与者、两种教学情境及各工具分工。摘要未报告长期学习表现。
 
 </details>
 
@@ -2845,15 +3168,27 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　生产电动车电池的设备需要传感器和摄像头在多道工序上检查质量。工程师要配置这些部件、编写控制程序，还要把每一步怎么检查写进文档。西门子推出工业 AI 助手，让工程师用日常语言描述需要完成的操作，获取程序草稿和说明。
 
-**已经发生的影响**　到 2024 年 10 月，西门子报告已有一百多家企业使用这款工具。蒂森克虏伯自动化工程公司把它用于电池检测设备的传感器配置、数据管理和步骤记录。这个案例显示，工程师在设备投入生产之前的设计和调试工作已经发生变化。
+**已经发生的影响**　到 2024 年 10 月，西门子称已有一百多家企业使用这款工具。蒂森克虏伯自动化工程公司用它配置传感器、管理数据和记录电池检测步骤。2025 年，芬兰一项由西门子参与的研究记录了另一家公司五名工程师的试用经历。有人成功生成了技术文档摘要，也有人发现工具把界面上的控件放错了屏幕。工程师仍要逐项核验，试用没有确定整个项目能节省多少时间。
 
 **影响领域**　[制造与体力劳动](book/zh-CN/14-labor.md#industrial-copilot) · [就业](book/zh-CN/01-work.md#industrial-copilot) · [商业与创业](book/zh-CN/11-business.md#industrial-copilot)
 
 <details>
-<summary>来源与核对说明 (1) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2024–2025</summary>
+
+- **2024-10**　西门子报告已有一百多家企业使用工具，举例说明工程师怎样配置传感器。　[西门子与蒂森克虏伯应用案例](https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai)
+
+- **2025**　西门子参与的芬兰试用记录了文档摘要与界面返工，没有测定整个项目的工时变化。　[芬兰 LSK 公司 · 五名工程师的试用记录](https://www.theseus.fi/items/59589dff-95c3-45a7-a664-bfcf106e325e)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (2) · 影响材料有项目方参与</summary>
 
 - [西门子与蒂森克虏伯应用案例](https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai)　事件与影响 · 企业披露 · 已核对相关段落<br>
   西门子，2024 年 10 月。产品上市时间、企业使用数及蒂森克虏伯案例均为供应商披露。
+
+- [芬兰 LSK 公司 · 五名工程师的试用记录](https://www.theseus.fi/items/59589dff-95c3-45a7-a664-bfcf106e325e)　后续影响 · 研究论文 · 已核对相关段落 · 项目方参与<br>
+  Melnichikhina，2025 年硕士论文，第 4.1 至 4.5 节。LSK 委托，西门子参与。两至三周试用中的两个例子来自 P2 和 P5，地点与蒂森克虏伯案例不同。
 
 </details>
 
@@ -2904,16 +3239,29 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 <a name="debunkbot"></a>
 
-### 2024-09-13　针对个人疑问的对话能改变阴谋论信念
+### 2024-09-13　研究者测试与 AI 对话能否改变阴谋论信念
 
 *思想文化*　两个人相信同一种阴谋论，理由可能完全不同。一篇统一的辟谣文章未必能回应每个人的疑问。研究者让参与者先写出自己相信的说法和依据，再让 GPT-4 Turbo 围绕这份依据展开三轮对话，逐项回应参与者提出的问题。
 
-**已经发生的影响**　2024 年论文报告，参加者对自己所述阴谋论的相信程度平均下降约 20%，两个月后仍能测到差异。2026 年 6 月，《科学》编辑部指出，样本筛选和公开数据的合并存在问题，10 月期刊刊登了勘误。这里保留原论文当时报告的数字，更正后的精确幅度仍待核对。实验测量了个人信念，无法据此得出谣言传播量减少了多少。
+**已经发生的影响**　2024 年论文报告，参与者对自己所述阴谋论的相信程度平均下降约 20%，两个月后仍能测到差异。2026 年 6 月，《科学》编辑部就样本筛选和数据合并问题发出关切声明。10 月期刊刊登勘误。关切声明现已标为撤销，原论文仍有勘误记录。约 20% 是原报告的数字，更正后精确的变化幅度仍待核对。实验测量的是个人信念，不能据此推算谣言传播量。
 
 **影响领域**　[思考能力](book/zh-CN/04-thinking.md#debunkbot) · [信息与真实性](book/zh-CN/07-information.md#debunkbot)
 
 <details>
-<summary>来源与核对说明 (4)</summary>
+<summary>历年资料 · 2024–2026</summary>
+
+- **2024-09**　论文报告，经三轮对话，参与者对所述阴谋论的相信程度平均下降约 20%。　[《科学》实验论文](https://doi.org/10.1126/science.adq1814)
+
+- **2026-06**　编辑部就样本筛选和数据合并发出关切声明。　[编辑部说明 · 2026 年 6 月](https://www.eurekalert.org/news-releases/1131247)
+
+- **2026-10**　期刊刊登勘误。更正后的精确数值仍待核对。　[2026 年 10 月勘误](https://doi.org/10.1126/science.aem1178)
+
+- **2026-12**　复核出版记录时，关切声明已标为撤销。撤销对象是声明。　[《科学》· 已撤销的编辑部关切声明](https://doi.org/10.1126/science.aej2383)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (5)</summary>
 
 - [《科学》实验论文](https://doi.org/10.1126/science.adq1814)　事件与影响 · 研究论文 · 仅核对摘要 · 同源组 1<br>
   Costello 等，2024 年《科学》摘要。约 20% 是原报告的平均相对变化，后有勘误。
@@ -2926,6 +3274,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [编辑部说明 · 2026 年 6 月](https://www.eurekalert.org/news-releases/1131247)　出版记录 · 原始档案 · 已核对相关段落 · 同源组 1<br>
   美国科学促进会，2026-06-11。编辑说明列出筛选规则和数据合并的问题，后续另见 10 月勘误。
+
+- [《科学》· 已撤销的编辑部关切声明](https://doi.org/10.1126/science.aej2383)　出版记录 · 研究论文 · 仅核对题录 · 同源组 1<br>
+  期刊在 Crossref 登记的声明题名已标 RESCINDED。撤销的是 2026 年 6 月的关切声明，原论文另有勘误。
 
 </details>
 
@@ -2976,15 +3327,33 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　面对一长串往来邮件，人们常要逐封打开才知道哪件事最急。苹果把首批 Apple Intelligence 功能放入 iPhone、iPad 和 Mac 的系统更新。邮件应用能把当天要用的登机牌、临时邀约等消息放在收件箱上方，也可以归纳整段往来内容。
 
-**已经发生的影响**　在支持的设备上，用户无需把邮件复制到单独的聊天软件，就能在原应用中读到摘要、查看回复建议。写作工具还可以在多款应用中校对和改写文字。首批功能要求设备和 Siri 的语言设为美式英语，其他语言的用户没有同时获得这些功能。
+**已经发生的影响**　首批用户可以在邮件应用里直接看摘要，设备和 Siri 当时都要设为美式英语。系统也会把多条新闻通知合成一条。2025 年 1 月，世界飞镖锦标赛决赛还没开打，一条带有 BBC 标识的苹果摘要就称卢克·利特勒已经夺冠。记者工会呼吁撤下出错的功能。苹果随后在 iOS 18.3 中暂停了新闻和娱乐类应用的通知摘要。
 
 **影响领域**　[信息与真实性](book/zh-CN/07-information.md#apple)
 
 <details>
-<summary>来源与核对说明 (1) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2024–2025</summary>
+
+- **2024-10**　苹果在部分设备上推出邮件摘要，首批支持美式英语。　[苹果 · 首批功能](https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/)
+
+- **2025-01**　通知摘要在决赛前就宣布了冠军。记者工会要求撤下功能，苹果在 iOS 18.3 暂停了新闻和娱乐类应用的通知摘要。　[《卫报》· 被提前宣布的冠军](https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint) · [全国记者工会 · 公开声明](https://www.nuj.org.uk/resource/nuj-calls-on-apple-to-remove-apple-intelligence-warning-of-harm-to-journalism.html) · [苹果 · iOS 18.3 更新记录](https://support.apple.com/en-us/121161)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4)</summary>
 
 - [苹果 · 首批功能](https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/)　事件与影响 · 企业披露 · 已核对相关段落<br>
   苹果，2024 年 10 月 28 日。邮件功能和文末可用性说明列出首批系统版本及语言条件。
+
+- [《卫报》· 被提前宣布的冠军](https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint)　后续影响 · 新闻报道 · 已核对相关段落<br>
+  Milmo，2025 年 1 月 17 日。报道列举带有 BBC 标识的错误通知。摘要由苹果生成，不能归为 BBC 原稿的错误。
+
+- [全国记者工会 · 公开声明](https://www.nuj.org.uk/resource/nuj-calls-on-apple-to-remove-apple-intelligence-warning-of-harm-to-journalism.html)　后续影响 · 原始档案 · 已核对相关段落<br>
+  2025 年 1 月 7 日。工会公开要求撤下功能，表达了对公众信任的担忧。声明未测量信任变化。
+
+- [苹果 · iOS 18.3 更新记录](https://support.apple.com/en-us/121161)　后续影响 · 企业披露 · 已核对相关段落<br>
+  见 iOS 18.3 的通知摘要说明。暂停限于新闻和娱乐类应用，不能推及邮件等全部摘要功能。
 
 </details>
 
@@ -3042,7 +3411,7 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　只通过网站使用模型时，用户能看到答案，却拿不到生成答案所依赖的模型文件。中国团队 DeepSeek 发布 R1，按 MIT 许可开放原版模型的权重。开发团队可以下载、修改、商用，也可以把它生成的答案用于训练别的模型。权重本身无法还原完整训练数据。
 
-**已经发生的影响**　同月，微软在 Azure AI Foundry 和 GitHub 上提供 R1，开发者不必先准备自己的运行设备。英伟达后来披露，一款模型的训练资料包含 R1 更新版生成的 500 万条回答，涉及编程、数学和科学。开放后的模型既成了可直接调用的服务，也被用于制作训练材料。
+**已经发生的影响**　同月，微软在 Azure AI Foundry 和 GitHub 上提供 R1。英伟达后来披露，一款模型的训练资料包含 R1 更新版生成的 500 万条回答。2025 年 11 月，耶鲁大学和卡内基梅隆大学的研究者发表了另一项应用。他们让 R1 根据表格回答问题，用自动评分工具筛去判为答错的样本，再用留下的解题示例训练新模型，让它学会查表和核对说法。
 
 **编者对照**　早在 [GPT-3 开放接口](#gpt-3)时，搜索公司 Algolia 就能用现成模型改进文档搜索。后来，[Llama 2](#llama-2) 和 R1 开放了权重，做这类产品的团队还可以在自己的设备上运行模型，自己负责日常维护。
 
@@ -3051,7 +3420,7 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[商业与创业](book/zh-CN/11-business.md#deepseek) · [科学研究](book/zh-CN/13-research.md#deepseek) · [经济发展（待观察）](book/zh-CN/12-economy.md#deepseek)
 
 <details>
-<summary>来源与核对说明 (4) · 影响仅据企业披露</summary>
+<summary>来源与核对说明 (5)</summary>
 
 - [DeepSeek · 模型与许可](https://huggingface.co/deepseek-ai/DeepSeek-R1)　事件经过 · 企业披露 · 已核对相关段落 · 同源组 1<br>
   DeepSeek 的 R1 模型卡。许可部分区分原版模型与依托其他模型的蒸馏版本。
@@ -3064,6 +3433,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [DeepSeek · 发布日志](https://api-docs.deepseek.com/updates/)　事件经过 · 企业披露 · 已核对相关段落 · 同源组 1<br>
   DeepSeek，2025 年 1 月 20 日的 deepseek-reasoner 记录说明 R1 上线。
+
+- [EMNLP · 用 R1 的回答训练读表模型](https://aclanthology.org/2025.emnlp-main.1040.pdf)　后续影响 · 研究论文 · 已核对相关段落<br>
+  Yang 等，2025。第 3.1 和 3.2 节说明 Table-R1-SFT 的训练任务及自动筛选方法。另一版本 Table-R1-Zero 采用不同训练方法。
 
 </details>
 
@@ -3163,7 +3535,16 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[医疗与寿命](book/zh-CN/05-health.md#masai-detection) · [就业](book/zh-CN/01-work.md#masai-detection)
 
 <details>
-<summary>来源与核对说明 (3) · 影响证据仅核到摘要</summary>
+<summary>历年资料 · 2025–2026</summary>
+
+- **2025-02**　瑞典试验报告影像判读次数减少 44.2%。要判断两轮筛查之间确诊的病例数，还要等随访。　[柳叶刀数字健康 · 2025 年筛查结果](https://doi.org/10.1016/S2589-7500%2824%2900267-X)
+
+- **2026-01**　随访结果达到预设安全标准。两组间期癌率差异未达统计显著，无法断定死亡率下降。　[柳叶刀 · 2026 年随访](https://doi.org/10.1016/S0140-6736%2825%2902464-X)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (4) · 影响证据仅核到摘要</summary>
 
 - [柳叶刀数字健康 · 2025 年筛查结果](https://doi.org/10.1016/S2589-7500%2824%2900267-X)　事件与影响 · 研究论文 · 仅核对摘要 · 同源组 1<br>
   Hernström 等，2025，e175–e183。摘要报告每千人检出 6.4 例与 5.0 例，阅片次数减少 44.2%。
@@ -3173,6 +3554,9 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [柳叶刀肿瘤学 · 2023 年试验方法](https://www.sciencedirect.com/science/article/pii/S147020452300298X)　事件经过 · 研究论文 · 已核对相关段落 · 同源组 1<br>
   Lång 等，2023。试验早期报告的方法与图 1 说明评分分流和双人阅片流程，本文的效果数字取自 2025 年报告。
+
+- [柳叶刀 · 2026 年随访](https://doi.org/10.1016/S0140-6736%2825%2902464-X)　后续影响 · 研究论文 · 仅核对摘要 · 同源组 1<br>
+  同一试验在 2026 年发表随访结果。间期癌率比的 95% 置信区间为 0.65 至 1.18。
 
 </details>
 
@@ -3384,20 +3768,34 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *技术突破*　山火刚出现时，火点可能很小，地处偏远也使地面巡查难以及时发现。FireSat 项目把中波红外传感器装上卫星，用 AI 从图像中寻找火情。2025 年 7 月，项目公布首批影像，让公众看到试验星能够分辨哪些小范围的热源。
 
-**已经发生的影响**　其中一幅影像记录了 6 月美国俄勒冈州梅德福附近的一处路边小火，项目方称其他卫星系统没有探测到它。2026 年 7 月 7 日，另三颗沿用这一传感器设计的卫星发射升空。影像证实了探测能力，尚未给出减少火灾损失的统计。
+**已经发生的影响**　2025 年 6 月，试验星在 2025 年 6 月拍到了美国俄勒冈州梅德福附近的一处路边小火，救援期间也有人从地面拍下了现场。项目方称其他卫星系统漏掉了这处火点。2026 年 7 月 7 日，另三颗卫星升空。到 10 月，项目方报告新卫星已开始采集数据，并公布了与地面、航空和其他卫星观测比对的计划。从卫星发现火点到消防部门接报用了多久、火灾损失有无减少，仍需查当地记录。
 
 **潜在影响（编者推断）**　若预警能及时送到地方消防部门并迅速核实，偏远社区可能获得更多撤离时间。衡量这项变化，需要把卫星发现火点、消防部门接报和居民收到通知的时间放在一起比较。
 
 **影响领域**　[农业、能源与环境](book/zh-CN/15-climate.md#firesat) · [科学研究](book/zh-CN/13-research.md#firesat) · [隐私与公共安全（待观察）](book/zh-CN/10-trust.md#firesat)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2025–2026</summary>
 
-- [2026 年发射记录](https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/)　后续影响 · 企业披露 · 已核对相关段落<br>
+- **2025-07**　项目公布路边小火的卫星影像。　[试验星首批影像](https://blog.google/innovation-and-ai/technology/research/first-firesat-images/)
+
+- **2026-07**　同类传感器又随三颗卫星进入轨道。　[2026 年发射记录](https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/)
+
+- **2026-10**　项目方介绍校验计划。居民能提前多久接警仍需地面记录。　[地球火灾联盟 · FireSat 校验计划](https://earthfirealliance.org/news-article/introducing-the-firesat-calibration-and-validation-campaign/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3) · 影响材料有项目方参与</summary>
+
+- [2026 年发射记录](https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/)　后续影响 · 企业披露 · 已核对相关段落 · 同源组 1<br>
   谷歌研究团队，2026-07-07。后续三颗卫星的发射及传感器说明。
 
-- [试验星首批影像](https://blog.google/innovation-and-ai/technology/research/first-firesat-images/)　事件与影响 · 企业披露 · 已核对相关段落<br>
+- [试验星首批影像](https://blog.google/innovation-and-ai/technology/research/first-firesat-images/)　事件与影响 · 企业披露 · 已核对相关段落 · 同源组 1<br>
   谷歌研究团队，2025 年 7 月。梅德福附近火点的图注和项目方对其他卫星的比较。
+
+- [地球火灾联盟 · FireSat 校验计划](https://earthfirealliance.org/news-article/introducing-the-firesat-calibration-and-validation-campaign/)　后续影响 · 原始档案 · 已核对相关段落 · 项目方参与 · 同源组 1<br>
+  2026 年 10 月 22 日。见梅德福火点图注和校验方法。联盟参与了该项目，所述比较属于校验计划，未证明居民提前收到预警。
 
 </details>
 
@@ -3478,6 +3876,15 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 **影响领域**　[制造与体力劳动](book/zh-CN/14-labor.md#bmw-humanoid) · [就业（待观察）](book/zh-CN/01-work.md#bmw-humanoid)
 
 <details>
+<summary>历年资料 · 2025–2026</summary>
+
+- **2025-11**　Figure 报告约 11 个月的部署中，机器人运行超过 1,250 小时。　[Figure 工厂运行记录](https://www.figure.ai/news/production-at-bmw)
+
+- **2026-02**　宝马回顾了其中 10 个月的生产。两家公司描述同一项目，都没有测量工人的搬运负担。　[宝马集团 · 工厂回顾](https://newsroom.bmwgroup.com/global/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time)
+
+</details>
+
+<details>
 <summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
 
 - [Figure 工厂运行记录](https://www.figure.ai/news/production-at-bmw)　事件与影响 · 企业披露 · 已核对相关段落 · 同源组 1<br>
@@ -3494,20 +3901,34 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 *社会应用*　在 Character.AI，用户原本可以选择一个虚拟角色，围绕自己提出的话题持续交谈。2025 年 10 月，平台宣布调整未满 18 岁用户可以使用的功能。11 月起，它从美国开始分批取消这类用户与虚拟角色自由聊天的功能。
 
-**已经发生的影响**　过渡期间，美国青少年用户的每日聊天时限先从两小时减至一小时。2026 年 9 月，平台回顾称已取消未成年人的开放式聊天，同时保留了漫画和故事等创作体验。这项记录能确认服务范围发生变化，用户的社交和心理状况还需要另外调查。
+**已经发生的影响**　过渡期间，美国青少年用户的每日聊天时限从两小时减至一小时。2026 年 7 月，意大利数据保护机构在审查平台此前的做法后，要求它确保年龄检查有效，并把未成年人的个人主页默认设为私密。同年 9 月，平台称已取消未成年人的开放式聊天，保留了漫画和故事等创作功能。这些记录无法说明青少年的社交和心理状况怎样变化。
 
 **潜在影响（编者推断）**　对于过去经常向虚拟角色倾诉的青少年，变化可能取决于他们能否从身边的人那里获得支持。后续研究可以了解他们转向了哪些交流方式，以及与亲友的联系有何变化。
 
-**影响领域**　[人际关系](book/zh-CN/08-relations.md#character-teens) · [隐私与公共安全](book/zh-CN/10-trust.md#character-teens) · [心理健康（待观察）](book/zh-CN/09-mental-health.md#character-teens)
+**影响领域**　[人际关系](book/zh-CN/08-relations.md#character-teens) · [隐私与公共安全](book/zh-CN/10-trust.md#character-teens) · [法律与公平](book/zh-CN/16-power.md#character-teens) · [心理健康（待观察）](book/zh-CN/09-mental-health.md#character-teens)
 
 <details>
-<summary>来源与核对说明 (2) · 影响仅据企业披露</summary>
+<summary>历年资料 · 2025–2026</summary>
+
+- **2025-11**　平台公布美国青少年用户聊天时限的过渡安排。　[分批调整安排](https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/)
+
+- **2026-07**　意大利数据保护机构对年龄核验和未成年人个人主页隐私作出要求。　[意大利数据保护机构 · 对 Character.AI 的决定](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10269571)
+
+- **2026-09**　平台称已取消未成年人的开放式聊天。用户心理状况的变化仍待研究。　[2026 年平台回顾](https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/)
+
+</details>
+
+<details>
+<summary>来源与核对说明 (3)</summary>
 
 - [分批调整安排](https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/)　事件经过 · 企业披露 · 已核对相关段落<br>
   Character.AI，2025-11-21。文末列出美国从 11 月 24 日开始调整的计划及过渡期时限。
 
 - [2026 年平台回顾](https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/)　后续影响 · 企业披露 · 已核对相关段落<br>
   Character.AI，2026-09-03。平台回顾已取消的功能，未对用户心理健康做独立评估。
+
+- [意大利数据保护机构 · 对 Character.AI 的决定](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10269571)　后续影响 · 官方文件或统计 · 已核对相关段落<br>
+  2026 年 7 月 3 日，第 10269571 号文件。见关于年龄核验和未成年人默认隐私设置的命令。调查涉及较早的行为，不能据此认定停止聊天导致了处罚。
 
 </details>
 
@@ -3590,7 +4011,7 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 **已经发生的影响**　从时间排序改看推荐内容后，用户互动增加，对部分政治议题的看法向保守方向移动，包括对乌克兰战争的看法。研究没有测出受访者自报的党派认同发生显著变化。人对具体政策的判断和他自认属于哪个政治阵营，变化可以不同步。
 
-**编者对照**　[2020 年美国大选期间](#meta-feeds)，据该研究摘要，Facebook 和 Instagram 用户改看时间排序后，看到更多政治内容，三个月内却未测出政治立场分化程度有显著变化。看到多少政治消息、赞成哪项政策、与另一阵营相距多远，是三个不同的问题。
+**编者对照**　[2020 年美国大选期间](#meta-feeds)，据该研究摘要，Facebook 和 Instagram 用户改看时间排序后，看到更多政治内容，三个月内却未测出政治立场分化程度有显著变化。这项早期研究有两份勘误，影响哪些指标仍待核查。看到多少政治消息、赞成哪项政策、与另一阵营相距多远，是三个不同的问题。
 
 **影响领域**　[信息与真实性](book/zh-CN/07-information.md#x-feed) · [思考能力](book/zh-CN/04-thinking.md#x-feed)
 
@@ -3735,6 +4156,41 @@ AI 能让新人更快上手，也会让第一份工作更难找吗？学生有�
 
 - [OpenRouter · 2026 年流量](https://openrouter.ai/state-of-ai/2026)　事件经过 · 企业披露 · 已核对相关段落<br>
   OpenRouter《State of AI 2026》。检索“week of November 23”，平台按词元和支出分别统计，不能代表全球份额。
+
+</details>
+
+<a name="gemini-children"></a>
+
+### 2026-12-16　美国就儿童账户默认启用 Gemini 提起诉讼
+
+*政策法规*　孩子上网查作业资料时，家长和学校能否让搜索引擎提供网页链接，同时关掉聊天式回答？美国联邦贸易委员会（FTC）指控谷歌在为未满 13 岁的儿童默认启用 Gemini 并收集、使用个人信息前，没有充分告知家长并取得所需同意。谷歌未承认违法。诉状还指出，家庭和学校缺少单独关闭搜索中对话功能的选项。双方当天向加州北区联邦法院提交了包含 10 亿美元民事罚款的和解方案。
+
+**已经发生的影响**　家庭和学校的设置在起诉前就有了变化。据诉状，2025 年 10 月，谷歌把家庭监管账户的独立 Gemini 应用改为须由家长主动开启。美国通过这类账户与 Gemini 聊天的儿童人数，从 10 月 5 日的逾 7,000 人降至 8 日的 279 人。2026 年 11 月，洛杉矶联合学区已在学校配发的设备上停用[谷歌搜索的 AI 摘要](#overviews)。12 月 16 日，谷歌宣布将在随后几个月为全球中小学和家庭提供不含 AI 摘要与 AI 模式的搜索选项。FTC 在 12 月 16 日将案件列为待决。本次复核尚未确认法院批准和解或罚款入库。
+
+**潜在影响（编者推断）**　如果新选项上线，家长和学校就可以在保留网页搜索的同时，决定孩子是否接触搜索中的聊天功能。还需跟踪多少家庭和学校实际采用，以及学生查找和核对原始资料的习惯是否改变。
+
+**影响领域**　[隐私与公共安全](book/zh-CN/10-trust.md#gemini-children) · [法律与公平](book/zh-CN/16-power.md#gemini-children) · [教育与学习](book/zh-CN/03-expertise.md#gemini-children) · [信息与真实性（待观察）](book/zh-CN/07-information.md#gemini-children)
+
+<details>
+<summary>来源与核对说明 (6)</summary>
+
+- [FTC · 谷歌案进度](https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini)　事件与影响 · 官方文件或统计 · 已核对相关段落 · 同源组 1<br>
+  FTC 案号 2423011。页面最后更新于 2026 年 12 月 16 日，状态为 Pending。此页无法证实此后法院是否已作出裁定。
+
+- [FTC · 起诉书](https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf)　事件与影响 · 官方文件或统计 · 已核对相关段落 · 同源组 1<br>
+  联邦法院案号 5:26-cv-16100，文件 1，第 54–56、60、65、83–86、104–107 段。第 65 段列出美国两个单日的使用人数，限家庭监管账户。数字取自诉状，不能据此推算所有儿童的使用量或长期影响。
+
+- [法院文件 · 拟议和解令与托管协议](https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf)　事件与影响 · 官方文件或统计 · 已核对相关段落 · 同源组 1<br>
+  文件 2，第 2、18、21、27–29 页及附件 B 第 1 条。谷歌未承认违法。拟议令第 V 条要求提供无对话功能的搜索选项。双方已签字，提交版本的法官签字栏为空。附件约定签约后 60 个工作日内存入托管账户，第 VII.B 条要求法院正式登记命令后 60 天内转缴国库。文件没有附到账凭证。
+
+- [谷歌致家长的邮件 · 2025 年存档](https://www.commonsensemedia.org/sites/default/files/featured-content/files/csm-ai-risk-assessment-gemini-u13-09052025.pdf#page=18)　事件经过 · 原始档案 · 已核对相关段落 · 同源组 1<br>
+  Common Sense Media 2025 年 9 月报告第 18 页收录通知。邮件提及作业帮助、家长设置和首次使用提醒。与诉状图 F 是同一份通知，不能独立证明实际使用人数。
+
+- [美联社 · 洛杉矶学校的选择](https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1)　后续影响 · 新闻报道 · 已核对相关段落<br>
+  Ortutay、Gecker 与 Mumphrey 采访当地家长团体，报道洛杉矶联合学区在校发设备上停用 AI 摘要。当地行动早于 12 月和解公告。
+
+- [谷歌 · 致学校和家庭的公告](https://blog.google/products-and-platforms/products/education/ai-products-controls/)　事件与影响 · 企业披露 · 已核对相关段落<br>
+  谷歌教育部门负责人 Chris Phillips，2026 年 12 月 16 日。公告称将在随后几个月提供新选项，未公布实际采用人数。
 
 </details>
 

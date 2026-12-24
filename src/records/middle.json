@@ -17,8 +17,8 @@
       "IBM’s Deep Blue won the opening game against world chess champion Garry Kasparov in 1996 but lost the match. They met again the following year. An upgraded Deep Blue could evaluate about 200 million positions a second, exploring the consequences of different moves before choosing one."
     ],
     "now": [
-      "六局过后，深蓝以 3.5 比 2.5 获胜。计算机首次在标准用时的多局比赛中战胜在任世界冠军。媒体把对局视为对人类智力的挑战，棋手却也用计算机练棋。2010 年，托帕洛夫就用超级计算机备战世界冠军赛。",
-      "Deep Blue won 3½–2½ over six games. It was the first computer to defeat a reigning world champion in a match under standard time controls. The press framed the contest as a challenge to human intelligence. Players also used computers as training partners. In 2010 Veselin Topalov prepared for the world championship with a supercomputer."
+      "深蓝以 3.5 比 2.5 赢下六局比赛。计算机首次在标准用时的多局比赛中击败在任世界冠军。棋手自己也在用计算机备战。2010 年，托帕洛夫为世界冠军赛动用了超级计算机。他的对手阿南德在赛后访谈中说，自己的团队也借来一台高性能计算机核查关键走法，还刻意避开对方容易用电脑算透的开局。",
+      "Deep Blue won 3½–2½ over six games, the first time a computer beat a reigning world champion in a match under standard time controls. Players also used computers to prepare. In 2010 Veselin Topalov had access to a supercomputer for the world title match. His opponent, Viswanathan Anand, later described borrowing a powerful machine to check critical lines and avoiding openings his rival could analyze thoroughly by computer."
     ],
     "sources": [
       {
@@ -48,6 +48,20 @@
           "IBM 项目回顾，1996、1997 年赛果，每秒两亿个局面及 2010 年托帕洛夫备战。",
           "IBM’s history covers both matches, 200 million positions a second and Topalov’s training in 2010."
         ]
+      },
+      {
+        "label": [
+          "ChessBase · 阿南德赛后访谈",
+          "ChessBase · post-match interview with Anand"
+        ],
+        "url": "https://en.chessbase.com/post/anand-s-helpers-in-sofia-part-two",
+        "type": "media",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "2010 年 5 月 20 日访谈第二部分。导语交代托帕洛夫的设备，阿南德本人讲述怎样借用计算机并调整开局选择。",
+          "Part two, 20 May 2010. The introduction describes Topalov’s hardware. Anand explains how his team borrowed a computer and adjusted its choice of openings."
+        ]
       }
     ]
   },
@@ -57,7 +71,8 @@
     "kind": 1,
     "topics": [
       7,
-      13
+      13,
+      5
     ],
     "title": [
       "长短期记忆网络学会保留线索",
@@ -68,8 +83,8 @@
       "Sounds run together in speech. To recognize a sound, a listener draws on what came before it. Early neural networks struggled to learn which cues still mattered many steps later. Sepp Hochreiter and Jürgen Schmidhuber designed long short-term memory networks (LSTMs) that learn when to write and read information in memory cells."
     ],
     "now": [
-      "到 2015 年，谷歌把这项方法用于手机语音搜索和安卓听写。以英语 museum 为例，系统可以借助先前的发音，判断一段含混的声音属于哪个音。谷歌报告，新系统识别得更快、更准，尤其是在有背景噪声时。",
-      "By 2015 Google used LSTMs for mobile voice searches and Android dictation. Its engineers illustrated the problem with the word “museum.” Where one sound blends into another, earlier sounds help the system interpret the ambiguous stretch. Google reported faster, more accurate recognition, particularly with background noise."
+      "2015 年，谷歌报告，手机语音搜索和安卓听写采用 LSTM 后，系统在嘈杂环境下也能更准确地辨认语音。2021 年，另一组研究者用 LSTM 减弱录音中突然响起的关门声等噪声。10 名听力正常者和 10 名轻中度听损者分别比较了不同版本。两组总体上都觉得，降噪后说话声更容易听清，听起来也更舒服。实验没有测量他们实际听对了多少词。",
+      "In 2015 Google reported that using LSTMs for mobile voice searches and Android dictation improved recognition in noisy surroundings. In 2021 another team used LSTMs to soften sudden noises such as a closing door in speech recordings. Ten listeners with normal hearing and ten with mild to moderate hearing loss compared versions. Both groups rated the processed speech easier to follow and more comfortable than speech without noise reduction. The study did not test how many words listeners identified correctly."
     ],
     "sources": [
       {
@@ -99,6 +114,52 @@
           "谷歌语音团队，2015 年 9 月。以 museum 的读音说明 LSTM 的作用，识别表现由团队报告。",
           "Google’s speech team, September 2015. The “museum” example illustrates LSTM. Performance is self-reported."
         ]
+      },
+      {
+        "label": [
+          "Trends in Hearing · 突发噪声与听音实验",
+          "Trends in Hearing · listening through sudden noises"
+        ],
+        "url": "https://doi.org/10.1177/23312165211041475",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Keshavarzi 等（2021），表 3、网络结构与结论。两层 LSTM 处理含突发噪声的录音，20 人比较听感。实验与谷歌的语音识别服务分属不同应用。",
+          "Keshavarzi et al. (2021), Table 3, RNN Algorithm and conclusions. Twenty listeners compared recordings processed with two LSTM layers against alternatives. This was a separate application from Google’s speech recognition."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "1997-11",
+        "text": [
+          "论文提出让网络自行选择哪些信息需要长期保留。",
+          "A paper proposed a way for networks to retain selected information over long sequences."
+        ],
+        "refs": [
+          "https://doi.org/10.1162/neco.1997.9.8.1735"
+        ]
+      },
+      {
+        "date": "2015",
+        "text": [
+          "谷歌报告手机语音搜索和听写在嘈杂环境下识别得更准。",
+          "Google reported better recognition in noisy conditions for mobile voice search and dictation."
+        ],
+        "refs": [
+          "https://research.google/blog/google-voice-search-faster-and-more-accurate/"
+        ]
+      },
+      {
+        "date": "2021",
+        "text": [
+          "另一种应用让 20 人比较经过降噪处理的语音，参与者觉得更容易听清。",
+          "In a different application, 20 listeners compared recordings and preferred speech with sudden noises softened."
+        ],
+        "refs": [
+          "https://doi.org/10.1177/23312165211041475"
+        ]
       }
     ]
   },
@@ -118,8 +179,8 @@
       "When thousands of pages contain the same search words, which should come first? Sergey Brin and Larry Page described an early version of Google. Its PageRank method treated links between pages as citations. The weight of each citation depended in turn on the standing of the page that linked to it."
     ],
     "now": [
-      "论文介绍的原型已收录至少 2,400 万个网页。即使两篇文章都含有同一组搜索词，其他网站对它们的引用也能影响读者先看到哪一篇。后来谷歌加入了更多判断相关性的方法，仍把改进后的 PageRank 列为核心排序系统之一。",
-      "The prototype indexed at least 24 million pages. Even when two pages matched the same search terms, links from other sites could influence which one a reader saw first. Google added other ways to judge relevance over the years and still lists an evolved form of PageRank among its core ranking systems."
+      "谷歌原型已收录至少 2,400 万个网页。两篇网页都含有相同搜索词时，来自其他网站的链接能影响哪篇排在前面。这个顺序会影响读者点开什么。2005 年发表的一项学生实验发现，研究者把谷歌搜索前两条结果互换后，即使第二条的摘要更切题，参与者仍偏向点击第一条。实验测量的是排位的影响，无法单独算出 PageRank 的作用。",
+      "The prototype indexed at least 24 million pages. Links from other sites could influence which of two pages matching the same search terms appeared first. Position mattered for what readers opened. In a study published in 2005, researchers swapped the top two Google results. Students still tended to click the first result even when the second summary was more relevant. The experiment measured the effect of position and could not isolate PageRank’s contribution."
     ],
     "sources": [
       {
@@ -165,6 +226,42 @@
           "Brin and Page, 1998, §2.1, on how links between pages inform PageRank."
         ],
         "group": "pagerank-paper"
+      },
+      {
+        "label": [
+          "康奈尔大学 · 搜索结果顺序实验",
+          "Cornell · search result order experiment"
+        ],
+        "url": "https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Joachims 等（SIGIR 2005），第 3.1、5.2.1 节与表 3。第二阶段可用眼动记录共 16 份，其中 5 人看到前两条互换的结果。样本小，未拆分各排序算法。",
+          "Joachims et al. (SIGIR 2005), §§3.1 and 5.2.1, Table 3. Phase II had usable eye-tracking data from 16 students, five in the swapped condition. The small study did not isolate individual ranking algorithms."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "1998",
+        "text": [
+          "原型论文说明，链接也能参与决定搜索结果的顺序。",
+          "The prototype paper described how links could affect the order of search results."
+        ],
+        "refs": [
+          "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/"
+        ]
+      },
+      {
+        "date": "2005",
+        "text": [
+          "学生实验调换前两条结果后，点击仍偏向首位。样本很小，无法单独测出 PageRank 的作用。",
+          "When researchers swapped two results, students still favored the first. The small experiment could not isolate PageRank’s contribution."
+        ],
+        "refs": [
+          "https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf"
+        ]
       }
     ]
   },
@@ -478,7 +575,8 @@
     "kind": 2,
     "topics": [
       7,
-      8
+      8,
+      5
     ],
     "title": [
       "谷歌翻译上线",
@@ -489,8 +587,8 @@
       "Google launched an online translation service with two languages. For a phrase with several possible translations, statistical translation software looked at large collections of earlier translations to estimate which phrases often corresponded. It also assessed how likely the resulting sentence was in the target language."
     ],
     "now": [
-      "到 2016 年 4 月，谷歌报告这项服务已支持 103 种语言，用户超过五亿。翻译也走出了网页输入框。旅客把手机相机对准路牌或菜单，在部分语言之间即使没有网络也能看到译文，省去了逐个输入陌生文字的困难。",
-      "By April 2016 Google reported support for 103 languages and more than 500 million users. Translation had moved beyond a text box on a website. For supported languages, travelers could point a phone camera at a sign or menu and see a translation even offline, avoiding the need to type unfamiliar characters."
+      "英国一家儿童医院的医生一时找不到口译员，便借助在线翻译与家长沟通。他们在 2014 年发表了一项测试，用谷歌翻译把 10 句常用医疗用语译成 26 种语言，再请母语者译回英语。260 条回译中有 150 条保留了原意。这组结果只反映当时版本在这批句子上的表现。到 2016 年 4 月，谷歌称服务已支持 103 种语言，用户超过五亿。后来，谷歌在多种语言之间[改用神经网络翻译](#translation)。",
+      "Doctors at a British children’s hospital once used an online translation tool to speak with parents when no interpreter was available. In a study published in 2014, they used Google Translate to render ten medical statements in 26 languages and asked native speakers to translate them back into English. Of 260 back-translations, 150 preserved the meaning. The result applies to those phrases and the version tested. By April 2016 Google reported more than 500 million users and support for 103 languages. Google later [introduced neural translation](#translation) for several language pairs."
     ],
     "sources": [
       {
@@ -534,6 +632,42 @@
           "Koehn 等，2003 年。第 1–2 页介绍翻译模型和语言模型，说明技术背景。",
           "Koehn et al., 2003, pp. 1–2. The translation and language models explain the technical background."
         ]
+      },
+      {
+        "label": [
+          "《英国医学杂志》· 医疗用语回译测试",
+          "The BMJ · medical phrase back-translation"
+        ],
+        "url": "https://doi.org/10.1136/bmj.g7392",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Patil 与 Davies（2014），第 1 页的就诊背景、方法与结果。150/260 指通过回译判定保留原意的比例。研究未测量患者实际理解程度。",
+          "Patil and Davies (2014), p. 1, clinical context, methods and results. The 150 of 260 figure is based on back-translation. The study did not measure patient comprehension."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2014",
+        "text": [
+          "医院测试了 10 句话和 26 种语言。260 条回译中，150 条保留了原意。",
+          "A hospital tested ten statements in 26 languages. Of 260 back-translations, 150 retained the original meaning."
+        ],
+        "refs": [
+          "https://doi.org/10.1136/bmj.g7392"
+        ]
+      },
+      {
+        "date": "2016-04",
+        "text": [
+          "上线十年后，谷歌报告已有逾五亿用户。使用人数无法说明每种语言的译文有多准确。",
+          "Ten years after launch, Google reported over 500 million users. This count could not establish accuracy in any language."
+        ],
+        "refs": [
+          "https://blog.google/products/translate/ten-years-of-google-translate/"
+        ]
       }
     ]
   },
@@ -554,8 +688,8 @@
       "How could a network with many layers learn to recognize handwritten digits? Training all the layers from scratch often gave poor results. Geoffrey Hinton and colleagues trained the bottom layer to find patterns in the images, then trained another to find patterns in those results. They finally fine-tuned the layers together."
     ],
     "now": [
-      "这种先逐层练习、再完成特定任务的思路也进入了语音识别。2012 年，谷歌把经过预训练的深度网络用于安卓手机的语音服务，报告识别错误率相对下降超过 20%。手机用户说出搜索词时，系统听错字词的机会随之减少。",
-      "The idea of learning patterns before tackling a particular task also reached speech recognition. In 2012 Google deployed pretrained deep networks in voice services on Android phones. The company reported a relative reduction of over 20% in recognition errors. Spoken search queries were less likely to be transcribed incorrectly."
+      "2009 年，蒙特利尔大学的团队让几种网络辨认同一批 1 万张手写数字图片。逐层预训练的一种网络认错了 1.2%，未经预训练的同样深度网络认错了 2.4%。这条训练思路后来也用于语音识别。2012 年，谷歌把预训练的深度网络用于安卓语音服务，报告识别错误率相对下降超过 20%。",
+      "In 2009 a research team at the University of Montreal tested several networks on the same 10,000 images of handwritten digits. One network pretrained layer by layer misread 1.2% of the images. A network of the same depth trained without pretraining misread 2.4%. Pretraining also reached speech recognition. In 2012 Google deployed pretrained deep networks in Android voice services and reported a relative reduction of over 20% in recognition errors."
     ],
     "sources": [
       {
@@ -584,6 +718,52 @@
         "note": [
           "谷歌语音团队，2012 年 8 月。安卓部署和错误率改善来自团队报告，见该文参考资料 3。",
           "Google’s speech team, August 2012. Its rollout report and reference 3 cover pretraining and the reduction in errors."
+        ]
+      },
+      {
+        "label": [
+          "JMLR · 手写数字识别对照实验",
+          "JMLR · handwritten digit recognition experiment"
+        ],
+        "url": "https://www.jmlr.org/papers/volume10/larochelle09a/larochelle09a.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Larochelle 等（2009），第 6.1.4 节、表 1。比较 MNIST 测试集中的 SRBM 与未经预训练的三隐层网络，各自按验证集选取参数。与安卓语音的指标不同。",
+          "Larochelle et al. (2009), §6.1.4 and Table 1. MNIST test errors for the SRBM and the deep network without pretraining. Both had three hidden layers and separate model selection on validation data. The Android speech metric is distinct."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2006-07",
+        "text": [
+          "研究者提出逐层训练网络的方法。",
+          "Researchers described a way to train deep networks layer by layer."
+        ],
+        "refs": [
+          "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf"
+        ]
+      },
+      {
+        "date": "2009",
+        "text": [
+          "手写数字实验中，两种同样深度的网络分别认错 1.2% 和 2.4%，预训练的一组较少。",
+          "A pretrained network misread 1.2% of handwritten digits, compared with 2.4% for one of the same depth without pretraining."
+        ],
+        "refs": [
+          "https://www.jmlr.org/papers/volume10/larochelle09a/larochelle09a.pdf"
+        ]
+      },
+      {
+        "date": "2012",
+        "text": [
+          "谷歌报告，安卓语音服务采用预训练网络后，识别错误率相对下降超过 20%。",
+          "Google reported a relative reduction of over 20% in recognition errors after using pretrained networks for Android voice services."
+        ],
+        "refs": [
+          "https://research.google/blog/speech-recognition-and-deep-learning/"
         ]
       }
     ]
@@ -776,8 +956,8 @@
       "Clues on the TV quiz show Jeopardy! often involved wordplay. Contestants also had to decide when to risk buzzing in. IBM’s Watson read a clue, proposed many possible answers and searched for evidence in several ways. The computer buzzed only when its confidence passed a threshold."
     ],
     "now": [
-      "数百万观众看到沃森击败两位名将肯·詹宁斯和布拉德·鲁特。节目把机器处理日常语言、权衡不同答案的过程带到了公众面前。后来，IBM 将沃森系列技术用于客服中心，帮助员工从资料中寻找回答顾客问题的依据。",
-      "Millions watched Watson defeat champions Ken Jennings and Brad Rutter. The broadcast gave viewers a look at how a machine weighed competing answers to questions in everyday language. IBM later applied technologies from the Watson family in customer service centers to help staff find information for answering callers’ questions."
+      "沃森击败了两位名将肯·詹宁斯和布拉德·鲁特。观众在电视上看到机器怎样权衡不同答案，有时也会犯错。据尼尔森统计，比赛播出当周，《危险边缘》在美国的家庭收视率创下四年来新高。IBM 后来把沃森系列技术用于客服中心，帮助员工查找答复顾客所需的资料。收视率能体现公众关注，客服效果还要另行检验。",
+      "Watson defeated champions Ken Jennings and Brad Rutter. Viewers saw a computer weigh competing answers and sometimes get them wrong. According to Nielsen, US household ratings for Jeopardy! reached a four-year high in the week the match aired. IBM later used technology from the Watson family to help customer service staff look up answers. The ratings document public attention. Service quality needs a separate assessment."
     ],
     "sources": [
       {
@@ -807,6 +987,20 @@
           "《卫报》2011 年 2 月 17 日报道，记录两名对手及比赛最终得分。",
           "The Guardian, 17 February 2011. The match report names both opponents and gives the final scores."
         ]
+      },
+      {
+        "label": [
+          "Broadcasting & Cable · 尼尔森收视数据",
+          "Broadcasting & Cable · Nielsen ratings"
+        ],
+        "url": "https://www.nexttv.com/news/watson-wins-jeopardy-and-ratings-111667",
+        "type": "media",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Albiniak，2011 年 3 月 2 日。尼尔森统计截至 2 月 20 日当周的全美家庭收视率创四年新高。该周均值与三场比赛的均值有别。",
+          "Albiniak, 2 March 2011, reporting Nielsen’s national household ratings for the week ending 20 February. The four-year high concerns the weekly average, which differs from the three match episodes alone."
+        ]
       }
     ]
   },
@@ -826,8 +1020,8 @@
       "Apple demonstrated Siri on the iPhone 4S with a request to be reminded to call Mom on getting home. With permission, the phone could connect names from the address book with a location and a reminder. One sentence could describe a task that previously involved several apps."
     ],
     "now": [
-      "到 2017 年，设备能在本地辨认唤醒词。唤醒后说出的内容怎样处理，又引发隐私争议。2019 年，用户得知有人在评估服务质量时听取了部分录音。苹果随后宣布默认不保留请求录音，由用户主动选择是否提供样本。",
-      "By 2017 devices could recognize the wake phrase locally. What happened to requests after activation became a privacy issue. In 2019 users raised concerns about people listening to recordings during quality checks. Apple announced it would no longer keep request audio by default and would ask users to opt in to sharing samples."
+      "到 2017 年，设备已能在本地辨认唤醒词，但误唤醒时录下的谈话也可能被人听到。2019 年 7 月，一名为 Siri 评估服务质量的外包人员告诉《卫报》，自己听到过误录的医患对话。8 月，苹果宣布今后默认不保留 Siri 请求的录音，用户可以自行决定是否提供录音样本。",
+      "By 2017 devices could detect the wake phrase locally. But a false activation could still lead to someone hearing a private conversation. In July 2019 a contractor who evaluated Siri told The Guardian about hearing doctor-patient conversations recorded by mistake. In August Apple announced that it would no longer retain Siri request audio by default and that users could choose whether to share recordings."
     ],
     "sources": [
       {
@@ -870,6 +1064,62 @@
         "note": [
           "苹果 2019 年 8 月 28 日声明，列出暂停人工评估、录音默认设置和自愿参与安排。",
           "Apple’s 28 August 2019 statement covers the review pause, default audio settings and opt-in arrangements."
+        ]
+      },
+      {
+        "label": [
+          "《卫报》· Siri 录音审核员证言",
+          "The Guardian · testimony from a Siri reviewer"
+        ],
+        "url": "https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings",
+        "type": "media",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Hern，2019 年 7 月 26 日。报道分别记载匿名外包人员对误唤醒录音的描述和苹果回应。个人证言无法给出误录的总体比例。",
+          "Hern, 26 July 2019. The report distinguishes an anonymous contractor’s account of unintended recordings from Apple’s response. One account cannot establish the overall frequency."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2011-10",
+        "text": [
+          "苹果展示如何用语音请手机在到家时提醒自己打电话。",
+          "Apple demonstrated asking a phone for a reminder to make a call on getting home."
+        ],
+        "refs": [
+          "https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/"
+        ]
+      },
+      {
+        "date": "2017-10",
+        "text": [
+          "苹果介绍了设备怎样在本地辨认唤醒词。",
+          "Apple described how devices detected the wake phrase locally."
+        ],
+        "refs": [
+          "https://machinelearning.apple.com/research/hey-siri"
+        ]
+      },
+      {
+        "date": "2019-07",
+        "text": [
+          "一名外包审核员向《卫报》讲述了因误唤醒而录下的私人谈话。",
+          "A contractor told The Guardian about private conversations recorded after false activations."
+        ],
+        "refs": [
+          "https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings"
+        ]
+      },
+      {
+        "date": "2019-08",
+        "text": [
+          "苹果宣布默认不保留请求录音，用户可以主动选择提供样本。",
+          "Apple announced an opt-in policy for retaining audio samples."
+        ],
+        "refs": [
+          "https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/"
         ]
       }
     ]
@@ -963,7 +1213,9 @@
     "topics": [
       1,
       14,
-      11
+      11,
+      5,
+      8
     ],
     "title": [
       "亚马逊宣布收购仓储机器人公司 Kiva",
@@ -974,8 +1226,8 @@
       "Items in one order may sit on shelves far apart in a warehouse. Amazon announced a deal to acquire Kiva Systems for about $775 million. Kiva robots could slip beneath a mobile shelving unit, lift it, bring it to a picker and carry it away when the picker had finished."
     ],
     "now": [
-      "在采用这种布局的仓库，员工可以在工位上等货架送来，负责挑选、核对和上架，机器人承担库区间的搬运。到 2025 年 6 月，亚马逊称已在全球部署第一百万台机器人。这个数字包括多种机型，无法直接折算成减少了多少岗位。",
-      "In warehouses with this layout, workers could stay at stations to pick, check and stow goods while robots moved shelves across the building. In June 2025 Amazon reported deploying its millionth robot worldwide. That total covered several kinds of machines and gives no direct measure of how many jobs changed."
+      "2014 年，CBS 报道了加州特雷西仓库的变化。拣货员在工位等机器人把货架送来。一名员工说，干活更快了，跟同事聊天的机会也少了。2025 年发表的一项研究分析了美国 141 座亚马逊仓库在 2017 至 2020 年间的工伤记录。考虑员工人数、工时等差异后，与未使用机器人的仓库相比，使用机器人的仓库里，导致员工缺勤的工伤较少，需要临时调岗的工伤较多，工伤总数的差异没有达到统计显著。研究比较了两类仓库，无法单独判断某款机器人的作用。亚马逊 2025 年宣布部署了第 100 万台机器人。这个总数包括多种机型，无法换算成减少的岗位。",
+      "In 2014 CBS reported that pickers in Tracy, California, waited at stations for robots to bring shelves to them. One worker said he got things done faster and had fewer chances to talk to coworkers. A study published in 2025 examined injury records from 141 US Amazon warehouses over 2017–2020. After accounting for differences including staffing and hours worked, robotic warehouses had fewer injuries requiring time off and more requiring temporary reassignment. The difference in total injuries was not statistically significant. The comparison could not isolate the effect of any one robot model. Amazon announced its millionth robot in 2025. That count spans multiple types of machines and cannot establish how many jobs were displaced."
     ],
     "sources": [
       {
@@ -1018,6 +1270,76 @@
         "note": [
           "亚马逊机器人部门，2025 年 6 月 30 日。部署总量包含多类机器人，无法换算成裁员数。",
           "Amazon Robotics, 30 June 2025. The fleet count covers multiple robot types and cannot establish job losses."
+        ]
+      },
+      {
+        "label": [
+          "CBS · 特雷西仓库探访",
+          "CBS · visit to the Tracy warehouse"
+        ],
+        "url": "https://www.cbsnews.com/news/robots-help-amazon-fill-its-holiday-orders/",
+        "type": "media",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "CBS News，2014 年 12 月 1 日。报道记录 Kiva 搬运货架的场景和员工 Rejinaldo Rosales 的个人感受，采访发生在亚马逊安排的媒体参观期间。",
+          "CBS News, 1 December 2014. The report describes Kiva units moving shelves and quotes employee Rejinaldo Rosales during an Amazon-organized press visit."
+        ]
+      },
+      {
+        "label": [
+          "ILR Review · 亚马逊仓库工伤研究",
+          "ILR Review · injuries at Amazon warehouses"
+        ],
+        "url": "https://doi.org/10.1177/00197939251333754",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Burtch 等（2025），第 594 页与表 4。141 座仓库的报告并非每年齐全。表 4 分析每年工伤件数，控制员工人数、工时、仓库类型、州和年份。摘要与表 5 对应的正文对调岗增幅表述有差异，此处只列方向。",
+          "Burtch et al. (2025), p. 594 and Table 4. The 141 warehouses did not all report every year. Models adjust annual counts for staffing, hours, warehouse type, state and year. The abstract and discussion of Table 5 give different increases for transfers. Only the direction is reported here."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2012-03",
+        "text": [
+          "亚马逊宣布收购 Kiva，机器人可以把货架搬到拣货员面前。",
+          "Amazon announced the Kiva acquisition. Its robots could bring shelves to pickers."
+        ],
+        "refs": [
+          "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc"
+        ]
+      },
+      {
+        "date": "2014-12",
+        "text": [
+          "CBS 采访的一名仓库员工说，拣货更快了，和同事聊天的机会也少了。",
+          "A warehouse worker told CBS that picking was faster and opportunities to talk to coworkers were rarer."
+        ],
+        "refs": [
+          "https://www.cbsnews.com/news/robots-help-amazon-fill-its-holiday-orders/"
+        ]
+      },
+      {
+        "date": "2025-04",
+        "text": [
+          "研究者比较 141 座仓库在 2017 至 2020 年的工伤记录。使用机器人的仓库里，需缺勤的工伤较少，需调岗的较多，工伤总数差异未达统计显著。",
+          "A comparison of 141 warehouses in 2017–2020 found fewer injuries requiring days off and more involving reassignment at robotic sites. The difference in total injuries was not statistically significant."
+        ],
+        "refs": [
+          "https://doi.org/10.1177/00197939251333754"
+        ]
+      },
+      {
+        "date": "2025-06",
+        "text": [
+          "亚马逊宣布已部署第 100 万台机器人。台数无法换算为裁员数。",
+          "Amazon announced its millionth robot. Robot counts cannot establish jobs lost."
+        ],
+        "refs": [
+          "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
         ]
       }
     ]
@@ -1079,7 +1401,8 @@
     "kind": 1,
     "topics": [
       6,
-      11
+      11,
+      18
     ],
     "title": [
       "生成对抗网络让两个模型相互训练",
@@ -1090,8 +1413,8 @@
       "Ian Goodfellow and colleagues proposed generative adversarial networks (GANs), in which two models learn through competition. In a portrait example, one model produces new faces while another tries to distinguish generated pictures from real paintings. The first model adjusts its output in response to the second, which must keep learning to spot new flaws."
     ],
     "now": [
-      "法国团体 Obvious 用约 1.5 万幅肖像画训练这类系统，制作了《埃德蒙·贝拉米》。2018 年 10 月，这幅作品在纽约佳士得以 43.25 万美元成交。画面右下角的签名是一段数学公式，拍卖行也向买家介绍了两个模型如何参与创作。",
-      "The French collective Obvious trained such a system on around 15,000 portraits to produce Edmond de Belamy. In October 2018 the work sold at Christie’s in New York for $432,500. A mathematical formula occupied the usual place of the artist’s signature, and the auction house explained to buyers how the two models contributed to the picture."
+      "法国团体 Obvious 称，他们用约 1.5 万幅肖像画训练系统，制作了《埃德蒙·贝拉米》。2018 年 10 月，这幅署名为数学公式的画在纽约佳士得以 43.25 万美元成交。创作的功劳该归谁？2020 年发表的一项实验让参与者读两种虚构的创作故事。一组读到艺术家指挥软件作画，另一组读到 AI 自己做决定。比起前一组，后一组给艺术家分配的奖金或罚款更少，给开发者分配的更多。",
+      "The French collective Obvious said it trained a system on about 15,000 portraits to produce Edmond de Belamy. Signed with a formula, the portrait sold for $432,500 at Christie’s in New York in October 2018. Who deserved credit? In an experiment published in 2020, participants read one of two fictional accounts of making art. Those told that AI made its own decisions assigned smaller rewards or fines to the artist and larger ones to the developer than those told that the artist directed the software."
     ],
     "sources": [
       {
@@ -1120,6 +1443,52 @@
         "note": [
           "佳士得 2018 年拍卖回顾及创作团队访谈。成交额来自拍卖行，训练画作数量由团队自述。",
           "Christie’s 2018 sale account and artist interview. The auction house reports the price and the artists describe their training collection."
+        ]
+      },
+      {
+        "label": [
+          "iScience · 画作的功劳归谁",
+          "iScience · Who gets credit for AI art?"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492988/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Epstein 等，2020 年。引言交代拍卖背景，实验二图 5、6 比较责任判断与奖惩分配。参与者评判的是虚构故事，未参与拍卖分账。",
+          "Epstein et al. (2020), introduction and study 2, figures 5–6. Participants assigned responsibility and hypothetical rewards or fines. They had no role in distributing auction proceeds."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2014-06",
+        "text": [
+          "论文介绍让生成和辨别图像的两个模型相互训练。",
+          "The researchers described how two models could learn by generating and judging images."
+        ],
+        "refs": [
+          "https://arxiv.org/abs/1406.2661v1"
+        ]
+      },
+      {
+        "date": "2018-10",
+        "text": [
+          "一幅用这类方法生成的肖像在佳士得以 43.25 万美元成交。",
+          "A portrait made with this approach sold for $432,500 at Christie’s."
+        ],
+        "refs": [
+          "https://www.christies.com/en/stories/a-collaboration-between-two-artists-one-human-one-a-machine-0cd01f4e232f4279a525a446d60d4cd1"
+        ]
+      },
+      {
+        "date": "2020",
+        "text": [
+          "实验发现，读者怎样理解软件的角色，会改变他们给艺术家和开发者分配的奖惩。",
+          "In a study, accounts of the software’s role changed how readers assigned rewards and penalties to artists and developers."
+        ],
+        "refs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492988/"
         ]
       }
     ]
@@ -1193,8 +1562,8 @@
       "Training a neural network involves repeatedly measuring its errors and adjusting its internal settings. Google opened the source code for TensorFlow, software for carrying out these calculations. Outside developers could inspect and modify it and experiment with models without first writing the underlying numerical routines themselves."
     ],
     "now": [
-      "谷歌在公告中以按画面内容搜索旧照片为例，说明机器学习的日常用途。支付平台 PayPal 则用 TensorFlow 训练模型，识别随时间变化的欺诈交易模式。据 TensorFlow 项目公布的案例，PayPal 拦截欺诈交易的准确性有所提高。",
-      "Google’s announcement used photo search as an everyday example of machine learning. The payment service PayPal used TensorFlow to train models to recognize changing patterns of fraudulent transactions. According to the project’s case study, PayPal became more accurate at identifying which fraudulent payments to decline."
+      "支付平台 PayPal 用 TensorFlow 训练模型，识别不断变化的欺诈交易。据 TensorFlow 项目公布的案例，PayPal 拦截欺诈交易的准确性有所提高。天文学家也用上了同一套软件。2022 年，中国科学院国家天文台等机构的研究人员报告，他们用 TensorFlow 和 Keras 处理模拟的射电望远镜图像，让程序在一张图中同时找出天体的位置、判断它们的类别。",
+      "PayPal used TensorFlow to train models to recognize changing patterns of fraud. The TensorFlow project reported that PayPal became more accurate at identifying fraudulent payments to decline. Astronomers used the same software. In 2022, researchers at the National Astronomical Observatories of the Chinese Academy of Sciences and partner institutions reported using TensorFlow and Keras to locate and classify radio sources simultaneously in simulated telescope images."
     ],
     "sources": [
       {
@@ -1223,6 +1592,42 @@
         "note": [
           "TensorFlow 案例页的 PayPal 条目称欺诈识别改善，未给出独立评测。",
           "The PayPal entry in TensorFlow’s case studies reports improved fraud detection without an independent evaluation."
+        ]
+      },
+      {
+        "label": [
+          "MNRAS · 从射电望远镜模拟图像中寻找天体",
+          "MNRAS · Finding sources in simulated radio images"
+        ],
+        "url": "https://doi.org/10.1093/mnras/stac281",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Yu 等，2022 年。第 2 节介绍平方公里阵列望远镜数据挑战赛的模拟图像，第 4 节说明用 Keras 和 TensorFlow 实现模型。",
+          "Yu et al. (2022). Section 2 describes simulated images from the Square Kilometre Array data challenge. Section 4 documents the Keras implementation with a TensorFlow backend."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2015-11",
+        "text": [
+          "谷歌开放了训练机器学习模型的软件。",
+          "Google released its machine learning software."
+        ],
+        "refs": [
+          "https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/"
+        ]
+      },
+      {
+        "date": "2022",
+        "text": [
+          "天文学家用它在模拟射电图像中定位天体并判断类别。",
+          "Astronomers used the software to locate and classify objects in simulated radio images."
+        ],
+        "refs": [
+          "https://doi.org/10.1093/mnras/stac281"
         ]
       }
     ]
@@ -1508,6 +1913,28 @@
           "A follow-up from the same team, 17 August 2018, documents a shift from human implementation to supervised automatic control."
         ]
       }
+    ],
+    "trail": [
+      {
+        "date": "2016-07",
+        "text": [
+          "团队报告测试期间制冷用电最多下降 40%。这一数字只涉及制冷。",
+          "The team reported savings of up to 40% in the electricity used for cooling alone."
+        ],
+        "refs": [
+          "https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/"
+        ]
+      },
+      {
+        "date": "2018-08",
+        "text": [
+          "团队报告部分机房已由系统直接调节设备，操作员监督。",
+          "The team reported direct control of cooling equipment under staff supervision at some sites."
+        ],
+        "refs": [
+          "https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/"
+        ]
+      }
     ]
   },
   {
@@ -1527,8 +1954,8 @@
       "Two people opening YouTube at the same time often see different videos. The platform’s researchers described two steps behind that difference. One neural network uses cues such as viewing history to select a small pool from the full catalog. A second network scores those candidates to decide which appear first."
     ],
     "now": [
-      "到 2021 年，YouTube 称推荐带来的观看量已超过频道订阅或搜索。创作者由此可以接触从未订阅自己频道的观众。平台还通过问卷询问用户看完后是否满意，同一段视频吸引了多少点击只是决定它能否继续被推荐的因素之一。",
-      "By 2021 YouTube reported that recommendations drove more viewing than channel subscriptions or search. Creators could reach people who had never subscribed to their channels. YouTube also surveyed viewers about their satisfaction after watching, making the number of clicks just one consideration in deciding what to recommend next."
+      "到 2021 年，YouTube 称推荐带来的观看量已超过频道订阅或搜索。推荐会把观众带向哪些视频？一项 2023 年发表的研究分析了 1,181 名美国参与者在 2020 年下半年的电脑浏览记录。研究者估计，7.3% 的参与者曾顺着推荐看到被研究者归为“另类”或“极端主义”频道的视频。这类点击只占全部视频访问的 0.17%。研究没有覆盖手机观看，也无法从点击判断观众的立场是否改变。",
+      "By 2021 YouTube said recommendations drove more viewing than subscriptions or search. Where did those recommendations lead? A study published in 2023 examined desktop browsing by 1,181 US participants in the second half of 2020. An estimated 7.3% followed a recommendation to a video from a channel the researchers classified as “alternative” or “extremist.” Such clicks accounted for 0.17% of all video visits. The study missed mobile viewing, and clicks could not show whether viewers changed their minds."
     ],
     "sources": [
       {
@@ -1558,6 +1985,52 @@
           "YouTube，2021 年。平台自行比较推荐、订阅和搜索带来的观看量，并说明满意度调查。",
           "YouTube’s 2021 account compares referrals from recommendations, subscriptions and searches and describes satisfaction surveys."
         ]
+      },
+      {
+        "label": [
+          "Science Advances · 推荐之后，用户看了什么",
+          "Science Advances · What viewers watched after a recommendation"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Chen 等，2023 年。研究期为 2020 年 7 月 21 日至 12 月 31 日。结果部分逐步筛选的第一项按人数和访问次数分别计算加权比例，包含已订阅者。频道类别沿用论文定义。",
+          "Chen et al. (2023), results, first of four successive criteria. Weighted shares of people and video visits include subscribers. Channel categories follow the authors’ definitions. The study ran from 21 July to 31 December 2020."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2016-09",
+        "text": [
+          "YouTube 团队介绍怎样挑出候选视频，再按预期观看情况排序。",
+          "YouTube described how it selected candidate videos and ranked them for viewers."
+        ],
+        "refs": [
+          "https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/"
+        ]
+      },
+      {
+        "date": "2021",
+        "text": [
+          "平台说，推荐带来的观看量超过订阅或搜索。",
+          "YouTube said recommendations generated more viewing than subscriptions or search."
+        ],
+        "refs": [
+          "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/"
+        ]
+      },
+      {
+        "date": "2023",
+        "text": [
+          "研究者分析 2020 年的电脑浏览记录。约 7.3% 的样本用户曾通过推荐访问被归为“另类”或“极端主义”的频道视频。",
+          "Analyzing 2020 desktop activity, researchers estimated that 7.3% of participants had followed recommendations to videos on channels classified as alternative or extremist."
+        ],
+        "refs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121/"
+        ]
       }
     ]
   },
@@ -1567,7 +2040,8 @@
     "kind": 2,
     "topics": [
       7,
-      8
+      8,
+      5
     ],
     "title": [
       "神经机器翻译进入大众服务",
@@ -1578,8 +2052,8 @@
       "A word with several meanings can be hard to translate until the whole sentence is clear. Google switched translation in both directions between English and eight languages, including Chinese and French, to neural networks. Using the context of a whole sentence helped the system choose meanings and reduce the awkward phrasing that resulted from piecing together shorter fragments."
     ],
     "now": [
-      "首批切换的语言组合已覆盖当时超过 35% 的谷歌翻译请求。此后，谷歌又引入其他语言模型。2024 年，服务一次新增粤语、沃洛夫语等 110 种语言，更多读者可以直接把外文资料译成自己的母语。不同语言的翻译质量仍需分别检验。",
-      "The initial language pairs covered more than 35% of Google Translate requests at the time. Google later introduced other language models. In 2024 it added 110 languages in one release, including Cantonese and Wolof, enabling more people to read foreign material in their own language. Accuracy still needed to be assessed for each language."
+      "据谷歌统计，首批切换的语言对覆盖了当时超过 35% 的请求。译文的可靠性因语言而异。2019 年发表的一项研究用[谷歌翻译](#google-translate)处理了 100 份英文急诊出院说明。译者把译文译回英语，临床人员核对了其中的 647 句话，评定西班牙语译文有 92% 准确，中文有 81% 准确。2024 年谷歌一次新增粤语、沃洛夫语等 110 种语言。早先的测试不能说明这些新语种译得怎样。",
+      "Google said the first language pairs covered more than 35% of requests. Accuracy varied by language. In a study published in 2019, researchers used [Google Translate](#google-translate) on 100 sets of emergency department discharge instructions in English. After translators rendered the translations back into English, clinicians assessed 647 sentences and judged 92% accurate in Spanish and 81% in Chinese. In 2024 Google added 110 languages at once, including Cantonese and Wolof. The earlier test tells us little about accuracy in these newer languages."
     ],
     "sources": [
       {
@@ -1608,6 +2082,52 @@
         "note": [
           "谷歌翻译团队，2024 年 6 月 27 日。新增 110 种语言的名单及举例，未逐项报告译文质量。",
           "Google Translate, 27 June 2024. The announcement gives examples of the 110 new languages without evaluating quality for each."
+        ]
+      },
+      {
+        "label": [
+          "JAMA Internal Medicine · 急诊出院说明的翻译",
+          "JAMA Internal Medicine · Translating emergency discharge instructions"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6450297/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Khoong 等，2019 年 2 月 25 日。方法及表 1。译者把译文译回英语，由临床人员核对句意。西班牙语准确 594 句，中文准确 522 句。样本特意多选了涉及用药变化和常见主诉的材料。",
+          "Khoong et al. (25 February 2019), methods and table 1. Clinicians assessed meaning after back-translation. They judged 594 Spanish and 522 Chinese sentences accurate. Sampling favored medication changes and common complaints."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2016-11",
+        "text": [
+          "谷歌称，首批改用神经网络的语种组合已覆盖超过 35% 的翻译请求。",
+          "Google said the first language pairs to switch accounted for over 35% of requests."
+        ],
+        "refs": [
+          "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+        ]
+      },
+      {
+        "date": "2019-02",
+        "text": [
+          "一项对急诊出院说明的测试发现，647 句中西班牙语译文有 92% 准确，中文有 81% 准确。",
+          "A study of 647 sentences from emergency department discharge instructions judged 92% accurate in Spanish and 81% in Chinese."
+        ],
+        "refs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6450297/"
+        ]
+      },
+      {
+        "date": "2024-06",
+        "text": [
+          "谷歌新增 110 种语言。既往的急诊测试无法说明新增语种的准确度。",
+          "Google added 110 languages. The earlier hospital study could not establish accuracy in the added languages."
+        ],
+        "refs": [
+          "https://blog.google/products/translate/google-translate-new-languages-2024/"
         ]
       }
     ]
@@ -2071,6 +2591,29 @@
           "CJEU press release 186/23, 7 December 2023. It specifies the decisive role of SCHUFA scores in lending."
         ]
       }
+    ],
+    "trail": [
+      {
+        "date": "2018-05",
+        "text": [
+          "欧盟条例开始适用，原则上限制完全自动化的重大个人决定。",
+          "EU rules became applicable, restricting certain consequential decisions based solely on automated processing."
+        ],
+        "refs": [
+          "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+          "https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en"
+        ]
+      },
+      {
+        "date": "2023-12",
+        "text": [
+          "欧盟法院明确，银行将信用评分当作决定性依据时，生成评分也可能受到限制。",
+          "The EU court held that producing a credit score may itself fall under those rules if a bank gives it a determining role."
+        ],
+        "refs": [
+          "https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230186en.pdf"
+        ]
+      }
     ]
   },
   {
@@ -2078,7 +2621,8 @@
     "date": "2018-10-11",
     "kind": 1,
     "topics": [
-      7
+      7,
+      13
     ],
     "title": [
       "BERT 同时利用词语的上下文",
@@ -2089,8 +2633,8 @@
       "The word “bank” can mean different things in “the bank approved a loan” and “the river bank flooded.” Google researchers introduced BERT, trained in part through a fill-in-the-blank exercise. They hid some words in a sentence and had the model use clues on both sides of each gap to predict what was missing."
     ],
     "now": [
-      "2019 年，谷歌用一条签证查询展示这种能力。用户问的是巴西人去美国是否要签证，旧系统却返回了美国人去巴西的资料。BERT 判断出介词 to 表示的旅行方向后，搜索结果指向了正确的目的地。到 2020 年，谷歌称几乎所有英语搜索都已用到 BERT。",
-      "In 2019 Google illustrated the change with a query about a Brazilian traveler needing a visa for the US. The older system had returned information for Americans visiting Brazil. BERT used the preposition “to” to interpret the direction of travel and return information about the right destination. By 2020 Google said BERT assisted nearly all English searches."
+      "2019 年，谷歌用一条签证查询演示搜索结果的变化。用户问巴西人去美国是否要签证，旧系统却返回了美国人去巴西的资料。BERT 借助介词 to 判断出旅行方向，返回了正确目的地的信息。到 2020 年，谷歌称几乎所有英语搜索都用上了 BERT。同年，研究人员把用医学文献继续训练的 BioBERT 用在新冠论文搜索工具 Neural Covidex 中，帮读者在搜索结果里找出值得细读的句子。",
+      "In 2019 Google illustrated the change with a query about a Brazilian traveling to the US. The old system returned information for Americans visiting Brazil. BERT used the preposition “to” to identify the direction of travel and return information about the right destination. In 2020 Google said BERT assisted nearly all English searches. That year the Neural Covidex team used BioBERT, a version further trained on biomedical literature, to highlight sentences for readers searching COVID-19 papers."
     ],
     "sources": [
       {
@@ -2133,6 +2677,57 @@
         "note": [
           "谷歌 2020 年搜索公告，BERT 的覆盖范围按英语查询计算。",
           "Google’s 2020 search announcement measures the extent of BERT use in English queries."
+        ]
+      },
+      {
+        "label": [
+          "Bioinformatics · 从 BERT 到 BioBERT",
+          "Bioinformatics · From BERT to BioBERT"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703786/",
+        "type": "paper",
+        "role": "effect",
+        "access": "text",
+        "note": [
+          "Lee 等，2019 年在线发表。图 1 及配套说明记录团队如何从 BERT 的已有参数出发，继续用医学论文摘要和全文训练。",
+          "Lee et al. (online in 2019), figure 1 and accompanying text. The team started with BERT weights and continued training on biomedical abstracts and full articles."
+        ]
+      },
+      {
+        "label": [
+          "ACL · 新冠论文搜索工具 Neural Covidex",
+          "ACL · Searching COVID-19 papers with Neural Covidex"
+        ],
+        "url": "https://aclanthology.org/2020.nlpcovid19-acl.2.pdf",
+        "type": "paper",
+        "role": "effect",
+        "access": "abstract",
+        "note": [
+          "Zhang 等，2020 年。会议长摘要第 1 页载明，BioBERT 用来突出显示句子，搜索结果的重新排序另由 T5 完成。",
+          "Zhang et al. (2020), extended abstract, page 1. BioBERT supported sentence highlighting. T5 handled reranking."
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "date": "2019",
+        "text": [
+          "谷歌展示了一个案例。系统能分清查询签证的旅客往哪个国家走。",
+          "Google showed a search that identified the correct direction of travel in a visa query."
+        ],
+        "refs": [
+          "https://blog.google/products/search/search-language-understanding-bert/"
+        ]
+      },
+      {
+        "date": "2020",
+        "text": [
+          "谷歌称几乎所有英语查询都已用上 BERT。另一支团队用 BioBERT 在新冠论文检索结果里标出相关句子。",
+          "Google reported using BERT for almost every English query. Another team used BioBERT to highlight relevant sentences in COVID-19 papers."
+        ],
+        "refs": [
+          "https://blog.google/products/search/search-on/",
+          "https://aclanthology.org/2020.nlpcovid19-acl.2.pdf"
         ]
       }
     ]

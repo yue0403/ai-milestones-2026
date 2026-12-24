@@ -4,7 +4,7 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/10-trust.md)
 
-共 17 件大事。点击事件标题，查看经过、影响和来源。
+共 19 件大事。点击事件标题，查看经过、影响和来源。
 
 “待观察”表示该事件对本主题的影响尚待验证。
 
@@ -19,6 +19,7 @@
 | <a name="gdpr-decisions"></a>2018-05-25 | [欧盟限制完全自动化的重大决定](../../zh-CN.md#gdpr-decisions) |
 | <a name="recommendation-law"></a>2022-03-01 | [中国施行算法推荐管理规定](../../zh-CN.md#recommendation-law) |
 | <a name="deep-synthesis"></a>2023-01-10 | [中国施行深度合成管理规定](../../zh-CN.md#deep-synthesis) |
+| <a name="llama-2"></a>2023-07-18 | [Llama 2 允许在许可范围内商用](../../zh-CN.md#llama-2) |
 | <a name="rite-aid"></a>2023-12-19 | [美国联邦贸易委员会起诉连锁药店 Rite Aid](../../zh-CN.md#rite-aid) |
 | <a name="video-call"></a>2024-01 | [香港警方接报预录视频会议诈骗案](../../zh-CN.md#video-call) |
 | <a name="robocalls"></a>2024-01-21 | [美国新罕布什尔州初选前出现仿声电话](../../zh-CN.md#robocalls) |
@@ -27,5 +28,6 @@
 | <a name="firesat"></a>2025-07-23 | [FireSat 公布首批山火监测影像](../../zh-CN.md#firesat) · *待观察* |
 | <a name="companion-inquiry"></a>2025-09-11 | [美国监管机构调查陪伴型聊天机器人](../../zh-CN.md#companion-inquiry) |
 | <a name="character-teens"></a>2025-11-24 | [Character.AI 开始关闭未成年人的开放式聊天](../../zh-CN.md#character-teens) |
+| <a name="gemini-children"></a>2026-12-16 | [美国就儿童账户默认启用 Gemini 提起诉讼](../../zh-CN.md#gemini-children) |
 
 [按影响领域查阅](../../zh-CN.md#themes)　·　2026 年 12 月 23 日

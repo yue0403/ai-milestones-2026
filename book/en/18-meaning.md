@@ -4,7 +4,7 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/18-meaning.md)
 
-14 milestones. Select an event to read what happened, its effects and the sources.
+15 milestones. Select an event to read what happened, its effects and the sources.
 
 | Date | Event |
 | :--- | :--- |
@@ -18,6 +18,7 @@
 | <a name="chinese-room"></a>1980 | [The Chinese room asks what counts as understanding](../../en.md#chinese-room) |
 | <a name="deep-blue"></a>1997-05-11 | [Deep Blue beats Garry Kasparov](../../en.md#deep-blue) |
 | <a name="watson"></a>2011-02 | [Watson wins a televised quiz](../../en.md#watson) |
+| <a name="gan"></a>2014-06-10 | [Generative adversarial networks pair two rivals](../../en.md#gan) |
 | <a name="dqn"></a>2015-02-25 | [Deep reinforcement learning faces 49 games](../../en.md#dqn) |
 | <a name="alphago"></a>2016-03-15 | [AlphaGo beats Lee Sedol](../../en.md#alphago) |
 | <a name="comic"></a>2023-02-21 | [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) |

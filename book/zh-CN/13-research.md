@@ -4,7 +4,7 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/13-research.md)
 
-共 58 件大事。点击事件标题，查看经过、影响和来源。
+共 59 件大事。点击事件标题，查看经过、影响和来源。
 
 “待观察”表示该事件对本主题的影响尚待验证。
 
@@ -54,6 +54,7 @@
 | <a name="resnet"></a>2015-12-10 | [残差网络让上百层的模型更容易训练](../../zh-CN.md#resnet) |
 | <a name="transformer"></a>2017-06-12 | [Transformer 改变语言模型的设计](../../zh-CN.md#transformer) |
 | <a name="china-ai-plan"></a>2017-07-20 | [中国公布新一代人工智能发展规划](../../zh-CN.md#china-ai-plan) |
+| <a name="bert"></a>2018-10-11 | [BERT 同时利用词语的上下文](../../zh-CN.md#bert) |
 | <a name="gpt-2"></a>2019-02 | [GPT-2 分阶段发布](../../zh-CN.md#gpt-2) |
 | <a name="gpt-3"></a>2020-05-28 | [GPT-3 展示少样本学习](../../zh-CN.md#gpt-3) |
 | <a name="alphafold"></a>2020-11 | [AlphaFold2 在国际蛋白质结构盲测中领先](../../zh-CN.md#alphafold) |

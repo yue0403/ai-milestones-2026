@@ -12,8 +12,8 @@
     "Can AI help new hires learn faster while making a first job harder to find? Can students solve a problem once the hints disappear? Follow the timeline or choose a topic to see how each event changed daily life."
   ],
   "method": [
-    "按事件发生时间排列，后续证据补回原条目。展开“来源与核对说明”可查资料用途、版本和核对范围。“待观察”表示该领域还缺少结果证据。编者对照和未来推断单独标出。",
-    "Entries are dated by event. Later findings appear alongside them. Open “Sources and checks” for the role, edition and review scope of each reference. “Pending evidence” marks unverified outcomes. Editorial comparisons and possible effects are labeled separately."
+    "按事件发生时间排列，后续证据补回原条目。“历年资料”按选取的材料公开时间排列，可与事件日期对照。展开来源可查核对范围。“待观察”表示该领域还缺少结果证据。",
+    "Entries follow event dates. “Evidence over time” dates selected materials by when they became public. Expand the sources to see the scope of each check. “Pending evidence” marks an outcome still unverified in that field."
   ],
   "kinds": [
     [
@@ -525,6 +525,18 @@
     "shared": [
       "同源组",
       "Source group"
+    ],
+    "involved": [
+      "影响材料有项目方参与",
+      "Project participants involved in the evidence"
+    ],
+    "participant": [
+      "项目方参与",
+      "Project involvement"
+    ],
+    "trail": [
+      "历年资料",
+      "Evidence over time"
     ]
   }
 }

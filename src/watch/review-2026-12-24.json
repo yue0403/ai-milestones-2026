@@ -1,0 +1,244 @@
+{
+  "samuel-checkers": {
+    "notes": [
+      "后来的研究者追查了赛果和媒体叙述。若要判断当时有多少人信服，还需当年的调查或读者来信。",
+      "Researchers reconstructed the results and contemporary accounts. Surveys or letters from the time could help show how readers responded."
+    ],
+    "added": [
+      "https://library.slmath.org/books/Book29/files/schaeffer.pdf"
+    ]
+  },
+  "deep-blue": {
+    "notes": [
+      "棋手亲述了计算机怎样改变备战。普通棋手何时开始普遍采用同类训练，还需要参赛者调查。",
+      "A player described changes in match preparation. Player surveys could show when comparable tools became common among amateurs."
+    ],
+    "added": [
+      "https://en.chessbase.com/post/anand-s-helpers-in-sofia-part-two"
+    ]
+  },
+  "lstm": {
+    "notes": [
+      "独立听音实验测了主观感受。安卓听写的准确率仍来自谷歌，需另找同一版本的对照测试。",
+      "An independent listening experiment measured perceived clarity. Google’s dictation claim still needs a comparison using the same software version."
+    ],
+    "added": [
+      "https://doi.org/10.1177/23312165211041475"
+    ]
+  },
+  "pagerank": {
+    "notes": [
+      "调换顺序的实验说明排位影响点击。PageRank 在不同年代、不同查询中实际占多大权重，仍需查证。",
+      "Swapping search results showed that position influenced clicks. PageRank’s weight across years and queries remains to be established."
+    ],
+    "added": [
+      "https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf"
+    ]
+  },
+  "google-translate": {
+    "notes": [
+      "有早期版本的独立回译测试。追踪新版质量时，需核对语对、句子和评分方法是否一致。",
+      "An independent back-translation test documents the early service. Check language pairs, phrases and scoring before comparing later versions."
+    ],
+    "added": [
+      "https://doi.org/10.1136/bmj.g7392"
+    ]
+  },
+  "deep-belief-nets": {
+    "notes": [
+      "独立实验比较了手写数字识别。安卓部署的改善幅度仍据谷歌披露，需另行复核。",
+      "An independent experiment compared digit recognition. The size of the Android improvement still rests on Google’s report."
+    ],
+    "added": [
+      "https://www.jmlr.org/papers/volume10/larochelle09a/larochelle09a.pdf"
+    ]
+  },
+  "watson": {
+    "notes": [
+      "尼尔森收视数据可衡量关注度。客服应用仍需现场研究衡量解决率或客户满意度。",
+      "Nielsen ratings document audience interest. Field studies could measure resolution rates or customer satisfaction in service centers."
+    ],
+    "added": [
+      "https://www.nexttv.com/news/watson-wins-jeopardy-and-ratings-111667"
+    ]
+  },
+  "siri": {
+    "notes": [
+      "外包人员的证言补充了隐私政策变更的背景。误录频率和调整后的执行情况仍需独立审计。",
+      "A contractor’s account helps explain the privacy change. Independent audits could check accidental recording rates and implementation."
+    ],
+    "added": [
+      "https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings"
+    ]
+  },
+  "kiva": {
+    "notes": [
+      "现场访问与工伤记录揭示了工作方式和风险的变化。评估就业还需对照相近仓库的招聘、工时和离职情况。",
+      "An on-site interview and injury records shed light on work and safety. Evaluating employment requires comparable data on hiring, hours and departures."
+    ],
+    "added": [
+      "https://www.cbsnews.com/news/robots-help-amazon-fill-its-holiday-orders/",
+      "https://doi.org/10.1177/00197939251333754"
+    ]
+  },
+  "gan": {
+    "notes": [
+      "实验检验了描述方式如何影响人们的判断。实际拍卖收入怎样分配，还要看合同和结算记录。",
+      "The experiment tested how descriptions shape judgments. Actual proceeds would need to be traced through agreements and payment records."
+    ],
+    "added": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492988/"
+    ]
+  },
+  "tensorflow": {
+    "notes": [
+      "天文论文可核实外部团队如何使用这套软件。PayPal 的效果仍需查找独立评测，尤其是正常付款被误拦的比例。",
+      "The astronomy team documented its use of the software. An independent evaluation of PayPal would need to include how often legitimate payments were blocked."
+    ],
+    "added": [
+      "https://doi.org/10.1093/mnras/stac281"
+    ]
+  },
+  "data-centre-cooling": {
+    "notes": [
+      "两次公开报告均来自项目团队。要复核最高节电幅度，仍需同一机房在可比天气和计算负载下的独立电表记录，分开列出制冷和整座机房的用电量。",
+      "Both reports come from the project team. To verify the peak saving, seek independent meter readings for cooling and the whole facility at the same site under comparable weather and computing loads."
+    ],
+    "added": []
+  },
+  "feeds": {
+    "notes": [
+      "浏览记录能说明推荐把部分观众带到了哪里。全站观看量的比较仍来自平台，手机用户和长期态度变化需另查。",
+      "Browsing records show some of the destinations of recommendations. The platform-wide viewing comparison remains YouTube’s own. Mobile viewing and changes in attitudes need separate evidence."
+    ],
+    "added": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121/"
+    ]
+  },
+  "translation": {
+    "notes": [
+      "研究核对句意，未跟踪患者是否读懂或照做。复测时需记录系统版本、语种和文本类型。",
+      "The study checked meaning. It did not follow patients’ understanding or actions. Future tests should identify the system version, language pair and text type."
+    ],
+    "added": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6450297/"
+    ]
+  },
+  "bert": {
+    "notes": [
+      "外部团队记录了 BioBERT 在论文检索中的用途。谷歌英语查询的覆盖率仍取自公司公告，需另查真实用户的检索效果。",
+      "An outside team documented BioBERT in literature search. Google’s coverage figure remains a company disclosure. Search quality for real users needs separate evaluation."
+    ],
+    "added": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703786/",
+      "https://aclanthology.org/2020.nlpcovid19-acl.2.pdf"
+    ]
+  },
+  "live-transcribe": {
+    "notes": [
+      "独立测试比较的是整句转写表现。用户总数仍来自谷歌，新增姓名提醒的实际帮助需另做用户研究。",
+      "The independent test measured sentence transcription. Google supplied the usage count. The benefit of the new name alerts would require a separate user study."
+    ],
+    "added": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8889114/"
+    ]
+  },
+  "gpt-3": {
+    "notes": [
+      "写作记录能区分哪些文字来自人，不能据此分配创意的功劳。应用数量仍是公司统计，实际节省的工时应另测。",
+      "Writing logs can track the origin of words but cannot apportion credit for ideas. The application count still comes from the company. Time saved needs separate measurement."
+    ],
+    "added": [
+      "https://cs.stanford.edu/~minalee/pdf/chi2022-coauthor.pdf"
+    ]
+  },
+  "dalle": {
+    "notes": [
+      "杂志记录了与 OpenAI 合作的制图过程。独立研究分析生成图中的人物，不能用来估算出版采用率或插画师就业变化。",
+      "The magazine documented a collaboration with OpenAI. The independent study examined visual representation. It cannot establish publication rates or changes in illustrators’ employment."
+    ],
+    "added": [
+      "https://www.cosmopolitan.com/lifestyle/a40314356/dall-e-2-artificial-intelligence-cover/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782243/"
+    ]
+  },
+  "llama-2": {
+    "notes": [
+      "法国医院的病历测试可比较不同模型漏掉身份信息的情况。还要核对实际部署中的人工复核成本和遗漏率。",
+      "A French hospital study compared missed identifiers across models. Track review costs and missed identifiers in routine use."
+    ],
+    "added": [
+      "https://ai.jmir.org/2025/1/e57828/"
+    ]
+  },
+  "gpt-4o": {
+    "notes": [
+      "四人试用记录了视障学习者的反馈。要区分触觉图与文字各自的帮助，还需单独比较两种呈现方式。",
+      "Four people gave feedback on an accessibility tool. Compare tactile diagrams and text separately to distinguish their contributions."
+    ],
+    "added": [
+      "https://www.offis.de/en/offis/publication/enhancing-image-accessibility-in-educational-contexts-for-blind-and-visually-impaired-learners-through-integrated-computer-vision-techniques.html"
+    ]
+  },
+  "industrial-copilot": {
+    "notes": [
+      "西门子参与了芬兰试用项目。五名工程师的记录说明了哪些任务仍要返工。尚缺独立的全流程工时比较。",
+      "Siemens took part in the Finnish pilot. Five engineers documented tasks needing rework. Independent comparisons of total hours are still needed."
+    ],
+    "added": [
+      "https://www.theseus.fi/items/59589dff-95c3-45a7-a664-bfcf106e325e"
+    ]
+  },
+  "apple": {
+    "notes": [
+      "报道、记者工会声明与系统更新记录分别对应错误实例、行业反应和功能暂停。读者信任是否改变仍需调查。",
+      "Reporting, a union statement and release notes document an error, a professional response and a pause. The effect on readers’ trust needs separate study."
+    ],
+    "added": [
+      "https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint",
+      "https://www.nuj.org.uk/resource/nuj-calls-on-apple-to-remove-apple-intelligence-warning-of-harm-to-journalism.html",
+      "https://support.apple.com/en-us/121161"
+    ]
+  },
+  "deepseek": {
+    "notes": [
+      "Table-R1 论文确认了另一支团队怎样使用 R1 的输出。英伟达的 500 万条数据仍依其披露。后续可比较实际训练和维护成本。",
+      "The Table-R1 paper documents a separate use of R1 outputs. The five-million count remains NVIDIA’s own. Compare actual training and maintenance costs."
+    ],
+    "added": [
+      "https://aclanthology.org/2025.emnlp-main.1040.pdf"
+    ]
+  },
+  "deepfleet": {
+    "notes": [
+      "10% 的调度效率提升仍出自亚马逊。应追踪不同仓库在同等订单量下的机器人行驶时间、员工工时和工伤记录。",
+      "The 10% efficiency gain remains Amazon’s figure. Compare robot travel times, staff hours and injury records at similar order volumes across warehouses."
+    ],
+    "added": []
+  },
+  "firesat": {
+    "notes": [
+      "项目方公布了校验安排。还要查地方消防部门的接警记录，核对预警提前量、误报率和实际损失。",
+      "The project published a validation plan. Fire service logs are needed to assess alert lead times, false alarms and losses."
+    ],
+    "added": [
+      "https://earthfirealliance.org/news-article/introducing-the-firesat-calibration-and-validation-campaign/"
+    ]
+  },
+  "bmw-humanoid": {
+    "notes": [
+      "Figure 与宝马参与同一项目。要了解搬运负担是否减轻，还需对照工人的搬运频次、停机处理工时和伤病记录。",
+      "Figure and BMW were partners on one project. Compare lifting frequency, time spent handling stoppages and injuries to assess changes in workload."
+    ],
+    "added": []
+  },
+  "character-teens": {
+    "notes": [
+      "意大利监管决定记录了对账号隐私的具体要求。落实程度、青少年的交往和心理状况仍需分开调查。",
+      "Italy’s regulator ordered changes to account privacy. Compliance, social contact and mental health require separate follow-up."
+    ],
+    "added": [
+      "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10269571"
+    ]
+  }
+}

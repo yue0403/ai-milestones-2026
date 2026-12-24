@@ -4,7 +4,7 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/06-creation.md)
 
-共 12 件大事。点击事件标题，查看经过、影响和来源。
+共 13 件大事。点击事件标题，查看经过、影响和来源。
 
 | 时间 | 事件 |
 | :--- | :--- |
@@ -12,6 +12,7 @@
 | <a name="aaron-drawings"></a>1978 | [AARON 的绘图走进艺术史](../../zh-CN.md#aaron-drawings) |
 | <a name="kinect"></a>2010-11 | [Kinect 用动作控制游戏](../../zh-CN.md#kinect) |
 | <a name="gan"></a>2014-06-10 | [生成对抗网络让两个模型相互训练](../../zh-CN.md#gan) |
+| <a name="gpt-3"></a>2020-05-28 | [GPT-3 展示少样本学习](../../zh-CN.md#gpt-3) |
 | <a name="dalle"></a>2021-01-05 | [DALL·E 展示用文字生成图像](../../zh-CN.md#dalle) |
 | <a name="stable-diffusion"></a>2022-08-22 | [Stable Diffusion 开放模型权重](../../zh-CN.md#stable-diffusion) |
 | <a name="comic"></a>2023-02-21 | [美国版权局重审漫画《黎明的扎里娅》](../../zh-CN.md#comic) |

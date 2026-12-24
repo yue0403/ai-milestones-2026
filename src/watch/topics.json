@@ -1,0 +1,20 @@
+{
+  "work": "employment|unemployment|jobs?|workers?|occupations?|hiring|labou?r|workforce|workplace|layoffs?|careers?|就业|失业|岗位|招聘|职场|裁员|工作岗位",
+  "income": "wages?|salar(?:y|ies)|earnings|income|inequality|payroll|pay gap|compensation|收入|工资|薪酬|薪资|分配",
+  "expertise": "students?|teachers?|schools?|education|tutors?|tutoring|classroom|teaching|exams?|教学|教育|学生|考试|课堂|教师",
+  "thinking": "critical thinking|cognitive|reasoning skills|memory recall|cognition|independent thinking|认知|思考|思维|记忆力",
+  "health": "patients?|hospitals?|medical|medicine|physicians?|clinical|diagnos(?:is|es|tic)|doctors?|healthcare|health care|cancer|医疗|临床|诊断|患者|医生|医院",
+  "creation": "artworks?|artists?|creators?|copyright law|copyright dispute|writers?|authorship|music|illustrators?|creative|image generation|版权|艺术|创作|音乐|画师|著作权",
+  "information": "news|misinformation|disinformation|recommendations?|newsfeed|political|journalism|hallucinations?|deepfakes?|search engine|新闻|信息流|推荐算法|幻觉|谣言|虚假信息",
+  "relations": "relationships?|companions?|companionship|friendships?|interpersonal|social ties|人际|社交|陪伴|亲密关系",
+  "mental-health": "mental health|wellbeing|well-being|loneliness|anxiety|psychotherapy|therapists?|psychological|心理|孤独|焦虑|抑郁",
+  "trust": "privacy|surveillance|safety|security|child protection|fraud|scams?|facial recognition|隐私|监控|欺诈|安全|人脸识别|诈骗",
+  "business": "business(?:es)?|startups?|start-ups?|commerce|enterprises?|customers?|entrepreneurs?|companies|retail|创业|商业|企业|客服|零售",
+  "economy": "productivity|macroeconomics?|GDP|econom(?:y|ic)|investment|markets?|生产率|经济|投资|市场",
+  "research": "scientists?|scientific discovery|laborator(?:y|ies)|protein|peer review|research integrity|科研|科学研究|同行评议|蛋白质",
+  "labor": "robot(?:s|ics)?|humanoids?|manufacturing|warehouses?|factory|factories|industrial|automated driving|机器人|工厂|制造|仓储|自动驾驶",
+  "climate": "electricity|energy|weather|farming|environmental|emissions|data cent(?:er|re)s?|grid|farmers?|climate|农业|气候|能源|排放|电力|用电|数据中心",
+  "power": "bias|fairness|discrimination|courts?|legislation|regulation|civil rights|governance|lawsuits?|法律|公平|监管|裁决|歧视|治理|诉讼",
+  "geopolitics": "military|warfare|weapons?|export controls?|geopolitics|defen[cs]e|sanctions|武器|军事|战争|制裁|出口管制",
+  "meaning": "human dignity|human identity|personhood|consciousness|human worth|human agency|human values|尊严|人的价值|主体性|意识"
+}

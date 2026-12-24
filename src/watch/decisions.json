@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-24",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "status": "linked",
+    "event": "gemini-children",
+    "reason": [
+      "新闻稿已追到诉状、拟议令和谷歌公告。和解批准与实际缴款须另查。",
+      "The release led to the complaint, proposed order and Google announcement. Approval and payment require separate checks."
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "url": "https://www.nature.com/articles/s42256-026-01337-2",
+    "status": "dismissed",
+    "reason": [
+      "题名中的纠错指量子纠错技术。不能据此把文章当成出版勘误。",
+      "The headline refers to quantum error correction. It does not identify a publication notice."
+    ]
+  }
+]

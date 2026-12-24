@@ -4,7 +4,7 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/16-power.md)
 
-共 33 件大事。点击事件标题，查看经过、影响和来源。
+共 36 件大事。点击事件标题，查看经过、影响和来源。
 
 “待观察”表示该事件对本主题的影响尚待验证。
 
@@ -23,6 +23,7 @@
 | <a name="oecd-principles"></a>2019-05-22 | [经合组织通过人工智能原则](../../zh-CN.md#oecd-principles) |
 | <a name="health-cost-bias"></a>2019-10-25 | [用医疗开支估计病情暴露种族偏差](../../zh-CN.md#health-cost-bias) |
 | <a name="ofqual"></a>2020-08-17 | [英格兰撤回考试估分方案](../../zh-CN.md#ofqual) |
+| <a name="dalle"></a>2021-01-05 | [DALL·E 展示用文字生成图像](../../zh-CN.md#dalle) |
 | <a name="autonomous-weapons"></a>2021-05-12 | [红十字国际委员会要求限制自主武器](../../zh-CN.md#autonomous-weapons) |
 | <a name="unesco-ethics"></a>2021-11-23 | [联合国教科文组织通过 AI 伦理建议书](../../zh-CN.md#unesco-ethics) |
 | <a name="recommendation-law"></a>2022-03-01 | [中国施行算法推荐管理规定](../../zh-CN.md#recommendation-law) |
@@ -41,7 +42,9 @@
 | <a name="gpai-code"></a>2025-07-10 | [欧盟公布通用 AI 行为准则](../../zh-CN.md#gpai-code) |
 | <a name="labels"></a>2025-09-01 | [中国施行生成合成内容标识办法](../../zh-CN.md#labels) |
 | <a name="companion-inquiry"></a>2025-09-11 | [美国监管机构调查陪伴型聊天机器人](../../zh-CN.md#companion-inquiry) |
+| <a name="character-teens"></a>2025-11-24 | [Character.AI 开始关闭未成年人的开放式聊天](../../zh-CN.md#character-teens) |
 | <a name="wga-license"></a>2026-05-02 | [美国编剧新协议加入训练授权通知条款](../../zh-CN.md#wga-license) |
 | <a name="eu-amendment"></a>2026-07-27 | [欧盟修法调整高风险 AI 规则实施日期](../../zh-CN.md#eu-amendment) · *待观察* |
+| <a name="gemini-children"></a>2026-12-16 | [美国就儿童账户默认启用 Gemini 提起诉讼](../../zh-CN.md#gemini-children) |
 
 [按影响领域查阅](../../zh-CN.md#themes)　·　2026 年 12 月 23 日

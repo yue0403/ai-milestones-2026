@@ -4,7 +4,9 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/07-information.md)
 
-共 35 件大事。点击事件标题，查看经过、影响和来源。
+共 36 件大事。点击事件标题，查看经过、影响和来源。
+
+“待观察”表示该事件对本主题的影响尚待验证。
 
 | 时间 | 事件 |
 | :--- | :--- |
@@ -38,10 +40,11 @@
 | <a name="robocalls"></a>2024-01-21 | [美国新罕布什尔州初选前出现仿声电话](../../zh-CN.md#robocalls) |
 | <a name="gpt-4o"></a>2024-05-13 | [GPT-4o 把语音、图像和文字放进同一模型](../../zh-CN.md#gpt-4o) |
 | <a name="overviews"></a>2024-05-14 | [谷歌向美国用户推广搜索 AI 摘要](../../zh-CN.md#overviews) |
-| <a name="debunkbot"></a>2024-09-13 | [针对个人疑问的对话能改变阴谋论信念](../../zh-CN.md#debunkbot) |
+| <a name="debunkbot"></a>2024-09-13 | [研究者测试与 AI 对话能否改变阴谋论信念](../../zh-CN.md#debunkbot) |
 | <a name="apple"></a>2024-10-28 | [苹果把写作与摘要功能加入操作系统](../../zh-CN.md#apple) |
 | <a name="labels"></a>2025-09-01 | [中国施行生成合成内容标识办法](../../zh-CN.md#labels) |
 | <a name="chatgpt-use"></a>2025-09-15 | [150 万段对话显示人们怎样用 ChatGPT](../../zh-CN.md#chatgpt-use) |
 | <a name="x-feed"></a>2026-02-18 | [《自然》发表 X 推荐算法的政治影响实验](../../zh-CN.md#x-feed) |
+| <a name="gemini-children"></a>2026-12-16 | [美国就儿童账户默认启用 Gemini 提起诉讼](../../zh-CN.md#gemini-children) · *待观察* |
 
 [按影响领域查阅](../../zh-CN.md#themes)　·　2026 年 12 月 23 日

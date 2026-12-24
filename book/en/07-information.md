@@ -4,7 +4,9 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/07-information.md)
 
-35 milestones. Select an event to read what happened, its effects and the sources.
+36 milestones. Select an event to read what happened, its effects and the sources.
+
+“Pending evidence” marks an effect on this topic that has yet to be established.
 
 | Date | Event |
 | :--- | :--- |
@@ -38,10 +40,11 @@
 | <a name="robocalls"></a>2024-01-21 | [Voice-cloned calls precede the New Hampshire primary](../../en.md#robocalls) |
 | <a name="gpt-4o"></a>2024-05-13 | [GPT-4o combines speech, images and text](../../en.md#gpt-4o) |
 | <a name="overviews"></a>2024-05-14 | [Google rolls out AI Overviews in US search](../../en.md#overviews) |
-| <a name="debunkbot"></a>2024-09-13 | [Personalized conversations can weaken conspiracy beliefs](../../en.md#debunkbot) |
+| <a name="debunkbot"></a>2024-09-13 | [Researchers test whether AI dialogue changes conspiracy beliefs](../../en.md#debunkbot) |
 | <a name="apple"></a>2024-10-28 | [Apple integrates writing and summaries into its operating systems](../../en.md#apple) |
 | <a name="labels"></a>2025-09-01 | [China’s generated content labeling measures take effect](../../en.md#labels) |
 | <a name="chatgpt-use"></a>2025-09-15 | [A study maps 1.5 million ChatGPT conversations](../../en.md#chatgpt-use) |
 | <a name="x-feed"></a>2026-02-18 | [Nature publishes a field experiment on X’s feed](../../en.md#x-feed) |
+| <a name="gemini-children"></a>2026-12-16 | [US regulators sue Google over default Gemini access for children](../../en.md#gemini-children) · *Pending evidence* |
 
 [Browse by impact](../../en.md#themes)　·　23 December 2026

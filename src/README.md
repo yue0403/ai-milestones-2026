@@ -115,3 +115,19 @@ python3 src/source_check.py --crossref > source-check.json
 - `crossref_error` 表示未能完成这次题录查询。没有更新提示也不能保证没有勘误。核查程序不修改正文，不判断研究结论是否成立。
 
 A `review` flag calls for checking access or page identity. Rate limits, subscription barriers, redirects, browser challenges and missing titles can trigger it. On HTTP 429 the checker pauses that host for this run and marks subsequent requests `RateLimited`. It does not bypass access controls. Inspect `updated-by` and `update-to` for notices flagged with `check_publication_history`. Match by DOI to avoid counting the same notice twice. A `crossref_error` means the metadata lookup failed. Records may be incomplete even when a query succeeds. The tool leaves the timeline unchanged and cannot establish whether a claim is true.
+
+## 2026-12-24 追加复核 · Follow-up review
+
+本次追查了上轮 [27 条影响仅据企业披露的记录](review-zh-CN.md)。其中 22 条加入了其他观察、实验或档案，2 条新增材料有项目方参与，3 条仍只见企业披露。独立实验若测量另一种结果，企业原有数字仍按原出处标注。新增一条 [Gemini 儿童账户案](../zh-CN.md#gemini-children)，按法院提交时间排序，未将拟议罚款计作实际缴款。
+
+“历年资料”按所选材料的公开日期排列。31 个条目共 82 个时间点，涵盖实地采访、工作稿、期刊版、后续调查与勘误。选编只反映已收录材料，各日期不一定是全球首发日期。年表与领域仍按今天的编排。离线版按年份阅读时，只搜索和显示该年及更早的选编。资料链接指向现行网页，网页本身可能在后来修订过。
+
+- [客服助手](../zh-CN.md#support)的 15% 已见于 2024 年修订稿。2025 年是期刊版发表时间。
+- [自由职业平台](../zh-CN.md#chatgpt)的 21% 已见于 2024 年 8 月工作稿。这个数字衡量发帖量。
+- [个人信念实验](../zh-CN.md#debunkbot)的编辑部关切声明已标为撤销。原论文仍有勘误，尚未据勘误全文核实更正后的数值。[信息流排序研究](../zh-CN.md#meta-feeds)两次勘误涉及的具体指标也仍需查证。
+
+The [review of 27 entries](review-en.md) added other observations, experiments or records to 22 entries. In two more, the additional material involved project participants. Three still have only company accounts for effects. A test of a different outcome does not verify the original company figures. The [Gemini case](../en.md#gemini-children) is dated to the court filings. A proposed penalty does not establish payment.
+
+“Evidence over time” dates selected materials in 31 entries at 82 points. These are dates of the selected sources, which may be later than the earliest report anywhere. The reader uses the current edition’s organization. Its year setting limits the excerpts and search to material available through the chosen year. Linked websites can change. The [support estimate](../en.md#support) of 15% and the [freelance postings result](../en.md#chatgpt) of 21% were already in 2024 working papers. The [belief study](../en.md#debunkbot) has a rescinded expression of concern as well as a correction. The precise corrected estimate and the measures affected by two [feed study](../en.md#meta-feeds) corrections still require verification.
+
+[采集、跟踪与复核方法 · How to monitor and review sources](watch/README.md)

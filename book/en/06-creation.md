@@ -4,7 +4,7 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/06-creation.md)
 
-12 milestones. Select an event to read what happened, its effects and the sources.
+13 milestones. Select an event to read what happened, its effects and the sources.
 
 | Date | Event |
 | :--- | :--- |
@@ -12,6 +12,7 @@
 | <a name="aaron-drawings"></a>1978 | [AARON enters the history of drawing](../../en.md#aaron-drawings) |
 | <a name="kinect"></a>2010-11 | [Kinect turns movement into a controller](../../en.md#kinect) |
 | <a name="gan"></a>2014-06-10 | [Generative adversarial networks pair two rivals](../../en.md#gan) |
+| <a name="gpt-3"></a>2020-05-28 | [GPT-3 demonstrates few-shot learning](../../en.md#gpt-3) |
 | <a name="dalle"></a>2021-01-05 | [DALL·E turns descriptions into pictures](../../en.md#dalle) |
 | <a name="stable-diffusion"></a>2022-08-22 | [Stable Diffusion releases model weights](../../en.md#stable-diffusion) |
 | <a name="comic"></a>2023-02-21 | [US copyright officials revisit Zarya of the Dawn](../../en.md#comic) |

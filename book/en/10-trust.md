@@ -4,7 +4,7 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/10-trust.md)
 
-17 milestones. Select an event to read what happened, its effects and the sources.
+19 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
@@ -19,6 +19,7 @@
 | <a name="gdpr-decisions"></a>2018-05-25 | [The EU restricts fully automated decisions](../../en.md#gdpr-decisions) |
 | <a name="recommendation-law"></a>2022-03-01 | [China’s algorithmic recommendation rules take effect](../../en.md#recommendation-law) |
 | <a name="deep-synthesis"></a>2023-01-10 | [China regulates deep synthesis services](../../en.md#deep-synthesis) |
+| <a name="llama-2"></a>2023-07-18 | [Llama 2 permits commercial use under license](../../en.md#llama-2) |
 | <a name="rite-aid"></a>2023-12-19 | [The FTC sues Rite Aid over facial recognition](../../en.md#rite-aid) |
 | <a name="video-call"></a>2024-01 | [Hong Kong police receive a report of a staged video call](../../en.md#video-call) |
 | <a name="robocalls"></a>2024-01-21 | [Voice-cloned calls precede the New Hampshire primary](../../en.md#robocalls) |
@@ -27,5 +28,6 @@
 | <a name="firesat"></a>2025-07-23 | [FireSat releases its first wildfire images](../../en.md#firesat) · *Pending evidence* |
 | <a name="companion-inquiry"></a>2025-09-11 | [US regulators open an inquiry into AI companions](../../en.md#companion-inquiry) |
 | <a name="character-teens"></a>2025-11-24 | [Character.AI begins ending open-ended chat for minors](../../en.md#character-teens) |
+| <a name="gemini-children"></a>2026-12-16 | [US regulators sue Google over default Gemini access for children](../../en.md#gemini-children) |
 
 [Browse by impact](../../en.md#themes)　·　23 December 2026

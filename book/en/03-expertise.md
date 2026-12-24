@@ -4,7 +4,7 @@
 
 [Full timeline](../../en.md) · [Other topics](../../en.md#themes) · [简体中文](../zh-CN/03-expertise.md)
 
-12 milestones. Select an event to read what happened, its effects and the sources.
+14 milestones. Select an event to read what happened, its effects and the sources.
 
 “Pending evidence” marks an effect on this topic that has yet to be established.
 
@@ -20,7 +20,9 @@
 | <a name="math-tutors"></a>Autumn 2023 | [A Turkish high school tests two GPT-4 math tutors](../../en.md#math-tutors) |
 | <a name="physics-tutor"></a>Autumn 2023 | [Harvard students compare AI tutoring with class](../../en.md#physics-tutor) |
 | <a name="tutor-copilot"></a>2024-03-27 | [Math tutors receive real-time suggestions](../../en.md#tutor-copilot) |
+| <a name="gpt-4o"></a>2024-05-13 | [GPT-4o combines speech, images and text](../../en.md#gpt-4o) |
 | <a name="ilo-exposure"></a>2025-05-20 | [The ILO revises its global exposure index](../../en.md#ilo-exposure) · *Pending evidence* |
 | <a name="early-career"></a>2026-08 | [US payroll records show a divide in young employment](../../en.md#early-career) · *Pending evidence* |
+| <a name="gemini-children"></a>2026-12-16 | [US regulators sue Google over default Gemini access for children](../../en.md#gemini-children) |
 
 [Browse by impact](../../en.md#themes)　·　23 December 2026

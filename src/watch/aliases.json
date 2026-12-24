@@ -1,0 +1,295 @@
+{
+  "samuel-checkers": [
+    "Samuel's checkers",
+    "Samuel checkers",
+    "塞缪尔跳棋"
+  ],
+  "deep-blue": [
+    "Deep Blue",
+    "深蓝战胜",
+    "Kasparov",
+    "卡斯帕罗夫"
+  ],
+  "lstm": [
+    "LSTM",
+    "long short-term memory",
+    "长短期记忆"
+  ],
+  "pagerank": [
+    "PageRank"
+  ],
+  "google-translate": [
+    "Google Translate",
+    "谷歌翻译"
+  ],
+  "deep-belief-nets": [
+    "deep belief networks",
+    "deep belief nets",
+    "深度信念网络"
+  ],
+  "watson": [
+    "IBM Watson",
+    "IBM 沃森",
+    "Watson Jeopardy"
+  ],
+  "siri": [
+    "Siri"
+  ],
+  "kiva": [
+    "Kiva Systems",
+    "Amazon Robotics",
+    "亚马逊仓库机器人"
+  ],
+  "gan": [
+    "generative adversarial",
+    "GANs",
+    "Edmond de Belamy",
+    "生成对抗网络",
+    "贝拉米"
+  ],
+  "tensorflow": [
+    "TensorFlow"
+  ],
+  "data-centre-cooling": [
+    "data center cooling",
+    "data centre cooling",
+    "数据中心制冷"
+  ],
+  "feeds": [
+    "YouTube recommendations",
+    "YouTube algorithm",
+    "YouTube's recommendation",
+    "YouTube 推荐"
+  ],
+  "translation": [
+    "neural machine translation",
+    "神经机器翻译",
+    "GNMT"
+  ],
+  "bert": [
+    "BERT",
+    "Bidirectional Encoder Representations"
+  ],
+  "live-transcribe": [
+    "Live Transcribe",
+    "Google Live Transcribe",
+    "谷歌实时转写"
+  ],
+  "gpt-3": [
+    "GPT-3",
+    "GPT3"
+  ],
+  "dalle": [
+    "DALL-E",
+    "DALL·E",
+    "DALL E"
+  ],
+  "llama-2": [
+    "Llama 2",
+    "Llama-2",
+    "Llama2"
+  ],
+  "gpt-4o": [
+    "GPT-4o",
+    "GPT 4o"
+  ],
+  "industrial-copilot": [
+    "industrial copilot",
+    "工业副驾",
+    "西门子工业副驾"
+  ],
+  "apple": [
+    "Apple Intelligence",
+    "苹果智能",
+    "Apple notification summaries"
+  ],
+  "deepseek": [
+    "DeepSeek-R1",
+    "DeepSeek R1",
+    "深度求索 R1"
+  ],
+  "deepfleet": [
+    "DeepFleet"
+  ],
+  "firesat": [
+    "FireSat"
+  ],
+  "bmw-humanoid": [
+    "Figure 02",
+    "Figure 2 robot",
+    "BMW humanoid",
+    "宝马人形机器人"
+  ],
+  "character-teens": [
+    "Character.AI",
+    "Character AI"
+  ],
+  "support": [
+    "Generative AI at Work",
+    "Brynjolfsson Li Raymond",
+    "AI customer support agents",
+    "AI 客服助手"
+  ],
+  "meta-feeds": [
+    "Guess et al. 2023",
+    "Facebook feed algorithms",
+    "feed algorithms on social media",
+    "Facebook 信息流"
+  ],
+  "debunkbot": [
+    "DebunkBot",
+    "Reducing conspiracy beliefs",
+    "conspiracy beliefs through dialogues"
+  ],
+  "chatgpt": [
+    "ChatGPT",
+    "Chat GPT"
+  ],
+  "copilot": [
+    "GitHub Copilot",
+    "GitHub 编程助手"
+  ],
+  "metr": [
+    "METR developer study",
+    "experienced open-source developers",
+    "METR's developer",
+    "METR 编程实验"
+  ],
+  "danish-pay": [
+    "Humlum",
+    "Vestergaard",
+    "Danish workers",
+    "丹麦员工"
+  ],
+  "early-career": [
+    "Canaries in the Coal Mine",
+    "ADP payroll",
+    "Stanford Digital Economy Lab"
+  ],
+  "math-tutors": [
+    "Bastani",
+    "GPT Tutor",
+    "Generative AI can harm learning"
+  ],
+  "tutor-copilot": [
+    "Tutor CoPilot"
+  ],
+  "masai-detection": [
+    "MASAI trial",
+    "MASAI screening",
+    "MASAI 试验"
+  ],
+  "screening": [
+    "MASAI trial",
+    "MASAI screening",
+    "MASAI 试验"
+  ],
+  "idx-dr": [
+    "IDx-DR",
+    "LumineticsCore"
+  ],
+  "eye-exams": [
+    "ACCESS diabetes",
+    "autonomous diabetic eye exams"
+  ],
+  "writers": [
+    "Writers Guild of America",
+    "美国编剧工会"
+  ],
+  "wga-license": [
+    "WGA licensing",
+    "WGA agreement",
+    "编剧工会协议"
+  ],
+  "ai-act": [
+    "AI Act",
+    "人工智能法案"
+  ],
+  "gdpr-decisions": [
+    "SCHUFA",
+    "GDPR Article 22",
+    "Article 22 GDPR"
+  ],
+  "nyc-hiring": [
+    "Local Law 144",
+    "NYC AEDT"
+  ],
+  "overviews": [
+    "AI Overviews",
+    "AI Overview",
+    "AI 概览"
+  ],
+  "transformer": [
+    "Attention Is All You Need"
+  ],
+  "alphafold": [
+    "AlphaFold2",
+    "AlphaFold 2"
+  ],
+  "afdb": [
+    "AlphaFold Database",
+    "AlphaFold DB"
+  ],
+  "alphafold-3": [
+    "AlphaFold 3",
+    "AlphaFold3"
+  ],
+  "gpt-4": [
+    "GPT-4",
+    "GPT4"
+  ],
+  "chatgpt-agent": [
+    "ChatGPT agent"
+  ],
+  "deepfakes": [
+    "deepfake",
+    "deepfakes",
+    "深度伪造"
+  ],
+  "stable-diffusion": [
+    "Stable Diffusion"
+  ],
+  "compas": [
+    "COMPAS recidivism"
+  ],
+  "health-cost-bias": [
+    "Obermeyer",
+    "racial bias in health algorithms"
+  ],
+  "iea-power": [
+    "IEA electricity",
+    "IEA Energy and AI"
+  ],
+  "praim": [
+    "PRAIM"
+  ],
+  "monsoon": [
+    "monsoon onset forecast",
+    "季风预报"
+  ],
+  "chatbot-dependence": [
+    "chatbot dependence",
+    "emotional reliance on AI"
+  ],
+  "therabot": [
+    "Therabot"
+  ],
+  "recommendation-law": [
+    "互联网信息服务算法推荐管理规定"
+  ],
+  "labels": [
+    "人工智能生成合成内容标识办法"
+  ],
+  "china-genai": [
+    "生成式人工智能服务管理暂行办法"
+  ],
+  "gemini-children": [
+    "2423011",
+    "5:26-cv-16100",
+    "Gemini for children",
+    "Gemini for kids",
+    "Gemini defaults",
+    "Gemini child accounts",
+    "Gemini 儿童账户"
+  ]
+}

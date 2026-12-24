@@ -4,7 +4,7 @@
 
 [完整年表](../../zh-CN.md) · [其他领域](../../zh-CN.md#themes) · [English](../en/08-relations.md)
 
-共 11 件大事。点击事件标题，查看经过、影响和来源。
+共 12 件大事。点击事件标题，查看经过、影响和来源。
 
 “待观察”表示该事件对本主题的影响尚待验证。
 
@@ -12,6 +12,7 @@
 | :--- | :--- |
 | <a name="eliza"></a>1966-01 | [ELIZA 模仿倾听者](../../zh-CN.md#eliza) |
 | <a name="google-translate"></a>2006-04 | [谷歌翻译上线](../../zh-CN.md#google-translate) |
+| <a name="kiva"></a>2012-03-19 | [亚马逊宣布收购仓储机器人公司 Kiva](../../zh-CN.md#kiva) |
 | <a name="tay"></a>2016-03-23 | [聊天机器人 Tay 发布歧视性言论](../../zh-CN.md#tay) |
 | <a name="translation"></a>2016-11-15 | [神经机器翻译进入大众服务](../../zh-CN.md#translation) |
 | <a name="live-transcribe"></a>2020-05-21 | [手机实时字幕能认出人名了](../../zh-CN.md#live-transcribe) |
